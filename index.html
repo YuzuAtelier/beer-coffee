@@ -1,0 +1,1091 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- 外部との通信を止める決まり。読み込むのは、同じ場所にあるファイルだけ -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="description" content="世界のビールとコーヒー豆を調べる、個人用の図鑑">
+<meta name="theme-color" content="#eef1ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1411" media="(prefers-color-scheme: dark)">
+<title>世界のビール&amp;コーヒー豆図鑑</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="ビール&amp;珈琲">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='16' height='32' fill='%23d98e1f'/%3E%3Crect x='16' width='16' height='32' fill='%239c2537'/%3E%3C/svg%3E">
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #eef1ec; --surface: #ffffff; --ink: #17211b; --muted: #535f57; --line: #d0d8cf; --track: #dfe5de;
+}
+/* 差し色。ビールは琥珀色、コーヒーは熟した実の赤。両方が並ぶ画面では、まとまりごとに付ける */
+[data-side="beer"] { --accent: #8a5200; --accent-soft: #f7e8cb; --on-accent: #ffffff; }
+[data-side="coffee"] { --accent: #9c2537; --accent-soft: #f8e0e2; --on-accent: #ffffff; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0f1411; --surface: #19211c; --ink: #e9eee9; --muted: #a5b1a8; --line: #323e36; --track: #2a342e; }
+  [data-side="beer"] { --accent: #f0b64a; --accent-soft: #3a2b0e; --on-accent: #1d1503; }
+  [data-side="coffee"] { --accent: #f2959e; --accent-soft: #431a20; --on-accent: #2a0a0e; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font: 16px/1.75 system-ui, "Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", sans-serif;
+  padding-bottom: calc(4.5rem + env(safe-area-inset-bottom)); overflow-wrap: anywhere;
+}
+main { max-width: 42rem; margin: 0 auto; padding: calc(1rem + env(safe-area-inset-top)) 1rem 2rem; }
+h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+h1, h2, h3 { line-height: 1.4; word-break: auto-phrase; }
+h1:focus { outline: none; }
+a { color: var(--accent); text-underline-offset: .2em; }
+button, input, select { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+[hidden] { display: none !important; }
+.muted { color: var(--muted); }
+.small { font-size: .875rem; line-height: 1.6; }
+
+/* 下の移動ボタン */
+.tabs { position: fixed; inset: auto 0 0; background: var(--surface); border-top: 1px solid var(--line); padding-bottom: env(safe-area-inset-bottom); z-index: 5; }
+.tabs ul { display: flex; max-width: 42rem; margin: 0 auto; }
+.tabs li { flex: 1; }
+.tabs a { display: flex; flex-direction: column; align-items: center; gap: .1rem; padding: .5rem 0 .55rem; min-height: 3.5rem; font-size: .75rem; line-height: 1.4; white-space: nowrap; color: var(--muted); text-decoration: none; }
+.tabs a[aria-current] { color: var(--accent); font-weight: 700; }
+.tabs svg { width: 1.5rem; height: 1.5rem; }
+
+/* ビールとコーヒーの切り替え */
+.switch { display: grid; grid-template-columns: 1fr 1fr; background: var(--track); border-radius: .75rem; padding: .25rem; }
+.switch a { display: block; text-align: center; padding: .5rem; min-height: 2.75rem; border-radius: .55rem; color: var(--ink); text-decoration: none; font-weight: 600; }
+.switch a[aria-current] { background: var(--accent); color: var(--on-accent); }
+
+/* 検索の入力 */
+.find { position: relative; margin-top: .75rem; }
+.find input { width: 100%; min-height: 3rem; padding: .6rem 3rem .6rem 1rem; border: 1.5px solid var(--muted); border-radius: .75rem; background: var(--surface); font-size: 1rem; appearance: none; }
+.find input::placeholder { color: var(--muted); opacity: 1; }
+.find input::-webkit-search-cancel-button { display: none; }
+.find button { position: absolute; right: .125rem; top: .125rem; width: 2.75rem; height: 2.75rem; border: 0; background: none; color: var(--accent); display: grid; place-items: center; border-radius: .6rem; }
+.find svg { width: 1.35rem; height: 1.35rem; }
+
+/* ホーム */
+.brand { font-size: 1.35rem; font-weight: 800; margin-bottom: .9rem; }
+section { margin-top: 2rem; }
+section > h2 { font-size: 1.0625rem; margin-bottom: .6rem; }
+.today { display: grid; grid-template-columns: 5.5rem 1fr; background: var(--surface); border-radius: 1rem; overflow: hidden; color: inherit; text-decoration: none; }
+.today .tile { width: auto; height: 100%; min-height: 9rem; border-radius: 0; }
+.today .tile svg { width: 2.75rem; height: 2.75rem; }
+.today > span:last-child { display: block; padding: 1rem 1.1rem 1.1rem; }
+.today strong { display: block; font-size: 1.375rem; line-height: 1.35; margin: .1rem 0; }
+.today .text { display: block; margin-top: .5rem; }
+.menu { background: var(--surface); border-radius: 1rem; overflow: hidden; }
+.menu li + li { border-top: 1px solid var(--line); }
+.menu a { display: flex; align-items: center; gap: .75rem; padding: .7rem 1rem; min-height: 3.25rem; color: inherit; text-decoration: none; }
+.menu b { flex: 1; font-weight: 600; }
+.menu .sub { padding-left: 2rem; }
+.menu .sub b { font-weight: 400; }
+.arrow { width: .55rem; height: .55rem; border: solid var(--muted); border-width: 2px 2px 0 0; transform: rotate(45deg); flex: none; }
+
+/* 検索 */
+.chips { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .75rem; }
+.chip { display: inline-flex; align-items: center; min-height: 2.5rem; padding: .3rem .9rem; border: 1px solid var(--line); border-radius: 2rem; background: var(--surface); color: var(--ink); text-decoration: none; font-size: .9375rem; }
+.chip[aria-current] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); font-weight: 700; }
+.filters { margin-top: .75rem; background: var(--surface); border-radius: .75rem; }
+.filters summary { padding: .7rem 1rem; min-height: 3rem; cursor: pointer; font-weight: 600; }
+.filters form { padding: 0 1rem 1rem; display: grid; gap: .9rem; grid-template-columns: repeat(auto-fit, minmax(min(15rem, 100%), 1fr)); }
+.filters .full { grid-column: 1 / -1; }
+.field > span { display: block; font-size: .875rem; color: var(--muted); }
+.field select { width: 100%; min-height: 2.75rem; padding: .4rem .6rem; border: 1px solid var(--muted); border-radius: .5rem; background: var(--surface); }
+.pair { display: flex; align-items: center; gap: .5rem; }
+.pair select { flex: 1; min-width: 0; }
+.plain { border: 1px solid var(--accent); background: none; color: var(--accent); border-radius: .6rem; padding: .5rem 1rem; min-height: 2.75rem; font-weight: 600; }
+.count { margin-top: 1.25rem; font-weight: 700; }
+.rows { margin-top: .5rem; background: var(--surface); border-radius: 1rem; overflow: hidden; }
+.rows li + li { border-top: 1px solid var(--line); }
+.row { display: grid; grid-template-columns: 2.75rem 1fr; gap: .85rem; padding: .85rem 1rem; color: inherit; text-decoration: none; align-items: start; }
+.row b { font-size: 1.0625rem; line-height: 1.45; }
+.row span span { display: block; }
+.rows .plainrow { padding: .7rem 1rem; }
+.more { display: block; width: 100%; margin-top: .75rem; background: var(--surface); }
+a.row:hover, .menu a:hover, .today:hover { background: color-mix(in srgb, var(--accent-soft) 45%, var(--surface)); }
+
+/* 左の見本(ビールは色、産地は標高) */
+.tile { display: grid; place-items: center; width: 2.75rem; height: 3.25rem; border-radius: .5rem; position: relative; overflow: hidden; background: var(--accent-soft); color: var(--accent); }
+.tile svg { width: 1.6rem; height: 1.6rem; }
+.tile.none { background: repeating-linear-gradient(135deg, var(--track) 0 5px, var(--surface) 5px 10px); }
+.tile.beer { border: 1px solid var(--line); }
+.tile i { position: absolute; left: 0; right: 0; background: var(--accent); }
+
+/* 詳細 */
+.back { border: 0; background: none; color: var(--accent); font-weight: 600; padding: .4rem .6rem .4rem 0; min-height: 2.75rem; display: inline-flex; align-items: center; gap: .5rem; }
+.back::before { content: ""; width: .6rem; height: .6rem; border: solid; border-width: 0 0 2px 2px; transform: rotate(45deg); margin-left: .2rem; }
+.head { border-left: .4rem solid var(--accent); padding-left: .9rem; margin-top: .5rem; }
+.head h1 { font-size: 1.75rem; font-weight: 800; }
+.tag { display: inline-block; font-size: .8125rem; line-height: 1.5; padding: .1rem .6rem; border-radius: 1rem; background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+.tag.warn { background: none; border: 1px dashed currentColor; }
+.block { background: var(--surface); border-radius: 1rem; padding: .25rem 1rem; margin-top: 1.25rem; }
+.block > div { padding: .85rem 0; }
+.block > div + div { border-top: 1px solid var(--line); }
+.block dt { font-size: .875rem; color: var(--muted); }
+.block dd + dd { margin-top: .4rem; }
+.value { font-size: 1.125rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.unknown { color: var(--muted); font-weight: 400; font-size: 1rem; }
+.links { display: flex; flex-wrap: wrap; gap: .4rem .5rem; margin-top: .3rem; }
+.bar { position: relative; height: .7rem; border-radius: .35rem; background: var(--track); margin-top: .5rem; overflow: hidden; }
+.bar i { position: absolute; top: 0; bottom: 0; background: var(--accent); border-radius: .35rem; min-width: .35rem; }
+.bar i.openmax { background: linear-gradient(90deg, var(--accent) 30%, transparent); }
+.bar i.openmin { background: linear-gradient(270deg, var(--accent) 30%, transparent); }
+.scale { display: flex; justify-content: space-between; font-size: .8125rem; color: var(--muted); line-height: 1.5; }
+.swatch { height: 2rem; border-radius: .5rem; margin-top: .5rem; border: 1px solid var(--line); }
+.months { display: grid; grid-template-columns: repeat(12, 1fr); gap: 2px; margin-top: .4rem; }
+.months i { font-style: normal; text-align: center; font-size: .8125rem; line-height: 1.9rem; background: var(--track); color: var(--muted); }
+.months i.on { background: var(--accent); color: var(--on-accent); font-weight: 700; }
+.taste { display: grid; grid-template-columns: 4rem 1fr 3rem; gap: .4rem .75rem; align-items: center; margin-top: .4rem; }
+.taste span { display: grid; grid-template-columns: repeat(5, 1fr); gap: 3px; }
+.taste i { height: .8rem; background: var(--track); border-radius: 2px; }
+.taste i.on { background: var(--accent); }
+.sources li { padding: .75rem 0; }
+.sources li + li { border-top: 1px solid var(--line); }
+.notice { background: var(--surface); border-radius: 1rem; padding: 1.25rem; }
+.notice > * + * { margin-top: .75rem; }
+
+/* 国、収録状況、情報源と権利 */
+.menu a > span:first-child { flex: 1; }
+.menu a > span:first-child b, .menu a > span:first-child span { display: block; }
+section > h3 { font-size: .9375rem; margin: 1rem 0 .4rem; }
+.colored > h2 { border-left: .4rem solid var(--accent); padding-left: .6rem; }
+.stack { display: flex; height: .7rem; border-radius: .35rem; background: var(--track); overflow: hidden; margin: .4rem 0; }
+.stack i { background: var(--accent); }
+.stack i.half { background: repeating-linear-gradient(135deg, var(--accent) 0 3px, var(--accent-soft) 3px 6px); }
+.key { display: flex; flex-wrap: wrap; gap: .1rem 1rem; }
+.fold { background: var(--surface); border-radius: .75rem; }
+.fold + .fold { margin-top: .5rem; }
+.fold summary { padding: .7rem 1rem; min-height: 3rem; cursor: pointer; }
+.fold summary b { font-weight: 600; }
+.fold > div { padding: 0 1rem .75rem; }
+.fold .list li { padding: .5rem 0; border-top: 1px solid var(--line); }
+.fold .list + p { margin-top: .75rem; }
+.table { width: 100%; border-collapse: collapse; background: var(--surface); border-radius: 1rem; overflow: hidden; font-variant-numeric: tabular-nums; }
+.table th, .table td { padding: .6rem .5rem; text-align: right; font-weight: 400; white-space: nowrap; border-top: 1px solid var(--line); }
+.table th:first-child { text-align: left; white-space: normal; padding-left: 1rem; }
+.table :is(th, td):last-child { padding-right: 1rem; }
+.table thead th { border-top: 0; font-size: .8125rem; line-height: 1.4; color: var(--muted); vertical-align: bottom; }
+.table tbody a { display: block; padding: .2rem 0; }
+.prose p + p { margin-top: .6rem; }
+
+/* お気に入りと自分の記録 */
+.fav { display: inline-flex; align-items: center; gap: .5rem; margin-top: .85rem; background: var(--surface); }
+.fav svg { width: 1.3rem; height: 1.3rem; fill: none; }
+.fav[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); }
+.fav[aria-pressed="true"] svg { fill: currentColor; }
+.solid { border: 1px solid var(--accent); background: var(--accent); color: var(--on-accent); border-radius: .6rem; padding: .5rem 1.25rem; min-height: 2.75rem; font-weight: 700; }
+.solid:disabled { opacity: .5; cursor: default; }
+.quiet { border: 0; background: none; color: var(--accent); min-height: 2.75rem; padding: .3rem .6rem; text-decoration: underline; text-underline-offset: .2em; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .75rem; }
+.stars { color: var(--accent); letter-spacing: .1em; white-space: nowrap; }
+.logs { background: var(--surface); border-radius: 1rem; padding: 0 1rem; margin-bottom: .75rem; }
+.logs > li { padding: .8rem 0 .4rem; }
+.logs > li + li { border-top: 1px solid var(--line); }
+.logs .memo, .logrow .memo { white-space: pre-wrap; }
+.logs .actions { justify-content: flex-end; gap: 0; }
+.logform { background: var(--surface); border-radius: 1rem; padding: 1rem; display: grid; gap: 1rem; }
+.logform label > span, .logform legend { display: block; font-size: .875rem; color: var(--muted); padding: 0; }
+.logform fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+.logform input[type="date"], .logform textarea { width: 100%; min-height: 2.75rem; padding: .5rem .75rem; border: 1px solid var(--muted); border-radius: .5rem; background: var(--surface); color: inherit; font: inherit; }
+.logform textarea { min-height: 7rem; resize: vertical; }
+.rate { display: grid; grid-template-columns: 1.4fr repeat(5, 1fr); gap: .25rem; margin-top: .2rem; }
+.rate label { position: relative; }
+.rate input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; margin: 0; cursor: pointer; }
+.rate label > span { display: grid; place-items: center; min-height: 2.75rem; border: 1px solid var(--muted); border-radius: .5rem; color: var(--ink); font-size: 1rem; }
+.rate input:checked + span { background: var(--accent); border-color: var(--accent); color: var(--on-accent); font-weight: 700; }
+.rate input:focus-visible + span { outline: 3px solid var(--accent); outline-offset: 2px; }
+.alert { border: 1px dashed var(--accent); border-radius: .75rem; padding: .7rem 1rem; margin-bottom: .75rem; }
+.logrow { display: block; padding: .85rem 1rem; color: inherit; text-decoration: none; }
+.logrow b, .logrow span { display: block; }
+.logrow .stars { display: inline; }
+.filepick { position: relative; display: inline-flex; align-items: center; }
+.filepick input { position: absolute; inset: 0; width: 100%; opacity: 0; cursor: pointer; }
+.filepick:focus-within { outline: 3px solid var(--accent); outline-offset: 2px; }
+.check { display: flex; gap: .6rem; align-items: flex-start; }
+/* 新しい版の知らせ */
+.update { position: fixed; left: 0; right: 0; bottom: calc(4.1rem + env(safe-area-inset-bottom)); z-index: 6; max-width: 40rem; margin: 0 auto; padding: 0 .75rem; }
+.update > div { background: var(--ink); color: var(--bg); border-radius: .75rem; padding: .75rem 1rem; box-shadow: 0 .25rem 1rem rgb(0 0 0 / .3); }
+.update .actions { margin-top: .5rem; }
+.update .quiet { color: inherit; }
+.check input { width: 1.35rem; height: 1.35rem; margin: .2rem 0 0; flex: none; accent-color: var(--accent); }
+</style>
+</head>
+<body data-side="beer">
+<main id="view" aria-live="off"><p class="muted">読み込んでいます…</p></main>
+<nav class="tabs" aria-label="画面の移動"><ul>
+  <li><a id="tab-home" href="#/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/></svg>ホーム</a></li>
+  <li><a id="tab-search" href="#/search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m16 16 4 4"/></svg>検索</a></li>
+  <li><a id="tab-countries" href="#/countries"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M4 12h16M12 4c-5 5-5 11 0 16M12 4c5 5 5 11 0 16"/></svg>国</a></li>
+  <li><a id="tab-favorites" href="#/favorites"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 20C5 15 3.5 12 3.5 9A4.3 4.3 0 0 1 12 7.5 4.3 4.3 0 0 1 20.5 9c0 3-1.5 6-8.5 11z"/></svg>お気に入り</a></li>
+  <li><a id="tab-menu" href="#/menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>メニュー</a></li>
+</ul></nav>
+<div class="update" id="update" role="status" hidden><div><p id="update-text"></p><div class="actions"><button type="button" class="solid" id="update-go">更新する</button><button type="button" class="quiet" id="update-later">あとで</button></div></div></div>
+<noscript><p style="padding:1rem">この図鑑を見るには、ブラウザのJavaScriptを有効にしてください。</p></noscript>
+
+<script>
+'use strict';
+// ───────── 言葉と決まり ─────────
+const APP = '世界のビール&コーヒー豆図鑑';
+const SIDES = { beer: 'ビール', coffee: 'コーヒー豆' };
+// 図鑑の分野。coverage は、対象一覧(coverage.json)での名前
+const KINDS = {
+  style:   { side: 'beer',   label: 'スタイル(種類)', coverage: 'beer.styles' },
+  brewery: { side: 'beer',   label: '醸造所' },
+  beer:    { side: 'beer',   label: 'ビールの銘柄' },
+  country: { side: 'coffee', label: '生産国', coverage: 'coffee.countries' },
+  region:  { side: 'coffee', label: '主要産地', coverage: 'coffee.regions' },
+  variety: { side: 'coffee', label: '品種', coverage: 'coffee.varieties' },
+  process: { side: 'coffee', label: '精製方法', coverage: 'coffee.processes' },
+  coffee:  { side: 'coffee', label: 'コーヒーの銘柄' },
+};
+const FILE_TYPES = [
+  [/beer\/styles\.json$/, 'style'], [/beer\/breweries\//, 'brewery'], [/beer\/products\//, 'beer'],
+  [/coffee\/origins\.json$/, 'origin'], [/coffee\/varieties\.json$/, 'variety'], [/coffee\/processes\.json$/, 'process'], [/coffee\/products\//, 'coffee'],
+];
+const FAMILY = { ale: 'エール(上面発酵)', lager: 'ラガー(下面発酵)', wild: '自然発酵、野生酵母', mixed: '混合発酵', other: 'その他' };
+const BREWER = { major: '大手', craft: 'クラフト' };
+const ONSALE = { year_round: '通年', seasonal: '季節限定', discontinued: '終売', unknown: null };
+const ROAST = { light: '浅煎り', medium: '中煎り', medium_dark: '中深煎り', dark: '深煎り' };
+const VARIETY_KIND = { species: '種', variety: '品種', group: '系統の総称' };
+const TASTE = { acidity: '酸味', bitter: '苦味', sweet: '甘味', sour: '酸味', body: 'コク', aroma: '香り' };
+// 出典が、どの項目の根拠かを示すときの名前
+const FIELD = {
+  nameJa: '日本語名', nameOriginal: '原語名', family: '大分類', originCountries: '発祥国', originJa: '発祥の地域', abv: '度数', ibu: '苦味の数値', color: '色',
+  aromaJa: '香り', tasteJa: '味', mouthfeelJa: '口当たり', historyJa: '背景', pairingJa: '合う料理', country: '国', altitudeM: '標高', harvest: '収穫期',
+  varietyIds: '品種', processIds: '精製方法', gradingJa: '等級', flavorJa: '風味', speciesId: '種', parentIds: '親の品種', lineageJa: '系統',
+  stepsJa: '工程', effectJa: '味への影響', regionJa: '地域', type: '種別', foundedYear: '設立年', officialUrl: '公式サイト', descriptionJa: '説明',
+  breweryId: '醸造所', styleId: 'スタイル', flavor: '風味', availability: '販売状況', originIds: '産地', gradeJa: '等級', roast: '焙煎度',
+};
+// 対象の一覧に入れた根拠と、調べた状態
+const BASIS = { original: '原本で名前を確認', secondary: '検索結果や報道だけ', wikidata: 'Wikidataにある名前', check_only: '照合で見つけた名前だけ' };
+const STATUS = { verified: '登録済み', needs_check: '要確認', unconfirmed: '未確認' };
+const LEVELS3 = [['low', '弱め'], ['mid', '中くらい'], ['high', '強め']];
+const PAGE = 50; // 一度に出す件数
+
+// ───────── 小さな道具 ─────────
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const num = (n) => n.toLocaleString('ja-JP');
+const regionNames = new Intl.DisplayNames(['ja'], { type: 'region' });
+const countryName = (c) => DB.countryItem.get(c)?.nameJa ?? DB.countryTarget.get(c)?.nameJa ?? regionNames.of(c);
+const percent = (n, all) => (all ? `${((n / all) * 100).toFixed(1)}%` : '');
+const byName = new Intl.Collator('ja').compare;
+const first = (t) => (t ? t.split('。')[0] + '。' : '');
+const push = (map, key, value) => (map.has(key) ? map.get(key).push(value) : map.set(key, [value]));
+const today = () => new Date().toLocaleDateString('sv-SE'); // 端末の日付を YYYY-MM-DD で
+
+// 検索用に言葉をそろえる。soft は説明文に使い、全角半角、大文字小文字の違いだけを無視する。
+// hard は名前に使い、さらに、ひらがなとカタカナ、記号、長音、アクセント記号と、よくある書き分け(ヴァ/バ、ティ/チ、トゥ/ツ、小さい文字)も無視する
+const soft = (s) => s.normalize('NFKC').toLowerCase();
+const kata = (s) => s.replace(/[ぁ-ゖ]/g, (c) => String.fromCharCode(c.charCodeAt(0) + 96));
+const SMALL = { ァ: 'ア', ィ: 'イ', ゥ: 'ウ', ェ: 'エ', ォ: 'オ', ャ: 'ヤ', ュ: 'ユ', ョ: 'ヨ', ッ: 'ツ', ヮ: 'ワ' };
+const VU = { ァ: 'バ', ィ: 'ビ', ェ: 'ベ', ォ: 'ボ' };
+const hard = (s) => kata(soft(s)).normalize('NFD').replace(/[\u0300-\u036f]/g, '').normalize('NFC')
+  .replace(/ヴ([ァィェォ])?/g, (_, v) => VU[v] ?? 'ブ').replace(/ティ/g, 'チ').replace(/ディ/g, 'ジ').replace(/トゥ/g, 'ツ')
+  .replace(/[ァィゥェォャュョッヮ]/g, (c) => SMALL[c]).replace(/[\s・·ー\-‐–—_.,、'’"&/()「」]/g, '');
+
+// ───────── データの読み込み ─────────
+const DB = { items: [], byId: new Map(), sources: new Map(), pending: [], targets: {}, coverage: null, countryItem: new Map(), countryTarget: new Map(), rel: {} };
+const getJson = async (path) => {
+  const r = await fetch(path, { cache: 'no-cache' });
+  if (!r.ok) throw new Error(`${path} を読めませんでした(${r.status})`);
+  return r.json();
+};
+const kindOf = (x) => (x.type === 'origin' ? x.kind : x.type);
+const sideOf = (x) => KINDS[kindOf(x)].side;
+const kindLabel = (x) => (x.type === 'style' && x.kind === 'term' ? '用語' : x.type === 'variety' ? VARIETY_KIND[x.kind] : KINDS[kindOf(x)].label);
+
+async function load() {
+  const [coverage, sources] = await Promise.all([getJson('data/coverage.json'), getJson('data/sources.json')]);
+  const lists = await Promise.all(coverage.files.map(getJson));
+  DB.sources = new Map(sources.map((s) => [s.id, s]));
+  DB.coverage = coverage;
+  DB.countryTarget = new Map(coverage.categories['coffee.countries'].targets.map((t) => [t.country, t]));
+  coverage.files.forEach((file, i) => {
+    const type = FILE_TYPES.find(([re]) => re.test(file))?.[1];
+    if (type) for (const x of lists[i]) DB.items.push({ ...x, brewerType: x.type, type });
+  });
+  for (const x of DB.items) { DB.byId.set(x.id, x); if (x.type === 'origin' && x.kind === 'country') DB.countryItem.set(x.country, x); }
+  // 逆引き(この品種を載せている国など)は保存せず、ここで計算する
+  const rel = DB.rel = { origins: new Map(), children: new Map(), regions: new Map(), beers: new Map(), coffees: new Map() };
+  for (const x of DB.items) {
+    if (x.type === 'origin') { for (const id of [...x.varietyIds, ...x.processIds]) push(rel.origins, id, x); if (x.kind === 'region') push(rel.regions, x.country, x); }
+    if (x.type === 'variety') for (const id of x.parentIds) push(rel.children, id, x);
+    if (x.type === 'beer') for (const id of [x.breweryId, x.styleId]) if (id) push(rel.beers, id, x);
+    if (x.type === 'coffee') for (const id of [...x.originIds, ...x.varietyIds, ...x.processIds]) push(rel.coffees, id, x);
+  }
+  for (const x of DB.items) {
+    x.countries = countriesOf(x);
+    x.names = [x.nameJa, x.nameOriginal, ...x.aliases].map(hard);
+    x.texts = textsOf(x);
+    x.body = soft([...x.texts, ...x.countries.map((c) => countryName(c)), kindLabel(x)].join('\n'));
+  }
+  const order = Object.keys(KINDS);
+  DB.items.sort((a, b) => order.indexOf(kindOf(a)) - order.indexOf(kindOf(b)) || byName(a.nameJa, b.nameJa));
+  // まだ調べていない名前(対象一覧にあって、図鑑にはないもの)
+  for (const [kind, k] of Object.entries(KINDS)) {
+    const targets = coverage.categories[k.coverage]?.targets ?? [];
+    DB.targets[kind] = targets.length;
+    for (const t of targets) if (!DB.byId.has(t.id)) DB.pending.push({ id: t.id, kind, nameJa: t.nameJa, nameOriginal: t.nameOriginal, country: t.country ?? null, names: [t.nameJa, t.nameOriginal].filter(Boolean).map(hard) });
+  }
+}
+// 国での絞り込みに使う国。品種と精製方法には、それを載せている産地の国も含める
+function countriesOf(x) {
+  if (x.type === 'beer') { const b = DB.byId.get(x.breweryId); return b ? [b.country] : []; }
+  if (x.country) return [x.country];
+  return [...new Set([...(x.originCountries ?? []), ...(DB.rel.origins.get(x.id) ?? []).map((o) => o.country)])];
+}
+const textsOf = (x) => ['tasteJa', 'aromaJa', 'mouthfeelJa', 'flavorJa', 'effectJa', 'stepsJa', 'originJa', 'regionJa', 'lineageJa', 'gradingJa', 'gradeJa', 'descriptionJa', 'historyJa'].map((k) => x[k]).filter(Boolean).concat(x.pairingJa ?? []);
+const summary = (x) => first(x.tasteJa ?? x.aromaJa ?? x.flavorJa ?? x.effectJa ?? x.descriptionJa ?? x.historyJa ?? x.stepsJa);
+
+// ───────── 値の見せ方 ─────────
+const UNKNOWN = '<span class="unknown">不明</span>';
+function rangeText(r, unit) {
+  if (!r || (r.min === null && r.max === null)) return null;
+  if (r.min === null) return `${num(r.max)}${unit}以下`;
+  if (r.max === null) return `${num(r.min)}${unit}以上`;
+  return r.min === r.max ? `${num(r.min)}${unit}` : `${num(r.min)}〜${num(r.max)}${unit}`;
+}
+// ビールの色の見本。EBCをSRMに直し、麦わら色から黒に近い茶色まで、見た目が近くなるように合わせた式で画面の色にする(目安)
+function beerColor(value, unit) {
+  const srm = unit === 'EBC' ? value / 1.97 : value;
+  return `rgb(${[Math.exp(-((srm / 30) ** 1.6)), 0.92 ** srm, 0.7 ** srm].map((k) => Math.round(255 * k)).join(' ')})`;
+}
+const colorBand = (c, angle) => { const lo = beerColor(c.min ?? c.max, c.unit), hi = beerColor(c.max ?? c.min, c.unit); return `linear-gradient(${angle}, ${lo}, ${hi})`; };
+const ALT_TOP = 3000; // 標高の図の上端
+const ICONS = {
+  variety: '<circle cx="8" cy="15" r="4.5"/><circle cx="16.5" cy="16.5" r="4"/><path d="M8.5 10.5C9 7 11 5 14 4m2.5 8.5C16 9 15.5 6.5 14 4"/>',
+  process: '<path d="M12 3.5c3.5 4.5 5.5 7.3 5.5 10.5a5.5 5.5 0 0 1-11 0c0-3.2 2-6 5.5-10.5z"/>',
+  other: '<path d="M6 4h12l-1.5 16h-9z"/>',
+};
+function tile(x) {
+  if (x.type === 'style' || x.type === 'beer') {
+    const c = (x.type === 'beer' ? DB.byId.get(x.styleId) : x)?.color;
+    return c ? `<span class="tile beer" style="background:${colorBand(c, '180deg')}"></span>` : '<span class="tile none"></span>';
+  }
+  if (x.type === 'origin') {
+    const a = x.altitudeM;
+    if (!a) return '<span class="tile none"></span>';
+    const lo = Math.min(a.min ?? a.max, ALT_TOP), hi = Math.min(a.max ?? a.min, ALT_TOP), p = (v) => (v / ALT_TOP) * 100;
+    return `<span class="tile"><i style="bottom:${p(lo)}%;height:${Math.max(p(hi) - p(lo), 4)}%"></i></span>`;
+  }
+  return `<span class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">${ICONS[x.type] ?? ICONS.other}</svg></span>`;
+}
+// 一覧に添える短い情報
+function facts(x) {
+  const list = [kindLabel(x)];
+  if (x.type === 'style') list.push(...x.originCountries.map(countryName), `度数 ${rangeText(x.abv, '%') ?? '不明'}`);
+  else if (x.type === 'beer') list.push(DB.byId.get(x.breweryId)?.nameJa, `度数 ${x.abv ? num(x.abv.value) + '%' : '不明'}`);
+  else if (x.type === 'origin') list.push(x.kind === 'region' ? countryName(x.country) : null, `標高 ${rangeText(x.altitudeM, 'm') ?? '不明'}`);
+  else if (x.type === 'variety') list.push(DB.byId.get(x.speciesId)?.nameJa);
+  else if (x.type !== 'process') list.push(countryName(x.country));
+  return list.filter(Boolean).join(' / ');
+}
+
+// ───────── 検索と絞り込み ─────────
+// 説明文は、入力のままの言葉と、カタカナに直した言葉で探す(「げいしゃ」でも見つかるように)
+const words = (q) => q.normalize('NFKC').trim().split(/\s+/).map((w) => ({ hard: hard(w), soft: [soft(w), kata(soft(w))] })).filter((w) => w.hard);
+const inText = (t, w) => w.soft.some((v) => t.includes(v));
+// 点数:名前と完全に同じ 3、名前の先頭 2、名前の途中 1、説明文だけ 0。どれか1語でも見つからなければ null
+function score(x, ws) {
+  let total = 0;
+  for (const w of ws) {
+    let best = -1;
+    for (const n of x.names) best = Math.max(best, n === w.hard ? 3 : n.startsWith(w.hard) ? 2 : n.includes(w.hard) ? 1 : -1);
+    if (best < 0 && !(x.body && inText(x.body, w))) return null;
+    total += Math.max(best, 0) + (best < 0 ? 0 : 0.5);
+  }
+  return total;
+}
+// 説明文で見つかったときは、その言葉のある文を見せる
+function hitText(x, ws) {
+  const miss = ws.filter((w) => !x.names.some((n) => n.includes(w.hard)));
+  for (const w of miss) for (const t of x.texts) for (const s of t.split('。')) if (inText(soft(s), w)) return s + (t.includes('。') ? '。' : '');
+  return summary(x);
+}
+const abvOf = (x) => (x.type === 'beer' ? (x.abv ? { min: x.abv.value, max: x.abv.value } : null) : x.abv ?? null);
+// 片方だけわかっている範囲は、わかっている値だけで比べる
+const overlaps = (r, lo, hi) => (r.max ?? r.min) >= lo && (r.min ?? r.max) <= hi;
+const LEVEL = { low: [1, 2], mid: [3, 3], high: [4, 5] };
+const IBU = { low: [0, 20], mid: [20, 40], high: [40, Infinity] };
+const tasteFilter = (key) => ({
+  label: TASTE[key], options: (xs) => (xs.some((x) => x.type === 'coffee' && x.flavor?.[key]) ? LEVELS3 : []),
+  known: (x) => x.flavor?.[key] != null, test: (x, v) => overlaps({ min: x.flavor[key], max: x.flavor[key] }, ...LEVEL[v]),
+});
+const optionsOf = (xs, get, label) => [...new Set(xs.flatMap(get))].filter(Boolean).map((v) => [v, label(v)]).sort((a, b) => byName(a[1], b[1]));
+const nameOf = (id) => DB.byId.get(id)?.nameJa ?? id;
+// 種まで広げて比べる(「アラビカ種」を選ぶと、アラビカ種の品種だけが書かれた項目も出す)
+const withSpecies = (x) => (x.varietyIds ?? []).flatMap((id) => [id, DB.byId.get(id)?.speciesId]);
+// 絞り込みの一覧。選べるものがまだない絞り込みは、画面に出さない。
+// known がある絞り込みは、値が不明な項目を除き、その件数を伝える
+const FILTERS = {
+  country: { side: null, label: '国', options: (xs) => optionsOf(xs, (x) => x.countries, countryName), test: (x, v) => x.countries.includes(v) },
+  family:  { side: 'beer', label: '大分類', options: (xs) => Object.entries(FAMILY).filter(([k]) => xs.some((x) => x.family === k)), test: (x, v) => (x.family ?? DB.byId.get(x.styleId)?.family) === v },
+  style:   { side: 'beer', label: 'スタイル', options: (xs) => optionsOf(xs, (x) => (x.type === 'beer' ? [x.styleId] : []), nameOf), test: (x, v) => x.styleId === v || x.id === v },
+  abv:     { side: 'beer', label: '度数', pair: [3, 4, 5, 6, 7, 8, 10, 12], unit: '%', options: (xs) => (xs.some(abvOf) ? [[1]] : []), known: (x) => abvOf(x) !== null, test: (x, v) => { const [lo, hi] = v.split('-'); return overlaps(abvOf(x), Number(lo) || 0, Number(hi) || Infinity); } },
+  bitter:  { side: 'beer', label: '苦味', options: (xs) => (xs.some((x) => x.ibu || x.flavor?.bitter) ? [['low', '控えめ(20 IBUまで)'], ['mid', '中くらい(20〜40 IBU)'], ['high', '強め(40 IBUから)']] : []),
+             known: (x) => (x.type === 'beer' ? x.flavor?.bitter != null : !!x.ibu), test: (x, v) => (x.type === 'beer' ? overlaps({ min: x.flavor.bitter, max: x.flavor.bitter }, ...LEVEL[v]) : overlaps(x.ibu, ...IBU[v])) },
+  maker:   { side: 'beer', label: '醸造所の種別', options: (xs) => (xs.some((x) => x.brewerType) ? Object.entries(BREWER) : []), test: (x, v) => (x.type === 'beer' ? DB.byId.get(x.breweryId) : x)?.brewerType === v },
+  origin:  { side: 'coffee', label: '産地', options: (xs) => optionsOf(xs, (x) => x.originIds ?? [], nameOf), test: (x, v) => (x.originIds ?? []).includes(v) },
+  variety: { side: 'coffee', label: '品種', options: (xs) => optionsOf(xs, withSpecies, nameOf), test: (x, v) => withSpecies(x).includes(v) },
+  process: { side: 'coffee', label: '精製方法', options: (xs) => optionsOf(xs, (x) => x.processIds ?? [], nameOf), test: (x, v) => (x.processIds ?? []).includes(v) },
+  acidity: { side: 'coffee', ...tasteFilter('acidity') },
+  cbitter: { side: 'coffee', ...tasteFilter('bitter') },
+  body:    { side: 'coffee', ...tasteFilter('body') },
+};
+const scopeItems = (s) => DB.items.filter((x) => sideOf(x) === s.side && (!s.kind || kindOf(x) === s.kind));
+// 今の分野で選べる絞り込みと、その選択肢
+function filtersFor(s) {
+  const xs = scopeItems(s);
+  return Object.entries(FILTERS).filter(([, f]) => !f.side || f.side === s.side).map(([key, f]) => ({ key, ...f, choices: f.options(xs) })).filter((f) => f.choices.length);
+}
+function search(s) {
+  const ws = words(s.q), active = Object.keys(FILTERS).filter((k) => s[k]);
+  const hits = [], unknown = {};
+  for (const x of scopeItems(s)) {
+    const p = score(x, ws);
+    if (p === null) continue;
+    const noValue = active.filter((k) => FILTERS[k].known && !FILTERS[k].known(x));
+    if (!active.every((k) => noValue.includes(k) || FILTERS[k].test(x, s[k]))) continue;
+    if (noValue.length) { for (const k of noValue) unknown[k] = (unknown[k] ?? 0) + 1; continue; }
+    hits.push([p, x]);
+  }
+  hits.sort((a, b) => b[0] - a[0]); // 同じ点数なら、もとの並び(分野、名前の順)のまま
+  const pending = ws.length ? DB.pending.filter((t) => KINDS[t.kind].side === s.side && (!s.kind || t.kind === s.kind) && (!s.country || !t.country || t.country === s.country) && score(t, ws) !== null) : [];
+  return { ws, items: hits.map((h) => h[1]), pending, unknown };
+}
+
+// ───────── 画面の移動 ─────────
+// 住所の # より後ろで画面を表す: #/ ホーム、#/search?… 検索、#/item/<id> 詳細
+const view = $('#view');
+let side = 'beer', clicked = false, depth = history.state?.depth ?? 0;
+const scrolls = new Map(); // 画面ごとの、最後に見ていた位置
+const link = (path, params = {}) => { const p = new URLSearchParams(Object.entries(params).filter(([, v]) => v)).toString(); return `#/${path}${p ? '?' + p : ''}`; };
+const itemLink = (x) => `#/item/${x.id}`;
+// 前の画面に戻るボタン。このアプリの中の移動がまだないときは、fallback の画面に行く
+const BACK = '<button type="button" class="back">戻る</button>';
+const bindBack = (fallback) => view.querySelector('.back').addEventListener('click', () => { if (depth > 0) history.back(); else { clicked = true; location.hash = fallback; } });
+// 開いたままにしておく折りたたみ。画面を移って戻っても、同じ所が開いている
+const opened = new Set();
+const fold = (id, summary, html) => { const key = location.hash.split('?')[0] + ' ' + id; return `<details class="fold" data-key="${esc(key)}"${opened.has(key) ? ' open' : ''}><summary>${summary}</summary><div>${html}</div></details>`; };
+document.addEventListener('toggle', (e) => { const key = e.target.dataset?.key; if (key) e.target.open ? opened.add(key) : opened.delete(key); }, true);
+const setSide = (s) => { side = s; document.body.dataset.side = s; $('#tab-home').href = link('', { side: s }); $('#tab-search').href = link('search', { side: s }); };
+
+function route(focus) {
+  const [path, query = ''] = location.hash.replace(/^#\/?/, '').split('?');
+  const params = new URLSearchParams(query);
+  if (SIDES[params.get('side')]) setSide(params.get('side'));
+  const [page, id] = path.split('/');
+  const item = page === 'item' ? DB.byId.get(id) : null;
+  if (item) setSide(sideOf(item));
+  const PAGES = {
+    search: ['search', () => renderSearch(params)], item: ['', () => renderItem(item, id)],
+    countries: ['countries', renderCountries], country: ['countries', () => renderCountry(id)],
+    favorites: ['favorites', () => renderFavorites(params.get('of'))], menu: ['menu', renderMenu],
+    coverage: ['menu', () => (id === 'countries' ? renderCoverageCountries() : KINDS[id]?.coverage ? renderCoverageKind(id) : renderCoverage())],
+    sources: ['menu', renderSources], settings: ['menu', renderSettings],
+  };
+  const [tab, render] = Object.hasOwn(PAGES, page) ? PAGES[page] : ['home', renderHome];
+  const title = render();
+  document.title = title ? `${title} | ${APP}` : APP;
+  for (const a of document.querySelectorAll('.tabs a')) a.id === `tab-${tab}` ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current');
+  if (focus) view.querySelector('h1')?.focus({ preventScroll: true });
+}
+history.scrollRestoration = 'manual';
+document.addEventListener('click', (e) => { const a = e.target.closest('a[href^="#/"]'); if (a && !e.metaKey && !e.ctrlKey && a.hash !== location.hash) clicked = true; });
+addEventListener('hashchange', (e) => {
+  scrolls.set(new URL(e.oldURL).hash, scrollY);
+  const back = !clicked; clicked = false;
+  // このアプリの中で何回移動したかを履歴に残す(「戻る」ボタンの行き先を決めるため)
+  if (back) depth = history.state?.depth ?? 0; else history.replaceState({ depth: ++depth }, '');
+  route(true);
+  scrollTo(0, back ? scrolls.get(location.hash) ?? 0 : 0); // 戻ったときは、前に見ていた位置に合わせる
+});
+
+const switcher = (page, params) => `<nav class="switch" aria-label="ビールとコーヒー豆の切り替え">${Object.entries(SIDES).map(([k, v]) => `<a href="${esc(link(page, { ...params, side: k }))}"${k === side ? ' aria-current="true"' : ''}>${v}</a>`).join('')}</nav>`;
+const FIND_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m16 16 4 4"/></svg>';
+const CLEAR_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>';
+const hint = () => (side === 'beer' ? '例:ピルスナー、ドイツ、チョコレート' : '例:ゲイシャ、エチオピア、柑橘');
+
+// ───────── ホーム ─────────
+function pickToday() {
+  const list = DB.items.filter((x) => sideOf(x) === side && summary(x));
+  let h = 2166136261; // 日付から決まる数。同じ日は同じ1件になる
+  for (const c of today() + side) h = Math.imul(h ^ c.charCodeAt(0), 16777619);
+  return list[(h >>> 0) % list.length];
+}
+function renderHome() {
+  const x = pickToday();
+  const count = (kind) => DB.items.filter((i) => kindOf(i) === kind).length;
+  const rows = Object.entries(KINDS).filter(([kind, k]) => k.side === side && (count(kind) || DB.targets[kind])).map(([kind, k]) => {
+    const row = `<li><a href="${esc(link('search', { side, kind }))}"><b>${k.label}</b><span class="small muted">${num(count(kind))}件${DB.targets[kind] ? `(対象 ${num(DB.targets[kind])}件)` : ''}</span><i class="arrow"></i></a></li>`;
+    if (kind !== 'style') return row;
+    return row + Object.entries(FAMILY).map(([f, label]) => [f, label, DB.items.filter((i) => i.family === f).length]).filter((f) => f[2])
+      .map(([f, label, n]) => `<li><a class="sub" href="${esc(link('search', { side, kind, family: f }))}"><b>${label}</b><span class="small muted">${n}件</span><i class="arrow"></i></a></li>`).join('');
+  }).join('');
+  const all = Object.values(DB.targets).reduce((a, b) => a + b, 0);
+  view.innerHTML = `<h1 class="brand" tabindex="-1">${esc(APP)}</h1>${switcher('')}
+    <form class="find" role="search"><input type="search" name="q" aria-label="${SIDES[side]}を検索" placeholder="${hint()}" enterkeyhint="search" autocomplete="off"><button aria-label="検索する">${FIND_ICON}</button></form>
+    ${x ? `<section><h2>今日の1件</h2><a class="today" href="${itemLink(x)}">${tile(x)}<span><span class="small muted">${esc(facts(x))}</span><strong>${esc(x.nameJa)}</strong><span class="small muted">${esc(x.nameOriginal)}</span><span class="text">${esc(summary(x))}</span></span></a></section>` : ''}
+    <section><h2>分野から探す</h2><ul class="menu">${rows}</ul></section>
+    <section><p class="small muted">調べる対象 ${num(all)}件のうち、${num(DB.items.length)}件を載せています。資料で確かめられない項目は「不明」と表示します。<a href="#/coverage">収録状況を見る</a></p></section>`;
+  view.querySelector('.find').addEventListener('submit', (e) => { e.preventDefault(); clicked = true; location.hash = link('search', { side, q: e.target.q.value.trim() }); });
+  return '';
+}
+
+// ───────── 検索 ─────────
+const itemRow = (x, more = '') => `<li><a class="row" href="${itemLink(x)}">${tile(x)}<span><b>${esc(x.nameJa)}</b><span class="small muted">${esc(x.nameOriginal)}</span><span class="small muted">${esc(facts(x))}</span>${more ? `<span class="small">${esc(more)}</span>` : ''}</span></a></li>`;
+const pendingRow = (t) => `<li class="plainrow"><b>${esc(t.nameJa ?? t.nameOriginal)}</b> <span class="small muted">${t.nameJa ? esc(t.nameOriginal ?? '') : ''} / ${KINDS[t.kind].label}</span></li>`;
+function renderSearch(params) {
+  const s = { side, q: params.get('q') ?? '', kind: KINDS[params.get('kind')]?.side === side ? params.get('kind') : '' };
+  const available = filtersFor(s);
+  for (const f of available) { const v = params.get(f.key); if (v && (f.pair ? /^\d*-\d*$/.test(v) && v !== '-' : f.choices.some((c) => c[0] === v))) s[f.key] = v; }
+  let limit = PAGE;
+  const kinds = Object.entries(KINDS).filter(([kind, k]) => k.side === side && (DB.items.some((x) => kindOf(x) === kind)));
+  const select = (name, label, options, value) => `<select name="${name}" aria-label="${label}"><option value="">指定なし</option>${options.map(([v, l]) => `<option value="${esc(v)}"${String(v) === value ? ' selected' : ''}>${esc(l)}</option>`).join('')}</select>`;
+  const field = (f) => {
+    if (!f.pair) return `<label class="field"><span>${f.label}</span>${select(f.key, f.label, f.choices, s[f.key] ?? '')}</label>`;
+    const [lo = '', hi = ''] = (s[f.key] ?? '-').split('-'), o = f.pair.map((n) => [n, `${n}${f.unit}`]);
+    return `<div class="field"><span>${f.label}</span><div class="pair">${select(f.key + 'Lo', f.label + 'の下限', o, lo)}〜${select(f.key + 'Hi', f.label + 'の上限', o, hi)}</div></div>`;
+  };
+  const used = () => available.filter((f) => s[f.key]).length;
+  view.innerHTML = `<h1 class="brand" tabindex="-1">検索</h1>${switcher('search', { q: s.q })}
+    <form class="find" role="search"><input type="search" name="q" value="${esc(s.q)}" aria-label="${SIDES[side]}を検索" placeholder="${hint()}" enterkeyhint="search" autocomplete="off"><button type="button" aria-label="入力を消す">${CLEAR_ICON}</button></form>
+    ${kinds.length > 1 ? `<nav class="chips" id="kinds" aria-label="分野"></nav>` : ''}
+    <details class="filters"${used() ? ' open' : ''}><summary>絞り込み<span id="used"></span></summary><form>${available.map(field).join('')}
+      ${side === 'coffee' && available.some((f) => f.key === 'country') && s.kind !== 'country' && s.kind !== 'region' ? '<p class="small muted full">国を選ぶと、その国で生まれた品種、作られている品種、使われている精製方法も出ます。</p>' : ''}
+      <div class="full"><button type="button" class="plain" id="reset">絞り込みを消す</button></div></form></details>
+    <p class="count" role="status"></p><div id="results"></div>`;
+  const input = view.querySelector('.find input'), clear = view.querySelector('.find button'), form = view.querySelector('.filters form');
+  const pick = (extra = {}) => ({ side: s.side, kind: s.kind, q: s.q.trim(), ...Object.fromEntries(available.map((f) => [f.key, s[f.key]])), ...extra });
+
+  function draw() {
+    const { ws, items, pending, unknown } = search(s);
+    clear.hidden = !s.q;
+    $('#used').textContent = used() ? `(${used()}つ選択中)` : '';
+    $('#reset').hidden = !used();
+    if ($('#kinds')) $('#kinds').innerHTML = [['', { label: 'すべて' }], ...kinds].map(([kind, k]) => `<a class="chip" href="${esc(link('search', pick({ kind })))}"${kind === s.kind ? ' aria-current="true"' : ''}>${k.label}</a>`).join('');
+    view.querySelector('.count').textContent = `${num(items.length)}件`;
+    const notes = Object.entries(unknown).map(([k, n]) => `${FILTERS[k].label}が不明の${num(n)}件は、出していません。`);
+    const row = (x) => itemRow(x, ws.length ? hitText(x, ws) : '');
+    const other = s.side === 'beer' ? 'coffee' : 'beer';
+    const others = ws.length && !items.length ? search({ side: other, q: s.q, kind: '' }).items.length : 0;
+    const shown = items.slice(0, limit), legend = shown.some((x) => x.type === 'style' || x.type === 'beer') ? '左の見本は、ビールの色の目安です。斜線は不明です。' : shown.some((x) => x.type === 'origin') ? `産地の左の図は、標高(下が0m、上が${num(ALT_TOP)}m)です。斜線は不明です。` : '';
+    $('#results').innerHTML = `${notes.length ? `<p class="small muted">${notes.join('<br>')}</p>` : ''}
+      ${items.length ? `<p class="small muted">${legend}</p><ul class="rows">${shown.map(row).join('')}</ul>` : `<div class="notice"><p>${pending.length ? 'くわしい情報は、まだ載せていません。' : '見つかりませんでした。言葉を短くするか、絞り込みを減らしてください。'}</p>${others ? `<p><a href="${esc(link('search', { side: other, q: s.q.trim() }))}">${SIDES[other]}では、${num(others)}件見つかりました</a></p>` : ''}</div>`}
+      ${items.length > limit ? `<button type="button" class="plain more">次の${Math.min(PAGE, items.length - limit)}件を表示</button>` : ''}
+      ${pending.length ? `<section><h2>まだ調べていない名前</h2><p class="small muted">対象の一覧にある名前です。内容はまだ確かめていません。</p><ul class="rows">${pending.slice(0, 10).map(pendingRow).join('')}</ul>${pending.length > 10 ? `<p class="small muted">ほか ${num(pending.length - 10)}件</p>` : ''}</section>` : ''}`;
+    view.querySelector('.more')?.addEventListener('click', () => { const n = limit; limit += PAGE; draw(); view.querySelectorAll('a.row')[n]?.focus(); });
+  }
+  // 入力や選択を住所に残す。詳細から戻ったとき、同じ条件で開き直せる
+  const update = () => { limit = PAGE; draw(); history.replaceState(history.state, '', link('search', pick())); view.querySelector('.switch').outerHTML = switcher('search', { q: s.q.trim() }); };
+  let timer;
+  input.addEventListener('input', () => { s.q = input.value; clearTimeout(timer); timer = setTimeout(() => { if (input.isConnected) update(); }, 120); });
+  view.querySelector('.find').addEventListener('submit', (e) => { e.preventDefault(); input.blur(); });
+  clear.addEventListener('click', () => { input.value = s.q = ''; update(); input.focus(); });
+  form.addEventListener('change', () => { for (const f of available) s[f.key] = f.pair ? (form[f.key + 'Lo'].value || form[f.key + 'Hi'].value ? `${form[f.key + 'Lo'].value}-${form[f.key + 'Hi'].value}` : '') : form[f.key].value; update(); });
+  $('#reset').addEventListener('click', () => { form.querySelectorAll('select').forEach((e) => { e.value = ''; }); form.dispatchEvent(new Event('change')); view.querySelector('summary').focus(); });
+  draw();
+  return s.q ? `「${s.q}」の検索` : '検索';
+}
+
+// ───────── 詳細 ─────────
+const row = (label, html) => `<div><dt>${label}</dt>${html ? (html.startsWith('<dd') ? html : `<dd>${html}</dd>`) : `<dd>${UNKNOWN}</dd>`}</div>`;
+const text = (t) => (t ? esc(t) : '');
+const value = (t) => (t ? `<span class="value">${esc(t)}</span>` : '');
+const linkList = (xs) => (xs.length ? `<ul class="links">${xs.map((x) => `<li><a class="chip" href="${itemLink(x)}">${esc(x.nameJa)}</a></li>`).join('')}</ul>` : '');
+const items = (ids) => ids.map((id) => DB.byId.get(id)).filter(Boolean);
+const countryLinks = (codes) => codes.map((c) => { const x = DB.countryItem.get(c); return `<a href="${x && side === 'coffee' ? itemLink(x) : countryLink(c)}">${esc(countryName(c))}</a>`; }).join('、');
+function bar(r, unit, top) {
+  const t = rangeText(r, unit);
+  if (!t) return '';
+  const p = (v) => Math.min(100, (v / top) * 100), lo = r.min === null ? 0 : p(r.min), hi = r.max === null ? 100 : p(r.max);
+  return `${value(t)}<div class="bar" aria-hidden="true"><i class="${r.max === null ? 'openmax' : r.min === null ? 'openmin' : ''}" style="left:${Math.min(lo, 98)}%;width:${hi - lo}%"></i></div><div class="scale" aria-hidden="true"><span>0</span><span>${num(top)}${unit}</span></div>`;
+}
+const inHarvest = (h, m) => (h.from <= h.to ? m >= h.from && m <= h.to : m >= h.from || m <= h.to);
+const harvest = (list) => list.map((h) => `<dd>${value(h.from === h.to ? `${h.from}月` : `${h.from}〜${h.to}月`)}${h.noteJa ? ` <span class="small muted">${esc(h.noteJa)}</span>` : ''}<div class="months" aria-hidden="true">${Array.from({ length: 12 }, (_, i) => `<i class="${inHarvest(h, i + 1) ? 'on' : ''}">${i + 1}</i>`).join('')}</div></dd>`).join('');
+const taste = (f, order) => (f && order.some((k) => f[k] !== null) ? `<div class="taste">${order.map((k) => `<b class="small">${TASTE[k]}</b><span aria-hidden="true">${[1, 2, 3, 4, 5].map((n) => `<i class="${f[k] !== null && n <= f[k] ? 'on' : ''}"></i>`).join('')}</span><span class="small muted" style="display:block">${f[k] === null ? '不明' : `${f[k]}/5`}</span>`).join('')}</div>` : '');
+const NONE_YET = '<span class="unknown">まだ載せていません</span>';
+
+const DETAIL = {
+  style: (x) => [
+    row('大分類', text(FAMILY[x.family])),
+    row('発祥の国、地域', [countryLinks(x.originCountries), text(x.originJa)].filter(Boolean).join('<br>')),
+    row('度数の目安', bar(x.abv, '%', 15)),
+    row('苦味の目安(IBU)', bar(x.ibu, '', 100)),
+    row('色の目安', x.color ? `${value(rangeText(x.color, '') + ` ${x.color.unit}`)}<div class="swatch" aria-hidden="true" style="background:${colorBand(x.color, '90deg')}"></div><p class="small muted">見本の色は計算で出した目安です。</p>` : ''),
+    row('香り', text(x.aromaJa)), row('味', text(x.tasteJa)), row('口当たり', text(x.mouthfeelJa)),
+    row('歴史と背景', text(x.historyJa)), row('合う料理', x.pairingJa.map(esc).join('、')),
+    row('代表銘柄', linkList(DB.rel.beers.get(x.id) ?? []) || NONE_YET),
+  ],
+  brewery: (x) => [
+    row('国、地域', [countryLinks([x.country]), text(x.regionJa)].filter(Boolean).join('<br>')), row('種別', text(BREWER[x.brewerType])), row('設立', x.foundedYear ? `${x.foundedYear}年` : ''),
+    row('背景', text(x.descriptionJa)), row('公式サイト', x.officialUrl ? outside(x.officialUrl, x.officialUrl) : ''), row('銘柄', linkList(DB.rel.beers.get(x.id) ?? []) || NONE_YET),
+  ],
+  beer: (x) => [
+    row('醸造所', linkList(items([x.breweryId]))), row('スタイル', linkList(items([x.styleId]))),
+    row('アルコール度数', x.abv ? `${value(`${num(x.abv.value)}%`)} <span class="small muted">${esc(countryName(x.abv.market))}で売られているもの(${esc(x.abv.checkedAt)}に確認)</span>` : ''),
+    row('風味の図', taste(x.flavor, ['bitter', 'sweet', 'sour', 'body', 'aroma'])), row('説明と背景', text(x.descriptionJa)), row('販売状況', text(ONSALE[x.availability])),
+  ],
+  origin: (x) => [
+    x.kind === 'region' ? row('国', countryLinks([x.country])) : '',
+    row('風味', text(x.flavorJa)), row('標高', bar(x.altitudeM, 'm', ALT_TOP)), row('収穫期', harvest(x.harvest)),
+    row('主な品種', linkList(items(x.varietyIds))), row('主な精製方法', linkList(items(x.processIds))),
+    row('等級の付け方', text(x.gradingJa)), row('歴史と背景', text(x.historyJa)),
+    x.kind === 'country' ? row('この国の産地', linkList(DB.rel.regions.get(x.country) ?? []) || NONE_YET) : '',
+    x.kind === 'country' && inCountry(x.country, 'beer').length ? row('この国のビール', `<a href="${countryLink(x.country)}">${num(inCountry(x.country, 'beer').length)}件を見る</a>`) : '',
+    DB.rel.coffees.has(x.id) ? row('銘柄', linkList(DB.rel.coffees.get(x.id))) : '',
+  ],
+  variety: (x) => {
+    const used = DB.rel.origins.get(x.id) ?? [], children = DB.rel.children.get(x.id) ?? [];
+    return [
+      x.kind === 'species' ? '' : row('種', linkList(items([x.speciesId]))),
+      x.kind === 'species' ? '' : row('親の品種', linkList(items(x.parentIds))),
+      row('系統', text(x.lineageJa)), row('発祥の国、地域', [countryLinks(x.originCountries), text(x.originJa)].filter(Boolean).join('<br>')),
+      row('風味', text(x.flavorJa)), row('歴史と背景', text(x.historyJa)),
+      children.length ? row('この品種から生まれた品種', linkList(children)) : '',
+      row('主な栽培国(図鑑に載っている国から)', linkList(used.filter((o) => o.kind === 'country')) || NONE_YET),
+      used.some((o) => o.kind === 'region') ? row('育てている主な産地', linkList(used.filter((o) => o.kind === 'region'))) : '',
+    ];
+  },
+  process: (x) => {
+    const used = DB.rel.origins.get(x.id) ?? [];
+    return [
+      row('工程', text(x.stepsJa)), row('味への影響', text(x.effectJa)),
+      row('よく使われる国(図鑑に載っている国から)', linkList(used.filter((o) => o.kind === 'country')) || NONE_YET),
+      used.some((o) => o.kind === 'region') ? row('使っている主な産地', linkList(used.filter((o) => o.kind === 'region'))) : '',
+    ];
+  },
+  coffee: (x) => [
+    row('国', countryLinks([x.country])), row('産地', linkList(items(x.originIds))), row('品種', linkList(items(x.varietyIds))), row('精製方法', linkList(items(x.processIds))), row('等級', text(x.gradeJa)),
+    row('風味の図', taste(x.flavor, ['acidity', 'bitter', 'sweet', 'body', 'aroma'])), row('おすすめの焙煎度', (x.roast ?? []).map((r) => ROAST[r]).join('、')), row('説明と背景', text(x.descriptionJa)),
+  ],
+};
+// リンクに決まりがあるサイト。UCCは先に連絡するよう求めているので名前だけを出し、ドトールはトップページにつなぐ
+const LINK_RULES = [[/(^|\.)ucc\.co\.jp$/, null], [/(^|\.)doutor\.co\.jp$/, 'https://www.doutor.co.jp/']];
+const outside = (url, label) => {
+  const rule = LINK_RULES.find(([host]) => host.test(new URL(url).hostname)), to = rule ? rule[1] : url;
+  return to ? `<a href="${esc(to)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>` : esc(label);
+};
+function sourceRow(s) {
+  const m = DB.sources.get(s.sourceId), data = m?.usage === 'data';
+  return `<li>${outside(s.url, s.name ?? m?.nameJa ?? s.sourceId)}<p class="small muted">根拠にした項目:${s.fields.map((f) => FIELD[f] ?? f).join('、')}<br>${esc(s.checkedAt)}に確認</p>${data ? `<p class="small muted">${esc(m.noticeJa)}<br>${outside(m.licenseUrl, `${m.license} の条件を見る`)}</p>` : ''}</li>`;
+}
+function renderItem(x, id) {
+  if (!x) {
+    // 図鑑からなくなった項目でも、自分の記録は見て直せるようにする
+    const nameJa = MY.favorites.get(id)?.nameJa ?? logsOf(id)[0]?.nameJa;
+    if (nameJa) {
+      view.innerHTML = `${BACK}<header class="head"><h1 tabindex="-1">${esc(nameJa)}</h1><p class="muted">今の図鑑にはない項目です</p></header>${favButton}${mineSection}`;
+      bindBack('#/favorites'); bindFavorite(id, nameJa); drawMine(id, nameJa);
+      return nameJa;
+    }
+    view.innerHTML = `<h1 class="brand" tabindex="-1">この項目は見つかりませんでした</h1><p><a href="#/">ホームに戻る</a></p>`;
+    return '見つかりません';
+  }
+  const provisional = !x.sources.some((s) => s.fields.includes('nameJa'));
+  view.innerHTML = `${BACK}
+    <header class="head"><p class="small muted">${esc(kindLabel(x))}</p><h1 tabindex="-1">${esc(x.nameJa)}</h1><p class="muted">${esc(x.nameOriginal)}</p></header>
+    <p class="chips"><span class="tag${x.confidence === 'verified' ? '' : ' warn'}">${x.confidence === 'verified' ? '出典で確認済み' : '要確認:出典が足りません'}</span>${provisional ? '<span class="tag warn">日本語名は仮の読み</span>' : ''}</p>
+    ${x.aliases.length ? `<p class="small muted" style="margin-top:.5rem">別の呼び方:${x.aliases.map(esc).join('、')}</p>` : ''}
+    ${favButton}
+    <dl class="block">${DETAIL[x.type](x).join('')}</dl>
+    ${mineSection}
+    <section><h2>出典</h2><ul class="block sources">${x.sources.map(sourceRow).join('')}</ul><p class="small muted" style="margin-top:.5rem">説明文は、出典で確かめた事実をもとに自分の言葉で書いています。最終更新 ${esc(x.updatedAt)}<br><a href="#/sources">情報源と権利</a></p></section>`;
+  bindBack(link('search', { side, kind: kindOf(x) })); bindFavorite(x.id, x.nameJa); drawMine(x.id, x.nameJa);
+  return x.nameJa;
+}
+
+// ───────── お気に入りと自分の記録 ─────────
+// この端末のブラウザの中(IndexedDB)だけに保存し、外には送らない。
+// favorites: { itemId, nameJa, addedAt }  logs: { id, itemId, nameJa, date, rating, text, updatedAt }
+// nameJa は、図鑑から項目がなくなっても何の記録かわかるように、保存したときの名前を残したもの
+const MY = { conn: null, favorites: new Map(), logs: new Map() };
+const KEY = { favorites: 'itemId', logs: 'id' };
+const openMine = () => new Promise((ok, ng) => {
+  const r = indexedDB.open('beer-coffee-zukan', 1);
+  r.onupgradeneeded = () => { for (const [name, keyPath] of Object.entries(KEY)) r.result.createObjectStore(name, { keyPath }); };
+  r.onsuccess = () => { const db = r.result; db.onclose = () => { MY.conn = null; }; db.onversionchange = () => { db.close(); MY.conn = null; }; ok(db); };
+  r.onerror = () => ng(r.error);
+});
+async function loadMine() {
+  try {
+    MY.conn ??= await openMine();
+    const t = MY.conn.transaction(Object.keys(KEY)), read = (name) => new Promise((ok, ng) => { const r = t.objectStore(name).getAll(); r.onsuccess = () => ok(r.result); r.onerror = () => ng(r.error); });
+    const [favorites, logs] = await Promise.all([read('favorites'), read('logs')]);
+    MY.favorites = new Map(favorites.map((f) => [f.itemId, f])); MY.logs = new Map(logs.map((l) => [l.id, l]));
+  } catch (e) { MY.conn = null; console.warn('記録の保存場所を開けませんでした', e); }
+}
+// 変更をまとめて書き込む。全部書けたときだけ、画面の側にも反映する。ops: [['logs', 'put', 記録], ['logs', 'delete', id], …]
+async function saveMine(ops) {
+  const write = () => new Promise((ok, ng) => {
+    const t = MY.conn.transaction(Object.keys(KEY), 'readwrite');
+    t.oncomplete = ok; t.onabort = () => ng(t.error ?? new Error('書き込みが中止されました'));
+    try { for (const [name, method, v] of ops) t.objectStore(name)[method](v); } catch (e) { t.abort(); throw e; } // 一部だけ書かれた状態にしない
+  });
+  if (!MY.temporary) {
+    try { MY.conn ??= await openMine(); await write(); }
+    catch (e) { if (e.name !== 'InvalidStateError') throw e; MY.conn = await openMine(); await write(); } // 裏に回っている間に接続が切れたときは、つなぎ直す
+    navigator.storage?.persist?.().catch(() => {}); // 空き容量が減っても消されにくくするよう、ブラウザに頼む
+  }
+  for (const [name, method, v] of ops) method === 'put' ? MY[name].set(v[KEY[name]], v) : MY[name].delete(v);
+}
+const TEMPORARY = '<p class="alert small">このブラウザでは記録を保存できません。ここで付けた記録は、画面を閉じると消えます。</p>';
+const saveError = (e) => `保存できませんでした。端末の空き容量を確かめてください。(${e?.name ?? e})`;
+const newId = () => [...crypto.getRandomValues(new Uint8Array(12))].map((b) => b.toString(16).padStart(2, '0')).join('');
+const byDate = (a, b) => (b.date ?? '').localeCompare(a.date ?? '') || b.updatedAt.localeCompare(a.updatedAt);
+const logsOf = (itemId) => [...MY.logs.values()].filter((l) => l.itemId === itemId).sort(byDate);
+const dateText = (d) => (d ? new Date(`${d}T00:00`).toLocaleDateString('ja-JP', { year: 'numeric', month: 'long', day: 'numeric' }) : '日付なし');
+const stars = (n) => (n ? `<span class="stars" role="img" aria-label="評価 5段階の${n}">${'★'.repeat(n)}${'☆'.repeat(5 - n)}</span>` : '');
+const HEART = '<svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 20C5 15 3.5 12 3.5 9A4.3 4.3 0 0 1 12 7.5 4.3 4.3 0 0 1 20.5 9c0 3-1.5 6-8.5 11z"/></svg>';
+const TEXT_MAX = 5000;
+const drafts = new Map(); // 書きかけの記録。ほかの画面を見て戻っても残る(アプリを閉じるまで)
+
+function bindFavorite(itemId, nameJa) {
+  const b = view.querySelector('.fav'), draw = () => b.setAttribute('aria-pressed', MY.favorites.has(itemId));
+  draw();
+  b.addEventListener('click', async () => {
+    try { await saveMine([MY.favorites.has(itemId) ? ['favorites', 'delete', itemId] : ['favorites', 'put', { itemId, nameJa, addedAt: new Date().toISOString() }]]); $('#fav-note').textContent = ''; }
+    catch (e) { $('#fav-note').textContent = saveError(e); }
+    draw();
+  });
+}
+function drawMine(itemId, nameJa, message = '', focus = '') {
+  const box = $('#mine'), list = logsOf(itemId), d = drafts.get(itemId);
+  box.innerHTML = `${MY.temporary ? TEMPORARY : ''}
+    ${list.length ? `<ul class="logs">${list.map((l) => `<li><p><b>${dateText(l.date)}</b> ${stars(l.rating)}</p>${l.text ? `<p class="memo">${esc(l.text)}</p>` : ''}<div class="actions" data-id="${esc(l.id)}"><button type="button" class="quiet" data-do="edit">直す</button><button type="button" class="quiet" data-do="ask">消す</button></div></li>`).join('')}</ul>` : ''}
+    ${d ? `<form class="logform"><label><span>飲んだ日</span><input type="date" name="date" value="${esc(d.date ?? '')}" min="1900-01-01" max="${today() > (d.date ?? '') ? today() : d.date}"></label>
+      <fieldset><legend>評価(5がいちばん好き)</legend><div class="rate">${[['', 'なし'], ...[1, 2, 3, 4, 5].map((n) => [n, n])].map(([v, l]) => `<label><input type="radio" name="rating" value="${v}"${String(d.rating ?? '') === String(v) ? ' checked' : ''}><span>${l}</span></label>`).join('')}</div></fieldset>
+      <label><span>感想、メモ</span><textarea name="text" maxlength="${TEXT_MAX}">${esc(d.text)}</textarea></label>
+      <div class="actions"><button class="solid">${d.id ? '直して保存' : '保存する'}</button><button type="button" class="quiet" data-do="cancel">やめる</button></div></form>`
+    : '<button type="button" class="plain" data-do="new">記録を書く</button>'}
+    <p class="small" role="status" style="margin-top:.5rem">${esc(message)}</p>`;
+  const again = (m, f) => drawMine(itemId, nameJa, m, f), say = (m) => { box.querySelector('[role="status"]').textContent = m; };
+  const form = box.querySelector('form');
+  const read = () => { drafts.set(itemId, { id: d.id, date: form.date.value || null, rating: Number(form.rating.value) || null, text: form.text.value }); return drafts.get(itemId); };
+  form?.addEventListener('input', read);
+  form?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const v = read(), text = v.text.trim();
+    if (!v.rating && !text && !v.date) return say('日付、評価、感想のどれかを入れてください。');
+    const save = form.querySelector('.solid'); save.disabled = true;
+    try { await saveMine([['logs', 'put', { id: v.id ?? newId(), itemId, nameJa, date: v.date, rating: v.rating, text, updatedAt: new Date().toISOString() }]]); drafts.delete(itemId); if (box.isConnected) again(MY.temporary ? 'この画面を閉じるまで残ります。' : '保存しました。', '[data-do="new"]'); }
+    catch (err) { save.disabled = false; say(saveError(err)); }
+  });
+  box.onclick = async (e) => {
+    const b = e.target.closest('[data-do]'), id = b?.parentElement.dataset.id;
+    if (!b) return;
+    const act = b.dataset.do;
+    if (act === 'new') { drafts.set(itemId, { id: null, date: today(), rating: null, text: '' }); again('', 'textarea'); }
+    if (act === 'cancel') { drafts.delete(itemId); again('', '[data-do="new"]'); }
+    if (act === 'edit') {
+      if (drafts.has(itemId)) return say('書きかけの記録があります。先に保存するか、やめてください。');
+      const { date, rating, text } = MY.logs.get(id); drafts.set(itemId, { id, date, rating, text }); again('', 'textarea');
+    }
+    if (act === 'ask') { b.parentElement.innerHTML = '<span class="small">この記録を消しますか?</span><button type="button" class="quiet" data-do="keep">消さない</button><button type="button" class="quiet" data-do="delete">消す</button>'; box.querySelector('[data-do="keep"]').focus(); }
+    if (act === 'keep') again('');
+    if (act === 'delete') { try { await saveMine([['logs', 'delete', id]]); if (drafts.get(itemId)?.id === id) drafts.delete(itemId); if (box.isConnected) again('記録を消しました。', '[data-do="new"]'); } catch (err) { say(saveError(err)); } }
+  };
+  if (focus) box.querySelector(focus)?.focus();
+}
+const mineSection = '<section><h2>自分の記録</h2><div id="mine"></div></section>';
+const favButton = `<button type="button" class="plain fav" aria-pressed="false">${HEART}お気に入り</button><p class="small" id="fav-note" role="status"></p>`;
+
+function renderFavorites(of) {
+  if (!SIDES[of]) of = '';
+  const sideFor = (id) => (DB.byId.has(id) ? sideOf(DB.byId.get(id)) : /^(style|brewery|beer)-/.test(id) ? 'beer' : 'coffee');
+  const mine = (id) => !of || sideFor(id) === of;
+  const favorites = [...MY.favorites.values()].filter((f) => mine(f.itemId)).sort((a, b) => b.addedAt.localeCompare(a.addedAt)), logs = [...MY.logs.values()].filter((l) => mine(l.itemId)).sort(byDate);
+  const lost = '<span class="small muted">今の図鑑にはない項目です</span>';
+  const favRow = (f) => { const x = DB.byId.get(f.itemId); return (x ? itemRow(x) : `<li><a class="logrow" href="#/item/${esc(f.itemId)}"><b>${esc(f.nameJa)}</b>${lost}</a></li>`).replace('<li>', `<li data-side="${sideFor(f.itemId)}">`); };
+  const logRow = (l) => { const x = DB.byId.get(l.itemId); return `<li data-side="${sideFor(l.itemId)}"><a class="logrow" href="#/item/${esc(l.itemId)}"><span class="small muted">${dateText(l.date)}</span><b>${esc(x?.nameJa ?? l.nameJa)}</b>${stars(l.rating)}${l.text ? `<span class="memo">${esc(l.text)}</span>` : ''}${x ? '' : lost}</a></li>`; };
+  view.innerHTML = `<h1 class="brand" tabindex="-1">お気に入りと記録</h1>${MY.temporary ? TEMPORARY : ''}
+    <nav class="chips" aria-label="表示するもの">${[['', 'すべて'], ...Object.entries(SIDES)].map(([k, v]) => `<a class="chip" href="${link('favorites', { of: k })}"${k === of ? ' aria-current="true"' : ''}>${v}</a>`).join('')}</nav>
+    <section><h2>お気に入り(${num(favorites.length)}件)</h2>${favorites.length ? `<ul class="rows">${favorites.map(favRow).join('')}</ul>` : '<div class="notice"><p>まだありません。項目の画面で「お気に入り」を押すと、ここに並びます。</p></div>'}</section>
+    <section><h2>自分の記録(${num(logs.length)}件)</h2>${logs.length ? `<ul class="rows">${logs.map(logRow).join('')}</ul>` : '<div class="notice"><p>まだありません。項目の画面の「記録を書く」から、飲んだ日、評価、感想を残せます。</p></div>'}</section>
+    <section><p class="small muted">この端末の中だけに保存しています。<a href="#/settings">書き出しと読み込み</a></p></section>`;
+  return 'お気に入りと記録';
+}
+
+// ───────── 設定(書き出しと読み込み) ─────────
+const BACKUP = 'beer-coffee-zukan';
+// ファイルの中身を1件ずつ確かめ、今の記録と比べる。まだ何も書き込まない
+function planImport(data) {
+  if (data?.app !== BACKUP || !Array.isArray(data.favorites) || !Array.isArray(data.logs)) throw new Error('この図鑑で書き出したファイルではありません。');
+  if (data.version !== 1) throw new Error('新しい版で書き出したファイルのため、読み込めません。アプリを新しくしてください。');
+  const isId = (v) => typeof v === 'string' && /^[a-z0-9-]{1,120}$/.test(v), isName = (v) => typeof v === 'string' && v.length > 0 && v.length <= 200;
+  const isTime = (v) => typeof v === 'string' && /^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(\.\d+)?Z$/.test(v) && !Number.isNaN(Date.parse(v));
+  const isDate = (v) => typeof v === 'string' && /^\d{4}-\d\d-\d\d$/.test(v) && !Number.isNaN(Date.parse(v)) && new Date(v).toISOString().startsWith(v);
+  const plan = { favorites: [], added: [], newer: [], older: [], same: 0, bad: 0, missing: 0 }, seen = new Set();
+  for (const f of data.favorites) {
+    if (!isId(f?.itemId) || !isName(f.nameJa) || !isTime(f.addedAt) || seen.has('f' + f.itemId)) { plan.bad++; continue; }
+    seen.add('f' + f.itemId);
+    if (MY.favorites.has(f.itemId)) { plan.same++; continue; }
+    plan.favorites.push({ itemId: f.itemId, nameJa: f.nameJa, addedAt: f.addedAt });
+    if (!DB.byId.has(f.itemId)) plan.missing++;
+  }
+  for (const l of data.logs) {
+    const ok = isId(l?.id) && isId(l.itemId) && isName(l.nameJa) && isTime(l.updatedAt) && (l.date === null || isDate(l.date)) && (l.rating === null || [1, 2, 3, 4, 5].includes(l.rating)) && typeof l.text === 'string' && l.text.length <= TEXT_MAX && (l.date || l.rating || l.text);
+    if (!ok || seen.has('l' + l.id)) { plan.bad++; continue; }
+    seen.add('l' + l.id);
+    const rec = { id: l.id, itemId: l.itemId, nameJa: l.nameJa, date: l.date, rating: l.rating, text: l.text, updatedAt: l.updatedAt }, now = MY.logs.get(l.id);
+    if (now && ['itemId', 'date', 'rating', 'text'].every((k) => now[k] === rec[k])) { plan.same++; continue; }
+    (now ? (rec.updatedAt > now.updatedAt ? plan.newer : plan.older) : plan.added).push(rec);
+    if (!DB.byId.has(rec.itemId)) plan.missing++;
+  }
+  return plan;
+}
+function renderSettings() {
+  view.innerHTML = `${BACK}<h1 class="brand" tabindex="-1">設定</h1>${MY.temporary ? TEMPORARY : ''}
+    <section style="margin-top:1rem"><h2>書き出し</h2><div class="notice"><p id="mine-count"></p><p class="small muted">お気に入りと記録を、1つのファイルに保存します。機種を変えるときや、もしものときの控えに使えます。</p><p><button type="button" class="solid" id="export">ファイルに書き出す</button></p><p class="small" id="export-note" role="status"></p></div></section>
+    <section><h2>読み込み</h2><div class="notice"><p class="small muted">書き出したファイルを読み込み、今の記録に加えます。今ある記録は消えません。読み込む前に、件数を確かめられます。</p><p><label class="plain filepick"><span>ファイルを選ぶ</span><input type="file" id="import" accept=".json,application/json" aria-label="書き出したファイルを選ぶ"></label></p><div id="plan" role="status"></div></div></section>
+    <section><h2>オフライン</h2><div class="notice"><p id="offline" role="status"></p><p><button type="button" class="plain" id="recheck">新しい図鑑があるか確かめる</button></p><p class="small" id="recheck-note" role="status"></p></div></section>
+    ${matchMedia('(display-mode: standalone)').matches || navigator.standalone ? '' : `<section><h2>ホーム画面に追加</h2><div class="notice small"><p><b>Android(Chrome)</b> 右上のメニューから「ホーム画面に追加」を選びます。</p><p><b>iPhone(Safari)</b> 共有ボタンから「ホーム画面に追加」を選びます。Safariで付けた記録は、追加したアプリに引き継がれないことがあります。そのときは、書き出しと読み込みで移してください。</p></div></section>`}
+    <section><h2>記録の置き場所</h2><div class="notice small"><p>お気に入りと記録は、この端末のブラウザの中だけに保存し、外には送りません。</p><p>ブラウザの閲覧データ(サイトのデータ)を消すと、記録も消えます。iPhoneでは、長く開かないと消えることがあります。ときどき書き出しておくと安心です。</p><p id="persist" class="muted"></p></div></section>`;
+  const count = () => { $('#mine-count').textContent = `お気に入り ${num(MY.favorites.size)}件、記録 ${num(MY.logs.size)}件`; $('#export').disabled = !MY.favorites.size && !MY.logs.size; };
+  count(); showOffline();
+  $('#recheck').addEventListener('click', recheck);
+  bindBack('#/menu');
+  navigator.storage?.persisted?.().then((yes) => { if ($('#persist')) $('#persist').textContent = yes ? 'このブラウザは、空き容量が減っても記録を残す設定になっています。' : '端末の空き容量がとても少なくなると、ブラウザが記録を消すことがあります。'; }).catch(() => {});
+  $('#export').addEventListener('click', async () => {
+    if (!MY.temporary) await loadMine(); // ほかの画面で付けた記録も含めるため、読み直す
+    const data = { app: BACKUP, version: 1, exportedAt: new Date().toISOString(), favorites: [...MY.favorites.values()], logs: [...MY.logs.values()] };
+    const a = document.createElement('a'), name = `beer-coffee-kiroku-${today()}.json`;
+    a.href = URL.createObjectURL(new Blob([JSON.stringify(data, null, 1)], { type: 'application/json' })); a.download = name; a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 60000);
+    if ($('#export-note')) { count(); $('#export-note').textContent = `「${name}」を書き出しました。保存できたか、端末のダウンロードを確かめてください。`; }
+  });
+  $('#import').addEventListener('change', async (e) => {
+    const file = e.target.files[0], out = $('#plan');
+    e.target.value = '';
+    if (!file) return;
+    let plan;
+    try {
+      if (file.size > 20e6) throw new Error('ファイルが大きすぎます(20MBまで)。');
+      const raw = await file.text();
+      let data; try { data = JSON.parse(raw); } catch { throw new Error('ファイルの中身を読めませんでした。書き出したファイルか確かめてください。'); }
+      if (!MY.temporary) await loadMine();
+      plan = planImport(data);
+    } catch (err) { out.innerHTML = `<p>${esc(err.message)}</p>`; return; }
+    const adds = plan.favorites.length + plan.added.length + plan.newer.length;
+    const lines = [['加えるお気に入り', plan.favorites.length], ['加える記録', plan.added.length], ['上書きする記録(ファイルのほうが新しい)', plan.newer.length], ['今と同じで、変わらないもの', plan.same], ['読めないため、飛ばすもの', plan.bad], ['今の図鑑にない項目のもの(記録として残します)', plan.missing]];
+    out.innerHTML = `<p><b>${esc(file.name)}</b></p><ul>${lines.filter(([, n], i) => n || i < 3).map(([l, n]) => `<li>${l}:<b>${num(n)}件</b></li>`).join('')}</ul>
+      ${plan.older.length ? `<p><label class="check"><input type="checkbox" id="overwrite"><span>今の記録のほうが新しい${num(plan.older.length)}件も、ファイルの古い内容で上書きする</span></label></p>` : ''}
+      ${adds || plan.older.length ? '<p class="actions"><button type="button" class="solid" id="go">読み込む</button><button type="button" class="quiet" id="stop">やめる</button></p>' : '<p>新しく読み込むものはありません。</p>'}`;
+    const over = $('#overwrite'), go = $('#go');
+    const ready = () => { if (go) go.disabled = !adds && !over?.checked; };
+    ready(); over?.addEventListener('change', ready);
+    $('#stop')?.addEventListener('click', () => { out.innerHTML = '<p>読み込みをやめました。何も変えていません。</p>'; });
+    go?.addEventListener('click', async () => {
+      const logs = [...plan.added, ...plan.newer, ...(over?.checked ? plan.older : [])];
+      go.disabled = true;
+      try { await saveMine([...plan.favorites.map((f) => ['favorites', 'put', f]), ...logs.map((l) => ['logs', 'put', l])]); out.innerHTML = `<p>読み込みました。お気に入り ${num(plan.favorites.length)}件、記録 ${num(logs.length)}件を反映しています。</p>`; if ($('#mine-count')) count(); }
+      catch (err) { out.innerHTML = `<p>${esc(saveError(err))} 何も変えていません。</p>`; }
+    });
+  });
+  return '設定';
+}
+
+// ───────── 国から探す ─────────
+const countryLink = (c) => `#/country/${c}`;
+const inCountry = (c, s) => DB.items.filter((x) => x.countries.includes(c) && (!s || sideOf(x) === s));
+const pendingIn = (c) => DB.pending.filter((t) => t.country === c);
+const allCountries = () => [...new Set([...DB.items.flatMap((x) => x.countries), ...DB.countryTarget.keys()])].map((c) => ({ code: c, name: countryName(c), beer: inCountry(c, 'beer').length, coffee: inCountry(c, 'coffee').length, pending: pendingIn(c).length })).sort((a, b) => byName(a.name, b.name));
+function renderCountries() {
+  const all = allCountries();
+  view.innerHTML = `<h1 class="brand" tabindex="-1">国から探す</h1>
+    <form class="find" role="search"><input type="search" name="q" aria-label="国の名前" placeholder="例:ブラジル、ドイツ" enterkeyhint="search" autocomplete="off"><button type="button" aria-label="入力を消す">${CLEAR_ICON}</button></form>
+    <p class="count" role="status"></p><div id="results"></div>`;
+  const input = view.querySelector('.find input'), clear = view.querySelector('.find button');
+  const row = (c) => `<li><a href="${countryLink(c.code)}"><span><b>${esc(c.name)}</b><span class="small muted">${[c.beer && `ビール ${num(c.beer)}件`, c.coffee && `コーヒー豆 ${num(c.coffee)}件`, c.pending && `まだ調べていない名前 ${num(c.pending)}件`].filter(Boolean).join(' / ')}</span></span><i class="arrow"></i></a></li>`;
+  const draw = () => {
+    const w = hard(input.value), hits = all.filter((c) => hard(c.name).includes(w) || c.code.toLowerCase() === soft(input.value.trim()) || hard(DB.countryTarget.get(c.code)?.nameOriginal ?? '').includes(w));
+    const have = hits.filter((c) => c.beer || c.coffee), none = hits.filter((c) => !c.beer && !c.coffee);
+    clear.hidden = !input.value;
+    view.querySelector('.count').textContent = `${num(hits.length)}か国・地域`;
+    $('#results').innerHTML = `${hits.length ? '' : '<div class="notice"><p>見つかりませんでした。</p></div>'}
+      ${have.length ? `<section><h2>載せている国</h2><ul class="menu">${have.map(row).join('')}</ul></section>` : ''}
+      ${none.length ? `<section><h2>まだ調べていない国</h2><ul class="menu">${none.map(row).join('')}</ul></section>` : ''}`;
+  };
+  input.addEventListener('input', draw);
+  view.querySelector('.find').addEventListener('submit', (e) => { e.preventDefault(); input.blur(); });
+  clear.addEventListener('click', () => { input.value = ''; draw(); input.focus(); });
+  draw();
+  return '国から探す';
+}
+// 国の画面での、分野ごとの見出し。品種と精製方法は、産地のデータから計算した関係なので言い添える
+const IN_COUNTRY = { style: 'この国で生まれたスタイル', country: '国のあらまし', variety: '品種(この国で生まれた、または育てている)', process: '使われている精製方法' };
+function renderCountry(code) {
+  const known = /^[A-Z]{2}$/.test(code ?? '') && (DB.countryTarget.has(code) || inCountry(code).length);
+  if (!known) {
+    view.innerHTML = `<h1 class="brand" tabindex="-1">この国は見つかりませんでした</h1><p><a href="#/countries">国の一覧に戻る</a></p>`;
+    return '見つかりません';
+  }
+  const pending = pendingIn(code), all = inCountry(code);
+  const part = (s) => {
+    const kinds = Object.entries(KINDS).filter(([, k]) => k.side === s).map(([kind, k]) => [kind, k, all.filter((x) => kindOf(x) === kind)]).filter((k) => k[2].length);
+    return `<section class="colored" data-side="${s}"><h2>${SIDES[s]}</h2>${kinds.length ? kinds.map(([kind, k, xs]) => `<h3>${IN_COUNTRY[kind] ?? k.label}</h3><ul class="rows">${xs.map((x) => itemRow(x)).join('')}</ul>`).join('') : '<div class="notice"><p>まだ載せていません。</p></div>'}</section>`;
+  };
+  view.innerHTML = `${BACK}<h1 class="brand" tabindex="-1">${esc(countryName(code))}</h1>${part('beer')}${part('coffee')}
+    ${pending.length ? `<section><h2>まだ調べていない名前</h2><p class="small muted">対象の一覧にある名前です。内容はまだ確かめていません。</p><ul class="rows">${pending.map(pendingRow).join('')}</ul></section>` : ''}`;
+  bindBack('#/countries');
+  return countryName(code);
+}
+
+// ───────── メニュー ─────────
+function renderMenu() {
+  const rows = [['#/coverage', '収録状況', '分野別と国別の件数、まだ調べていない名前'], ['#/sources', '情報源と権利', '使った情報源、利用の条件、権利の表示'], ['#/settings', '設定', 'お気に入りと記録の書き出し、読み込み']];
+  view.innerHTML = `<h1 class="brand" tabindex="-1">メニュー</h1><ul class="menu">${rows.map(([href, name, about]) => `<li><a href="${href}"><span><b>${name}</b><span class="small muted">${about}</span></span><i class="arrow"></i></a></li>`).join('')}</ul>
+    <p class="small muted" style="margin-top:1.5rem">${esc(APP)}<br>図鑑データの更新日 ${esc(DB.coverage.updatedAt)}</p>`;
+  return 'メニュー';
+}
+
+// ───────── 収録状況 ─────────
+const statusOf = (t) => DB.byId.get(t.id)?.confidence ?? 'unconfirmed';
+const tally = (targets) => { const n = { verified: 0, needs_check: 0, unconfirmed: 0, all: targets.length }; for (const t of targets) n[statusOf(t)]++; return n; };
+const done = (n) => n.verified + n.needs_check;
+const stack = (n) => `<div class="stack" aria-hidden="true"><i style="width:${(n.verified / n.all) * 100}%"></i><i class="half" style="width:${(n.needs_check / n.all) * 100}%"></i></div>`;
+const tallyText = (n) => Object.entries(STATUS).map(([k, label]) => `${label} ${num(n[k])}`).join(' / ');
+const targetsOf = (kind) => DB.coverage.categories[KINDS[kind].coverage];
+function renderCoverage() {
+  const kinds = Object.keys(KINDS).filter((k) => KINDS[k].coverage), total = tally(kinds.flatMap((k) => targetsOf(k).targets));
+  const products = Object.entries(KINDS).filter(([, k]) => !k.coverage).map(([kind, k]) => `${k.label} ${num(DB.items.filter((x) => kindOf(x) === kind).length)}件`).join('、');
+  view.innerHTML = `${BACK}<h1 class="brand" tabindex="-1">収録状況</h1>
+    <div class="notice"><p><span class="value">${num(done(total))}件</span> / 対象 ${num(total.all)}件(${percent(done(total), total.all)})</p>${stack(total)}<p class="small muted">${tallyText(total)}</p></div>
+    <section><h2>分野別</h2><ul class="menu">${kinds.map((kind) => { const n = tally(targetsOf(kind).targets); return `<li data-side="${KINDS[kind].side}"><a href="#/coverage/${kind}"><span><b>${KINDS[kind].label}</b>${stack(n)}<span class="small muted">${num(done(n))} / ${num(n.all)}件(${percent(done(n), n.all)})</span></span><i class="arrow"></i></a></li>`; }).join('')}</ul>
+      <p class="small muted" style="margin-top:.5rem">銘柄の収録はこれからです(${products})。</p></section>
+    <section><h2>国別</h2><ul class="menu"><li><a href="#/coverage/countries"><span><b>国ごとの件数</b><span class="small muted">${num(allCountries().length)}か国・地域</span></span><i class="arrow"></i></a></li></ul></section>
+    <section class="prose"><h2>言葉の意味</h2><div class="notice small"><p><b>対象</b> 資料を調べて作った、図鑑に載せたい名前の一覧です。世界のすべてではなく、これからも増えます。</p><p><b>登録済み</b> 出典で事実を確かめて、図鑑に載せています。</p><p><b>要確認</b> 図鑑に載せていますが、出典がまだ足りません。</p><p><b>未確認</b> 名前だけがわかっていて、内容はまだ調べていません。</p></div></section>`;
+  bindBack('#/menu');
+  return '収録状況';
+}
+function renderCoverageKind(kind) {
+  const { groups, targets } = targetsOf(kind), n = tally(targets), label = KINDS[kind].label;
+  setSide(KINDS[kind].side);
+  const target = (t) => {
+    const x = DB.byId.get(t.id), name = esc(t.nameJa ?? t.nameOriginal), st = statusOf(t);
+    return `<li>${x ? `<a href="${itemLink(x)}">${name}</a>` : `<b>${name}</b>`} ${t.nameJa && t.nameOriginal ? `<span class="small muted">${esc(t.nameOriginal)}</span>` : ''}<br><span class="small muted">${STATUS[st]} / ${BASIS[t.basis.level]}${t.provisionalNameJa && !x ? ' / 日本語名は仮の読み' : ''}${t.basis.noteJa ? ` / ${esc(t.basis.noteJa)}` : ''}</span></li>`;
+  };
+  const evidence = (g) => { const list = [...g.evidence]; if (targets.some((t) => t.group === g.id && t.basis.level === 'wikidata')) list.unshift({ sourceId: 'wikidata', name: null, url: DB.sources.get('wikidata').url });
+    return list.length ? `<p class="small muted">名前の根拠:${list.map((e) => { const s = e.name ?? DB.sources.get(e.sourceId)?.nameJa ?? e.sourceId; return e.url ? outside(e.url, s) : esc(s); }).join('、')}</p>` : ''; };
+  view.innerHTML = `${BACK}<h1 class="brand" tabindex="-1">収録状況:${label}</h1>
+    <div class="notice"><p><span class="value">${num(done(n))}件</span> / 対象 ${num(n.all)}件(${percent(done(n), n.all)})</p>${stack(n)}<p class="small muted">${tallyText(n)}</p></div>
+    <section><h2>まとまりごとの名前</h2>${groups.map((g) => { const ts = targets.filter((t) => t.group === g.id); return fold(g.id, `<b>${esc(g.labelJa)}</b> <span class="small muted">${num(done(tally(ts)))} / ${num(ts.length)}件</span>`, `${g.noteJa ? `<p class="small muted">${esc(g.noteJa)}</p>` : ''}<ul class="list">${ts.map(target).join('')}</ul>${evidence(g)}`); }).join('')}</section>`;
+  bindBack('#/coverage');
+  return `収録状況:${label}`;
+}
+function renderCoverageCountries() {
+  const rows = allCountries().map((c) => ({ ...c, n: tally(['country', 'region'].flatMap((k) => targetsOf(k).targets.filter((t) => t.country === c.code))) }));
+  view.innerHTML = `${BACK}<h1 class="brand" tabindex="-1">収録状況:国別</h1>
+    <p class="small muted" style="margin-bottom:.75rem">コーヒー豆は、国のあらましと産地の件数です(載せた数 / 対象)。ビールの国別の対象は、銘柄の一覧を作るときに加えます。</p>
+    <table class="table"><thead><tr><th scope="col">国、地域</th><th scope="col">ビール</th><th scope="col">コーヒー豆<br>(国と産地)</th><th scope="col">未確認</th></tr></thead>
+    <tbody>${rows.map((c) => `<tr><th scope="row"><a href="${countryLink(c.code)}">${esc(c.name)}</a></th><td>${c.beer ? num(c.beer) : '<span class="muted">0</span>'}</td><td>${c.n.all ? `${num(done(c.n))} / ${num(c.n.all)}` : '<span class="muted">対象外</span>'}</td><td>${num(c.n.unconfirmed)}</td></tr>`).join('')}</tbody></table>`;
+  bindBack('#/coverage');
+  return '収録状況:国別';
+}
+
+// ───────── 情報源と権利 ─────────
+const USAGE = [['data', 'データを使った情報源', ''], ['facts', '事実の確認に使った資料', '文章、写真、図表は載せていません。'], ['lead', '手がかりにした資料', 'これだけを根拠に「確認済み」にはしていません。'], ['check', '名前の照合に使った参考資料', '']];
+function renderSources() {
+  // 図鑑の出典と対象一覧の根拠から数え、実際に使った情報源だけを出す
+  const count = new Map(), pages = new Map(), used = new Set();
+  for (const x of DB.items) for (const s of x.sources) { used.add(s.sourceId); if (!count.has(s.sourceId)) count.set(s.sourceId, new Set()); count.get(s.sourceId).add(x.id); if (s.name) pages.set(s.url, [s.name, s.sourceId]); }
+  let checkOnly = 0;
+  for (const c of Object.values(DB.coverage.categories)) { for (const g of c.groups) for (const e of g.evidence) used.add(e.sourceId); for (const t of c.targets) { if (t.basis.level === 'wikidata') used.add('wikidata'); if (t.basis.level === 'check_only' && !DB.byId.has(t.id)) checkOnly++; } }
+  const block = (s) => `<li><b>${s.url ? outside(s.url, s.nameJa) : esc(s.nameJa)}</b>
+    <p class="small">利用の条件:${s.licenseUrl ? outside(s.licenseUrl, s.license) : s.license === 'facts-only' ? '事実だけを参考にし、文章は使っていません' : esc(s.license)}<br>使った範囲:${esc(s.scopeJa)}${count.has(s.id) ? `(図鑑の${num(count.get(s.id).size)}件)` : ''}</p><p class="small muted">${esc(s.noticeJa)}</p></li>`;
+  const list = [...pages].sort((a, b) => byName(a[1][0], b[1][0]));
+  view.innerHTML = `${BACK}<h1 class="brand" tabindex="-1">情報源と権利</h1>
+    <div class="notice"><p>このアプリは個人が作成した非公式の図鑑です。掲載している会社や団体とは関係ありません。</p><p>会社名、銘柄名、商品名は、それぞれの権利者の商標または登録商標です。書名と資料の権利も、それぞれの権利者にあります。</p><p>説明文は作成者が独自に書いたものです。</p><p>度数や販売状況は、国や時期によって異なることがあります。最新の情報は各公式サイトで確認してください。</p></div>
+    ${USAGE.map(([usage, title, note]) => { const ss = [...DB.sources.values()].filter((s) => s.usage === usage && used.has(s.id)); return ss.length ? `<section><h2>${title}</h2>${usage === 'check' ? `<p class="small muted">${checkOnly ? `照合でだけ見つかった${num(checkOnly)}件は、名前だけを「未確認」として載せています。` : ''}</p>` : note ? `<p class="small muted">${note}</p>` : ''}<ul class="block sources">${ss.map(block).join('')}</ul></section>` : ''; }).join('')}
+    <section><h2>確認に使ったページ</h2>${fold('pages', `<b>一覧</b> <span class="small muted">${num(list.length)}件</span>`, `<ul class="list">${list.map(([url, [name]]) => `<li class="small">${outside(url, name)}</li>`).join('')}</ul>`)}<p class="small muted" style="margin-top:.5rem">どの項目の根拠にしたかは、それぞれの項目の「出典」に書いています。相手のサイトの決まりに合わせて、UCCのページは名前だけを載せ、ドトールコーヒーはトップページにつないでいます。</p></section>`;
+  bindBack('#/menu');
+  return '情報源と権利';
+}
+
+// ───────── オフライン ─────────
+// 図鑑のファイル一式は、sw.js が端末の中に保存する。
+// 手元での表示(localhost)では、直した内容がすぐ見えるように使わない。試すときは住所に ?offline を付ける
+const OFFLINE = { reg: null, state: 'preparing', have: 0, total: 0 };
+const OFFLINE_TEXT = {
+  preparing: () => '図鑑を端末に保存しています…',
+  ready: () => `電波がなくても使えます(${num(OFFLINE.total)}個のファイルを保存済み)。`,
+  failed: () => 'まだ、電波がないと使えません。通信のよい所で、もう一度開いてください。',
+  unsupported: () => 'このブラウザでは、オフラインで使えません。',
+  local: () => '手元での表示のため、端末には保存していません。',
+};
+function showOffline(state, info) {
+  if (state) Object.assign(OFFLINE, info, { state });
+  if ($('#offline')) { $('#offline').textContent = OFFLINE_TEXT[OFFLINE.state](); $('#recheck').hidden = !OFFLINE.reg; }
+}
+// 保存したファイルがそろっているかを尋ねる。足りないものは sw.js が取り込み直す
+async function checkFiles() {
+  const s = await new Promise((ok) => {
+    const c = new MessageChannel();
+    setTimeout(() => ok(null), 60000);
+    c.port1.onmessage = (e) => ok(e.data);
+    OFFLINE.reg.active.postMessage({ type: 'check' }, [c.port2]);
+  });
+  showOffline(s && s.have === s.total ? 'ready' : 'failed', s ?? {});
+}
+const offerUpdate = () => { $('#update-text').textContent = '新しい図鑑の用意ができました。'; $('#update').hidden = false; };
+async function recheck() {
+  const say = (t) => { if ($('#recheck-note')) $('#recheck-note').textContent = t; };
+  say('確かめています…');
+  try {
+    const { reg } = OFFLINE;
+    await reg.update();
+    if (reg.waiting) { offerUpdate(); say('新しい図鑑の用意ができています。'); }
+    else say(reg.installing ? '新しい図鑑を取り込んでいます。終わると「更新する」のボタンが出ます。' : '今の図鑑が最新です。');
+  } catch { say('確かめられませんでした。通信の状態を確かめてください。'); }
+}
+async function startOffline() {
+  if (/^(localhost|127\.0\.0\.1)$/.test(location.hostname) && !new URLSearchParams(location.search).has('offline')) return showOffline('local');
+  try {
+    if (!navigator.serviceWorker) return showOffline('unsupported');
+    const reg = await navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' });
+    OFFLINE.reg = reg; showOffline();
+    const follow = (w) => {
+      let installed = false;
+      w.addEventListener('statechange', () => {
+        if (w.state === 'installed') { installed = true; if (reg.active) offerUpdate(); }
+        if (w.state === 'activated') checkFiles();
+        if (w.state === 'redundant' && !installed) { if (!reg.active) showOffline('failed'); if ($('#recheck-note')) $('#recheck-note').textContent = '新しい図鑑を取り込めませんでした。時間をおいて、もう一度試してください。'; }
+      });
+    };
+    if (reg.installing) follow(reg.installing);
+    reg.addEventListener('updatefound', () => follow(reg.installing));
+    if (reg.waiting && reg.active) offerUpdate();
+    if (reg.active) checkFiles();
+    // 開いたままでも、1時間以上たって戻ってきたら、新しい版があるか確かめる
+    let last = Date.now();
+    document.addEventListener('visibilitychange', () => { if (!document.hidden && Date.now() - last > 3600000) { last = Date.now(); reg.update().catch(() => {}); } });
+  } catch (e) { console.warn('オフラインの準備ができませんでした', e); showOffline('failed'); }
+}
+$('#update-later').addEventListener('click', () => { $('#update').hidden = true; });
+$('#update-go').addEventListener('click', () => {
+  if (drafts.size) { $('#update-text').textContent = '書きかけの記録があります。保存するか、やめてから更新してください。'; return; }
+  if (!OFFLINE.reg.waiting) return location.reload(); // ほかの画面で、もう更新が済んでいるとき
+  navigator.serviceWorker.addEventListener('controllerchange', () => location.reload(), { once: true });
+  OFFLINE.reg.waiting.postMessage({ type: 'activate' });
+});
+
+// ───────── 開始 ─────────
+// 記録の読み込みに手間取っても、図鑑は使えるようにする(3秒まで待つ)
+const mineReady = loadMine();
+Promise.all([load(), Promise.race([mineReady, new Promise((ok) => setTimeout(ok, 3000))])]).then(async () => {
+  setSide(side); route(false);
+  if (!MY.conn) { await mineReady; MY.temporary = !MY.conn; route(false); }
+  document.addEventListener('visibilitychange', () => { if (!document.hidden && !MY.temporary) loadMine(); }); // ほかの画面で付けた記録を取り込む
+}).catch((e) => {
+  console.error(e);
+  $('.tabs').hidden = true;
+  view.innerHTML = `<div class="notice"><h1 class="brand">図鑑データを読み込めませんでした</h1><p>${location.protocol === 'file:' ? 'このファイルを直接開くと、データを読めません。フォルダで <code>node tools/serve.mjs</code> を実行し、表示された住所を開いてください。' : '通信の状態を確かめて、もう一度開いてください。'}</p><p class="small muted">${esc(e.message)}</p><button type="button" class="plain" onclick="location.reload()">もう一度読み込む</button></div>`;
+}).finally(startOffline);
+</script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+# 他者が作った参照資料。公開しない
+refs/
+
+# 手元の設定と、個人の作業メモ。公開しない
+.claude/
+PROMPT.md
+docs/REQUIREMENTS.md

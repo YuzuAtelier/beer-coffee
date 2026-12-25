@@ -1,0 +1,421 @@
+[
+  {
+    "id": "process-washed",
+    "nameJa": "水洗式(ウォッシュド)",
+    "nameOriginal": "washed / wet process",
+    "aliases": ["ウォッシュト", "フリーウォッシュド", "湿式", "fully washed"],
+    "stepsJa": "機械で皮と果肉をはがし、豆に残った粘液質を発酵で分解してから、水で洗い流す。そのあと乾かし、最後に豆を包む殻を外す。発酵にかける時間は、標高や気温、豆の量などで変わる。",
+    "effectJa": "雑味の少ないすっきりした味になり、酸味がはっきり出る。コクは軽め。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "全日本コーヒー協会「加工処理・選別」",
+        "url": "https://coffee.ajca.or.jp/column/4476/",
+        "fields": ["nameJa", "stepsJa", "effectJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Halagarda、Obrok「精製方法とコーヒーの成分」(Molecules、2023年)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10650074/",
+        "fields": ["nameOriginal", "stepsJa", "effectJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Tangほか「コーヒーの発酵の総説」(Fermentation、2026年)",
+        "url": "https://www.mdpi.com/2311-5637/12/10/458",
+        "fields": ["nameOriginal", "stepsJa", "effectJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "process-natural",
+    "nameJa": "非水洗式(ナチュラル)",
+    "nameOriginal": "natural / dry process",
+    "aliases": ["乾燥式", "ナチュラルプロセス", "アンウォッシュド", "unwashed"],
+    "stepsJa": "摘んだ実を、皮も果肉も付けたまま広げて天日で乾かす。乾燥機を使う農園もある。水分が11%前後まで減ったら、乾いた外側を機械で取り除く。水を使わないので水の少ない土地に向くが、雨や湿気の多い土地では難しい。",
+    "effectJa": "果物を思わせる香りと甘みが出やすく、コクも強くなる。乾かす間に自然に発酵が進むため、欠点のある豆が混ざる危険は高くなる。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "全日本コーヒー協会「加工処理・選別」",
+        "url": "https://coffee.ajca.or.jp/column/4476/",
+        "fields": ["nameJa", "stepsJa", "effectJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Halagarda、Obrok「精製方法とコーヒーの成分」(Molecules、2023年)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10650074/",
+        "fields": ["nameOriginal", "stepsJa", "effectJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Tangほか「コーヒーの発酵の総説」(Fermentation、2026年)",
+        "url": "https://www.mdpi.com/2311-5637/12/10/458",
+        "fields": ["nameOriginal", "stepsJa", "effectJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Bernardesほか「カネフォラ種の微生物と発酵の総説」(Frontiers in Food Science and Technology、2024年)",
+        "url": "https://www.frontiersin.org/journals/food-science-and-technology/articles/10.3389/frfst.2024.1377226/full",
+        "fields": ["nameOriginal", "stepsJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "process-pulped-natural",
+    "nameJa": "パルプドナチュラル",
+    "nameOriginal": "pulped natural / cereja descascado",
+    "aliases": ["パルプトナチュラル", "セレージャ・デスカスカード"],
+    "stepsJa": "皮と果肉だけを機械で取り、粘液質を残したまま乾かす。粘液質を落とすための発酵はしない。水洗式と非水洗式の中間にあたり、ブラジルでよく使われる。ハニーと同じ方法として扱う資料もある。日本では「セミウォッシュド」と呼ばれることもある。",
+    "effectJa": "水洗式よりコクと甘みが出やすい。残す粘液質の量を変えると、コクの強さも変わる。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "UCC上島珈琲「生豆の精製方法について」",
+        "url": "https://www.ucc.co.jp/enjoy/brew/goodcofee_beans_05.html",
+        "fields": ["nameJa", "stepsJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "UCC上島珈琲「ブラジル」",
+        "url": "https://mystyle.ucc.co.jp/magazine/a_23941/",
+        "fields": ["nameJa", "stepsJa", "effectJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Bernardesほか「カネフォラ種の微生物と発酵の総説」(Frontiers in Food Science and Technology、2024年)",
+        "url": "https://www.frontiersin.org/journals/food-science-and-technology/articles/10.3389/frfst.2024.1377226/full",
+        "fields": ["nameOriginal", "stepsJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Velásquez、Banchón「収穫の前後がコーヒーの質に与える影響の総説」(Journal of Food Science and Technology、2022年)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9376573/",
+        "fields": ["nameOriginal", "stepsJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Leite「残った粘液質とセレージャ・デスカスカードの味」(サンパウロ州立大学の博士論文、2002年)の要旨",
+        "url": "https://repositorio.unesp.br/entities/publication/b19c79cb-7aa3-4687-8996-9c55bed77f2a",
+        "fields": ["nameOriginal", "stepsJa", "effectJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "process-honey",
+    "nameJa": "ハニー",
+    "nameOriginal": "honey process",
+    "aliases": ["ハニープロセス", "ミエル"],
+    "stepsJa": "皮と果肉を機械で取り、豆のまわりの粘液質を、一部または全部残して乾かす。多く残すほど、乾くまでに時間がかかる。残した量によってイエロー、レッド、ブラックなどと呼び分けるが、量の目安は資料によって違う。",
+    "effectJa": "はちみつやキャラメルを思わせる甘い香りが出やすく、味は水洗式と非水洗式の中間になる。粘液質を多く残すほど、甘みを強く感じやすいとされる。酸味の出方は、資料によって評価が分かれる。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "UCC上島珈琲「コスタリカ」",
+        "url": "https://mystyle.ucc.co.jp/magazine/a_21243/",
+        "fields": ["nameJa", "stepsJa", "effectJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Tangほか「コーヒーの発酵の総説」(Fermentation、2026年)",
+        "url": "https://www.mdpi.com/2311-5637/12/10/458",
+        "fields": ["nameOriginal", "stepsJa", "effectJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "PoltronieriとRossi「スペシャルティコーヒーの加工と品質の課題」(Challenges、2016年)",
+        "url": "https://www.mdpi.com/2078-1547/7/2/19",
+        "fields": ["nameOriginal", "stepsJa", "effectJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Velásquez、Banchón「収穫の前後がコーヒーの質に与える影響の総説」(Journal of Food Science and Technology、2022年)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9376573/",
+        "fields": ["nameOriginal", "effectJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Velásquezほか「精製方法、標高とカネフォラ種の味」(Beverages、2022年)",
+        "url": "https://www.mdpi.com/2306-5710/8/4/83",
+        "fields": ["effectJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "process-wet-hulled",
+    "nameJa": "スマトラ式",
+    "nameOriginal": "wet-hulled / giling basah",
+    "aliases": ["スマトラ方式", "湿式脱穀", "wet hulling"],
+    "stepsJa": "皮と果肉を取った豆を短く天日に干し、まだ水分が多いうちに殻を外す。殻のない生豆の状態で、もう一度干して仕上げる。雨が多く、豆を乾かしにくいインドネシアの産地で生まれた。北スマトラのトバ湖周辺では、殻を外すときの水分が40〜45%と報告されている。日本では「セミウォッシュド」と呼ばれることもある。",
+    "effectJa": "この方法で作るマンデリンは、酸味が弱く、どっしりと複雑なコクがある。スパイスを思わせる香りに、わずかに土のような香りも混ざる。精製方法がこの味に関わっていると考えられているが、断定はされていない。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "全日本コーヒー協会「加工処理・選別」",
+        "url": "https://coffee.ajca.or.jp/column/4476/",
+        "fields": ["nameJa", "stepsJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "UCC上島珈琲「生豆の精製方法について」",
+        "url": "https://www.ucc.co.jp/enjoy/brew/goodcofee_beans_05.html",
+        "fields": ["nameJa", "stepsJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Ismayadiほか「湿式脱穀の前の保管とマンデリンの品質」(インドネシアのコーヒー・カカオ研究誌、2005年)の要旨",
+        "url": "https://www.ccrjournal.com/index.php/ccrj/article/view/20",
+        "fields": ["nameOriginal", "stepsJa", "effectJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Febrianto、Zhu「リベリカ種の品質と加工の総説」(Comprehensive Reviews in Food Science and Food Safety、2026年)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13172441/",
+        "fields": ["nameOriginal"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "process-demucilaged",
+    "nameJa": "機械で粘液質を取る方法(メカニカルウォッシュド)",
+    "nameOriginal": "mechanical demucilaging",
+    "aliases": ["メカニカルウォッシュド"],
+    "stepsJa": "皮と果肉を取ったあと、豆に残った粘液質を専用の機械でこすり落とす。長く発酵させずにすむので、水の量も時間も減らせる。そのあとは、すぐに乾かすか、短く発酵させてから乾かす。コスタリカでは、水質を守る法律ができてから広まった。",
+    "effectJa": "ふつうの水洗式と同じくらいの品質になったという研究があるが、果物のような香りは弱かった。味の評価は、研究者の間でも分かれている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "UCC上島珈琲「コスタリカ」",
+        "url": "https://mystyle.ucc.co.jp/magazine/a_21243/",
+        "fields": ["nameJa", "stepsJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Zhangほか「水洗式の条件と微生物、味の関係」(Frontiers in Microbiology、2019年)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863779/",
+        "fields": ["nameOriginal", "stepsJa", "effectJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "FAO(国連食糧農業機関)「ラオスのアラビカコーヒーの手引き」(2005年)",
+        "url": "https://www.fao.org/4/ae939e/ae939e08.htm",
+        "fields": ["nameOriginal", "stepsJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Cardona Ponce、Maldonado Mejía「粘液質の機械での除去と有機酸への浸漬」(Coffee Science、2024年)の要旨",
+        "url": "https://coffeescience.ufla.br/index.php/Coffeescience/article/view/2191",
+        "fields": ["nameOriginal", "effectJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "process-anaerobic",
+    "nameJa": "嫌気性発酵(アナエロビック)",
+    "nameOriginal": "anaerobic fermentation",
+    "aliases": ["アナエロビコ", "アナエロビックファーメンテーション", "嫌気発酵"],
+    "stepsJa": "実のまま、または皮と果肉を取った豆を密閉した容器に入れ、空気を断って発酵させる。中で出る炭酸ガスは弁から逃がし、外の空気は入れない。温度や酸の強さ(pH)を測りながら進め、発酵が終わったら乾かす。",
+    "effectJa": "熱帯の果物やベリーを思わせる香りと甘みが出やすく、口当たりはなめらかになる。酸味は複雑な印象になるとされる。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "UCC上島珈琲 用語辞典「嫌気発酵コーヒー」",
+        "url": "https://www.ucc.co.jp/enjoy/encyclopedia/dictionary/anaerobic_kenki.html",
+        "fields": ["nameJa", "stepsJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Halagarda、Obrok「精製方法とコーヒーの成分」(Molecules、2023年)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10650074/",
+        "fields": ["nameOriginal", "stepsJa", "effectJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Tangほか「コーヒーの発酵の総説」(Fermentation、2026年)",
+        "url": "https://www.mdpi.com/2311-5637/12/10/458",
+        "fields": ["nameOriginal", "stepsJa", "effectJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "da Silva Valeほか「自己誘導による嫌気性発酵の効果」(Foods、2023年)",
+        "url": "https://www.mdpi.com/2304-8158/12/1/37",
+        "fields": ["stepsJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "process-self-induced-anaerobic",
+    "nameJa": "自己誘導による嫌気性発酵",
+    "nameOriginal": "self-induced anaerobic fermentation",
+    "aliases": ["SIAF"],
+    "stepsJa": "嫌気性発酵のひとつ。実、または皮と果肉を取った豆を容器に入れて密閉すると、残っていた酸素を微生物や実そのものが使い切り、ひとりでに酸素のない状態になる。水を入れる場合と入れない場合がある。費用を抑えられる方法として、農家向けに提案された。",
+    "effectJa": "ブラジルの研究では、発酵させない場合より味の評価が上がった。別の研究では、発酵を48〜72時間に延ばすと、24時間のときより味が複雑で強くなった。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Bernardesほか「カネフォラ種の微生物と発酵の総説」(Frontiers in Food Science and Technology、2024年)",
+        "url": "https://www.frontiersin.org/journals/food-science-and-technology/articles/10.3389/frfst.2024.1377226/full",
+        "fields": ["nameOriginal", "stepsJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "da Silva Valeほか「自己誘導による嫌気性発酵の効果」(Foods、2023年)",
+        "url": "https://www.mdpi.com/2304-8158/12/1/37",
+        "fields": ["nameOriginal", "stepsJa", "effectJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Silvaほか「発酵の方法と品種カチグアMG2の味」(Foods、2024年)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10931400/",
+        "fields": ["nameOriginal", "stepsJa", "effectJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Tangほか「コーヒーの発酵の総説」(Fermentation、2026年)",
+        "url": "https://www.mdpi.com/2311-5637/12/10/458",
+        "fields": ["nameOriginal", "stepsJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "process-carbonic-maceration",
+    "nameJa": "炭酸ガス浸漬(カーボニック・マセレーション)",
+    "nameOriginal": "carbonic maceration",
+    "aliases": ["カーボニックマセレーション"],
+    "stepsJa": "摘んだ実を丸ごと密閉した容器に入れ、炭酸ガスを送り込んで酸素を追い出してから発酵させる。実の呼吸が抑えられ、発酵が進みやすくなる。もとはワイン造りの技術。2015年の世界バリスタ選手権で、この方法のコーヒーを使った選手が優勝し、新しい精製方法を試す生産者が増えるきっかけになった。",
+    "effectJa": "赤ワインを思わせる風味が出やすく、味の審査の点数も上がるとされる。発酵させる温度によって点数が変わったという研究もある。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Tangほか「コーヒーの発酵の総説」(Fermentation、2026年)",
+        "url": "https://www.mdpi.com/2311-5637/12/10/458",
+        "fields": ["nameOriginal", "stepsJa", "effectJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Entringerほか「炭酸ガス浸漬と菌の種類」(3 Biotech、2024年)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11490598/",
+        "fields": ["nameOriginal", "stepsJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Gomesほか「炭酸ガス浸漬によるコニロンの成分と味の変化」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/10/2265",
+        "fields": ["nameOriginal", "stepsJa", "effectJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Halagarda、Obrok「精製方法とコーヒーの成分」(Molecules、2023年)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10650074/",
+        "fields": ["stepsJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "process-monsooned",
+    "nameJa": "モンスーンコーヒー",
+    "nameOriginal": "monsooned coffee",
+    "aliases": ["モンスーン処理"],
+    "stepsJa": "インドの西海岸で、非水洗式の豆を使って行う。南西の季節風が吹く6〜9月に、風通しのよい倉庫に豆を広げ、湿った空気を吸わせる。袋の詰め替えなどを繰り返してかびを防ぐ。豆は大きくふくらみ、黄色がかった色に変わる。期間は、インド・コーヒー局の説明では12〜16週間。",
+    "effectJa": "酸味が弱まり、重くとろりとした口当たりになる。熟成させた豆を思わせる、こもったような独特の風味が付く。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "UCC上島珈琲「モンスーンコーヒー」",
+        "url": "https://www.ucc.co.jp/enjoy/trivia/atcl057/",
+        "fields": ["nameJa", "effectJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "インド・コーヒー局「Speciality Coffee」",
+        "url": "https://coffeeboard.gov.in/Specialitycoffee.aspx",
+        "fields": ["nameOriginal", "stepsJa", "effectJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "process-extended-fermentation",
+    "nameJa": "長時間発酵",
+    "nameOriginal": "extended fermentation",
+    "aliases": [],
+    "stepsJa": "収穫した実や、皮をむいた豆を、ふだんの発酵より長く置く方法。論文では、96時間(4日)ほどまで延ばして比べたものが多い。空気を断ったタンクに入れる場合もあれば、口の開いたタンクに置く場合もある。発酵のあとは、そのまま干すか、皮をむいて水で洗ってから干す。",
+    "effectJa": "時間を延ばすと、酸や香りの成分が変わる。ブラジルの品種カティグアMG2を実のまま発酵させた試験では、48〜72時間ではチョコレートやカラメル、96時間ではラム酒や赤い果物のような風味になった。一方、時間を変えても味の点数に差が出なかった研究もある。長すぎると、いやな風味や渋みが出たり、豆が傷んだりするおそれがある。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "発酵の時間と酸素の量を比べた論文(Foods、2025年)",
+        "url": "https://www.mdpi.com/2304-8158/14/17/3001",
+        "fields": ["nameOriginal", "stepsJa", "effectJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "カティグアMG2の発酵の方法と味の論文(Foods、2024年)",
+        "url": "https://www.mdpi.com/2304-8158/13/5/653",
+        "fields": ["effectJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  }
+]

@@ -1,0 +1,4942 @@
+[
+  {
+    "id": "species-arabica",
+    "nameJa": "アラビカ種",
+    "nameOriginal": "Coffea arabica",
+    "aliases": ["アラビカ", "arabica"],
+    "kind": "species",
+    "speciesId": null,
+    "parentIds": [],
+    "lineageJa": "カネフォラ種の先祖とユーゲニオイデス種の先祖が、自然に交ざって生まれた種。",
+    "originCountries": ["ET"],
+    "originJa": "エチオピア南西部の山地の森が中心とされる。スーダン南部まで含める論文もある。",
+    "flavorJa": "カネフォラ種に比べて口当たりが穏やかで、果物のような風味と酸味が出やすい。",
+    "historyJa": "交ざった時期は、2024年の研究では61万〜35万年前と推定された。イエメンで15〜16世紀に栽培が始まり、のちに世界へ広がった。世界のコーヒーのおよそ6割を占める。遺伝的な幅が狭く、さび病などの病害虫に弱い。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Salojärviほか「アラビカ種のゲノムと多様化の歴史」(Nature Genetics、2024年)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11018527/",
+        "fields": ["nameOriginal", "lineageJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Medranoほか「ゲイシャのゲノム」(G3、2024年)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11708220/",
+        "fields": ["nameOriginal", "originCountries", "originJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Montagnonほか「エチオピアとイエメンのアラビカ種の多様性」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/12/3203",
+        "fields": ["originJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Bollenほか「コンゴ民主共和国のロブスタの味の特徴」(Frontiers in Sustainable Food Systems、2024年)",
+        "url": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2024.1382976/full",
+        "fields": ["flavorJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "UCC上島珈琲「コーヒーの植物学」",
+        "url": "https://www.ucc.co.jp/enjoy/encyclopedia/plant.html",
+        "fields": ["nameJa", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "species-canephora",
+    "nameJa": "カネフォラ種(ロブスタ)",
+    "nameOriginal": "Coffea canephora",
+    "aliases": ["ロブスタ", "カネフォラ種", "カネフォーラ種", "robusta"],
+    "kind": "species",
+    "speciesId": null,
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": [],
+    "originJa": "アフリカ中部から西部にかけての、低地の熱帯雨林に自生する。",
+    "flavorJa": "苦みが強く、土を思わせる風味がある。酸味は弱い。カフェインはアラビカ種のほぼ2倍。",
+    "historyJa": "ロブスタは、正確にはこの種の一品種の名前だが、種全体を指す呼び名としても使われる。今のコンゴ民主共和国のロマミ川の一帯から1900年ごろに持ち出されたことが、本格的な栽培の出発点になった。アジアには、さび病でアラビカ種が大きな被害を受けたあとに導入された。インスタントやブレンドに使われることが多い。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Bollenほか「コンゴ民主共和国のロブスタの味の特徴」(Frontiers in Sustainable Food Systems、2024年)",
+        "url": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2024.1382976/full",
+        "fields": ["nameOriginal", "flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Depeckerほか「ヤンガンビの森の野生カネフォラ種」(Heredity、2023年)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9981769/",
+        "fields": ["nameOriginal", "originJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "全日本コーヒー協会「ブラジルのカネフォラ種」",
+        "url": "https://coffee.ajca.or.jp/column/6786/",
+        "fields": ["flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "UCC上島珈琲「コーヒーの植物学」",
+        "url": "https://www.ucc.co.jp/enjoy/encyclopedia/plant.html",
+        "fields": ["nameJa", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-typica",
+    "nameJa": "ティピカ",
+    "nameOriginal": "Typica",
+    "aliases": ["ティピカ種", "Típica"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": "イエメンから外へ出た木の子孫。ブルボンと並ぶ、アラビカ種の二大系統のひとつ。",
+    "originCountries": [],
+    "originJa": "もとはイエメンで育てられていた木とみられる。オランダが1700年ごろに東南アジアで栽培を始め、その木が今のティピカの元になった。",
+    "flavorJa": "味のまとまりがよく、カップの評価は高い。",
+    "historyJa": "1706年にアムステルダムへ運ばれた1本の木をもとに、1723年にカリブ海の地域で栽培が始まった。ブラジルには1727年に入った。とれる量が少なく、さび病に弱いため、純粋なティピカは珍しくなっている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Salojärviほか「アラビカ種のゲノムと多様化の歴史」(Nature Genetics、2024年)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11018527/",
+        "fields": ["nameOriginal", "speciesId", "lineageJa", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Montagnonほか「エチオピアとイエメンのアラビカ種の多様性」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/12/3203",
+        "fields": ["lineageJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "FAO(国連食糧農業機関)「ラオスのアラビカコーヒーの手引き」第1章(2005年)",
+        "url": "https://www.fao.org/4/ae939e/ae939e03.htm",
+        "fields": ["originJa", "flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Santosほか「ブラジルのコーヒー生産と微生物の総説」(Microorganisms、2021年)",
+        "url": "https://www.mdpi.com/2076-2607/9/4/858",
+        "fields": ["historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "UCC上島珈琲 用語辞典「ティピカ種」",
+        "url": "https://www.ucc.co.jp/enjoy/encyclopedia/dictionary/typica.html",
+        "fields": ["nameJa", "flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-bourbon",
+    "nameJa": "ブルボン",
+    "nameOriginal": "Bourbon",
+    "aliases": ["ブルボン種", "イエローブルボン", "Bourbon Vermelho", "Bourbon Amarelo"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": "イエメンから外へ出た木の子孫。ティピカと並ぶ、アラビカ種の二大系統のひとつ。",
+    "originCountries": ["RE"],
+    "originJa": "インド洋にあるフランス領のレユニオン島。ブルボンは、この島の昔の名前。",
+    "flavorJa": "甘みがあり、コクもしっかりしている。",
+    "historyJa": "フランスがイエメンの木を島に植え、1720年の時点で生き残っていた1本の子孫が、今のブルボンになった。ブラジルのカンピナス農業研究所(IAC)は、最初の品種として1937年から赤い実のブルボンを農家に配った。黄色い実のものもある。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Salojärviほか「アラビカ種のゲノムと多様化の歴史」(Nature Genetics、2024年)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11018527/",
+        "fields": ["nameOriginal", "speciesId", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Maltaほか「アラビカ種の系統と生豆の成分」(Foods、2026年)",
+        "url": "https://www.mdpi.com/2304-8158/15/14/2498",
+        "fields": ["lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Montagnonほか「エチオピアとイエメンのアラビカ種の多様性」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/12/3203",
+        "fields": ["lineageJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "サンパウロ州研究財団(FAPESP)の雑誌の記事「Batalhas contínuas」",
+        "url": "https://revistapesquisa.fapesp.br/batalhas-continuas/",
+        "fields": ["historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "UCC上島珈琲 用語辞典「ブルボン種」",
+        "url": "https://www.ucc.co.jp/enjoy/encyclopedia/dictionary/bourbon.html",
+        "fields": ["nameJa", "originCountries", "originJa", "flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-caturra",
+    "nameJa": "カトゥーラ",
+    "nameOriginal": "Caturra",
+    "aliases": ["Caturra Vermelho", "Caturra Amarelo"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-bourbon"],
+    "lineageJa": "ブルボンの突然変異。1つの遺伝子の変化で、木の背が低くなった。",
+    "originCountries": ["BR"],
+    "originJa": "ブラジルのミナスジェライス州で、ブルボンの木の中から見つかった。",
+    "flavorJa": "ニカラグア産は、口当たりが柔らかく、ナッツのような風味と穏やかな酸味がある。コスタリカ産は、甘みに加えて酸味がはっきり出やすい。国連機関の手引きは、カップの評価を「ふつう」としている。",
+    "historyJa": "1970〜80年代に、世界の畑が背の低い品種へ切り替わっていくきっかけになった。カトゥアイやカティモールの親でもある。赤い実と黄色い実がある。さび病にはとても弱い。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Unigarroほか「アラビカ種の開花と結実の総説」(Plants、2025年)",
+        "url": "https://www.mdpi.com/2223-7747/14/21/3396",
+        "fields": ["nameOriginal", "lineageJa", "originCountries", "originJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Medranoほか「ゲイシャのゲノム」(G3、2024年)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11708220/",
+        "fields": ["speciesId", "parentIds", "lineageJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Vieiraほか「ブラジルのアラビカ種の品種を見分けるDNAの目印」(Genetics and Molecular Biology、2010年)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3036114/",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Milletほか「ハイチのコーヒー畑の品種の混ざり方」(PLOS ONE、2024年)",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0299493",
+        "fields": ["parentIds", "lineageJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Georgetほか「アラビカ種の一代雑種の総説」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1905477/full",
+        "fields": ["historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "FAO(国連食糧農業機関)「ラオスのアラビカコーヒーの手引き」第1章(2005年)",
+        "url": "https://www.fao.org/4/ae939e/ae939e03.htm",
+        "fields": ["originCountries", "flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "UCC上島珈琲「コスタリカ」",
+        "url": "https://mystyle.ucc.co.jp/magazine/a_21243/",
+        "fields": ["nameJa", "flavorJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "UCC上島珈琲「ニカラグア」",
+        "url": "https://mystyle.ucc.co.jp/magazine/a_24372/",
+        "fields": ["nameJa", "flavorJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-mundo-novo",
+    "nameJa": "ムンドノーボ",
+    "nameOriginal": "Mundo Novo",
+    "aliases": ["ムンド・ノーボ"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-typica", "variety-bourbon"],
+    "lineageJa": "ティピカ系とブルボンの自然交雑。ティピカ系の親を「スマトラ」という品種名で記す資料もある。",
+    "originCountries": ["BR"],
+    "originJa": "ブラジルのサンパウロ州で、1943年に見つかった。",
+    "flavorJa": "ブラジルの1か所で37系統を2年続けて比べた試験では、点数は低めの側に集まった。ただし2年の平均では、37系統のすべてが、スペシャルティの目安とされる80点を超えた。",
+    "historyJa": "カンピナス農業研究所(IAC)が選び抜き、1952年に発表した。たくさんとれて丈夫なことから、ブラジルで特に広く植えられてきた。木の背は高い。カトゥアイの親になった。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Maltaほか「アラビカ種の系統と生豆の成分」(Foods、2026年)",
+        "url": "https://www.mdpi.com/2304-8158/15/14/2498",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Vieiraほか「ブラジルのアラビカ種の品種を見分けるDNAの目印」(Genetics and Molecular Biology、2010年)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3036114/",
+        "fields": ["parentIds", "lineageJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "サンパウロ州研究財団(FAPESP)の雑誌の記事「Batalhas contínuas」",
+        "url": "https://revistapesquisa.fapesp.br/batalhas-continuas/",
+        "fields": ["historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "NgureとWatanabe「協力して進めるコーヒーの品種改良」(Frontiers in Sustainable Food Systems、2024年)",
+        "url": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2024.1431849/full",
+        "fields": ["historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Maltaほか「セラード・ミネイロの37系統の味と年ごとの安定性」(Agronomy、2026年)",
+        "url": "https://www.mdpi.com/2073-4395/16/16/1574",
+        "fields": ["flavorJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "UCC上島珈琲「ブラジル」",
+        "url": "https://mystyle.ucc.co.jp/magazine/a_23941/",
+        "fields": ["nameJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-catuai",
+    "nameJa": "カトゥアイ",
+    "nameOriginal": "Catuaí",
+    "aliases": ["Catuai", "Catuaí Vermelho", "Catuaí Amarelo"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-mundo-novo", "variety-caturra"],
+    "lineageJa": "ムンドノーボと黄色い実のカトゥーラを掛け合わせた品種。",
+    "originCountries": ["BR"],
+    "originJa": "ブラジルのカンピナス農業研究所(IAC)が作った。",
+    "flavorJa": "コスタリカ産は、甘みに加えて酸味がはっきり出やすい。国連機関の手引きは、カップの評価を「良い」としている。",
+    "historyJa": "1972年に世に出た。ムンドノーボの丈夫さと収穫量に、カトゥーラの背の低さを合わせたもので、収穫の作業がしやすい。赤い実の系統「Catuaí Vermelho IAC 144」は、ブラジルで最も多く使われている。さび病にはとても弱い。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Salazarほか「カトゥアイの発酵とカビ、酵母」(Frontiers in Microbiology、2026年)",
+        "url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.1998988/full",
+        "fields": ["nameOriginal", "parentIds", "lineageJa", "originJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Voltoliniほか「セラード・ミネイロの品種の比較」(Agronomy、2025年)",
+        "url": "https://www.mdpi.com/2073-4395/15/1/222",
+        "fields": ["parentIds", "lineageJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "NgureとWatanabe「協力して進めるコーヒーの品種改良」(Frontiers in Sustainable Food Systems、2024年)",
+        "url": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2024.1431849/full",
+        "fields": ["originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Vieiraほか「ブラジルのアラビカ種の品種を見分けるDNAの目印」(Genetics and Molecular Biology、2010年)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3036114/",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "FAO(国連食糧農業機関)「ラオスのアラビカコーヒーの手引き」第1章(2005年)",
+        "url": "https://www.fao.org/4/ae939e/ae939e03.htm",
+        "fields": ["parentIds", "flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "UCC上島珈琲「コスタリカ」",
+        "url": "https://mystyle.ucc.co.jp/magazine/a_21243/",
+        "fields": ["nameJa", "flavorJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-hibrido-de-timor",
+    "nameJa": "ティモール・ハイブリッド",
+    "nameOriginal": "Híbrido de Timor",
+    "aliases": ["HdT", "Timor Hybrid", "Hybrido de Timor"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["species-arabica", "species-canephora"],
+    "lineageJa": "アラビカ種とカネフォラ種の自然交雑。人が掛け合わせたものではない。",
+    "originCountries": ["TL"],
+    "originJa": "東ティモールのあるティモール島で見つかった。",
+    "flavorJa": null,
+    "historyJa": "見つかった時期は資料で分かれ、1927年とするものと、交雑を1940年代とするものがある。カネフォラ種から受け継いださび病への強さが注目され、カティモールなど多くの品種の親になった。一方で、その血を引く品種には味が落ちるものもある。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Salojärviほか「アラビカ種のゲノムと多様化の歴史」(Nature Genetics、2024年)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11018527/",
+        "fields": ["parentIds", "lineageJa", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Maltaほか「アラビカ種の系統と生豆の成分」(Foods、2026年)",
+        "url": "https://www.mdpi.com/2304-8158/15/14/2498",
+        "fields": ["speciesId", "parentIds", "lineageJa", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Unigarroほか「アラビカ種の開花と結実の総説」(Plants、2025年)",
+        "url": "https://www.mdpi.com/2223-7747/14/21/3396",
+        "fields": ["parentIds", "lineageJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Borjas-Venturaほか「ペルーの10品種のさび病の出方」(Agronomy、2020年)",
+        "url": "https://www.mdpi.com/2073-4395/10/12/1867",
+        "fields": ["nameOriginal"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "FAO(国連食糧農業機関)「ラオスのアラビカコーヒーの手引き」第1章(2005年)",
+        "url": "https://www.fao.org/4/ae939e/ae939e03.htm",
+        "fields": ["parentIds", "lineageJa", "originCountries"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-catimor",
+    "nameJa": "カティモール",
+    "nameOriginal": "Catimor",
+    "aliases": [],
+    "kind": "group",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-caturra", "variety-hibrido-de-timor"],
+    "lineageJa": "カトゥーラとティモール・ハイブリッドを掛け合わせた品種の総称。1つの品種ではない。",
+    "originCountries": [],
+    "originJa": "さび病の研究機関CIFCが1970年に掛け合わせた木を配り、中南米の研究機関が10年以上かけて選び抜いた。",
+    "flavorJa": "国連機関の手引きは、カップの評価を「ふつう」としている。初期のものは豆が小さく、味も劣るとされた。",
+    "historyJa": "さび病が急に広がった1970〜90年代に、病気に強い品種として各国で開発が進んだ。よく手入れをすればたくさんとれるが、実を付けすぎて木が弱りやすい。その後、味をよくするためにアラビカ種と掛け戻す取り組みも始まった。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "FAO(国連食糧農業機関)「ラオスのアラビカコーヒーの手引き」第1章(2005年)",
+        "url": "https://www.fao.org/4/ae939e/ae939e03.htm",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Maltaほか「アラビカ種の系統と生豆の成分」(Foods、2026年)",
+        "url": "https://www.mdpi.com/2304-8158/15/14/2498",
+        "fields": ["nameOriginal", "parentIds", "lineageJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Georgetほか「アラビカ種の一代雑種の総説」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1905477/full",
+        "fields": ["originJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "UCC上島珈琲「ニカラグア」",
+        "url": "https://mystyle.ucc.co.jp/magazine/a_24372/",
+        "fields": ["nameJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-geisha",
+    "nameJa": "ゲイシャ",
+    "nameOriginal": "Geisha / Gesha",
+    "aliases": ["ゲイシャ種", "Gesha"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": "エチオピアの森に由来する在来の系統。イエメンを経て広まったティピカやブルボンとは別の流れ。",
+    "originCountries": ["ET"],
+    "originJa": "エチオピア西部、ゲシャ地方の森。",
+    "flavorJa": "花やジャスミン、桃を思わせる香りがある。パナマの中でも、育った地区によって香りと味に違いが出る。",
+    "historyJa": "1936年ごろにイギリスの領事が種を集め、ケニア、タンザニアを経て、1953年にコスタリカの研究機関へ渡った。パナマのボケテには1960年代半ばに植えられた。2004年(2005年とする論文もある)にパナマの品評会で注目され、高値で取引されるようになった。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Medranoほか「ゲイシャのゲノム」(G3、2024年)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11708220/",
+        "fields": ["nameOriginal", "speciesId", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Montagnonほか「エチオピアとイエメンのアラビカ種の多様性」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/12/3203",
+        "fields": ["nameOriginal", "lineageJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Santamaríaほか「電子鼻によるパナマのゲイシャの香りの評価」(Chemosensors、2023年)",
+        "url": "https://www.mdpi.com/2227-9040/11/11/559",
+        "fields": ["flavorJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Batista Ledezmaほか「パナマの産地ごとのゲイシャの味と成分」(Food Science & Nutrition、2025年)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12645158/",
+        "fields": ["originCountries", "flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "UCC上島珈琲「品種のおはなし」",
+        "url": "https://mystyle.ucc.co.jp/magazine/a_6938/",
+        "fields": ["nameJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-maragogipe",
+    "nameJa": "マラゴジッペ",
+    "nameOriginal": "Maragogipe",
+    "aliases": ["Maragogype"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-typica"],
+    "lineageJa": "ティピカの突然変異。",
+    "originCountries": ["BR"],
+    "originJa": "ブラジルで生まれた。",
+    "flavorJa": "メキシコ農業省は、口当たりがおだやかで香りがよいと紹介している。",
+    "historyJa": "豆の粒がとても大きい。メキシコ南部では昔ながらの品種のひとつだったが、2012年からのさび病で、病気に強い品種への植え替えが進んだ。ペルーで10品種を比べた研究でも、さび病の害がいちばん重かった。エルサルバドルでは、大粒の「パカマラ」を作る親に使われた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Borjas-Venturaほか「ペルーの10品種のさび病の出方」(Agronomy、2020年)",
+        "url": "https://www.mdpi.com/2073-4395/10/12/1867",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Granados Brenesほか「中央アメリカの品種の病気への強さ」(Agronomy、2025年)",
+        "url": "https://www.mdpi.com/2073-4395/15/1/230",
+        "fields": ["parentIds", "lineageJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "メキシコ農業省「コーヒー豆の種類」",
+        "url": "https://www.gob.mx/agricultura/articulos/conoce-algunos-tipos-de-granos-de-cafe",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Ruiz-de-OñaとMerlín-Uribe「メキシコ南部の新しい品種と木陰の栽培」(Frontiers in Sustainable Food Systems、2021年)",
+        "url": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2021.620422/full",
+        "fields": ["historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "UCC上島珈琲「エルサルバドル」",
+        "url": "https://mystyle.ucc.co.jp/magazine/a_24958/",
+        "fields": ["historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "UCC上島珈琲「ニカラグア」",
+        "url": "https://mystyle.ucc.co.jp/magazine/a_24372/",
+        "fields": ["nameJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-pacas",
+    "nameJa": "パカス",
+    "nameOriginal": "Pacas",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-bourbon"],
+    "lineageJa": "ブルボンの突然変異。カトゥーラと同じ系統の変化とされ、とてもよく似ている。",
+    "originCountries": [],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "エルサルバドルとニカラグアで育てられている。コスタリカのカトゥーラと、ニカラグアのパカスの根や葉を比べた研究では、2つの品種に決まった違いは見つからなかった。大粒の「パカマラ」の片方の親でもある。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Isaacほか「コーヒーの葉と根の性質と環境」(Frontiers in Plant Science、2017年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2017.01196/full",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Granados Brenesほか「中央アメリカの品種の病気への強さ」(Agronomy、2025年)",
+        "url": "https://www.mdpi.com/2073-4395/15/1/230",
+        "fields": ["nameOriginal", "parentIds", "lineageJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "UCC上島珈琲「エルサルバドル」",
+        "url": "https://mystyle.ucc.co.jp/magazine/a_24958/",
+        "fields": ["nameJa", "parentIds", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "UCC上島珈琲「ニカラグア」",
+        "url": "https://mystyle.ucc.co.jp/magazine/a_24372/",
+        "fields": ["nameJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-pacamara",
+    "nameJa": "パカマラ",
+    "nameOriginal": "Pacamara",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-pacas", "variety-maragogipe"],
+    "lineageJa": "パカスとマラゴジッペを掛け合わせた品種。",
+    "originCountries": ["SV"],
+    "originJa": "ISICという、エルサルバドルのコーヒー研究所で生まれた。",
+    "flavorJa": "南国の果物や甘いスパイスを思わせ、味に厚みがある。",
+    "historyJa": "粒が大きいことで知られる。国際的な品評会で何度も1位になり、ゲイシャと並んで注目される。ブラジルで多くの品種の味を比べた研究では、1年目の収穫で最も高い点を取った。品質の記録を集めた別の研究は、非水洗式で仕上げると風味が強まりやすいとしている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Granados Brenesほか「中央アメリカの品種の病気への強さ」(Agronomy、2025年)",
+        "url": "https://www.mdpi.com/2073-4395/15/1/230",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "UCC上島珈琲「エルサルバドル」",
+        "url": "https://mystyle.ucc.co.jp/magazine/a_24958/",
+        "fields": ["nameJa", "parentIds", "lineageJa", "originCountries", "originJa", "flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Fassioほか「ミナスジェライス州で保存する品種の味」(Coffee Science)の要旨",
+        "url": "https://coffeescience.ufla.br/index.php/Coffeescience/article/view/1597",
+        "fields": ["nameOriginal", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Teran「精製方法と品種の組み合わせと品質」(Beverages、2024年)",
+        "url": "https://www.mdpi.com/2306-5710/10/1/10",
+        "fields": ["historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-villa-sarchi",
+    "nameJa": "ビジャ・サルチ",
+    "nameOriginal": "Villa Sarchí",
+    "aliases": ["Villa Sarchi", "ビジャサルチ"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-bourbon"],
+    "lineageJa": "ブルボンの突然変異。木の背が低くなった。",
+    "originCountries": ["CR"],
+    "originJa": "コスタリカで見つかった。",
+    "flavorJa": "コスタリカ産は、ブルボンに似た甘みと華やかさがあり、酸味もはっきりしている。",
+    "historyJa": "カトゥーラ、カトゥアイと並び、コスタリカでよく育てられている。質はよいが、病気や虫には弱い。そこで、さび病の研究機関CIFCがティモール・ハイブリッドと掛け合わせ、病気に強い「サルチモール」の親になった。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Milletほか「ハイチのコーヒー畑の品種の混ざり方」(PLOS ONE、2024年)",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0299493",
+        "fields": ["speciesId", "parentIds", "lineageJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Berny Mier y Teranほか「アラビカ種を見分けるDNAの目印」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1955056/full",
+        "fields": ["nameOriginal", "speciesId", "parentIds"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "FAO(国連食糧農業機関)「ラオスのアラビカコーヒーの手引き」第1章(2005年)",
+        "url": "https://www.fao.org/4/ae939e/ae939e03.htm",
+        "fields": ["originCountries", "originJa", "lineageJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Duangsodsriほか「日なたと日陰に向くアラビカ種の見分け方」(Metabolites、2020年)",
+        "url": "https://www.mdpi.com/2218-1989/10/10/383",
+        "fields": ["originCountries", "originJa", "lineageJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "キーコーヒー「新品種スターマヤの誕生」",
+        "url": "https://www.keycoffee.co.jp/sustainable/starmaya_3.html",
+        "fields": ["nameJa", "parentIds", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "UCC上島珈琲「コスタリカ」",
+        "url": "https://mystyle.ucc.co.jp/magazine/a_21243/",
+        "fields": ["nameJa", "flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-sarchimor",
+    "nameJa": "サルチモール",
+    "nameOriginal": "Sarchimor",
+    "aliases": [],
+    "kind": "group",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-villa-sarchi", "variety-hibrido-de-timor"],
+    "lineageJa": "ビジャ・サルチとティモール・ハイブリッドを掛け合わせた品種の総称。1つの品種ではない。",
+    "originCountries": [],
+    "originJa": "さび病の研究機関CIFCが1960年代後半に掛け合わせた木をもとに、中南米の研究機関が選び抜いた。",
+    "flavorJa": "ブラジルの研究では、カップの品質がよい系統が見つかっている。",
+    "historyJa": "この仲間には、マルセレサやT5296、IAPAR 59などがある。多くの産地でさび病に強く、カティモールほどには抵抗力が崩れていない。それでも、新しい型の菌に負けた品種がある。メキシコ南部では、さび病のあとに配られた苗の多くが、カティモールとこの仲間だった。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Granados Brenesほか「中央アメリカの品種の病気への強さ」(Agronomy、2025年)",
+        "url": "https://www.mdpi.com/2073-4395/15/1/230",
+        "fields": ["parentIds", "lineageJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Georgetほか「アラビカ種の一代雑種の総説」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1905477/full",
+        "fields": ["originJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "キーコーヒー「新品種スターマヤの誕生」",
+        "url": "https://www.keycoffee.co.jp/sustainable/starmaya_3.html",
+        "fields": ["nameJa", "lineageJa", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Maltaほか「セラード・ミネイロの37系統の味と年ごとの安定性」(Agronomy、2026年)",
+        "url": "https://www.mdpi.com/2073-4395/16/16/1574",
+        "fields": ["flavorJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Ruiz-de-OñaとMerlín-Uribe「メキシコ南部の新しい品種と木陰の栽培」(Frontiers in Sustainable Food Systems、2021年)",
+        "url": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2021.620422/full",
+        "fields": ["historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-laurina",
+    "nameJa": "ラウリーナ(ブルボン・ポワントゥ)",
+    "nameOriginal": "Laurina",
+    "aliases": ["Bourbon Pointu", "ブルボンポワントゥ"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-bourbon"],
+    "lineageJa": "ブルボンの突然変異。",
+    "originCountries": ["RE"],
+    "originJa": "インド洋のレユニオン島。19世紀の初めに畑から選ばれたとされるが、由来には議論が残る。",
+    "flavorJa": "すっきりした味で、甘みがあり、軽い酸味は柑橘を思わせる。",
+    "historyJa": "木は背が低く、クリスマスツリーのような形に育つ。豆は細長く、端がとがる。カフェインは0.6%前後で、ふつうのアラビカ種の半分ほど。20世紀の半ばに島での栽培が途絶えたあと、UCCと現地の人たちが残っていた木を探し出し、2007年に日本で売り出した。とれる量は少ない。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Lécolierほか「ブルボン・ポワントゥの由来」(2009年)の要旨(FAOの文献データベースAGRIS)",
+        "url": "https://agris.fao.org/search/en/records/65def2ffb766d82b18ff63f3",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Adlerほか「ラウリーナの変異が実と種に与える影響」(2014年)の要旨(FAOの文献データベースAGRIS)",
+        "url": "https://agris.fao.org/search/en/records/65de3f1d0f3e94b9e5cc6e40",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Ranほか「発酵でカフェインを減らす研究の総説」(Foods、2025年)",
+        "url": "https://www.mdpi.com/2304-8158/14/15/2606",
+        "fields": ["historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "UCC上島珈琲「ブルボンポワントゥの個性」",
+        "url": "https://journal.ucc.co.jp/column/2134",
+        "fields": ["flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "UCC上島珈琲「レユニオン島、幻のコーヒー復活物語」",
+        "url": "https://journal.ucc.co.jp/feature/3791",
+        "fields": ["historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "UCC上島珈琲「レユニオン島」",
+        "url": "https://mystyle.ucc.co.jp/magazine/a_23686/",
+        "fields": ["parentIds", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "UCC上島珈琲「ブルボンポワントゥの発売のお知らせ」(2013年)",
+        "url": "https://www.ucc.co.jp/company/news/2013/rel130924b.html",
+        "fields": ["historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-sl28",
+    "nameJa": "SL28",
+    "nameOriginal": "SL28",
+    "aliases": ["SL-28"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": "ブルボン系とされる。DNAの研究でも、ティピカやブルボンと同じ集まりに入った。",
+    "originCountries": ["KE"],
+    "originJa": "ケニアのスコット農業研究所が1930年代に選び出した。もとの木は、今のタンザニアで見つかったといわれる。",
+    "flavorJa": "カップの評価がとても高い。タンザニアのある農園の豆には、カラメルに似た香りと、すっきりした酸味がある。",
+    "historyJa": "名前の「SL」は、研究所の頭文字から来ている。乾燥に強く、たくさんとれる。発表から90年ほどたった今も、ケニア、ウガンダ、マラウイ、ジンバブエの農家が育てている。弱点は病気で、さび病、実が傷む病気(CBD)、根につく線虫のどれにも弱い。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "NgureとWatanabe「協力して進めるコーヒーの品種改良」(Frontiers in Sustainable Food Systems、2024年)",
+        "url": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2024.1431849/full",
+        "fields": ["nameOriginal", "speciesId", "lineageJa", "originCountries", "originJa", "flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Gichuruほか「ケニアのコーヒーさび病の総説」(Agronomy、2021年)",
+        "url": "https://www.mdpi.com/2073-4395/11/12/2590",
+        "fields": ["originCountries", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Montagnonほか「エチオピアとイエメンのアラビカ種の多様性」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/12/3203",
+        "fields": ["lineageJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "FAO(国連食糧農業機関)「ラオスのアラビカコーヒーの手引き」第1章(2005年)",
+        "url": "https://www.fao.org/4/ae939e/ae939e03.htm",
+        "fields": ["lineageJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "キーコーヒー「タンザニア SL28」(2024年)",
+        "url": "https://www.keycoffee.co.jp/news/detail/news_2404miraibu",
+        "fields": ["nameJa", "originJa", "flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-sl34",
+    "nameJa": "SL34",
+    "nameOriginal": "SL34",
+    "aliases": ["SL-34"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": "DNAの研究では、ティピカやブルボンとは別の、エチオピアとイエメンをつなぐ集まりに入った。",
+    "originCountries": ["KE"],
+    "originJa": "ケニアで選び出され、1930年代に世に出た。",
+    "flavorJa": "ケニアの研究機関の総説は、カップの品質がよいとしている。",
+    "historyJa": "1920年代に始まった選抜から生まれ、SL28とともにケニアの栽培を支えてきた。収穫量は多いが、さび病や、実が傷む病気(CBD)には弱い。農家は、銅を含む薬を定期的にまいて防いでいる。病気に強い「ルイル11」の父親側の木を作るときにも使われた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Gichuruほか「ケニアのコーヒーさび病の総説」(Agronomy、2021年)",
+        "url": "https://www.mdpi.com/2073-4395/11/12/2590",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "NgureとWatanabe「協力して進めるコーヒーの品種改良」(Frontiers in Sustainable Food Systems、2024年)",
+        "url": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2024.1431849/full",
+        "fields": ["nameOriginal", "speciesId", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Montagnonほか「エチオピアとイエメンのアラビカ種の多様性」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/12/3203",
+        "fields": ["nameOriginal", "lineageJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-ruiru-11",
+    "nameJa": "ルイル11",
+    "nameOriginal": "Ruiru 11",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-catimor"],
+    "lineageJa": "母親はコロンビアのカティモール。父親は、SL28、SL34、ティモール・ハイブリッドなどを何度も掛け合わせて選んだ木。",
+    "originCountries": ["KE"],
+    "originJa": "ケニアのコーヒー研究機関が1985年に発表した。",
+    "flavorJa": "カップの評価は「良い」とされる。",
+    "historyJa": "1968年に実が傷む病気(CBD)が大流行し、ケニアの生産は半分に落ち込んだ。その対策として1971年に始まった品種改良の成果にあたる。木は小さくまとまり、収穫量も多い。66通りの掛け合わせをまとめて1つの品種としている。さび病への強さは、発表のときから保たれている。タンザニアでも育てられている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Gichuruほか「ケニアのコーヒーさび病の総説」(Agronomy、2021年)",
+        "url": "https://www.mdpi.com/2073-4395/11/12/2590",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "NgureとWatanabe「協力して進めるコーヒーの品種改良」(Frontiers in Sustainable Food Systems、2024年)",
+        "url": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2024.1431849/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-batian",
+    "nameJa": "バティアン",
+    "nameOriginal": "Batian",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": "ルイル11の父親側にあたる3つの系統から選び、自家受粉を繰り返して性質をそろえた。",
+    "originCountries": ["KE"],
+    "originJa": "ケニアのコーヒー研究機関が2010年に発表した。",
+    "flavorJa": "カップの評価は「とても良い」とされ、ルイル11の「良い」を上回る。",
+    "historyJa": "小さくまとまるルイル11と違い、木は背が高く育つ。収穫量は多く、実が傷む病気(CBD)に強い。さび病への強さは中くらいで、ルイル11には及ばない。ケニアに加え、タンザニアでも人気が出てきた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Gichuruほか「ケニアのコーヒーさび病の総説」(Agronomy、2021年)",
+        "url": "https://www.mdpi.com/2073-4395/11/12/2590",
+        "fields": ["nameOriginal", "speciesId", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "NgureとWatanabe「協力して進めるコーヒーの品種改良」(Frontiers in Sustainable Food Systems、2024年)",
+        "url": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2024.1431849/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "species-liberica",
+    "nameJa": "リベリカ種",
+    "nameOriginal": "Coffea liberica",
+    "aliases": [],
+    "kind": "species",
+    "speciesId": null,
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": [],
+    "originJa": "アフリカの種。コートジボワールの森では、谷あいの湿った場所に生えている。",
+    "flavorJa": "果物やジャックフルーツを思わせる香りがあり、酸味は中くらい、こくは比較的しっかりしている。",
+    "historyJa": "実も豆も大きい。カフェインはロブスタより少なく、アラビカ種と同じか、やや多い。19世紀の終わりには、さび病で傷んだ世界の産地を支える代わりの種として植えられたが、1900年代に入るとカネフォラ種に置きかわった。今はインドネシア、フィリピン、マレーシアが主な産地。フィリピンでは「バラコ」と呼ばれて親しまれている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "リベリカ種の研究をまとめた総説(Molecules、2026年)",
+        "url": "https://www.mdpi.com/1420-3049/31/9/1518",
+        "fields": ["nameOriginal", "flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Davisほか「忘れられたコーヒーの種ステノフィラとアフィニス」(Frontiers in Plant Science、2020年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2020.00616/full",
+        "fields": ["originJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Davisほか「ウガンダの野生のコーヒー」(Frontiers in Plant Science、2022年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2022.1057317/full",
+        "fields": ["historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "species-liberica-var-dewevrei",
+    "nameJa": "エクセルサ(リベリカ種の変種)",
+    "nameOriginal": "Coffea liberica var. dewevrei",
+    "aliases": ["excelsa"],
+    "kind": "species",
+    "speciesId": null,
+    "parentIds": [],
+    "lineageJa": "リベリカ種の変種。昔は別の種として「Coffea excelsa」と呼ばれた。",
+    "originCountries": ["CM", "CF", "CD", "UG"],
+    "originJa": "カメルーン東部から中央アフリカ、コンゴ民主共和国東部を経て、ウガンダ西部まで。",
+    "flavorJa": "なめらかで飲みやすい。酸味は弱めから中くらいで、苦みは少ない。",
+    "historyJa": "10mほどにもなる木で、実の大きさはアラビカ種に近い。ウガンダでは、病気や虫、乾燥に悩まされるロブスタに代えて育てる農家が200軒を超えたとみられる。ただし多くはロブスタとして、またはロブスタに混ぜて輸出されている。アジアなどでは、リベリカ種の小ぶりな豆が、まちがって「エクセルサ」と呼ばれることも多い。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Davisほか「ウガンダの野生のコーヒー」(Frontiers in Plant Science、2022年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2022.1057317/full",
+        "fields": ["nameOriginal", "lineageJa", "originCountries", "originJa", "flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "species-stenophylla",
+    "nameJa": "ステノフィラ種",
+    "nameOriginal": "Coffea stenophylla",
+    "aliases": [],
+    "kind": "species",
+    "speciesId": null,
+    "parentIds": [],
+    "lineageJa": "同じ西アフリカのアフィニス種に近い。",
+    "originCountries": ["GN", "SL", "CI"],
+    "originJa": "ギニア、シエラレオネ、コートジボワールの、標高150〜700mほどの林。コートジボワールの森では、丘の上の乾いた所に生える。",
+    "flavorJa": "昔の記録の多くが味をほめている。アラビカ種に似た味わいを、ずっと暑い土地で出せる可能性がある。",
+    "historyJa": "葉が細く、実は赤ではなく黒く熟す。100年以上前には西アフリカの農家が小さな規模で育て、輸出もされていたが、今は畑では作られていない。野生の木もきわめて少ない。シエラレオネでは1954年を最後に記録が途絶えていたが、研究者の調査で再び見つかった。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Davisほか「忘れられたコーヒーの種ステノフィラとアフィニス」(Frontiers in Plant Science、2020年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2020.00616/full",
+        "fields": ["nameOriginal", "lineageJa", "originCountries", "originJa", "flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Davisほか「ウガンダの野生のコーヒー」(Frontiers in Plant Science、2022年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2022.1057317/full",
+        "fields": ["flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "species-eugenioides",
+    "nameJa": "ユーゲニオイデス種",
+    "nameOriginal": "Coffea eugenioides",
+    "aliases": [],
+    "kind": "species",
+    "speciesId": null,
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["UG", "RW", "CD", "SS", "KE", "TZ"],
+    "originJa": "東アフリカから中央アフリカにかけての、湿った常緑の森。ウガンダはとくに多様な木が残る土地のひとつ。",
+    "flavorJa": "果物のようで澄んだ味わいと、はっきりした自然な甘みがある。",
+    "historyJa": "豆が小さく、とれる量もごく少ない。ウガンダでは1920〜30年代に試しに植えられたが、広まらなかった。近ごろはコロンビアのひとつの農園が少しだけ作り、高い値段で売られている。バリスタの世界大会で使われて注目された。ウガンダでも、あらためて試し植えが始まっている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Davisほか「ウガンダの野生のコーヒー」(Frontiers in Plant Science、2022年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2022.1057317/full",
+        "fields": ["nameOriginal", "originCountries", "originJa", "flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "species-racemosa",
+    "nameJa": "ラセモサ種",
+    "nameOriginal": "Coffea racemosa",
+    "aliases": ["Inhambane coffee"],
+    "kind": "species",
+    "speciesId": null,
+    "parentIds": [],
+    "lineageJa": "ザンゲバリエ種と近い仲間だが、別の種。",
+    "originCountries": ["MZ", "ZA", "ZW"],
+    "originJa": "モザンビークの中部と南部、南アフリカ(クワズール・ナタール州)、ジンバブエ東部。海沿いや川沿いの林、低い木の茂る土地に生える。",
+    "flavorJa": "ジャスミンやシナモン、チョコレートのほか、ユーカリや樟脳のような香りもあり、ふつうのコーヒーとははっきり違う。カフェインは少ない。",
+    "historyJa": "暑さと雨の少なさに耐え、花が咲いてから4か月ほどで実が熟す。豆はとても小さい。20世紀の前半には、モザンビークのイニャンバネ州で広く育てられていた。葉に潜る虫(ハモグリガの仲間)に強いことから、その性質をアラビカ種に移す品種改良にも使われた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Davisほか「暑さに強いラセモサ種とザンゲバリエ種」(Frontiers in Sustainable Food Systems、2021年)",
+        "url": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2021.740137/full",
+        "fields": ["nameOriginal", "lineageJa", "originCountries", "originJa", "flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "species-zanguebariae",
+    "nameJa": "ザンゲバリエ種",
+    "nameOriginal": "Coffea zanguebariae",
+    "aliases": ["Ibo coffee", "Zanzibar coffee"],
+    "kind": "species",
+    "speciesId": null,
+    "parentIds": [],
+    "lineageJa": "ラセモサ種と近い仲間だが、別の種。",
+    "originCountries": ["TZ", "MZ", "ZW"],
+    "originJa": "タンザニア南部、モザンビーク北部、ジンバブエ北部。乾いた林や、海沿いと川沿いの茂みに生える。",
+    "flavorJa": "ハーブやスパイスを思わせる、アラビカ種ともロブスタとも違う香りがある。",
+    "historyJa": "モザンビーク北部のイボ島とキリンバス島では、おそらく1890年代から「イボ・コーヒー」として育てられてきた。平均気温が25度近い暑い土地でも育つので、温暖化に備える品種改良の材料として注目されている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Davisほか「暑さに強いラセモサ種とザンゲバリエ種」(Frontiers in Sustainable Food Systems、2021年)",
+        "url": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2021.740137/full",
+        "fields": ["nameOriginal", "lineageJa", "originCountries", "originJa", "flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "species-congensis",
+    "nameJa": "コンゲンシス種",
+    "nameOriginal": "Coffea congensis",
+    "aliases": ["Congo coffee"],
+    "kind": "species",
+    "speciesId": null,
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": [],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "豆が少しだけ輸出されている。それよりも、ロブスタとかけ合わせた「コンガスタ」や、インドの「C×R」の親として知られる。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Davisほか「ウガンダの野生のコーヒー」(Frontiers in Plant Science、2022年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2022.1057317/full",
+        "fields": ["nameOriginal", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "species-congusta",
+    "nameJa": "コンガスタ(カネフォラ×コンゲンシス)",
+    "nameOriginal": "Congusta",
+    "aliases": [],
+    "kind": "species",
+    "speciesId": null,
+    "parentIds": ["species-canephora", "species-congensis"],
+    "lineageJa": "カネフォラ種とコンゲンシス種のかけ合わせ。",
+    "originCountries": ["ID"],
+    "originJa": "インドネシアのロブスタの品種改良の中で作られた。",
+    "flavorJa": null,
+    "historyJa": "違う種どうしをかけ合わせて、よい所を合わせる試みから生まれた。少しだけ輸出されている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "parentIds", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Davisほか「ウガンダの野生のコーヒー」(Frontiers in Plant Science、2022年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2022.1057317/full",
+        "fields": ["nameOriginal", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "species-arabusta",
+    "nameJa": "アラブスタ(アラビカ×カネフォラ)",
+    "nameOriginal": "Arabusta",
+    "aliases": [],
+    "kind": "species",
+    "speciesId": null,
+    "parentIds": ["species-arabica", "species-canephora"],
+    "lineageJa": "アラビカ種とカネフォラ種を人がかけ合わせたもの。自然に生まれたティモール・ハイブリッドとは別。",
+    "originCountries": [],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "アラビカ種の国ケニアで、開発と商品化が進められている。豆の形や大きさ、カップの品質を調べる研究も行われた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "parentIds", "lineageJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-icatu",
+    "nameJa": "イカトゥ",
+    "nameOriginal": "Icatu",
+    "aliases": [],
+    "kind": "group",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-bourbon", "variety-mundo-novo", "species-canephora"],
+    "lineageJa": "染色体を倍にしたロブスタと赤いブルボンをかけ合わせ、さらにムンド・ノーボを2回かけ戻した。",
+    "originCountries": ["BR"],
+    "originJa": "サンパウロ州のカンピーナス農業研究所(IAC)が作り、1992年に世に出した。",
+    "flavorJa": "カップの評価は「良い」とされる。",
+    "historyJa": "木は背が高く、よくとれる。ロブスタから受けついだ力でさび病に強かったが、多くは新しい型の菌に負け、今は「やや強い」程度。黄色い実の「IAC 2944」だけは、中くらいの強さを保っている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "NgureとWatanabe「協力して進めるコーヒーの品種改良」(Frontiers in Sustainable Food Systems、2024年)",
+        "url": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2024.1431849/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-catucai",
+    "nameJa": "カトゥカイ",
+    "nameOriginal": "Catucaí",
+    "aliases": [],
+    "kind": "group",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-icatu", "variety-catuai"],
+    "lineageJa": "赤い実のイカトゥとカトゥアイが、自然にかけ合わさって生まれた。",
+    "originCountries": ["BR"],
+    "originJa": "ブラジルのプロカフェ財団が、19の品種を世に出した。",
+    "flavorJa": null,
+    "historyJa": "さび病への抵抗力は多くの品種で破られ、「やや強い」程度に下がっている。モザンビークのゴロンゴーザ山では、荒れた土地を森に戻しながら木陰で育てる試験に、3つの系統が使われた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "モザンビークで9品種の枝と葉を比べた論文(Horticulturae、2024年)",
+        "url": "https://www.mdpi.com/2311-7524/10/9/1002",
+        "fields": ["nameOriginal", "speciesId", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-obata",
+    "nameJa": "オバタン",
+    "nameOriginal": "Obatã",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-sarchimor", "variety-catuai"],
+    "lineageJa": "サルチモールとカトゥアイが、自然にかけ合わさって生まれた。",
+    "originCountries": ["BR"],
+    "originJa": "代表は「IAC 1669-20」。",
+    "flavorJa": null,
+    "historyJa": "ミナスジェライス州の多くの場所ではさび病にとても強いが、パラナ州とサンパウロ州の一部では「やや強い」程度に下がる。プエルトリコでは、2017年の大きなハリケーンのあと、弱い品種からの植え替えに使われた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "プエルトリコの8品種のさび病を比べた論文(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1768440/full",
+        "fields": ["nameOriginal", "speciesId", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-arara",
+    "nameJa": "アララ",
+    "nameOriginal": "Arara",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-obata", "variety-catuai"],
+    "lineageJa": "オバタンと黄色いカトゥアイが、自然にかけ合わさって生まれた。",
+    "originCountries": ["BR"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "さび病に弱いカトゥアイの血が2回入っている。それでも多くの産地で強さを保つが、手ごわい菌のいる土地では「やや強い」程度になる。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-tupi",
+    "nameJa": "トゥピ",
+    "nameOriginal": "Tupi",
+    "aliases": ["Tupi IAC 1669-33"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-villa-sarchi", "variety-hibrido-de-timor"],
+    "lineageJa": "ビジャサルチとティモール・ハイブリッドのかけ合わせで、サルチモールの一員。",
+    "originCountries": ["BR"],
+    "originJa": "代表は「IAC 1669-33」。",
+    "flavorJa": null,
+    "historyJa": "発表のあと、国内の一部の土地で、さび病への強さが下がり始めている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-iapar-59",
+    "nameJa": "IAPAR 59",
+    "nameOriginal": "IAPAR 59",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-villa-sarchi", "variety-hibrido-de-timor"],
+    "lineageJa": "ビジャサルチとティモール・ハイブリッドのかけ合わせで、サルチモールの一員。",
+    "originCountries": ["BR"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "ブラジルのどの産地でも、さび病への強さを保っている。ニカラグアで一代雑種「スターマヤ」を作るときも父親の候補になったが、味が基準のカトゥーラに届かず、選ばれなかった。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Georgetほか「種で増やせる一代雑種スターマヤ」(Frontiers in Plant Science、2019年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2019.01344/full",
+        "fields": ["nameOriginal", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-iac-125-rn",
+    "nameJa": "IAC 125 RN",
+    "nameOriginal": "IAC 125 RN",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-villa-sarchi", "variety-hibrido-de-timor"],
+    "lineageJa": "ビジャサルチとティモール・ハイブリッドのかけ合わせで、サルチモールの一員。",
+    "originCountries": ["BR"],
+    "originJa": "名前の「IAC」は、カンピーナス農業研究所の頭文字。",
+    "flavorJa": null,
+    "historyJa": "2022年の総説では、国内のどの産地でもさび病にとても強いとされる。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-ipr-98",
+    "nameJa": "IPR 98",
+    "nameOriginal": "IPR 98",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-villa-sarchi", "variety-hibrido-de-timor"],
+    "lineageJa": "ビジャサルチとティモール・ハイブリッドのかけ合わせで、サルチモールの一員。",
+    "originCountries": ["BR"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "さび病への強さは、国内のどこでも高い段階にとどまっている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-ipr-99",
+    "nameJa": "IPR 99",
+    "nameOriginal": "IPR 99",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-villa-sarchi", "variety-hibrido-de-timor"],
+    "lineageJa": "ビジャサルチとティモール・ハイブリッドのかけ合わせで、サルチモールの一員。",
+    "originCountries": ["BR"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "同じ親から生まれたIPR 98とは違い、場所によってはさび病への強さが下がっている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-acaua",
+    "nameJa": "アカウアン",
+    "nameOriginal": "Acauã",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-sarchimor", "variety-mundo-novo"],
+    "lineageJa": "サルチモールとムンド・ノーボのかけ合わせ。",
+    "originCountries": ["BR"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "多くの産地でさび病に強いが、弱まった土地もある。モザンビークのゴロンゴーザ山でも、木陰で育てる試験に使われた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "モザンビークで9品種の枝と葉を比べた論文(Horticulturae、2024年)",
+        "url": "https://www.mdpi.com/2311-7524/10/9/1002",
+        "fields": ["nameOriginal", "speciesId", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-acauama",
+    "nameJa": "アカウアンマ",
+    "nameOriginal": "Acauãma",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-sarchimor", "variety-mundo-novo"],
+    "lineageJa": "サルチモールとムンド・ノーボのかけ合わせ。",
+    "originCountries": ["BR"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "さび病への強さは土地によって変わり、とても強い所と「やや強い」程度の所がある。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-acauanovo",
+    "nameJa": "アカウアンノヴォ",
+    "nameOriginal": "Acauãnovo",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-sarchimor", "variety-mundo-novo"],
+    "lineageJa": "サルチモールとムンド・ノーボのかけ合わせ。",
+    "originCountries": ["BR"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "名前の似たアカウアンとは違い、国内のどの産地でもさび病に強い。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-asabranca",
+    "nameJa": "アザブランカ",
+    "nameOriginal": "Asabranca",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-sarchimor", "variety-mundo-novo"],
+    "lineageJa": "サルチモールとムンド・ノーボのかけ合わせ。",
+    "originCountries": ["BR"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "さび病への強さを国内全体で保つ。この組み合わせの品種は、もとのサルチモールより木の勢いがよい。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-grauna",
+    "nameJa": "グラウナ",
+    "nameOriginal": "Graúna",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-sarchimor", "variety-mundo-novo"],
+    "lineageJa": "サルチモールとムンド・ノーボのかけ合わせ。",
+    "originCountries": ["BR"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "もとのサルチモールより実をたくさんつける力があり、さび病への強さも国内のどこでも崩れていない。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-ipr-107",
+    "nameJa": "IPR 107",
+    "nameOriginal": "IPR 107",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-sarchimor", "variety-mundo-novo"],
+    "lineageJa": "サルチモールとムンド・ノーボのかけ合わせ。",
+    "originCountries": ["BR"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "ブラジル全土で、さび病にとても強い品種に数えられている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-ipr-perola",
+    "nameJa": "IPRペロラ",
+    "nameOriginal": "IPR Pérola",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-sarchimor", "variety-mundo-novo"],
+    "lineageJa": "サルチモールとムンド・ノーボのかけ合わせ。",
+    "originCountries": ["BR"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "さび病への抵抗力は、まだどの産地でも破られていない。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-ipr-alvorada",
+    "nameJa": "IPRアルヴォラーダ",
+    "nameOriginal": "IPR Alvorada",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-sarchimor", "variety-mundo-novo"],
+    "lineageJa": "サルチモールとムンド・ノーボのかけ合わせ。",
+    "originCountries": ["BR"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "いくつもの産地でさび病にとても強いが、中くらいまで下がった場所もある。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-araponga-mg1",
+    "nameJa": "アラポンガMG1",
+    "nameOriginal": "Araponga MG1",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-catuai", "variety-hibrido-de-timor"],
+    "lineageJa": "カトゥアイの仲間とティモール・ハイブリッドのかけ合わせ。",
+    "originCountries": ["BR"],
+    "originJa": "ミナスジェライス州の研究機関EPAMIGなどが発表した。",
+    "flavorJa": null,
+    "historyJa": "同じ仲間の中では、場所によってさび病への強さが下がる品種。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-catigua",
+    "nameJa": "カティグア",
+    "nameOriginal": "Catiguá",
+    "aliases": ["Catiguá MG1", "Catiguá MG2"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-catuai", "variety-hibrido-de-timor"],
+    "lineageJa": "カトゥアイの仲間とティモール・ハイブリッドのかけ合わせ。「MG2」は、黄色い実のカトゥアイが親。",
+    "originCountries": ["BR"],
+    "originJa": "ミナスジェライス州の研究機関EPAMIGなどが発表した。",
+    "flavorJa": null,
+    "historyJa": "「MG1」と「MG2」がある。どちらも国内のどの産地でもさび病に強い。グアテマラの品種の病気への強さを調べた研究にも、MG2が入っている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Granados Brenesほか「中央アメリカの品種の病気への強さ」(Agronomy、2025年)",
+        "url": "https://www.mdpi.com/2073-4395/15/1/230",
+        "fields": ["nameOriginal", "parentIds", "lineageJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-mgs-ametista",
+    "nameJa": "MGSアメチスタ",
+    "nameOriginal": "MGS Ametista",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-catuai", "variety-hibrido-de-timor"],
+    "lineageJa": "カトゥアイの仲間とティモール・ハイブリッドのかけ合わせ。",
+    "originCountries": ["BR"],
+    "originJa": "ミナスジェライス州の研究機関EPAMIGなどが発表した。",
+    "flavorJa": null,
+    "historyJa": "さび病への強さは、国内のすべての産地で高い。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-mgs-catigua-3",
+    "nameJa": "MGSカティグア3",
+    "nameOriginal": "MGS Catiguá 3",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-catuai", "variety-hibrido-de-timor"],
+    "lineageJa": "カトゥアイの仲間とティモール・ハイブリッドのかけ合わせ。",
+    "originCountries": ["BR"],
+    "originJa": "ミナスジェライス州の研究機関EPAMIGなどが発表した。",
+    "flavorJa": null,
+    "historyJa": "先に出たカティグアMG1、MG2と同じく、さび病への抵抗力が破られていない。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-mgs-paraiso-2",
+    "nameJa": "MGSパライゾ2",
+    "nameOriginal": "MGS Paraíso 2",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-catuai", "variety-hibrido-de-timor"],
+    "lineageJa": "カトゥアイの仲間とティモール・ハイブリッドのかけ合わせ。",
+    "originCountries": ["BR"],
+    "originJa": "ミナスジェライス州の研究機関EPAMIGなどが発表した。",
+    "flavorJa": null,
+    "historyJa": "さび病への強さは、ほとんどの場所で中くらいか、やや強い程度。親が同じ品種の中では低いほうに入る。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-paraiso-mg-h-419-1",
+    "nameJa": "パライゾMG H 419-1",
+    "nameOriginal": "Paraíso MG H 419-1",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-catuai", "variety-hibrido-de-timor"],
+    "lineageJa": "カトゥアイの仲間とティモール・ハイブリッドのかけ合わせ。",
+    "originCountries": ["BR"],
+    "originJa": "ミナスジェライス州の研究機関EPAMIGなどが発表した。",
+    "flavorJa": null,
+    "historyJa": "名前の近いMGSパライゾ2と違い、国内のどこでもさび病にとても強い。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-pau-brasil-mg1",
+    "nameJa": "パウ・ブラジルMG1",
+    "nameOriginal": "Pau Brasil MG1",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-catuai", "variety-hibrido-de-timor"],
+    "lineageJa": "カトゥアイの仲間とティモール・ハイブリッドのかけ合わせ。",
+    "originCountries": ["BR"],
+    "originJa": "ミナスジェライス州の研究機関EPAMIGなどが発表した。",
+    "flavorJa": null,
+    "historyJa": "2022年の時点で、国内のどの産地でもさび病への強さを保つ。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-sacramento-mg1",
+    "nameJa": "サクラメントMG1",
+    "nameOriginal": "Sacramento MG1",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-catuai", "variety-hibrido-de-timor"],
+    "lineageJa": "カトゥアイの仲間とティモール・ハイブリッドのかけ合わせ。",
+    "originCountries": ["BR"],
+    "originJa": "ミナスジェライス州の研究機関EPAMIGなどが発表した。",
+    "flavorJa": null,
+    "historyJa": "さび病にとても強く、産地による違いも見られない。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-ipr-100",
+    "nameJa": "IPR 100",
+    "nameOriginal": "IPR 100",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": "アラビカ種にリベリカ種の血が入った「BA-10」の子孫。",
+    "originCountries": ["BR"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "もとは2つの遺伝子でさび病に耐えていたが、1980年代に破られ、今はカトゥアイと同じくらい弱い。ひとつの強さだけに頼る難しさを示す例とされる。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "lineageJa", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-ipr-102",
+    "nameJa": "IPR 102",
+    "nameOriginal": "IPR 102",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-icatu", "variety-catuai"],
+    "lineageJa": "背の低いイカトゥとカトゥアイのかけ合わせ。",
+    "originCountries": ["BR"],
+    "originJa": "パラナ州の研究機関(IDR-Paraná)の品種。",
+    "flavorJa": null,
+    "historyJa": "さび病への強さは中くらい。菌の型によっては、とても強い品種としてふるまう土地もある。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-ipr-103",
+    "nameJa": "IPR 103",
+    "nameOriginal": "IPR 103",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-icatu", "variety-catuai"],
+    "lineageJa": "背の低いイカトゥとカトゥアイのかけ合わせ。",
+    "originCountries": ["BR"],
+    "originJa": "パラナ州の研究機関(IDR-Paraná)の品種。",
+    "flavorJa": null,
+    "historyJa": "IPR 102と親は同じだが、抵抗する遺伝子の一部を持たず、さび病には「やや強い」程度。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-ipr-105",
+    "nameJa": "IPR 105",
+    "nameOriginal": "IPR 105",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-catuai"],
+    "lineageJa": "カトゥアイに「BA-10」をかけ、もう一度カトゥアイをかけ戻した。",
+    "originCountries": ["BR"],
+    "originJa": "パラナ州の研究機関(IDR-Paraná)の品種。",
+    "flavorJa": null,
+    "historyJa": "リベリカ種から来た遺伝子「SH3」を持つ。この遺伝子を破る菌は、ブラジルではまだ見つかっていない。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-ipr-106",
+    "nameJa": "IPR 106",
+    "nameOriginal": "IPR 106",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-icatu"],
+    "lineageJa": "イカトゥの仲間。",
+    "originCountries": ["BR"],
+    "originJa": "パラナ州の研究機関(IDR-Paraná)の品種。",
+    "flavorJa": null,
+    "historyJa": "さび病への強さは「やや強い」程度。イカトゥの15品種のうち、この研究機関が出したのはこれだけ。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-ipr-108",
+    "nameJa": "IPR 108",
+    "nameOriginal": "IPR 108",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-sarchimor", "variety-icatu", "variety-catuai"],
+    "lineageJa": "サルチモールに、背の低いイカトゥとカトゥアイの子をかけ合わせた。",
+    "originCountries": ["BR"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "ティモール・ハイブリッドとイカトゥの両方から、さび病に耐える遺伝子を受けついでいる。それでも強さは中くらいまで。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-iac-catuai-sh3",
+    "nameJa": "IACカトゥアイSH3",
+    "nameOriginal": "IAC Catuaí SH3",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-catuai"],
+    "lineageJa": "赤い実のカトゥアイと「BA-10」のかけ合わせ。",
+    "originCountries": ["BR"],
+    "originJa": "サンパウロ州のカンピーナス農業研究所(IAC)が登録した。",
+    "flavorJa": null,
+    "historyJa": "名前の「SH3」は、リベリカ種から来た、さび病に耐える遺伝子のこと。これまでブラジルで見つかったすべての型の菌に強い。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "モザンビークで9品種の枝と葉を比べた論文(Horticulturae、2024年)",
+        "url": "https://www.mdpi.com/2311-7524/10/9/1002",
+        "fields": ["nameOriginal", "speciesId", "lineageJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-saira",
+    "nameJa": "サイラ",
+    "nameOriginal": "Saíra",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-catuai"],
+    "lineageJa": "黄色い実のカトゥアイと「カチンドゥ」のかけ合わせ。",
+    "originCountries": ["BR"],
+    "originJa": "プロカフェ財団が登録した。",
+    "flavorJa": null,
+    "historyJa": "さび病に耐える遺伝子「SH3」を持つ、数少ないブラジルの品種のひとつ。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-siriema",
+    "nameJa": "シリエマ",
+    "nameOriginal": "Siriema",
+    "aliases": [],
+    "kind": "group",
+    "speciesId": "species-arabica",
+    "parentIds": ["species-racemosa", "variety-catimor"],
+    "lineageJa": "ラセモサ種の血を引くアラビカ種と、カティモールのかけ合わせ。",
+    "originCountries": ["BR"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "ラセモサ種のおかげで、葉に潜って食べる虫(ハモグリガの仲間)に強い。さび病への強さは系統によって違い、「AS 1」と「VC 4」はとても強く、「842」は中くらいまで。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Berny Mier y Teranほか「アラビカ種を見分けるDNAの目印」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1955056/full",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "モザンビークで9品種の枝と葉を比べた論文(Horticulturae、2024年)",
+        "url": "https://www.mdpi.com/2311-7524/10/9/1002",
+        "fields": ["nameOriginal", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-oeiras-mg-6851",
+    "nameJa": "オエイラスMG6851",
+    "nameOriginal": "Oeiras MG 6851",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-caturra", "variety-hibrido-de-timor"],
+    "lineageJa": "赤い実のカトゥーラとティモール・ハイブリッドのかけ合わせで、カティモールの一員。",
+    "originCountries": ["BR"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "1990年代に出たときはさび病にとても強かったが、数年で強さを失い、「やや強い」に見直された。新しい菌に負けやすいことを示す例として、よく引かれる。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-katipo",
+    "nameJa": "カチポ",
+    "nameOriginal": "Katipó",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-caturra", "variety-hibrido-de-timor"],
+    "lineageJa": "赤い実のカトゥーラとティモール・ハイブリッドのかけ合わせで、カティモールの一員。",
+    "originCountries": ["BR"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "もとはさび病にとても強かったが、今は中くらいか、やや強い程度に下がっている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-ibc-palma",
+    "nameJa": "IBCパルマ",
+    "nameOriginal": "IBC-Palma",
+    "aliases": ["IBC Palma 1", "IBC Palma 2"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-catimor", "variety-catuai"],
+    "lineageJa": "カティモールとカトゥアイのかけ合わせ。",
+    "originCountries": ["BR"],
+    "originJa": "「1」と「2」の2つがある。",
+    "flavorJa": null,
+    "historyJa": "さび病への強さは、国内のどの産地でも中くらいか、やや強い程度。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-canario",
+    "nameJa": "カナリオ",
+    "nameOriginal": "Canário",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-catimor", "variety-mundo-novo"],
+    "lineageJa": "カティモールとムンド・ノーボのかけ合わせ。",
+    "originCountries": ["BR"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "さび病への強さは中くらいまでで、とても強いとはいえない。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-sabia-tardio",
+    "nameJa": "サビア・タルディオ",
+    "nameOriginal": "Sabiá Tardio",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-catimor"],
+    "lineageJa": "カティモールとアカイアのかけ合わせ。",
+    "originCountries": ["BR"],
+    "originJa": "同じ親から、早生(precoce)、中生(médio)、晩生(tardio)の3つが作られた。",
+    "flavorJa": null,
+    "historyJa": "そのうちの晩生。さび病への強さは中くらいまで。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-mgs-aranas",
+    "nameJa": "MGSアラナンス",
+    "nameOriginal": "MGS Aranãs",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-icatu", "variety-catimor"],
+    "lineageJa": "イカトゥとカティモールのかけ合わせ。",
+    "originCountries": ["BR"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "さび病に耐える遺伝子を、イカトゥとティモール・ハイブリッドの両方から受けついでいる。強さは中くらいまで。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-azulao",
+    "nameJa": "アズロン",
+    "nameOriginal": "Azulão",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-icatu", "variety-catuai"],
+    "lineageJa": "赤い実のイカトゥとカトゥアイの自然なかけ合わせ。カトゥカイと同じ生まれ。",
+    "originCountries": ["BR"],
+    "originJa": "プロカフェ財団の品種。",
+    "flavorJa": null,
+    "historyJa": "同じ生まれの品種の多くが「やや強い」にとどまる中で、これだけはさび病への強さが中くらいある。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-beija-flor",
+    "nameJa": "ベイジャ・フロール",
+    "nameOriginal": "Beija Flor",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-icatu", "variety-catuai"],
+    "lineageJa": "赤い実のイカトゥとカトゥアイの自然なかけ合わせ。カトゥカイと同じ生まれ。",
+    "originCountries": ["BR"],
+    "originJa": "プロカフェ財団の品種。",
+    "flavorJa": null,
+    "historyJa": "さび病への強さは、ふつう「やや強い」程度で、弱いこともある。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-guara",
+    "nameJa": "グアラ",
+    "nameOriginal": "Guará",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-icatu", "variety-catuai"],
+    "lineageJa": "赤い実のイカトゥとカトゥアイの自然なかけ合わせ。カトゥカイと同じ生まれ。",
+    "originCountries": ["BR"],
+    "originJa": "プロカフェ財団の品種。",
+    "flavorJa": null,
+    "historyJa": "さび病には、やや強い程度にとどまる。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-japy",
+    "nameJa": "ジャピ",
+    "nameOriginal": "Japy",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-icatu", "variety-catuai"],
+    "lineageJa": "赤い実のイカトゥとカトゥアイの自然なかけ合わせ。カトゥカイと同じ生まれ。",
+    "originCountries": ["BR"],
+    "originJa": "プロカフェ財団の品種。",
+    "flavorJa": null,
+    "historyJa": "さび病にはやや強い程度で、薬なしで防ぎきれる強さではない。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-rouxinol",
+    "nameJa": "ロウシノール",
+    "nameOriginal": "Rouxinol",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-icatu", "variety-catuai"],
+    "lineageJa": "赤い実のイカトゥとカトゥアイの自然なかけ合わせ。カトゥカイと同じ生まれ。",
+    "originCountries": ["BR"],
+    "originJa": "プロカフェ財団の品種。",
+    "flavorJa": null,
+    "historyJa": "さび病への強さは「やや強い」に分けられている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-topazio-mg-1190",
+    "nameJa": "トパージオMG1190",
+    "nameOriginal": "Topázio MG 1190",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-catuai", "variety-mundo-novo"],
+    "lineageJa": "カトゥアイとムンド・ノーボのかけ合わせ。",
+    "originCountries": ["BR"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "さび病には弱い。ブラジルの畑の約8割は、今もこうしたカトゥアイやムンド・ノーボの系統が占めている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-rubi-mg-1192",
+    "nameJa": "ルビMG1192",
+    "nameOriginal": "Rubi MG 1192",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-catuai", "variety-mundo-novo"],
+    "lineageJa": "カトゥアイとムンド・ノーボのかけ合わせ。",
+    "originCountries": ["BR"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "親のどちらもさび病に弱く、この品種も同じ。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-iac-ouro-verde",
+    "nameJa": "IACオウロ・ヴェルデ",
+    "nameOriginal": "IAC Ouro Verde",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-catuai", "variety-mundo-novo"],
+    "lineageJa": "カトゥアイとムンド・ノーボのかけ合わせ。",
+    "originCountries": ["BR"],
+    "originJa": "名前の「IAC」は、カンピーナス農業研究所の頭文字。",
+    "flavorJa": null,
+    "historyJa": "さび病に弱い品種に分けられる。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-maracatia",
+    "nameJa": "マラカチア",
+    "nameOriginal": "Maracatiá",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-catuai", "variety-mundo-novo"],
+    "lineageJa": "カトゥアイとムンド・ノーボのかけ合わせ。",
+    "originCountries": ["BR"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "さび病に耐える特別な遺伝子は持たず、弱い品種とされる。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-mgs-epamig-1194",
+    "nameJa": "MGS EPAMIG 1194",
+    "nameOriginal": "MGS EPAMIG 1194",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-catuai", "variety-mundo-novo"],
+    "lineageJa": "カトゥアイとムンド・ノーボのかけ合わせ。",
+    "originCountries": ["BR"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "さび病には弱い。ただし、ブルボンの系統ほど弱くはない。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-mgs-travessia",
+    "nameJa": "MGSトラヴェシア",
+    "nameOriginal": "MGS Travessia",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-catuai", "variety-mundo-novo"],
+    "lineageJa": "カトゥアイとムンド・ノーボのかけ合わせ。",
+    "originCountries": ["BR"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "さび病への強さは、親のカトゥアイと同じ「弱い」の段階。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Seraほか「ブラジルのコーヒーさび病の総説」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/2/496",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-colombia",
+    "nameJa": "コロンビア",
+    "nameOriginal": "Colombia",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-caturra", "variety-hibrido-de-timor"],
+    "lineageJa": "カトゥーラとティモール・ハイブリッドのかけ合わせから選ばれた。",
+    "originCountries": ["CO"],
+    "originJa": "国立コーヒー研究センター(Cenicafé)が1982年に発表した。",
+    "flavorJa": "発酵を調べた試験では、専門の評価で82点台がついた。",
+    "historyJa": "たくさんとれて背の低いカトゥーラに、さび病への強さを足した品種。国内の畑の85%はさび病に強い品種で、その柱のひとつになっている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Holguín-Sterlingほか「コロンビアの3品種の発酵と味」(Agriculture、2023年)",
+        "url": "https://www.mdpi.com/2077-0472/13/10/1980",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "コロンビアのコーヒーの病気対策の総説(Agronomy、2024年)",
+        "url": "https://www.mdpi.com/2073-4395/14/6/1286",
+        "fields": ["nameOriginal", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-tabi",
+    "nameJa": "タビ",
+    "nameOriginal": "Tabi",
+    "aliases": ["Tabí"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-hibrido-de-timor", "variety-typica", "variety-bourbon"],
+    "lineageJa": "ティモール・ハイブリッドに、ティピカとブルボンをかけ合わせた。",
+    "originCountries": ["CO"],
+    "originJa": "国立コーヒー研究センター(Cenicafé)が2002年に発表した。",
+    "flavorJa": "同じ条件で比べた3品種の中で、専門の評価が最も高かった(83点前後)。",
+    "historyJa": "木は背が高く、豆が大きい。大粒の等級「スプレモ」が8割を超える。質の高いスペシャルティコーヒーに向くとされる。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Holguín-Sterlingほか「コロンビアの3品種の発酵と味」(Agriculture、2023年)",
+        "url": "https://www.mdpi.com/2077-0472/13/10/1980",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-castillo",
+    "nameJa": "カスティージョ",
+    "nameOriginal": "Castillo",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-caturra", "variety-hibrido-de-timor"],
+    "lineageJa": "カトゥーラとティモール・ハイブリッドのかけ合わせから選ばれた。",
+    "originCountries": ["CO"],
+    "originJa": "国立コーヒー研究センター(Cenicafé)が2005年に発表した。",
+    "flavorJa": "カップの品質は、とても良いとされる。",
+    "historyJa": "背が低く、たくさんとれ、さび病にも強い。国内の産地に合わせて、北部、中部、南部に向く「地域版」も用意されている。ボヤカ県レングパ地方の調査では、農家の9割が育てていた。2024年には、カネフォラ種の血を足した「カスティージョ2.0」も出た。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Holguín-Sterlingほか「コロンビアの3品種の発酵と味」(Agriculture、2023年)",
+        "url": "https://www.mdpi.com/2077-0472/13/10/1980",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "コロンビアのコーヒーの病気対策の総説(Agronomy、2024年)",
+        "url": "https://www.mdpi.com/2073-4395/14/6/1286",
+        "fields": ["nameOriginal", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "コロンビア・レングパ地方のコーヒーの論文(Frontiers in Sustainable Food Systems、2026年)",
+        "url": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2026.1809471/full",
+        "fields": ["nameOriginal", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "コロンビアで実の熟し方を比べた論文(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1860074/full",
+        "fields": ["nameOriginal", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "UCC上島珈琲「コロンビア」",
+        "url": "https://mystyle.ucc.co.jp/magazine/a_19701/",
+        "fields": ["nameJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-cenicafe-1",
+    "nameJa": "セニカフェ1",
+    "nameOriginal": "Cenicafé 1",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["CO"],
+    "originJa": "国立コーヒー研究センター(Cenicafé)が発表した。もとになる資料は2016年のもの。",
+    "flavorJa": null,
+    "historyJa": "さび病に強い品種として、コロンビア、カスティージョに続いて広まっている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "コロンビアのコーヒーの病気対策の総説(Agronomy、2024年)",
+        "url": "https://www.mdpi.com/2073-4395/14/6/1286",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "コロンビアで実の熟し方を比べた論文(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1860074/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-t5175",
+    "nameJa": "T5175",
+    "nameOriginal": "T5175",
+    "aliases": ["Catimor T-5175"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-caturra", "variety-hibrido-de-timor"],
+    "lineageJa": "ティモール・ハイブリッド(832/1)とカトゥーラのかけ合わせで、カティモールの一員。",
+    "originCountries": ["CR"],
+    "originJa": "コスタリカから広まった。",
+    "flavorJa": null,
+    "historyJa": "ラオスのボラベン高原で、植えるようにすすめられた品種のひとつ。グアテマラの「アナカフェ14」の親にもなった。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "FAO(国連食糧農業機関)「ラオスのアラビカコーヒーの手引き」第1章(2005年)",
+        "url": "https://www.fao.org/4/ae939e/ae939e03.htm",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Granados Brenesほか「中央アメリカの品種の病気への強さ」(Agronomy、2025年)",
+        "url": "https://www.mdpi.com/2073-4395/15/1/230",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-t8667",
+    "nameJa": "T8667",
+    "nameOriginal": "T8667",
+    "aliases": ["Catimor 8667"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-catimor"],
+    "lineageJa": "カティモールの一員。",
+    "originCountries": ["CR"],
+    "originJa": "コスタリカから広まった。",
+    "flavorJa": null,
+    "historyJa": "ラオスの手引きで、ボラベン高原に向く品種に挙げられた。ホンジュラスでも育てられている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "FAO(国連食糧農業機関)「ラオスのアラビカコーヒーの手引き」第1章(2005年)",
+        "url": "https://www.fao.org/4/ae939e/ae939e03.htm",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Granados Brenesほか「中央アメリカの品種の病気への強さ」(Agronomy、2025年)",
+        "url": "https://www.mdpi.com/2073-4395/15/1/230",
+        "fields": ["nameOriginal", "speciesId", "lineageJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-costa-rica-95",
+    "nameJa": "コスタリカ95",
+    "nameOriginal": "Costa Rica 95",
+    "aliases": ["CR95"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-caturra", "variety-hibrido-de-timor"],
+    "lineageJa": "ティモール・ハイブリッド(832/1)とカトゥーラのかけ合わせで、カティモールの一員。",
+    "originCountries": ["CR"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "コスタリカのほか、エルサルバドルやメキシコでも、さび病対策に植えられた。よくいる型の菌には強いが、手ごわい型の菌には負ける木があった。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Granados Brenesほか「中央アメリカの品種の病気への強さ」(Agronomy、2025年)",
+        "url": "https://www.mdpi.com/2073-4395/15/1/230",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Gabriel-HernándezとBarradas「ベラクルス州中部のコーヒー栽培」(Sustainability、2024年)",
+        "url": "https://www.mdpi.com/2071-1050/16/2/802",
+        "fields": ["nameOriginal", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-ihcafe-90",
+    "nameJa": "イカフェ90",
+    "nameOriginal": "IHCAFE-90",
+    "aliases": ["IHCAFE 90"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-caturra", "variety-hibrido-de-timor"],
+    "lineageJa": "ティモール・ハイブリッド(832/1)とカトゥーラのかけ合わせで、カティモールの一員。",
+    "originCountries": ["HN"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "ホンジュラスの品種。名前の「IHCAFE」は、この国のコーヒー研究所のこと。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Granados Brenesほか「中央アメリカの品種の病気への強さ」(Agronomy、2025年)",
+        "url": "https://www.mdpi.com/2073-4395/15/1/230",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "NgureとWatanabe「協力して進めるコーヒーの品種改良」(Frontiers in Sustainable Food Systems、2024年)",
+        "url": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2024.1431849/full",
+        "fields": ["historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-lempira",
+    "nameJa": "レンピラ",
+    "nameOriginal": "Lempira",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-caturra", "variety-hibrido-de-timor"],
+    "lineageJa": "ティモール・ハイブリッド(832/1)とカトゥーラのかけ合わせで、カティモールの一員。",
+    "originCountries": ["HN"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "ホンジュラスの品種。2025年の試験では、よくいる型のさび病菌には強く、手ごわい型の菌には弱い木が見つかった。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Granados Brenesほか「中央アメリカの品種の病気への強さ」(Agronomy、2025年)",
+        "url": "https://www.mdpi.com/2073-4395/15/1/230",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Berny Mier y Teranほか「アラビカ種を見分けるDNAの目印」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1955056/full",
+        "fields": ["nameOriginal", "lineageJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-parainema",
+    "nameJa": "パライネマ",
+    "nameOriginal": "Parainema",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-sarchimor"],
+    "lineageJa": "サルチモール「T5296」から選ばれた。",
+    "originCountries": ["HN"],
+    "originJa": "ホンジュラスのコーヒー研究所(IHCAFE)が選び出した。",
+    "flavorJa": null,
+    "historyJa": "さび病に強いだけでなく、根を傷める小さな虫(ネコブセンチュウ)の一部にも強い。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Granados Brenesほか「中央アメリカの品種の病気への強さ」(Agronomy、2025年)",
+        "url": "https://www.mdpi.com/2073-4395/15/1/230",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-cuscatleco",
+    "nameJa": "クスカトレコ",
+    "nameOriginal": "Cuscatleco",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-villa-sarchi", "variety-hibrido-de-timor"],
+    "lineageJa": "サルチモール「T5296」の系統。",
+    "originCountries": ["SV"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "エルサルバドルの品種。さび病と、根を傷める小さな虫(ネコブセンチュウ)の一部に強い。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Granados Brenesほか「中央アメリカの品種の病気への強さ」(Agronomy、2025年)",
+        "url": "https://www.mdpi.com/2073-4395/15/1/230",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-anacafe-14",
+    "nameJa": "アナカフェ14",
+    "nameOriginal": "Anacafé 14",
+    "aliases": ["Anacafe 14"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-t5175", "variety-caturra", "variety-pacamara"],
+    "lineageJa": "T5175とカトゥーラの子に、パカマラをかけ合わせた。",
+    "originCountries": ["GT"],
+    "originJa": "グアテマラの全国コーヒー協会(ANACAFE)が2014年に発表した。",
+    "flavorJa": null,
+    "historyJa": "たくさんとれて、さび病と乾燥に強い。ただし、手ごわい型のさび病菌に負けた木も見つかっている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Granados Brenesほか「中央アメリカの品種の病気への強さ」(Agronomy、2025年)",
+        "url": "https://www.mdpi.com/2073-4395/15/1/230",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-marsellesa",
+    "nameJa": "マルセレサ",
+    "nameOriginal": "Marsellesa",
+    "aliases": ["Marsellesa®"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-villa-sarchi", "variety-hibrido-de-timor"],
+    "lineageJa": "ティモール・ハイブリッド(832/2)とビジャサルチのかけ合わせで、サルチモールの一員。",
+    "originCountries": ["NI"],
+    "originJa": "フランスの研究機関CIRADと商社ECOMが、1990年代の終わりにニカラグアで作った。",
+    "flavorJa": "カップの評価は「良い」とされる。",
+    "historyJa": "背は低く、よくとれる。ニカラグアでよく見られる型のさび病菌には、完全な強さを見せる。一代雑種「スターマヤ」の父親で、プエルトリコでもハリケーンのあとの植え替えに使われた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "NgureとWatanabe「協力して進めるコーヒーの品種改良」(Frontiers in Sustainable Food Systems、2024年)",
+        "url": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2024.1431849/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Sarzynskiほか「水不足のときの5品種の育ち方」(Frontiers in Plant Science、2024年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2024.1443900/full",
+        "fields": ["nameOriginal", "parentIds", "lineageJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Georgetほか「種で増やせる一代雑種スターマヤ」(Frontiers in Plant Science、2019年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2019.01344/full",
+        "fields": ["nameOriginal", "lineageJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "プエルトリコの8品種のさび病を比べた論文(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1768440/full",
+        "fields": ["nameOriginal", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "キーコーヒー「新品種スターマヤの誕生」",
+        "url": "https://www.keycoffee.co.jp/sustainable/starmaya_3.html",
+        "fields": ["nameJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-starmaya",
+    "nameJa": "スターマヤ",
+    "nameOriginal": "Starmaya",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-marsellesa"],
+    "lineageJa": "花粉を作らない木「CIR-SM01」を母に、マルセレサを父に持つ一代雑種(違う親をかけた1代目)。",
+    "originCountries": ["NI"],
+    "originJa": "フランスの研究機関CIRADと商社ECOMなどが、ニカラグアの農園で育てた。",
+    "flavorJa": "味は、カトゥーラやマルセレサと並ぶか、それ以上とされる。",
+    "historyJa": "収穫量はマルセレサより約3割多い。一代雑種は、ふつう手間のかかる方法で1本ずつ増やすが、これは母の木が花粉を作らないので、種で安く増やせる。アラビカ種では初めてのやり方だった。ただし、さび病に弱い木が少し混じる。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Georgetほか「種で増やせる一代雑種スターマヤ」(Frontiers in Plant Science、2019年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2019.01344/full",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Sarzynskiほか「水不足のときの5品種の育ち方」(Frontiers in Plant Science、2024年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2024.1443900/full",
+        "fields": ["nameOriginal", "lineageJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "キーコーヒー「新品種スターマヤの誕生」",
+        "url": "https://www.keycoffee.co.jp/sustainable/starmaya_3.html",
+        "fields": ["nameJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-centroamericano",
+    "nameJa": "セントロアメリカーノ",
+    "nameOriginal": "Centroamericano",
+    "aliases": ["H1"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-sarchimor"],
+    "lineageJa": "サルチモール「T5296」と、南スーダンに由来するとされる「ルメ・スーダン」をかけた一代雑種。",
+    "originCountries": [],
+    "originJa": "フランスの研究機関CIRADと中米の研究機関が共同で作り、2010年に世に出た。",
+    "flavorJa": "カップの評価は「とても良い」とされる。",
+    "historyJa": "背は低く、たくさんとれる。さび病に強く、実が傷む病気(CBD)にもある程度耐える。種ではなく、木の一部を育てる方法で増やす。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "NgureとWatanabe「協力して進めるコーヒーの品種改良」(Frontiers in Sustainable Food Systems、2024年)",
+        "url": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2024.1431849/full",
+        "fields": ["nameOriginal", "speciesId", "originJa", "flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Sarzynskiほか「水不足のときの5品種の育ち方」(Frontiers in Plant Science、2024年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2024.1443900/full",
+        "fields": ["nameOriginal", "parentIds", "lineageJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "南スーダンの野生のアラビカ種の論文(Frontiers in Sustainable Food Systems、2021年)",
+        "url": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2021.761611/full",
+        "fields": ["lineageJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-mundo-maya",
+    "nameJa": "ムンド・マヤ",
+    "nameOriginal": "Mundo Maya",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-sarchimor"],
+    "lineageJa": "サルチモール「T5296」と、エチオピアの木「ET01」をかけた一代雑種。",
+    "originCountries": [],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "ベトナムで雨を減らして育てた試験では、比べた5品種のうち、これだけが高い収穫量を保った。細い根を3倍ほどに増やして、水を集めていたという。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Sarzynskiほか「水不足のときの5品種の育ち方」(Frontiers in Plant Science、2024年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2024.1443900/full",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-limani",
+    "nameJa": "リマニ",
+    "nameOriginal": "Limaní",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["PR"],
+    "originJa": "プエルトリコで選ばれた。",
+    "flavorJa": null,
+    "historyJa": "さび病に強い。2017年に2つの大きなハリケーンが畑を壊したあと、弱いカトゥーラやブルボンに代えて植えられた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "プエルトリコの8品種のさび病を比べた論文(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1768440/full",
+        "fields": ["nameOriginal", "speciesId", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "ハワイとプエルトリコの害虫対策の総説(Insects、2023年)",
+        "url": "https://www.mdpi.com/2075-4450/14/7/603",
+        "fields": ["nameOriginal", "originCountries", "originJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-fronton",
+    "nameJa": "フロントン",
+    "nameOriginal": "Frontón",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["PR"],
+    "originJa": "プエルトリコで選ばれた。",
+    "flavorJa": null,
+    "historyJa": "リマニと並ぶ、さび病に強い島の品種。2017年のハリケーンのあとの植え替えで増えた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "プエルトリコの8品種のさび病を比べた論文(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1768440/full",
+        "fields": ["nameOriginal", "speciesId", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "ハワイとプエルトリコの害虫対策の総説(Insects、2023年)",
+        "url": "https://www.mdpi.com/2075-4450/14/7/603",
+        "fields": ["nameOriginal", "originCountries", "originJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-oro-azteca",
+    "nameJa": "オロ・アステカ",
+    "nameOriginal": "Oro Azteca",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-hibrido-de-timor"],
+    "lineageJa": "ティモール・ハイブリッド(832/1)の子孫。DNAでは、混じりけのないアラビカ種に近い。",
+    "originCountries": [],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "さび病に強く、2014年ごろに病気が広がったメキシコのベラクルス州で取り入れられた。根の部分に使って弱い品種を接ぎ木すると、上の葉までさび病にかかりにくくなった。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Berny Mier y Teranほか「アラビカ種を見分けるDNAの目印」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1955056/full",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "コーヒーの接ぎ木の総説(Horticulturae、2025年)",
+        "url": "https://www.mdpi.com/2311-7524/11/12/1449",
+        "fields": ["nameOriginal", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Gabriel-HernándezとBarradas「ベラクルス州中部のコーヒー栽培」(Sustainability、2024年)",
+        "url": "https://www.mdpi.com/2071-1050/16/2/802",
+        "fields": ["nameOriginal", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-garnica",
+    "nameJa": "ガルニカ",
+    "nameOriginal": "Garnica",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": [],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "メキシコで主に育てられている品種のひとつ。さび病には弱い。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "オアハカ州の持続できる栽培の総説(Sustainability、2026年)",
+        "url": "https://www.mdpi.com/2071-1050/18/16/8164",
+        "fields": ["nameOriginal", "speciesId", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "コーヒーの接ぎ木の総説(Horticulturae、2025年)",
+        "url": "https://www.mdpi.com/2311-7524/11/12/1449",
+        "fields": ["nameOriginal", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-pluma-hidalgo",
+    "nameJa": "プルマ・イダルゴ",
+    "nameOriginal": "Pluma Hidalgo",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": [],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "背の高い品種で、枝を切って形を整えながら育てる。メキシコ・オアハカ州の、産地の名前が守られた「プルマ」のコーヒーでは、ティピカとともに中心の品種とされる。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "オアハカ州の持続できる栽培の総説(Sustainability、2026年)",
+        "url": "https://www.mdpi.com/2071-1050/18/16/8164",
+        "fields": ["nameOriginal", "speciesId", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "FolchとPlanas「チアパス州の有機コーヒーと協同組合」(Sustainability、2019年)",
+        "url": "https://www.mdpi.com/2071-1050/11/2/357",
+        "fields": ["nameOriginal", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-san-bernardo",
+    "nameJa": "サン・ベルナルド",
+    "nameOriginal": "San Bernardo",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-typica"],
+    "lineageJa": "ティピカの突然変異。",
+    "originCountries": [],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "エルサルバドルの「サン・パチョ」は、これとカトゥーラのかけ合わせ。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Granados Brenesほか「中央アメリカの品種の病気への強さ」(Agronomy、2025年)",
+        "url": "https://www.mdpi.com/2073-4395/15/1/230",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-blue-mountain",
+    "nameJa": "ブルーマウンテン",
+    "nameOriginal": "Blue Mountain",
+    "aliases": ["Jamaica Blue Mountain"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-typica"],
+    "lineageJa": "DNAを調べると、ほかのティピカと見分けがつかない。ティピカの仲間にあたる。",
+    "originCountries": [],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "品種の名前としても使われる。ハイチの農家も「ブルー・モンテン」と呼び分けている。産地としての「ブルーマウンテン」は、ジャマイカの山の名前。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Milletほか「ハイチのコーヒー畑の品種の混ざり方」(PLOS ONE、2024年)",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0299493",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "UCC上島珈琲「ジャマイカ」",
+        "url": "https://mystyle.ucc.co.jp/magazine/a_18256/",
+        "fields": ["nameJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-java",
+    "nameJa": "ジャワ",
+    "nameOriginal": "Java",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["ID"],
+    "originJa": "インドネシアから広まった。",
+    "flavorJa": "カップの評価は「すばらしい」とされる。",
+    "historyJa": "木はまっすぐ上に伸びる。とれる量は少なく、さび病にも弱い。それでも味のよさから、ラオスのボラベン高原では、標高1,000mを超える畑に向く品種としてすすめられた。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "FAO(国連食糧農業機関)「ラオスのアラビカコーヒーの手引き」第1章(2005年)",
+        "url": "https://www.fao.org/4/ae939e/ae939e03.htm",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-kents",
+    "nameJa": "ケント",
+    "nameOriginal": "Kents",
+    "aliases": ["Kent"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": "DNAの研究では、ティピカやブルボンと同じ集まりに入る。",
+    "originCountries": ["IN"],
+    "originJa": "インドで農園を営んでいたケントというイギリス人が、1920年代に選び出した。",
+    "flavorJa": "今も、とび抜けた味のよさで知られる。",
+    "historyJa": "インドで最も古いアラビカ種の品種。さび病にかかりにくかったので、1940年代まで農園で好まれた。今は一部の土地に残るだけだが、広く育てられている「S.795」の親になった。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "インド・コーヒー局「インドのコーヒー産地」",
+        "url": "https://coffeeboard.gov.in/coffee-regions-india.html",
+        "fields": ["nameOriginal", "speciesId", "lineageJa", "originCountries", "originJa", "flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Montagnonほか「エチオピアとイエメンのアラビカ種の多様性」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/12/3203",
+        "fields": ["nameOriginal", "speciesId", "lineageJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-s-288",
+    "nameJa": "S.288",
+    "nameOriginal": "S.288",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["species-arabica", "species-liberica"],
+    "lineageJa": "アラビカ種とリベリカ種が自然に混じった「S.26」の、次の代。",
+    "originCountries": ["IN"],
+    "originJa": "インドで選ばれた。",
+    "flavorJa": null,
+    "historyJa": "さび病に耐えるリベリカ種の遺伝子「SH3」を持つ。この遺伝子を調べる研究の材料になり、「S.795」にも受けつがれた。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "FAO(国連食糧農業機関)「ラオスのアラビカコーヒーの手引き」第1章(2005年)",
+        "url": "https://www.fao.org/4/ae939e/ae939e03.htm",
+        "fields": ["nameOriginal", "parentIds", "lineageJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Granados Brenesほか「中央アメリカの品種の病気への強さ」(Agronomy、2025年)",
+        "url": "https://www.mdpi.com/2073-4395/15/1/230",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Davisほか「ウガンダの野生のコーヒー」(Frontiers in Plant Science、2022年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2022.1057317/full",
+        "fields": ["nameOriginal", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-s-795",
+    "nameJa": "S.795",
+    "nameOriginal": "S.795",
+    "aliases": ["S795", "S 795"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-s-288", "variety-kents"],
+    "lineageJa": "S.288とケントのかけ合わせ。遠い親にリベリカ種がいる。",
+    "originCountries": ["IN"],
+    "originJa": "インドのバレホヌールの研究所で選ばれ、1940年代に発表された。",
+    "flavorJa": "味のつり合いがよく、モカを思わせる風味がかすかにある。",
+    "historyJa": "インドで最も人気のあるアラビカ種。豆が大きく、さび病にもある程度耐える。インドネシアでも8世代にわたって選び直され、ジャワ島東部でよい品質を出している。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "インド・コーヒー局「インドのコーヒー産地」",
+        "url": "https://coffeeboard.gov.in/coffee-regions-india.html",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "FAO(国連食糧農業機関)「ラオスのアラビカコーヒーの手引き」第1章(2005年)",
+        "url": "https://www.fao.org/4/ae939e/ae939e03.htm",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Davisほか「ウガンダの野生のコーヒー」(Frontiers in Plant Science、2022年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2022.1057317/full",
+        "fields": ["nameOriginal", "lineageJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-cauvery",
+    "nameJa": "カーヴェリ",
+    "nameOriginal": "Cauvery",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-caturra", "variety-hibrido-de-timor"],
+    "lineageJa": "カトゥーラとティモール・ハイブリッドのかけ合わせから選ばれた。",
+    "originCountries": ["IN"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "インドで「カティモール」といえば、この品種を指す。カトゥーラの収穫量と品質に、ティモール・ハイブリッドの病気への強さを合わせた。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "インド・コーヒー局「インドのコーヒー産地」",
+        "url": "https://coffeeboard.gov.in/coffee-regions-india.html",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-sln-9",
+    "nameJa": "Sln.9",
+    "nameOriginal": "Sln.9",
+    "aliases": ["Selection 9"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-hibrido-de-timor"],
+    "lineageJa": "エチオピアの木「タファリケラ」とティモール・ハイブリッドのかけ合わせ。",
+    "originCountries": ["IN"],
+    "originJa": null,
+    "flavorJa": "エチオピアの親から、すぐれたカップの品質を受けついだ。",
+    "historyJa": "2002年、インドのコーヒー局が開いた品評会で、最もよいアラビカ種に選ばれた。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "インド・コーヒー局「インドのコーヒー産地」",
+        "url": "https://coffeeboard.gov.in/coffee-regions-india.html",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-sln-6",
+    "nameJa": "Sln.6",
+    "nameOriginal": "Sln.6",
+    "aliases": ["Selection-6"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": "アラビカ種と別の種をかけ合わせ、アラビカ種に戻していった。",
+    "originCountries": ["IN"],
+    "originJa": "インドの中央コーヒー研究所が作り、1970年代に世に出した。",
+    "flavorJa": "カップの評価は「良い」とされる。",
+    "historyJa": "木は背が高く、よくとれる。さび病だけでなく、幹に入りこむ虫にも強い。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "NgureとWatanabe「協力して進めるコーヒーの品種改良」(Frontiers in Sustainable Food Systems、2024年)",
+        "url": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2024.1431849/full",
+        "fields": ["nameOriginal", "speciesId", "lineageJa", "originCountries", "originJa", "flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-s-274",
+    "nameJa": "S.274",
+    "nameOriginal": "S.274",
+    "aliases": ["Sln.1R"],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": "よくとれる2本の母の木をかけ合わせ、種で増やしている。",
+    "originCountries": ["IN"],
+    "originJa": "インドの中央コーヒー研究所が、1940年代に発表した。",
+    "flavorJa": "それまでのロブスタより、カップの品質がよいとされる。",
+    "historyJa": "インドのロブスタの土台になった品種。いろいろな土地に合い、粒は中くらい。水をまけば1ヘクタールで2〜2.5トン、まかなければ1〜1.5トンほどとれる。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "lineageJa", "originCountries", "originJa", "flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-sln-2r",
+    "nameJa": "Sln.2R",
+    "nameOriginal": "Sln.2R",
+    "aliases": ["Balehonnur Robusta"],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": "よくとれる3本の木(BR 9、BR 10、BR 11)から作られた。",
+    "originCountries": ["IN"],
+    "originJa": "インドの中央コーヒー研究所が、S.274の20年ほどあとに発表した。",
+    "flavorJa": "S.274とほぼ同じくらいの品質とされる。",
+    "historyJa": "とれる量が年によってぶれにくく、粒のそろいもよい。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "lineageJa", "originCountries", "originJa", "flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-cxr",
+    "nameJa": "C×R",
+    "nameOriginal": "C×R",
+    "aliases": ["Sln.3R", "CxR"],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": ["species-congensis", "species-canephora"],
+    "lineageJa": "コンゲンシス種とカネフォラ種をかけ合わせ、さらにカネフォラ種をかけ戻した。",
+    "originCountries": ["IN"],
+    "originJa": "インドの中央コーヒー研究所が、1970年代に発表した。",
+    "flavorJa": "S.274より味がよいとされる。",
+    "historyJa": "茂みのように小さくまとまるので、間を詰めて植えられる。実は早く、そろって熟す。ぬめりが多く、皮をむきやすい。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-gayo-1",
+    "nameJa": "ガヨ1",
+    "nameOriginal": "Gayo 1",
+    "aliases": ["Tim-tim"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["ID"],
+    "originJa": "スマトラ島北部のガヨ高地の品種。",
+    "flavorJa": "5つの淹れ方で飲み比べた調査では、ガヨ2とP88をおさえて、最も好まれた。V60、フレンチプレスなどで評価が高い。",
+    "historyJa": null,
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "ガヨの3品種を淹れ方ごとに飲み比べた論文(Coffee Science)の要旨",
+        "url": "https://coffeescience.ufla.br/index.php/Coffeescience/article/view/1918",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "flavorJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Wardianaほか「ガヨの3品種のとれ高」(Open Agriculture、2024年)の要旨(FAOの文献データベースAGRIS)",
+        "url": "https://agris.fao.org/search/en/providers/122436/records/67597f9fc7a957febdf937e5",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-gayo-2",
+    "nameJa": "ガヨ2",
+    "nameOriginal": "Gayo 2",
+    "aliases": ["Bor-bor"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["ID"],
+    "originJa": "スマトラ島北部のガヨ高地の品種。",
+    "flavorJa": null,
+    "historyJa": "標高900mと1,500mの2か所で、3年にわたって、とれる量と安定ぶりが調べられた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Wardianaほか「ガヨの3品種のとれ高」(Open Agriculture、2024年)の要旨(FAOの文献データベースAGRIS)",
+        "url": "https://agris.fao.org/search/en/providers/122436/records/67597f9fc7a957febdf937e5",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "ガヨの3品種を淹れ方ごとに飲み比べた論文(Coffee Science)の要旨",
+        "url": "https://coffeescience.ufla.br/index.php/Coffeescience/article/view/1918",
+        "fields": ["nameOriginal"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-sa-237",
+    "nameJa": "SA 237",
+    "nameOriginal": "SA 237",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["ID"],
+    "originJa": "インドネシアのコーヒー・カカオ研究所が、1997〜2005年に発表した。",
+    "flavorJa": null,
+    "historyJa": "乾いた土地に向けて選ばれたロブスタのひとつ。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-bp-534",
+    "nameJa": "BP 534",
+    "nameOriginal": "BP 534",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["ID"],
+    "originJa": "インドネシアのコーヒー・カカオ研究所の品種。",
+    "flavorJa": null,
+    "historyJa": "2019年よりあとに出た新しい品種「ヒビロ1」「ヒビロ2」の親になった。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-bp-936",
+    "nameJa": "BP 936",
+    "nameOriginal": "BP 936",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["ID"],
+    "originJa": "インドネシアのコーヒー・カカオ研究所の品種。",
+    "flavorJa": null,
+    "historyJa": "「ヒビロ1」「ヒビロ2」「ヒビロ3」の3つに、親として使われた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-bp-939",
+    "nameJa": "BP 939",
+    "nameOriginal": "BP 939",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["ID"],
+    "originJa": "インドネシアのコーヒー・カカオ研究所の品種。",
+    "flavorJa": null,
+    "historyJa": "BP 936とかけ合わされ、「ヒビロ3」が生まれた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-tr4",
+    "nameJa": "TR4",
+    "nameOriginal": "TR4",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": "DNAでは、祖先のほとんどがアフリカのコンゴ盆地の系統にさかのぼる。",
+    "originCountries": ["VN"],
+    "originJa": "中部高原の研究所WASIが選び出した。",
+    "flavorJa": null,
+    "historyJa": "さび病に強く、よくとれ、豆の質もよい。種で増やす品種「TRS1」の4つの親のひとつ。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Viほか「ベトナムのロブスタのゲノム」(PLOS ONE、2025年)",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0324988",
+        "fields": ["nameOriginal", "speciesId", "lineageJa", "originCountries", "originJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-tr9",
+    "nameJa": "TR9",
+    "nameOriginal": "TR9",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": "DNAでは、祖先のほとんどがアフリカのコンゴ盆地の系統にさかのぼる。",
+    "originCountries": ["VN"],
+    "originJa": "中部高原の研究所WASIが選び出した。",
+    "flavorJa": null,
+    "historyJa": "挿し木や接ぎ木で増やす、ベトナムを代表するロブスタのひとつ。「TRS1」の親にもなった。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Viほか「ベトナムのロブスタのゲノム」(PLOS ONE、2025年)",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0324988",
+        "fields": ["nameOriginal", "speciesId", "lineageJa", "originCountries", "originJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-tr11",
+    "nameJa": "TR11",
+    "nameOriginal": "TR11",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": "DNAでは、祖先のほとんどがアフリカのコンゴ盆地の系統にさかのぼる。",
+    "originCountries": ["VN"],
+    "originJa": "中部高原の研究所WASIが選び出した。",
+    "flavorJa": null,
+    "historyJa": "とくにすぐれた品種として挙げられ、「TRS1」の親にもなった。農家が植えられるのは、研究所が配るものだけ。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Viほか「ベトナムのロブスタのゲノム」(PLOS ONE、2025年)",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0324988",
+        "fields": ["nameOriginal", "speciesId", "lineageJa", "originCountries", "originJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-tr12",
+    "nameJa": "TR12",
+    "nameOriginal": "TR12",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": "DNAでは、祖先のほとんどがアフリカのコンゴ盆地の系統にさかのぼる。",
+    "originCountries": ["VN"],
+    "originJa": "中部高原の研究所WASIが選び出した。",
+    "flavorJa": null,
+    "historyJa": "「TRS1」の4つの親のひとつ。さび病への強さと収穫量を兼ねそなえる。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Viほか「ベトナムのロブスタのゲノム」(PLOS ONE、2025年)",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0324988",
+        "fields": ["nameOriginal", "speciesId", "lineageJa", "originCountries", "originJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-tr14",
+    "nameJa": "TR14",
+    "nameOriginal": "TR14",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": "DNAでは、祖先のほとんどがアフリカのコンゴ盆地の系統にさかのぼる。",
+    "originCountries": ["VN"],
+    "originJa": "中部高原の研究所WASIが選び出した。",
+    "flavorJa": null,
+    "historyJa": "気候の変化に備えて出された新しい品種。実が遅く熟し、天候の変わりやすさによく耐えるので、近年とくに好まれている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Viほか「ベトナムのロブスタのゲノム」(PLOS ONE、2025年)",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0324988",
+        "fields": ["nameOriginal", "speciesId", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-tr15",
+    "nameJa": "TR15",
+    "nameOriginal": "TR15",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": "DNAでは、祖先のほとんどがアフリカのコンゴ盆地の系統にさかのぼる。",
+    "originCountries": ["VN"],
+    "originJa": "中部高原の研究所WASIが選び出した。",
+    "flavorJa": null,
+    "historyJa": "TR14とともに、変わる気候に合わせて世に出た。実の熟す時期が遅い。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Viほか「ベトナムのロブスタのゲノム」(PLOS ONE、2025年)",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0324988",
+        "fields": ["nameOriginal", "speciesId", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-trs1",
+    "nameJa": "TRS1",
+    "nameOriginal": "TRS1",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": ["variety-tr4", "variety-tr9", "variety-tr11", "variety-tr12"],
+    "lineageJa": "TR4、TR9、TR11、TR12の4つをかけ合わせて選ばれた。",
+    "originCountries": ["VN"],
+    "originJa": "中部高原の研究所WASIの品種。",
+    "flavorJa": null,
+    "historyJa": "挿し木や接ぎ木で増やすほかのTRの品種と違い、種から育てられる。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-nganda",
+    "nameJa": "ンガンダ",
+    "nameOriginal": "Nganda",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": "ウガンダの森のロブスタから、農家が選んできた。",
+    "originCountries": ["UG"],
+    "originJa": "ウガンダの農家が、何世紀もかけて野生の木をならしてきたと考えられている。",
+    "flavorJa": null,
+    "historyJa": "茂みのように横へ広がる。肥料や薬をあまり使わない畑に合い、広く育てられてきた。まっすぐ伸びる「エレクタ」とは自由にかけ合わさるので、国内のロブスタはとても多様になった。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-erecta",
+    "nameJa": "エレクタ",
+    "nameOriginal": "Erecta",
+    "aliases": ["Erect"],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["UG"],
+    "originJa": "1910年にインドネシアから届いた種が始まり。",
+    "flavorJa": null,
+    "historyJa": "まっすぐ上に伸び、小さくまとまる。育つのも実をつけるのも早く、ンガンダよりたくさんとれる。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-k7",
+    "nameJa": "K7",
+    "nameOriginal": "K7",
+    "aliases": ["K-7"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": "DNAの研究では、エチオピアとイエメンをつなぐ集まりに入り、SL34やSL14と近い。",
+    "originCountries": ["KE"],
+    "originJa": "ケニアで、1930年代に最初の改良品種のひとつとして世に出た。",
+    "flavorJa": "ケニアの研究機関の総説は、カップの品質がよいとしている。",
+    "historyJa": "さび病の一部の型と、実が傷む病気(CBD)に、ある程度耐える。その性質を買われ、「ルイル11」の父親側の木を作るときに使われた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Gichuruほか「ケニアのコーヒーさび病の総説」(Agronomy、2021年)",
+        "url": "https://www.mdpi.com/2073-4395/11/12/2590",
+        "fields": ["nameOriginal", "speciesId", "lineageJa", "originCountries", "originJa", "flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Montagnonほか「エチオピアとイエメンのアラビカ種の多様性」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/12/3203",
+        "fields": ["nameOriginal", "speciesId", "lineageJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-sl14",
+    "nameJa": "SL14",
+    "nameOriginal": "SL14",
+    "aliases": ["SL-14", "SL 14"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": "DNAの研究では、エチオピアとイエメンをつなぐ集まりに入る。南スーダンの野生の木と共通する特徴も見つかった。",
+    "originCountries": [],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "ウガンダ東部のエルゴン山で、SL28などとともに育てられている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Montagnonほか「エチオピアとイエメンのアラビカ種の多様性」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/12/3203",
+        "fields": ["nameOriginal", "speciesId", "lineageJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "南スーダンの野生のアラビカ種の論文(Frontiers in Sustainable Food Systems、2021年)",
+        "url": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2021.761611/full",
+        "fields": ["nameOriginal", "lineageJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Liebigほか「ウガンダの農家が見たアラビカ種の病害虫」(PLOS ONE、2016年)",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0159392",
+        "fields": ["nameOriginal", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-n39",
+    "nameJa": "N39",
+    "nameOriginal": "N39",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": [],
+    "originJa": null,
+    "flavorJa": "品質のよい品種として扱われている。",
+    "historyJa": "たくさんとれるが、病気には弱い。ケニアの「ルイル11」の父親側の木を作るとき、SL28などとともに、味と収穫量を足す役で使われた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Gichuruほか「ケニアのコーヒーさび病の総説」(Agronomy、2021年)",
+        "url": "https://www.mdpi.com/2073-4395/11/12/2590",
+        "fields": ["nameOriginal", "speciesId", "flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-tacri-1f",
+    "nameJa": "TaCRI 1F",
+    "nameOriginal": "TaCRI 1F",
+    "aliases": ["TaCRI1F"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": "いくつもの親をかけ合わせて作られた。",
+    "originCountries": ["TZ"],
+    "originJa": "タンザニア・コーヒー研究所(TaCRI)が2013年に発表した。",
+    "flavorJa": "カップの評価は「良い」とされる。",
+    "historyJa": "背は低く、たくさんとれる。さび病と、実が傷む病気(CBD)の両方に強い。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "NgureとWatanabe「協力して進めるコーヒーの品種改良」(Frontiers in Sustainable Food Systems、2024年)",
+        "url": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2024.1431849/full",
+        "fields": ["nameOriginal", "speciesId", "lineageJa", "originCountries", "originJa", "flavorJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-jackson-2-1257",
+    "nameJa": "ジャクソン2/1257",
+    "nameOriginal": "Jackson 2/1257",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": [],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "ルワンダ北部の調査では、農家の18%が育てていた。残りの82%が選んだ別の品種より、とれる量は少ない。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "NgangoとKim「ルワンダの小さなコーヒー農家の生産効率」(Agriculture、2019年)",
+        "url": "https://www.mdpi.com/2077-0472/9/7/161",
+        "fields": ["nameOriginal", "speciesId", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-744",
+    "nameJa": "744",
+    "nameOriginal": "744",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["ET"],
+    "originJa": "ジンマの農業研究所が1979〜80年に発表した。",
+    "flavorJa": null,
+    "historyJa": "木は横に開く形。試験場では、1ヘクタールで約1.7トンとれた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "MeleseとKolech「エチオピアのアラビカ種の育種の総説」(Sustainability、2021年)",
+        "url": "https://www.mdpi.com/2071-1050/13/19/10814",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-74110",
+    "nameJa": "74110",
+    "nameOriginal": "74110",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["ET"],
+    "originJa": "ジンマの農業研究所が1978〜79年に発表した。",
+    "flavorJa": null,
+    "historyJa": "木は小さくまとまる形。試験場では、1ヘクタールで約1.9トンとれた。乾燥に比較的強い組に入り、芽の出もよい。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "MeleseとKolech「エチオピアのアラビカ種の育種の総説」(Sustainability、2021年)",
+        "url": "https://www.mdpi.com/2071-1050/13/19/10814",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "エチオピアの9系統の乾燥への強さを比べた論文(Agriculture、2023年)",
+        "url": "https://www.mdpi.com/2077-0472/13/9/1754",
+        "fields": ["nameOriginal", "speciesId", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-74112",
+    "nameJa": "74112",
+    "nameOriginal": "74112",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["ET"],
+    "originJa": "ジンマの農業研究所が1978〜79年に発表した。",
+    "flavorJa": null,
+    "historyJa": "木は小さくまとまる形。試験場では、1ヘクタールで約1.8トンとれた。乾燥を与えた試験では、弱い品種よりよく育った。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "MeleseとKolech「エチオピアのアラビカ種の育種の総説」(Sustainability、2021年)",
+        "url": "https://www.mdpi.com/2071-1050/13/19/10814",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "エチオピアの9系統の乾燥への強さを比べた論文(Agriculture、2023年)",
+        "url": "https://www.mdpi.com/2077-0472/13/9/1754",
+        "fields": ["nameOriginal", "speciesId", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-74140",
+    "nameJa": "74140",
+    "nameOriginal": "74140",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["ET"],
+    "originJa": "ジンマの農業研究所が1978〜79年に発表した。",
+    "flavorJa": null,
+    "historyJa": "木は小さくまとまる形。試験場では、1ヘクタールで約2.0トンとれた。乾燥に比較的強い3つの品種のひとつ。種は速く、そろって芽を出した。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "MeleseとKolech「エチオピアのアラビカ種の育種の総説」(Sustainability、2021年)",
+        "url": "https://www.mdpi.com/2071-1050/13/19/10814",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "エチオピアの9系統の乾燥への強さを比べた論文(Agriculture、2023年)",
+        "url": "https://www.mdpi.com/2077-0472/13/9/1754",
+        "fields": ["nameOriginal", "speciesId", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-74158",
+    "nameJa": "74158",
+    "nameOriginal": "74158",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["ET"],
+    "originJa": "ジンマの農業研究所が1978〜79年に発表した。",
+    "flavorJa": null,
+    "historyJa": "木は小さくまとまる形。試験場では、1ヘクタールで約1.9トンとれた。乾燥にはやや敏感。2018年に出た雑種「ゲラ1」の親になった。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "MeleseとKolech「エチオピアのアラビカ種の育種の総説」(Sustainability、2021年)",
+        "url": "https://www.mdpi.com/2071-1050/13/19/10814",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "エチオピアの9系統の乾燥への強さを比べた論文(Agriculture、2023年)",
+        "url": "https://www.mdpi.com/2077-0472/13/9/1754",
+        "fields": ["nameOriginal", "speciesId", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-74165",
+    "nameJa": "74165",
+    "nameOriginal": "74165",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["ET"],
+    "originJa": "ジンマの農業研究所が1978〜79年に発表した。",
+    "flavorJa": null,
+    "historyJa": "木は小さくまとまる形。試験場では、1ヘクタールで約1.7トンとれた。種の芽の出方を比べた試験では、乾燥への強さが真ん中の組に入った。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "MeleseとKolech「エチオピアのアラビカ種の育種の総説」(Sustainability、2021年)",
+        "url": "https://www.mdpi.com/2071-1050/13/19/10814",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "エチオピアの9系統の乾燥への強さを比べた論文(Agriculture、2023年)",
+        "url": "https://www.mdpi.com/2077-0472/13/9/1754",
+        "fields": ["nameOriginal", "speciesId", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-75227",
+    "nameJa": "75227",
+    "nameOriginal": "75227",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["ET"],
+    "originJa": "ジンマの農業研究所が1980〜81年に発表した。",
+    "flavorJa": null,
+    "historyJa": "木は横に開く形。試験場では、1ヘクタールで約1.8トンとれた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "MeleseとKolech「エチオピアのアラビカ種の育種の総説」(Sustainability、2021年)",
+        "url": "https://www.mdpi.com/2071-1050/13/19/10814",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-dessu",
+    "nameJa": "デス",
+    "nameOriginal": "Dessu",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["ET"],
+    "originJa": "ジンマの農業研究所が1982年に発表した。",
+    "flavorJa": null,
+    "historyJa": "木は横に開く形。試験場では、1ヘクタールで約2トンとれた。さび病に強く、病気の試験では比べる基準の品種に使われる。雑種「アバブナ」と「メルコCH2」の親でもある。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "MeleseとKolech「エチオピアのアラビカ種の育種の総説」(Sustainability、2021年)",
+        "url": "https://www.mdpi.com/2071-1050/13/19/10814",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "エチオピアでさび病と立ち枯れ病への強さを比べた論文(Frontiers in Plant Science、2025年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1560091/full",
+        "fields": ["nameOriginal", "speciesId", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-ababuna",
+    "nameJa": "アバブナ",
+    "nameOriginal": "Ababuna",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-dessu"],
+    "lineageJa": "「741」とデスのかけ合わせ。",
+    "originCountries": ["ET"],
+    "originJa": "ジンマの農業研究所が1997年に発表した。",
+    "flavorJa": null,
+    "historyJa": "エチオピアで早く出た雑種のひとつ。育てやすさがまさり、それまでの純系の品種より農家に喜ばれた。試験場では1ヘクタールで約2.4トン、農家の畑でも約1.6トンとれた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "MeleseとKolech「エチオピアのアラビカ種の育種の総説」(Sustainability、2021年)",
+        "url": "https://www.mdpi.com/2071-1050/13/19/10814",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-melko-ch2",
+    "nameJa": "メルコCH2",
+    "nameOriginal": "Melko-CH2",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-dessu"],
+    "lineageJa": "「7395」とデスのかけ合わせ。",
+    "originCountries": ["ET"],
+    "originJa": "ジンマの農業研究所が1997年に発表した。",
+    "flavorJa": null,
+    "historyJa": "アバブナと同じ年に出た雑種。試験場では1ヘクタールで約2.4トンとれ、農家の畑では約1.3トンだった。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "MeleseとKolech「エチオピアのアラビカ種の育種の総説」(Sustainability、2021年)",
+        "url": "https://www.mdpi.com/2071-1050/13/19/10814",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-gawe",
+    "nameJa": "ガウェ",
+    "nameOriginal": "Gawe",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": "かけ合わせで作られた雑種。親の名前は、読んだ資料にない。",
+    "originCountries": ["ET"],
+    "originJa": "ジンマの農業研究所が2002年に発表した。",
+    "flavorJa": null,
+    "historyJa": "1997年のアバブナ、メルコCH2に続く雑種。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "MeleseとKolech「エチオピアのアラビカ種の育種の総説」(Sustainability、2021年)",
+        "url": "https://www.mdpi.com/2071-1050/13/19/10814",
+        "fields": ["nameOriginal", "speciesId", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-eiar-50-ch",
+    "nameJa": "EIAR 50/CH",
+    "nameOriginal": "EIAR 50/CH",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["ET"],
+    "originJa": "ジンマの農業研究所が2016年に発表した。",
+    "flavorJa": null,
+    "historyJa": "試験場では、1ヘクタールで約2.1トンとれた。名前の「EIAR」は、エチオピア農業研究機構のこと。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "MeleseとKolech「エチオピアのアラビカ種の育種の総説」(Sustainability、2021年)",
+        "url": "https://www.mdpi.com/2071-1050/13/19/10814",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-melko-ibsitu",
+    "nameJa": "メルコ・イブシトゥ",
+    "nameOriginal": "Melko-Ibsitu",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["ET"],
+    "originJa": "ジンマの農業研究所が2016年に発表した。",
+    "flavorJa": null,
+    "historyJa": "試験場では、1ヘクタールで約1.9トンとれた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "MeleseとKolech「エチオピアのアラビカ種の育種の総説」(Sustainability、2021年)",
+        "url": "https://www.mdpi.com/2071-1050/13/19/10814",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-tepihc5",
+    "nameJa": "テピHC5",
+    "nameOriginal": "TepiHC5",
+    "aliases": ["Tepi HC5"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["ET"],
+    "originJa": "ジンマの農業研究所が2016年に発表した。",
+    "flavorJa": null,
+    "historyJa": "試験場でとれた量は1ヘクタールで約2トンで、同じ年に出た3つの品種の中では真ん中。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "MeleseとKolech「エチオピアのアラビカ種の育種の総説」(Sustainability、2021年)",
+        "url": "https://www.mdpi.com/2071-1050/13/19/10814",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-pink-bourbon",
+    "nameJa": "ピンクブルボン",
+    "nameOriginal": "Pink Bourbon",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": "名前に「ブルボン」とつくが、DNAの研究では、はっきりとエチオピアの流れをくむ品種とされる。",
+    "originCountries": [],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": null,
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Montagnonほか「エチオピアとイエメンのアラビカ種の多様性」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/12/3203",
+        "fields": ["nameOriginal", "speciesId", "lineageJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-chiroso",
+    "nameJa": "チロソ",
+    "nameOriginal": "Chiroso",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": "DNAの研究では、ゲイシャと同じく、はっきりとエチオピアの流れをくむ品種とされる。",
+    "originCountries": [],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": null,
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Montagnonほか「エチオピアとイエメンのアラビカ種の多様性」(Agronomy、2022年)",
+        "url": "https://www.mdpi.com/2073-4395/12/12/3203",
+        "fields": ["nameOriginal", "speciesId", "lineageJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-conilon",
+    "nameJa": "コニロン",
+    "nameOriginal": "Conilon",
+    "aliases": ["kouillou"],
+    "kind": "group",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": "ギニア系とコンゴ系のロブスタが混じって生まれたと考えられている。",
+    "originCountries": [],
+    "originJa": "ブラジルに来る前に、2つの系統が混じったとみられる。1900年代の初めに、エスピリトサント州へ持ち込まれた。",
+    "flavorJa": null,
+    "historyJa": "ブラジルでは、カネフォラ種の呼び名としても使われる。1970年代に、さび病と1975年の霜でアラビカ種が傷んだあと、急に広まった。背の高さや実の時期などは、ギニア系とコンゴ系の中間にあたる。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "lineageJa", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "コニロンに与える窒素肥料を比べた論文(Coffee Science)の要旨",
+        "url": "https://coffeescience.ufla.br/index.php/Coffeescience/article/view/1268",
+        "fields": ["nameOriginal"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-vitoria-incaper-8142",
+    "nameJa": "ヴィトリア・インカペル8142",
+    "nameOriginal": "Vitória Incaper 8142",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": ["variety-conilon"],
+    "lineageJa": "コニロンの、挿し木や接ぎ木で増やす品種。",
+    "originCountries": ["BR"],
+    "originJa": "エスピリトサント州の研究機関(Incaper)が発表した。",
+    "flavorJa": null,
+    "historyJa": "肥料の種類を変えて、育ち方を比べる研究にも使われている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "コニロンに与える窒素肥料を比べた論文(Coffee Science)の要旨",
+        "url": "https://coffeescience.ufla.br/index.php/Coffeescience/article/view/1268",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-diamante-es8112",
+    "nameJa": "ジアマンテES8112",
+    "nameOriginal": "Diamante ES8112",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": ["variety-conilon"],
+    "lineageJa": "コニロンの品種。2,000本を超える木を、20年かけて比べた中から選ばれた。",
+    "originCountries": ["BR"],
+    "originJa": "エスピリトサント州の研究機関(Incaper)が発表した。",
+    "flavorJa": null,
+    "historyJa": "同じ取り組みから生まれた仲間に、ジェキチバ、センテナリア、マリランジアがある。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-es8122-jequitiba",
+    "nameJa": "ES8122ジェキチバ",
+    "nameOriginal": "ES8122 Jequitibá",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": ["variety-conilon"],
+    "lineageJa": "コニロンの品種。2,000本を超える木を、20年かけて比べた中から選ばれた。",
+    "originCountries": ["BR"],
+    "originJa": "エスピリトサント州の研究機関(Incaper)が発表した。",
+    "flavorJa": null,
+    "historyJa": "育つ勢い、収穫量、病気や乾燥への強さを目指して選ばれた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-centenaria-es8132",
+    "nameJa": "センテナリアES8132",
+    "nameOriginal": "Centenária ES8132",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": ["variety-conilon"],
+    "lineageJa": "コニロンの品種。2,000本を超える木を、20年かけて比べた中から選ばれた。",
+    "originCountries": ["BR"],
+    "originJa": "エスピリトサント州の研究機関(Incaper)が発表した。",
+    "flavorJa": null,
+    "historyJa": "州の農家に広く取り入れられた品種のひとつ。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-marilandia-es8143",
+    "nameJa": "マリランジアES8143",
+    "nameOriginal": "Marilândia ES8143",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": ["variety-conilon"],
+    "lineageJa": "コニロンの品種。12種類の木をひと組にしている。",
+    "originCountries": ["BR"],
+    "originJa": "エスピリトサント州の研究機関(Incaper)が発表した。",
+    "flavorJa": null,
+    "historyJa": "乾燥に強く、よくとれる。もとの産地よりずっと高い、標高1,050mの内陸のセラードでも、水をまいて育てる試験が行われた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Da Silvaほか「セラードで育てたコニロンのクローン」(Agronomy、2025年)",
+        "url": "https://www.mdpi.com/2073-4395/15/11/2491",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-emcaper-8151-robusta-tropical",
+    "nameJa": "EMCAPER 8151ロブスタ・トロピカル",
+    "nameOriginal": "EMCAPER 8151 Robusta Tropical",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["BR"],
+    "originJa": "エスピリトサント州の研究機関(Incaper)が発表した。",
+    "flavorJa": null,
+    "historyJa": "種で増やせるロブスタ。挿し木や接ぎ木の苗を買いにくい、小さな農家のために作られた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-apoata-iac-2258",
+    "nameJa": "アポアタンIAC2258",
+    "nameOriginal": "Apoatã IAC 2258",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["BR"],
+    "originJa": "サンパウロ州のカンピーナス農業研究所(IAC)の品種。",
+    "flavorJa": null,
+    "historyJa": "根を傷める小さな虫(センチュウ)に強く、接ぎ木の土台として使われる。サンパウロ州やミナスジェライス州など、虫の多い畑をよみがえらせた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-25"
+  }
+]
