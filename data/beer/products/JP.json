@@ -312,5 +312,277 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-kirin-heartland",
+    "nameJa": "ハートランドビール",
+    "nameOriginal": "ハートランドビール",
+    "aliases": ["ハートランド", "Heartland Beer"],
+    "breweryId": "brewery-jp-kirin",
+    "styleId": "style-pilsner",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "麦のうまみに、ホップのおだやかな香りが寄り添うピルスナー。原料を麦、ホップ、水に絞り、米やコーンは加えない。1986年9月に発売された。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "キリンジャーナル「ビールの世界 ピルスナー」",
+        "url": "https://www.kirin.co.jp/journal/alcohol/stories/20231226_01/",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "キリンホールディングス「沿革 1950年〜1989年」",
+        "url": "https://www.kirinholdings.com/jp/company/history/1950_1989/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-kirin-classic-lager",
+    "nameJa": "キリン クラシックラガー",
+    "nameOriginal": "キリン クラシックラガー",
+    "aliases": ["クラシックラガー", "Kirin Classic Lager"],
+    "breweryId": "brewery-jp-kirin",
+    "styleId": "style-pilsner",
+    "abv": { "value": 4.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "1965年ごろのキリンラガービールの味を、当時と同じく熱処理をする造り方で再現したビール。コクと苦味を大切にしている。原料は、麦芽とホップのほかに、米、コーン、スターチ。度数は、今のキリンラガービールより0.5ポイント低い。2001年3月に発売された。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "キリンの公式サイト「キリンラガービール 商品ラインナップ」",
+        "url": "https://www.kirin.co.jp/alcohol/beer/lager/lineup/",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "キリンビール大学「ジャーマン・ピルスナー」",
+        "url": "https://www.kirin.co.jp/alcohol/beer/daigaku/ZMG/dst/no77/",
+        "fields": ["styleId"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "キリンホールディングス「沿革 2000年〜2009年」",
+        "url": "https://www.kirinholdings.com/jp/company/history/2000_2009/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-indo-no-aooni",
+    "nameJa": "インドの青鬼",
+    "nameOriginal": "インドの青鬼",
+    "aliases": ["青鬼", "Indo no Aooni"],
+    "breweryId": "brewery-jp-yoho",
+    "styleId": "style-india-pale-ale",
+    "abv": { "value": 7, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ホップを惜しみなく使った、強い苦味のIPA。グレープフルーツを思わせる香りが立つ。苦味の数値(IBU)は60で、同じ醸造所の「よなよなエール」の35を大きく上回る。2019年に、審査会「ジャパン・グレート・ビア・アワーズ」で金賞を受けた。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ヤッホーブルーイングの公式サイト「インドの青鬼」",
+        "url": "https://yohobrewing.com/products/indonoaooni",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ヤッホーブルーイングの公式サイト「よなよなエール」",
+        "url": "https://yohobrewing.com/products/yonayonaale",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-suiyoubi-no-neko",
+    "nameJa": "水曜日のネコ",
+    "nameOriginal": "水曜日のネコ",
+    "aliases": ["Suiyoubi no Neko"],
+    "breweryId": "brewery-jp-yoho",
+    "styleId": "style-witbier",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ベルギー生まれの白いビール、ベルジャン・ホワイトを手本にしたエール。小麦の麦芽でやわらかな口当たりにし、オレンジの皮とコリアンダーの種で、さわやかな香りと軽い酸味を出す。苦味の数値(IBU)は11と低い。日本での品目は、ビールではなく発泡酒。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ヤッホーブルーイングの公式サイト「水曜日のネコ」",
+        "url": "https://yohobrewing.com/products/suiyoubinoneko",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-coedo-ruri",
+    "nameJa": "COEDO 瑠璃",
+    "nameOriginal": "瑠璃 -Ruri-",
+    "aliases": ["コエド 瑠璃", "るり"],
+    "breweryId": "brewery-jp-coedo",
+    "styleId": "style-pilsner",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "澄んだ金色に白い泡がのる、口当たりの軽いピルスナー。軽いだけでなく、ホップの香りと苦味にも厚みがあり、料理を選ばない。名前は、透き通った見た目を瑠璃にたとえたもの。原料は麦芽とホップだけ。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "コエドブルワリーの公式サイト「COEDOのこだわりと商品」",
+        "url": "https://coedobrewery.com/pages/beer",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-coedo-shikkoku",
+    "nameJa": "COEDO 漆黒",
+    "nameOriginal": "漆黒 -Shikkoku-",
+    "aliases": ["コエド 漆黒", "しっこく"],
+    "breweryId": "brewery-jp-coedo",
+    "styleId": null,
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "長く寝かせて造る黒いラガー。黒い麦芽2種類と、ほかの麦芽を組み合わせ、まろやかなのに重くない味にしている。泡は茶色がかった白で、きめが細かい。醸造所は、型を「ブラックラガー」と呼んでいる。名前は、つやのある深い黒を表す日本語から付けた。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "コエドブルワリーの公式サイト「COEDOのこだわりと商品」",
+        "url": "https://coedobrewery.com/pages/beer",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-sankt-gallen-imperial-chocolate-stout",
+    "nameJa": "サンクトガーレン インペリアルチョコレートスタウト",
+    "nameOriginal": "Imperial Chocolate Stout",
+    "aliases": ["インペリアルチョコレートスタウト"],
+    "breweryId": "brewery-jp-sankt-gallen",
+    "styleId": "style-imperial-stout",
+    "abv": { "value": 9, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ビターチョコレートのような味わいの、とても濃い黒ビール。泡まで黒い。チョコレートそのものは入っておらず、原材料は麦芽とホップだけ。仕込みに使う材料の量は、一般的な黒ビールのおよそ3倍。昔のロシア皇帝に贈られたと伝わる、インペリアル・スタウトの型に沿って造る。苦味の数値(IBU)は47。冷蔵すれば、2年かけて熟成を楽しめる。",
+    "availability": "seasonal",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "サンクトガーレンの公式サイト「インペリアルチョコレートスタウト」",
+        "url": "https://www.sanktgallenbrewery.com/beers/imperial-chocolate-stout.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "サンクトガーレンの公式サイト「ビールラインナップ」",
+        "url": "https://www.sanktgallenbrewery.com/beers/",
+        "fields": ["availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-baird-kurofune-porter",
+    "nameJa": "黒船ポーター",
+    "nameOriginal": "Kurofune Porter",
+    "aliases": ["ベアードビール 黒船ポーター", "くろふねポーター"],
+    "breweryId": "brewery-jp-baird",
+    "styleId": "style-porter",
+    "abv": { "value": 6, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "チョコレートとコーヒーを思わせるほろ苦さがあり、舌ざわりのなめらかなポーター。醸造所を開いた造り手が、ごく初期に考えたビールのひとつ。日本の氷砂糖も原料に使う。苦味の数値(IBU)は35。名前は、19世紀に日本へ開国を迫ったアメリカの軍艦から。同じ世紀の半ばに、イギリスで人気だった型であることにも掛けている。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ベアードビールの公式サイト「Kurofune Porter」",
+        "url": "https://bairdbeer.com/products/kurofune-porter",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-baeren-schwarz",
+    "nameJa": "ベアレン シュバルツ",
+    "nameOriginal": "シュバルツ",
+    "aliases": ["ベアレンシュバルツ", "Schwarz"],
+    "breweryId": "brewery-jp-baeren",
+    "styleId": "style-schwarzbier",
+    "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "色は深い黒でも、後味が軽く、飲みやすいラガー。焙煎した麦の香ばしさは、ほどよく効かせてある。原料は麦芽とホップだけ。名前は、ドイツ語で「黒」のこと。ドイツで開かれた国際的な審査会で、世界一に選ばれたと紹介している。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ベアレン醸造所の公式通販「シュバルツ」",
+        "url": "https://baeren.jp/products/schwarz",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-minoh-w-ipa",
+    "nameJa": "箕面ビール W-IPA",
+    "nameOriginal": "W-IPA",
+    "aliases": ["箕面W-IPA", "MINOH BEER W-IPA"],
+    "breweryId": "brewery-jp-minoh",
+    "styleId": "style-strong-ale",
+    "abv": { "value": 9, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "麦芽もホップも、ふつうの2.5倍使って仕込む、濃くて強いエール。アメリカ産ホップの香りと苦味に、麦芽の厚い味が重なる。名前にはIPAと付くが、醸造所はストロングエールと説明している。冷やしすぎず、温度による変化を楽しみながら、食後にゆっくり飲むのがすすめ。2017年に、審査会「International Brewing Awards」で金賞を受けた。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "箕面ビールの公式サイト「W-IPA」",
+        "url": "https://www.minoh-beer.jp/products/w-ipa/",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "箕面ビールの公式サイト「商品紹介」",
+        "url": "https://www.minoh-beer.jp/products/",
+        "fields": ["availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
   }
 ]

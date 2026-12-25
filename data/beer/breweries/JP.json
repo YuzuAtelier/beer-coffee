@@ -280,5 +280,35 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-minoh",
+    "nameJa": "箕面ビール",
+    "nameOriginal": "箕面ビール",
+    "aliases": ["MINOH BEER", "箕面ブリュワリー", "エイ.ジェイ.アイ.ビア"],
+    "country": "JP",
+    "regionJa": "大阪府箕面市",
+    "type": "craft",
+    "foundedYear": 1996,
+    "officialUrl": "https://www.minoh-beer.jp/",
+    "descriptionJa": "滝と紅葉で知られる、大阪の箕面にある醸造所。会社は1996年に設立され、今の代表の父が土地を選んで、1997年に醸造を始めた。熱処理もろ過もせず、酵母が生きたまま出荷する。特別な日ではなく、ふだんの暮らしで飲まれるビールを目指している。定番のほかに、地元の柚子や、近くで採れる果物を使った季節のビールも造る。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "箕面ビールの公式サイト「会社情報」",
+        "url": "https://www.minoh-beer.jp/company/",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "foundedYear", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "箕面ビールの公式サイト「箕面ビールについて」",
+        "url": "https://www.minoh-beer.jp/about/",
+        "fields": ["type", "descriptionJa", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
   }
 ]
