@@ -1,7 +1,7 @@
 # 017_Beer&Coffee — 世界のビールとコーヒー豆の図鑑アプリ
 
 世界のビール(クラフト含む)とコーヒー豆を、種類・度数・風味・産地・背景から調べられる個人用アプリです。
-図鑑の画面とデータはでき始めていて、項目を少しずつ増やしています。進み具合は `docs/DECISIONS.md` の「全体のステップと進捗」にあります。
+図鑑は https://yuzuatelier.github.io/beer-coffee/ で開けます。項目は少しずつ増やしています。進み具合は `docs/DECISIONS.md` の「全体のステップと進捗」にあります。
 
 ## フォルダの中身
 
@@ -75,7 +75,7 @@ node tools/validate.mjs
 ## 決まっていること
 
 - アプリの表示名は「世界のビール&コーヒー豆図鑑」
-- 置き場所はGitHub Pages(公開)
+- 置き場所はGitHub Pages(公開)。リポジトリは https://github.com/YuzuAtelier/beer-coffee
 - 個人用。営利目的では使わない
 - 完全無料。有料APIやAPIキーは使わない
 - スマホ中心のWebアプリ(PWA)。一度読み込めばオフラインでも使える
@@ -85,7 +85,6 @@ node tools/validate.mjs
 
 ## まだ決まっていないこと
 
-- GitHubのリポジトリ名(案:`beer-coffee`。作成前に確認)
 - Open Food Factsのデータを使うか(最初は使わない)
 
 詳しくは `docs/DECISIONS.md` の「未決定」を見てください。
