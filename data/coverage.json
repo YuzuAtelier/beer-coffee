@@ -1,7 +1,9 @@
 {
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "files": [
     "data/beer/styles.json",
+    "data/beer/breweries/JP.json",
+    "data/beer/products/JP.json",
     "data/coffee/origins.json",
     "data/coffee/processes.json",
     "data/coffee/varieties.json"
@@ -251,6 +253,52 @@
         {"id":"style-bia-hoi","kind":"term","group":"style-term","nameJa":"ビア・ホイ(ベトナムの生ビール)","nameOriginal":"bia hơi","provisionalNameJa":false,"basis":{"level":"wikidata","ref":"Q135988488"},"status":"unconfirmed"},
         {"id":"style-munchner-bier","kind":"term","group":"style-term","nameJa":"ミュンヘンのビール","nameOriginal":"Münchner Bier","provisionalNameJa":false,"basis":{"level":"wikidata","ref":"Q1958940"},"status":"verified"},
         {"id":"style-bavarian-beer","kind":"term","group":"style-term","nameJa":"バイエルンのビール","nameOriginal":"Bavarian beer","provisionalNameJa":false,"basis":{"level":"wikidata","ref":"Q47508607"},"status":"verified"}
+      ]
+    },
+    "beer.products": {
+      "labelJa": "ビールの銘柄",
+      "groups": [
+        {"id":"beer-jp","labelJa":"日本","noteJa":"ビール酒造組合に入る大手5社と、クラフトの醸造所7社から選んだ。まだ途中で、これから増える","evidence":[{"level":"original","sourceId":"official-site","name":"ビール酒造組合「会員名簿」(大手5社)","url":"https://www.brewers.or.jp/outline/mebo.html"},{"level":"original","sourceId":"official-site","name":"キリンの公式サイト「ビール・発泡酒」","url":"https://www.kirin.co.jp/alcohol/beer/"},{"level":"original","sourceId":"official-site","name":"キリンの公式サイト「キリンラガービール 商品ラインナップ」","url":"https://www.kirin.co.jp/alcohol/beer/lager/lineup/"},{"level":"original","sourceId":"official-site","name":"キリンジャーナル「ビールの世界 ピルスナー」","url":"https://www.kirin.co.jp/journal/alcohol/stories/20231226_01/"},{"level":"original","sourceId":"official-site","name":"サッポロビールの公式サイト「黒ラベルの歴史」","url":"https://www.sapporobeer.jp/kurolabel/history/"},{"level":"original","sourceId":"official-site","name":"オリオンビールの公式サイト「会社沿革」","url":"https://www.orionbeer.co.jp/company/history2.html"},{"level":"original","sourceId":"official-site","name":"ヤッホーブルーイングの公式サイト「クラフトビール一覧」","url":"https://yohobrewing.com/products/"},{"level":"original","sourceId":"official-site","name":"コエドブルワリーの公式サイト「COEDOのこだわりと商品」","url":"https://coedobrewery.com/pages/beer"},{"level":"original","sourceId":"official-site","name":"箕面ビールの公式サイト「商品紹介」","url":"https://www.minoh-beer.jp/products/"},{"level":"original","sourceId":"official-site","name":"サンクトガーレンの公式サイト「ビールラインナップ」","url":"https://www.sanktgallenbrewery.com/beers/"},{"level":"original","sourceId":"official-site","name":"ベアードビールの公式サイト「Kurofune Porter」","url":"https://bairdbeer.com/products/kurofune-porter"},{"level":"original","sourceId":"official-site","name":"ベアレン醸造所の公式サイト「商品のご紹介」","url":"https://www.baerenbier.co.jp/ourbeer/"},{"level":"secondary","sourceId":"news-article","name":"検索結果の要約だけ(原本は未確認)","url":null}]}
+      ],
+      "targets": [
+        {"id":"beer-jp-kirin-ichiban-shibori","kind":"beer","group":"beer-jp","country":"JP","nameJa":"キリン一番搾り生ビール","nameOriginal":"キリン一番搾り生ビール","provisionalNameJa":false,"basis":{"level":"original","ref":null},"status":"verified"},
+        {"id":"beer-jp-kirin-lager","kind":"beer","group":"beer-jp","country":"JP","nameJa":"キリンラガービール","nameOriginal":"キリンラガービール","provisionalNameJa":false,"basis":{"level":"original","ref":null},"status":"verified"},
+        {"id":"beer-jp-sapporo-black-label","kind":"beer","group":"beer-jp","country":"JP","nameJa":"サッポロ生ビール黒ラベル","nameOriginal":"サッポロ生ビール黒ラベル","provisionalNameJa":false,"basis":{"level":"original","ref":null},"status":"verified"},
+        {"id":"beer-jp-yebisu","kind":"beer","group":"beer-jp","country":"JP","nameJa":"ヱビスビール","nameOriginal":"ヱビスビール","provisionalNameJa":false,"basis":{"level":"original","ref":null},"status":"verified"},
+        {"id":"beer-jp-orion-the-draft","kind":"beer","group":"beer-jp","country":"JP","nameJa":"オリオン ザ・ドラフト","nameOriginal":"オリオン ザ・ドラフト","provisionalNameJa":false,"basis":{"level":"original","ref":null},"status":"verified"},
+        {"id":"beer-jp-yona-yona-ale","kind":"beer","group":"beer-jp","country":"JP","nameJa":"よなよなエール","nameOriginal":"よなよなエール","provisionalNameJa":false,"basis":{"level":"original","ref":null},"status":"verified"},
+        {"id":"beer-jp-coedo-beniaka","kind":"beer","group":"beer-jp","country":"JP","nameJa":"COEDO 紅赤","nameOriginal":"紅赤 -Beniaka-","provisionalNameJa":false,"basis":{"level":"original","ref":null},"status":"verified"},
+        {"id":"beer-jp-sankt-gallen-golden-ale","kind":"beer","group":"beer-jp","country":"JP","nameJa":"サンクトガーレン ゴールデンエール","nameOriginal":"Golden Ale","provisionalNameJa":false,"basis":{"level":"original","ref":null},"status":"verified"},
+        {"id":"beer-jp-baird-shimaguni-stout","kind":"beer","group":"beer-jp","country":"JP","nameJa":"島国スタウト","nameOriginal":"Shimaguni Stout","provisionalNameJa":true,"basis":{"level":"original","ref":null},"status":"verified"},
+        {"id":"beer-jp-baeren-classic","kind":"beer","group":"beer-jp","country":"JP","nameJa":"ベアレン クラシック","nameOriginal":"クラシック","provisionalNameJa":false,"basis":{"level":"original","ref":null},"status":"verified"},
+        {"id":"beer-jp-asahi-super-dry","kind":"beer","group":"beer-jp","country":"JP","nameJa":"アサヒスーパードライ","nameOriginal":"アサヒスーパードライ","provisionalNameJa":false,"basis":{"level":"original","ref":null,"noteJa":"公式サイトが自動の閲覧を断っているため、調べていない"},"status":"unconfirmed"},
+        {"id":"beer-jp-suntory-premium-malts","kind":"beer","group":"beer-jp","country":"JP","nameJa":"ザ・プレミアム・モルツ","nameOriginal":"ザ・プレミアム・モルツ","provisionalNameJa":false,"basis":{"level":"secondary","ref":null,"noteJa":"公式サイトが自動の閲覧を断っているため、調べていない"},"status":"unconfirmed"},
+        {"id":"beer-jp-kirin-classic-lager","kind":"beer","group":"beer-jp","country":"JP","nameJa":"キリン クラシックラガー","nameOriginal":"キリン クラシックラガー","provisionalNameJa":false,"basis":{"level":"original","ref":null},"status":"unconfirmed"},
+        {"id":"beer-jp-kirin-heartland","kind":"beer","group":"beer-jp","country":"JP","nameJa":"ハートランドビール","nameOriginal":"ハートランドビール","provisionalNameJa":false,"basis":{"level":"original","ref":null},"status":"unconfirmed"},
+        {"id":"beer-jp-kirin-harekaze","kind":"beer","group":"beer-jp","country":"JP","nameJa":"キリンビール 晴れ風","nameOriginal":"キリンビール 晴れ風","provisionalNameJa":false,"basis":{"level":"original","ref":null},"status":"unconfirmed"},
+        {"id":"beer-jp-sapporo-lager","kind":"beer","group":"beer-jp","country":"JP","nameJa":"サッポロラガービール","nameOriginal":"サッポロラガービール","provisionalNameJa":false,"basis":{"level":"original","ref":null},"status":"unconfirmed"},
+        {"id":"beer-jp-orion-the-premium","kind":"beer","group":"beer-jp","country":"JP","nameJa":"オリオン ザ・プレミアム","nameOriginal":"オリオン ザ・プレミアム","provisionalNameJa":false,"basis":{"level":"original","ref":null},"status":"unconfirmed"},
+        {"id":"beer-jp-orion-75beer","kind":"beer","group":"beer-jp","country":"JP","nameJa":"75BEER","nameOriginal":"75BEER","provisionalNameJa":false,"basis":{"level":"original","ref":null},"status":"unconfirmed"},
+        {"id":"beer-jp-hitachino-nest-white-ale","kind":"beer","group":"beer-jp","country":"JP","nameJa":"常陸野ネストビール ホワイトエール","nameOriginal":"常陸野ネストビール ホワイトエール","provisionalNameJa":false,"basis":{"level":"secondary","ref":null,"noteJa":"公式サイトに年齢の確認があるため、出典にしていない"},"status":"unconfirmed"},
+        {"id":"beer-jp-minoh-stout","kind":"beer","group":"beer-jp","country":"JP","nameJa":"箕面ビール スタウト","nameOriginal":"スタウト","provisionalNameJa":false,"basis":{"level":"original","ref":null,"noteJa":"度数が、年齢の確認がある通販サイトにしかない"},"status":"unconfirmed"},
+        {"id":"beer-jp-minoh-pilsner","kind":"beer","group":"beer-jp","country":"JP","nameJa":"箕面ビール ピルスナー","nameOriginal":"ピルスナー","provisionalNameJa":false,"basis":{"level":"original","ref":null},"status":"unconfirmed"},
+        {"id":"beer-jp-minoh-w-ipa","kind":"beer","group":"beer-jp","country":"JP","nameJa":"箕面ビール W-IPA","nameOriginal":"W-IPA","provisionalNameJa":false,"basis":{"level":"original","ref":null},"status":"unconfirmed"},
+        {"id":"beer-jp-indo-no-aooni","kind":"beer","group":"beer-jp","country":"JP","nameJa":"インドの青鬼","nameOriginal":"インドの青鬼","provisionalNameJa":false,"basis":{"level":"original","ref":null},"status":"unconfirmed"},
+        {"id":"beer-jp-suiyoubi-no-neko","kind":"beer","group":"beer-jp","country":"JP","nameJa":"水曜日のネコ","nameOriginal":"水曜日のネコ","provisionalNameJa":false,"basis":{"level":"original","ref":null},"status":"unconfirmed"},
+        {"id":"beer-jp-boku-beer-kimi-beer","kind":"beer","group":"beer-jp","country":"JP","nameJa":"僕ビール君ビール","nameOriginal":"僕ビール君ビール","provisionalNameJa":false,"basis":{"level":"original","ref":null},"status":"unconfirmed"},
+        {"id":"beer-jp-ginga-kogen-wheat","kind":"beer","group":"beer-jp","country":"JP","nameJa":"銀河高原ビール 小麦のビール","nameOriginal":"銀河高原ビール 小麦のビール","provisionalNameJa":false,"basis":{"level":"original","ref":null},"status":"unconfirmed"},
+        {"id":"beer-jp-coedo-ruri","kind":"beer","group":"beer-jp","country":"JP","nameJa":"COEDO 瑠璃","nameOriginal":"瑠璃 -Ruri-","provisionalNameJa":false,"basis":{"level":"original","ref":null},"status":"unconfirmed"},
+        {"id":"beer-jp-coedo-kyara","kind":"beer","group":"beer-jp","country":"JP","nameJa":"COEDO 伽羅","nameOriginal":"伽羅 -Kyara-","provisionalNameJa":false,"basis":{"level":"original","ref":null},"status":"unconfirmed"},
+        {"id":"beer-jp-coedo-shikkoku","kind":"beer","group":"beer-jp","country":"JP","nameJa":"COEDO 漆黒","nameOriginal":"漆黒 -Shikkoku-","provisionalNameJa":false,"basis":{"level":"original","ref":null},"status":"unconfirmed"},
+        {"id":"beer-jp-coedo-shiro","kind":"beer","group":"beer-jp","country":"JP","nameJa":"COEDO 白","nameOriginal":"白 -Shiro-","provisionalNameJa":false,"basis":{"level":"original","ref":null},"status":"unconfirmed"},
+        {"id":"beer-jp-coedo-marihana","kind":"beer","group":"beer-jp","country":"JP","nameJa":"COEDO 毬花","nameOriginal":"毬花 -Marihana-","provisionalNameJa":false,"basis":{"level":"original","ref":null},"status":"unconfirmed"},
+        {"id":"beer-jp-sankt-gallen-amber-ale","kind":"beer","group":"beer-jp","country":"JP","nameJa":"サンクトガーレン アンバーエール","nameOriginal":"Amber Ale","provisionalNameJa":false,"basis":{"level":"original","ref":null},"status":"unconfirmed"},
+        {"id":"beer-jp-sankt-gallen-pale-ale","kind":"beer","group":"beer-jp","country":"JP","nameJa":"サンクトガーレン ペールエール","nameOriginal":"Pale Ale","provisionalNameJa":false,"basis":{"level":"original","ref":null},"status":"unconfirmed"},
+        {"id":"beer-jp-sankt-gallen-imperial-chocolate-stout","kind":"beer","group":"beer-jp","country":"JP","nameJa":"サンクトガーレン インペリアルチョコレートスタウト","nameOriginal":"インペリアルチョコレートスタウト","provisionalNameJa":false,"basis":{"level":"original","ref":null},"status":"unconfirmed"},
+        {"id":"beer-jp-baird-rising-sun-pale-ale","kind":"beer","group":"beer-jp","country":"JP","nameJa":"ライジングサン・ペールエール","nameOriginal":"Rising Sun Pale Ale","provisionalNameJa":true,"basis":{"level":"original","ref":null},"status":"unconfirmed"},
+        {"id":"beer-jp-baird-kurofune-porter","kind":"beer","group":"beer-jp","country":"JP","nameJa":"黒船ポーター","nameOriginal":"Kurofune Porter","provisionalNameJa":true,"basis":{"level":"original","ref":null},"status":"unconfirmed"},
+        {"id":"beer-jp-baeren-schwarz","kind":"beer","group":"beer-jp","country":"JP","nameJa":"ベアレン シュバルツ","nameOriginal":"シュバルツ","provisionalNameJa":false,"basis":{"level":"original","ref":null},"status":"unconfirmed"},
+        {"id":"beer-jp-baeren-weizen","kind":"beer","group":"beer-jp","country":"JP","nameJa":"ベアレン ヴァイツェン","nameOriginal":"ヴァイツェン","provisionalNameJa":false,"basis":{"level":"original","ref":null},"status":"unconfirmed"}
       ]
     },
     "coffee.countries": {

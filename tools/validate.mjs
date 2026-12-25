@@ -122,8 +122,9 @@ const ID_RE = {
 // 対象一覧(coverage.json)の分野と、図鑑データの対応
 const CATEGORIES = {
   'beer.styles': { type: 'style', has: () => true },
-  'coffee.countries': { type: 'origin', has: (x) => x.kind === 'country' },
-  'coffee.regions': { type: 'origin', has: (x) => x.kind === 'region' },
+  'beer.products': { type: 'beer', has: () => true, byCountry: true },
+  'coffee.countries': { type: 'origin', has: (x) => x.kind === 'country', byCountry: true },
+  'coffee.regions': { type: 'origin', has: (x) => x.kind === 'region', byCountry: true },
   'coffee.varieties': { type: 'variety', has: () => true },
   'coffee.processes': { type: 'process', has: () => true },
 };
@@ -397,13 +398,14 @@ if (isObj(coverage)) {
     const ids = new Set();
     for (const t of targets) {
       const w = `${cw} ${t.id}`;
-      const withCountry = def.type === 'origin' ? ['country'] : [];
+      const withCountry = def.byCountry ? ['country'] : [];
       checkKeys(w, t, ['id', 'kind', 'group', ...withCountry, 'nameJa', 'nameOriginal', 'provisionalNameJa', 'basis', 'status']);
       if (!isText(t.id) || !ID_RE[def.type].test(t.id)) err(w, '識別名の形が違う');
       if (seen.has(t.id)) err(w, '対象一覧の中で識別名が重複');
       seen.add(t.id); ids.add(t.id);
       if (!isText(t.nameOriginal)) err(w, '原語名がない');
       if (withCountry.length && !isCountry(t.country)) err(w, '国コードがおかしい');
+      else if (withCountry.length && /^[a-z]+-([a-z]{2})(-|$)/.exec(t.id ?? '')?.[1]?.toUpperCase() !== t.country) err(w, `国コード(${t.country})が識別名と違う`);
       const evidence = groups.get(t.group);
       if (!evidence) err(w, `まとまり「${t.group}」がない`); else usedGroups.add(t.group);
       if (!LEVELS.includes(t.basis?.level)) err(w, '対象に入れた根拠の区分がない');

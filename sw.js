@@ -8,16 +8,18 @@
 // 同じ場所を分け合い、ほかのアプリが更新のときにキャッシュを全部消すことがあるため。
 // お気に入りと記録(beer-coffee-zukan)とは、別の入れ物にしてある。
 const FILES = {
+  'data/beer/breweries/JP.json': '8d6df92accf1432d',
+  'data/beer/products/JP.json': '8e64341d7582116a',
   'data/beer/styles.json': 'ac9c7e29cd59a59a',
   'data/coffee/origins.json': '6c4fe7a861ad03d8',
   'data/coffee/processes.json': 'c92396e0b9cad30d',
   'data/coffee/varieties.json': '7e9532aa7cca496c',
-  'data/coverage.json': '497c7a2b7e02bafc',
-  'data/sources.json': '0dc51de34a0176aa',
+  'data/coverage.json': '85efb65a5939858f',
+  'data/sources.json': '7cdb41a009616b36',
   'icons/apple-touch-icon.png': '1181aa7628f52172',
   'icons/icon-192.png': 'e90f424cf66d25ff',
   'icons/icon-512.png': 'be2716cb1310d943',
-  'index.html': 'e7895adb514af28b',
+  'index.html': 'f80013797c869b98',
   'manifest.webmanifest': '214393b1c5a65f4b',
 };
 

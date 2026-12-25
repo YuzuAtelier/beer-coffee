@@ -235,7 +235,7 @@ const SIDES = { beer: 'ビール', coffee: 'コーヒー豆' };
 const KINDS = {
   style:   { side: 'beer',   label: 'スタイル(種類)', coverage: 'beer.styles' },
   brewery: { side: 'beer',   label: '醸造所' },
-  beer:    { side: 'beer',   label: 'ビールの銘柄' },
+  beer:    { side: 'beer',   label: 'ビールの銘柄', coverage: 'beer.products' },
   country: { side: 'coffee', label: '生産国', coverage: 'coffee.countries' },
   region:  { side: 'coffee', label: '主要産地', coverage: 'coffee.regions' },
   variety: { side: 'coffee', label: '品種', coverage: 'coffee.varieties' },
@@ -274,6 +274,7 @@ const regionNames = new Intl.DisplayNames(['ja'], { type: 'region' });
 const countryName = (c) => DB.countryItem.get(c)?.nameJa ?? DB.countryTarget.get(c)?.nameJa ?? regionNames.of(c);
 const percent = (n, all) => (all ? `${((n / all) * 100).toFixed(1)}%` : '');
 const byName = new Intl.Collator('ja').compare;
+const original = (x) => (x.nameOriginal && x.nameOriginal !== x.nameJa ? esc(x.nameOriginal) : ''); // 日本の銘柄のように、原語名が日本語名と同じなら出さない
 const first = (t) => (t ? t.split('。')[0] + '。' : '');
 const push = (map, key, value) => (map.has(key) ? map.get(key).push(value) : map.set(key, [value]));
 const today = () => new Date().toLocaleDateString('sv-SE'); // 端末の日付を YYYY-MM-DD で
@@ -422,6 +423,7 @@ const nameOf = (id) => DB.byId.get(id)?.nameJa ?? id;
 const withSpecies = (x) => (x.varietyIds ?? []).flatMap((id) => [id, DB.byId.get(id)?.speciesId]);
 // 絞り込みの一覧。選べるものがまだない絞り込みは、画面に出さない。
 // known がある絞り込みは、値が不明な項目を除き、その件数を伝える
+const makerOf = (x) => (x.type === 'beer' ? DB.byId.get(x.breweryId) : x)?.brewerType; // 銘柄は、造った醸造所の種別で見る
 const FILTERS = {
   country: { side: null, label: '国', options: (xs) => optionsOf(xs, (x) => x.countries, countryName), test: (x, v) => x.countries.includes(v) },
   family:  { side: 'beer', label: '大分類', options: (xs) => Object.entries(FAMILY).filter(([k]) => xs.some((x) => x.family === k)), test: (x, v) => (x.family ?? DB.byId.get(x.styleId)?.family) === v },
@@ -429,7 +431,7 @@ const FILTERS = {
   abv:     { side: 'beer', label: '度数', pair: [3, 4, 5, 6, 7, 8, 10, 12], unit: '%', options: (xs) => (xs.some(abvOf) ? [[1]] : []), known: (x) => abvOf(x) !== null, test: (x, v) => { const [lo, hi] = v.split('-'); return overlaps(abvOf(x), Number(lo) || 0, Number(hi) || Infinity); } },
   bitter:  { side: 'beer', label: '苦味', options: (xs) => (xs.some((x) => x.ibu || x.flavor?.bitter) ? [['low', '控えめ(20 IBUまで)'], ['mid', '中くらい(20〜40 IBU)'], ['high', '強め(40 IBUから)']] : []),
              known: (x) => (x.type === 'beer' ? x.flavor?.bitter != null : !!x.ibu), test: (x, v) => (x.type === 'beer' ? overlaps({ min: x.flavor.bitter, max: x.flavor.bitter }, ...LEVEL[v]) : overlaps(x.ibu, ...IBU[v])) },
-  maker:   { side: 'beer', label: '醸造所の種別', options: (xs) => (xs.some((x) => x.brewerType) ? Object.entries(BREWER) : []), test: (x, v) => (x.type === 'beer' ? DB.byId.get(x.breweryId) : x)?.brewerType === v },
+  maker:   { side: 'beer', label: '醸造所の種別', options: (xs) => (xs.some(makerOf) ? Object.entries(BREWER) : []), test: (x, v) => makerOf(x) === v },
   origin:  { side: 'coffee', label: '産地', options: (xs) => optionsOf(xs, (x) => x.originIds ?? [], nameOf), test: (x, v) => (x.originIds ?? []).includes(v) },
   variety: { side: 'coffee', label: '品種', options: (xs) => optionsOf(xs, withSpecies, nameOf), test: (x, v) => withSpecies(x).includes(v) },
   process: { side: 'coffee', label: '精製方法', options: (xs) => optionsOf(xs, (x) => x.processIds ?? [], nameOf), test: (x, v) => (x.processIds ?? []).includes(v) },
@@ -530,7 +532,7 @@ function renderHome() {
   const all = Object.values(DB.targets).reduce((a, b) => a + b, 0);
   view.innerHTML = `<h1 class="brand" tabindex="-1">${esc(APP)}</h1>${switcher('')}
     <form class="find" role="search"><input type="search" name="q" aria-label="${SIDES[side]}を検索" placeholder="${hint()}" enterkeyhint="search" autocomplete="off"><button aria-label="検索する">${FIND_ICON}</button></form>
-    ${x ? `<section><h2>今日の1件</h2><a class="today" href="${itemLink(x)}">${tile(x)}<span><span class="small muted">${esc(facts(x))}</span><strong>${esc(x.nameJa)}</strong><span class="small muted">${esc(x.nameOriginal)}</span><span class="text">${esc(summary(x))}</span></span></a></section>` : ''}
+    ${x ? `<section><h2>今日の1件</h2><a class="today" href="${itemLink(x)}">${tile(x)}<span><span class="small muted">${esc(facts(x))}</span><strong>${esc(x.nameJa)}</strong><span class="small muted">${original(x)}</span><span class="text">${esc(summary(x))}</span></span></a></section>` : ''}
     <section><h2>分野から探す</h2><ul class="menu">${rows}</ul></section>
     <section><p class="small muted">調べる対象 ${num(all)}件のうち、${num(DB.items.length)}件を載せています。資料で確かめられない項目は「不明」と表示します。<a href="#/coverage">収録状況を見る</a></p></section>`;
   view.querySelector('.find').addEventListener('submit', (e) => { e.preventDefault(); clicked = true; location.hash = link('search', { side, q: e.target.q.value.trim() }); });
@@ -538,8 +540,8 @@ function renderHome() {
 }
 
 // ───────── 検索 ─────────
-const itemRow = (x, more = '') => `<li><a class="row" href="${itemLink(x)}">${tile(x)}<span><b>${esc(x.nameJa)}</b><span class="small muted">${esc(x.nameOriginal)}</span><span class="small muted">${esc(facts(x))}</span>${more ? `<span class="small">${esc(more)}</span>` : ''}</span></a></li>`;
-const pendingRow = (t) => `<li class="plainrow"><b>${esc(t.nameJa ?? t.nameOriginal)}</b> <span class="small muted">${t.nameJa ? esc(t.nameOriginal ?? '') : ''} / ${KINDS[t.kind].label}</span></li>`;
+const itemRow = (x, more = '') => `<li><a class="row" href="${itemLink(x)}">${tile(x)}<span><b>${esc(x.nameJa)}</b><span class="small muted">${original(x)}</span><span class="small muted">${esc(facts(x))}</span>${more ? `<span class="small">${esc(more)}</span>` : ''}</span></a></li>`;
+const pendingRow = (t) => `<li class="plainrow"><b>${esc(t.nameJa ?? t.nameOriginal)}</b> <span class="small muted">${t.nameJa && original(t) ? `${original(t)} / ` : ''}${KINDS[t.kind].label}</span></li>`;
 function renderSearch(params) {
   const s = { side, q: params.get('q') ?? '', kind: KINDS[params.get('kind')]?.side === side ? params.get('kind') : '' };
   const available = filtersFor(s);
@@ -689,7 +691,7 @@ function renderItem(x, id) {
   }
   const provisional = !x.sources.some((s) => s.fields.includes('nameJa'));
   view.innerHTML = `${BACK}
-    <header class="head"><p class="small muted">${esc(kindLabel(x))}</p><h1 tabindex="-1">${esc(x.nameJa)}</h1><p class="muted">${esc(x.nameOriginal)}</p></header>
+    <header class="head"><p class="small muted">${esc(kindLabel(x))}</p><h1 tabindex="-1">${esc(x.nameJa)}</h1>${original(x) ? `<p class="muted">${original(x)}</p>` : ''}</header>
     <p class="chips"><span class="tag${x.confidence === 'verified' ? '' : ' warn'}">${x.confidence === 'verified' ? '出典で確認済み' : '要確認:出典が足りません'}</span>${provisional ? '<span class="tag warn">日本語名は仮の読み</span>' : ''}</p>
     ${x.aliases.length ? `<p class="small muted" style="margin-top:.5rem">別の呼び方:${x.aliases.map(esc).join('、')}</p>` : ''}
     ${favButton}
@@ -953,11 +955,11 @@ const tallyText = (n) => Object.entries(STATUS).map(([k, label]) => `${label} ${
 const targetsOf = (kind) => DB.coverage.categories[KINDS[kind].coverage];
 function renderCoverage() {
   const kinds = Object.keys(KINDS).filter((k) => KINDS[k].coverage), total = tally(kinds.flatMap((k) => targetsOf(k).targets));
-  const products = Object.entries(KINDS).filter(([, k]) => !k.coverage).map(([kind, k]) => `${k.label} ${num(DB.items.filter((x) => kindOf(x) === kind).length)}件`).join('、');
+  const breweries = DB.items.filter((x) => x.type === 'brewery').length;
   view.innerHTML = `${BACK}<h1 class="brand" tabindex="-1">収録状況</h1>
     <div class="notice"><p><span class="value">${num(done(total))}件</span> / 対象 ${num(total.all)}件(${percent(done(total), total.all)})</p>${stack(total)}<p class="small muted">${tallyText(total)}</p></div>
     <section><h2>分野別</h2><ul class="menu">${kinds.map((kind) => { const n = tally(targetsOf(kind).targets); return `<li data-side="${KINDS[kind].side}"><a href="#/coverage/${kind}"><span><b>${KINDS[kind].label}</b>${stack(n)}<span class="small muted">${num(done(n))} / ${num(n.all)}件(${percent(done(n), n.all)})</span></span><i class="arrow"></i></a></li>`; }).join('')}</ul>
-      <p class="small muted" style="margin-top:.5rem">銘柄の収録はこれからです(${products})。</p></section>
+      <p class="small muted" style="margin-top:.5rem">醸造所は、銘柄と一緒に載せています(${num(breweries)}件)。コーヒーの銘柄は、これから加えます。</p></section>
     <section><h2>国別</h2><ul class="menu"><li><a href="#/coverage/countries"><span><b>国ごとの件数</b><span class="small muted">${num(allCountries().length)}か国・地域</span></span><i class="arrow"></i></a></li></ul></section>
     <section class="prose"><h2>言葉の意味</h2><div class="notice small"><p><b>対象</b> 資料を調べて作った、図鑑に載せたい名前の一覧です。世界のすべてではなく、これからも増えます。</p><p><b>登録済み</b> 出典で事実を確かめて、図鑑に載せています。</p><p><b>要確認</b> 図鑑に載せていますが、出典がまだ足りません。</p><p><b>未確認</b> 名前だけがわかっていて、内容はまだ調べていません。</p></div></section>`;
   bindBack('#/menu');
@@ -968,7 +970,7 @@ function renderCoverageKind(kind) {
   setSide(KINDS[kind].side);
   const target = (t) => {
     const x = DB.byId.get(t.id), name = esc(t.nameJa ?? t.nameOriginal), st = statusOf(t);
-    return `<li>${x ? `<a href="${itemLink(x)}">${name}</a>` : `<b>${name}</b>`} ${t.nameJa && t.nameOriginal ? `<span class="small muted">${esc(t.nameOriginal)}</span>` : ''}<br><span class="small muted">${STATUS[st]} / ${BASIS[t.basis.level]}${t.provisionalNameJa && !x ? ' / 日本語名は仮の読み' : ''}${t.basis.noteJa ? ` / ${esc(t.basis.noteJa)}` : ''}</span></li>`;
+    return `<li>${x ? `<a href="${itemLink(x)}">${name}</a>` : `<b>${name}</b>`} ${t.nameJa && original(t) ? `<span class="small muted">${original(t)}</span>` : ''}<br><span class="small muted">${STATUS[st]} / ${BASIS[t.basis.level]}${t.provisionalNameJa && !x ? ' / 日本語名は仮の読み' : ''}${t.basis.noteJa ? ` / ${esc(t.basis.noteJa)}` : ''}</span></li>`;
   };
   const evidence = (g) => { const list = [...g.evidence]; if (targets.some((t) => t.group === g.id && t.basis.level === 'wikidata')) list.unshift({ sourceId: 'wikidata', name: null, url: DB.sources.get('wikidata').url });
     return list.length ? `<p class="small muted">名前の根拠:${list.map((e) => { const s = e.name ?? DB.sources.get(e.sourceId)?.nameJa ?? e.sourceId; return e.url ? outside(e.url, s) : esc(s); }).join('、')}</p>` : ''; };
@@ -979,11 +981,12 @@ function renderCoverageKind(kind) {
   return `収録状況:${label}`;
 }
 function renderCoverageCountries() {
-  const rows = allCountries().map((c) => ({ ...c, n: tally(['country', 'region'].flatMap((k) => targetsOf(k).targets.filter((t) => t.country === c.code))) }));
+  const count = (code, ...kinds) => tally(kinds.flatMap((k) => targetsOf(k).targets.filter((t) => t.country === code)));
+  const rows = allCountries().map((c) => ({ ...c, n: count(c.code, 'country', 'region'), b: count(c.code, 'beer') }));
   view.innerHTML = `${BACK}<h1 class="brand" tabindex="-1">収録状況:国別</h1>
-    <p class="small muted" style="margin-bottom:.75rem">コーヒー豆は、国のあらましと産地の件数です(載せた数 / 対象)。ビールの国別の対象は、銘柄の一覧を作るときに加えます。</p>
+    <p class="small muted" style="margin-bottom:.75rem">ビールは、その国に関わるスタイル、醸造所、銘柄を合わせた件数です。銘柄の一覧を作った国には、銘柄だけの数(載せた数 / 対象)も出します。コーヒー豆は、国のあらましと産地の件数です(載せた数 / 対象)。</p>
     <table class="table"><thead><tr><th scope="col">国、地域</th><th scope="col">ビール</th><th scope="col">コーヒー豆<br>(国と産地)</th><th scope="col">未確認</th></tr></thead>
-    <tbody>${rows.map((c) => `<tr><th scope="row"><a href="${countryLink(c.code)}">${esc(c.name)}</a></th><td>${c.beer ? num(c.beer) : '<span class="muted">0</span>'}</td><td>${c.n.all ? `${num(done(c.n))} / ${num(c.n.all)}` : '<span class="muted">対象外</span>'}</td><td>${num(c.n.unconfirmed)}</td></tr>`).join('')}</tbody></table>`;
+    <tbody>${rows.map((c) => `<tr><th scope="row"><a href="${countryLink(c.code)}">${esc(c.name)}</a></th><td>${c.beer ? num(c.beer) : '<span class="muted">0</span>'}${c.b.all ? `<br><span class="small muted">銘柄 ${num(done(c.b))} / ${num(c.b.all)}</span>` : ''}</td><td>${c.n.all ? `${num(done(c.n))} / ${num(c.n.all)}` : '<span class="muted">対象外</span>'}</td><td>${num(c.n.unconfirmed + c.b.unconfirmed)}</td></tr>`).join('')}</tbody></table>`;
   bindBack('#/coverage');
   return '収録状況:国別';
 }

@@ -1,0 +1,316 @@
+[
+  {
+    "id": "beer-jp-kirin-ichiban-shibori",
+    "nameJa": "キリン一番搾り生ビール",
+    "nameOriginal": "キリン一番搾り生ビール",
+    "aliases": ["一番搾り", "Kirin Ichiban"],
+    "breweryId": "brewery-jp-kirin",
+    "styleId": "style-pilsner",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "渋みが少なく、すっきりと上品な味のビール。麦のもろみをこすとき、最初に自然と流れ出る汁(一番搾り麦汁)だけを使うことが、名前の由来になっている。原料は麦芽とホップだけ。1990年3月に発売された。キリンは、日本でなじみの深いピルスナーの例に挙げている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "キリンの公式サイト「一番搾り」",
+        "url": "https://www.kirin.co.jp/alcohol/beer/ichiban/",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "キリンジャーナル「ビールの世界 ピルスナー」",
+        "url": "https://www.kirin.co.jp/journal/alcohol/stories/20231226_01/",
+        "fields": ["styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "キリンのお客様相談室「一番搾り麦汁とは」",
+        "url": "https://faq.kirin.co.jp/faq_detail.html?id=50120",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "キリンホールディングス「沿革 1990年〜1999年」",
+        "url": "https://www.kirinholdings.com/jp/company/history/1990_1999/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-kirin-lager",
+    "nameJa": "キリンラガービール",
+    "nameOriginal": "キリンラガービール",
+    "aliases": ["キリンラガー", "Kirin Lager"],
+    "breweryId": "brewery-jp-kirin",
+    "styleId": "style-pilsner",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ホップをしっかり効かせた、飲みごたえのあるビール。麦芽とホップのほかに、米、コーン、スターチを使い、約マイナス1℃で寝かせる。1888年に「キリンビール」の名で売り出され、当時は原料も機械もドイツから取り寄せていた。今の商品名になったのは1988年。キリンは、日本の大手が造るラガーはドイツのピルスナーを手本にしたものだと説明している。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "キリンの公式サイト「キリンラガービール 商品ラインナップ」",
+        "url": "https://www.kirin.co.jp/alcohol/beer/lager/lineup/",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "キリンの公式サイト「キリンラガービールの歴史」",
+        "url": "https://www.kirin.co.jp/alcohol/beer/lager/history/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "キリンビール大学「ジャーマン・ピルスナー」",
+        "url": "https://www.kirin.co.jp/alcohol/beer/daigaku/ZMG/dst/no77/",
+        "fields": ["styleId", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-sapporo-black-label",
+    "nameJa": "サッポロ生ビール黒ラベル",
+    "nameOriginal": "サッポロ生ビール黒ラベル",
+    "aliases": ["黒ラベル", "サッポロびん生", "Sapporo Black Label"],
+    "breweryId": "brewery-jp-sapporo",
+    "styleId": null,
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "麦のうまみがありながら、後味は軽やかな生ビール。もとになったのは、1957年に東京や横浜などで売られた瓶入りの生ビール。熱処理をしたビールが主流だった1977年に、「サッポロびん生」として全国に広まった。黒いラベルから付いた呼び名が親しまれ、1989年に正式な名前になった。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "サッポロビールのニュースリリース(2025年12月3日)",
+        "url": "https://www.sapporobreweries.com/newsroom/release/detail/20251203000000.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "サッポロビールの公式サイト「黒ラベルの歴史」",
+        "url": "https://www.sapporobeer.jp/kurolabel/history/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-yebisu",
+    "nameJa": "ヱビスビール",
+    "nameOriginal": "ヱビスビール",
+    "aliases": ["エビスビール", "恵比寿ビール", "YEBISU"],
+    "breweryId": "brewery-jp-sapporo",
+    "styleId": null,
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "コクがあり、まろやかな口当たりのビール。原料は麦芽とホップだけで、バイエルン産のホップと「ヱビス酵母」を使い、ふつうの1.5倍の期間をかけて寝かせる(自社の商品との比較)。1890年に、ドイツの設備と技師を迎えて造った「恵比寿ビール」が始まりで、1900年のパリ万博で金賞を受けた。東京の恵比寿という駅と町の名は、このビールから生まれた。戦争中の1943年に商標が消え、1971年に復活した。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "サッポロビールの公式サイト「ヱビスビール」",
+        "url": "https://www.sapporobeer.jp/yebisu/product/yebisubeer/",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "サッポロビールの公式サイト「ヱビスの歴史」",
+        "url": "https://www.sapporobeer.jp/yebisu/brand/history/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-orion-the-draft",
+    "nameJa": "オリオン ザ・ドラフト",
+    "nameOriginal": "オリオン ザ・ドラフト",
+    "aliases": ["オリオンビール", "オリオンドラフト", "Orion The Draft"],
+    "breweryId": "brewery-jp-orion",
+    "styleId": null,
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "すっきりとした飲み口に、麦の味わいも残したビール。沖縄県産の大麦を原料の一部に使い、沖縄県北部「やんばる」の水で仕込む。雑味のもとを、こす工程で念入りに取り除いている。麦芽、ホップ、大麦のほかに、米、コーン、スターチも使う。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "オリオンビールの公式サイト「オリオン ザ・ドラフト」",
+        "url": "https://www.orionbeer.co.jp/brand/draft/",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "オリオンビールのお知らせ(2021年1月28日)",
+        "url": "https://www.orionbeer.co.jp/utility/history/h2021/0128.html",
+        "fields": ["abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-yona-yona-ale",
+    "nameJa": "よなよなエール",
+    "nameOriginal": "よなよなエール",
+    "aliases": ["Yona Yona Ale"],
+    "breweryId": "brewery-jp-yoho",
+    "styleId": "style-pale-ale",
+    "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ホップ「カスケード」の華やかな香りに、麦芽の甘みがほんのり重なるエール。苦味の数値(IBU)は35。アメリカで人気だったアメリカン・ペールエールを手本に、造り手が現地で学び、試作を重ねて仕上げた。1997年7月7日に発売した、ヤッホーブルーイングの看板商品。香りとコクのあるエールを、毎晩の楽しみにしてもらいたいという願いから名付けた。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ヤッホーブルーイングの公式サイト「よなよなエール」",
+        "url": "https://yohobrewing.com/products/yonayonaale",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ヤッホーブルーイングの公式サイト「ヒストリー」",
+        "url": "https://yohobrewing.com/company/history/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-coedo-beniaka",
+    "nameJa": "COEDO 紅赤",
+    "nameOriginal": "紅赤 -Beniaka-",
+    "aliases": ["コエド 紅赤", "べにあか"],
+    "breweryId": "brewery-jp-coedo",
+    "styleId": null,
+    "abv": { "value": 7, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "焼き芋にしたさつま芋を使う、香ばしい甘みのビール。色は赤みのある琥珀色で、こさずに瓶に詰める。芋は川越で育つ「紅赤」という品種。醸造所は、型を「インペリアル・スウィートポテト・アンバー」と呼んでいる。芋を使うため、日本の酒税法では発泡酒になる。醸造所を開いたころに造った「サツマイモラガー」がもとになった。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "コエドブルワリーの公式サイト「COEDOのこだわりと商品」",
+        "url": "https://coedobrewery.com/pages/beer",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "コエドブルワリーの公式サイト「歴史」",
+        "url": "https://coedobrewery.com/pages/history",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-sankt-gallen-golden-ale",
+    "nameJa": "サンクトガーレン ゴールデンエール",
+    "nameOriginal": "Golden Ale",
+    "aliases": ["ゴールデンエール"],
+    "breweryId": "brewery-jp-sankt-gallen",
+    "styleId": "style-pale-ale",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "オレンジやマスカットに似た香りと、軽やかな苦味をもつ、淡い金色のエール。苦味の数値(IBU)は21。醸造所は、型をアメリカン・ペールエールとしている。サンフランシスコの小さな醸造所のゴールデンエールに、創業者の父が夢中になったことが、ビール造りの出発点。1993年に現地で醸造を始めたとき、最初に仕込んだのもこのビールだった。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "サンクトガーレンの公式サイト「ゴールデンエール」",
+        "url": "https://www.sanktgallenbrewery.com/beers/golden-ale.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "サンクトガーレンの公式サイト「ビールラインナップ」",
+        "url": "https://www.sanktgallenbrewery.com/beers/",
+        "fields": ["availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-baird-shimaguni-stout",
+    "nameJa": "島国スタウト",
+    "nameOriginal": "Shimaguni Stout",
+    "aliases": ["ベアードビール 島国スタウト", "しまぐにスタウト"],
+    "breweryId": "brewery-jp-baird",
+    "styleId": "style-stout",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "焙煎した麦の香ばしさに、煙の香りがかすかに混じる、辛口の黒いビール。アイルランドの定番のドライスタウトを、ベアード流に仕上げた。見た目は真っ黒でも度数はほどほどで、日ごろから飲めるように造っている。苦味の数値(IBU)は38。日本もアイルランドも島国であることから名付けられ、ラベルには2つの国を結ぶ橋が描かれている。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ベアードビールの公式サイト「Shimaguni Stout」",
+        "url": "https://bairdbeer.com/products/shimaguni-stout",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-baeren-classic",
+    "nameJa": "ベアレン クラシック",
+    "nameOriginal": "クラシック",
+    "aliases": ["ベアレンクラシック"],
+    "breweryId": "brewery-jp-baeren",
+    "styleId": "style-dortmunder-export",
+    "abv": { "value": 6, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "コクと苦味のつり合いがとれた、ドルトムント生まれの型のラガー。原料は麦芽とホップだけ。造りには、ドイツから運んできた100年以上前の設備を使う。醸造所の看板商品。「世界に伝えたい日本のクラフトビール」というコンテストで、最初のグランプリに選ばれた。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ベアレン醸造所の公式通販「クラシック」",
+        "url": "https://baeren.jp/products/classic",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ベアレン醸造所の公式サイト「商品のご紹介」",
+        "url": "https://www.baerenbier.co.jp/ourbeer/",
+        "fields": ["descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

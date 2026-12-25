@@ -1,0 +1,284 @@
+[
+  {
+    "id": "brewery-jp-kirin",
+    "nameJa": "キリンビール",
+    "nameOriginal": "キリンビール",
+    "aliases": ["麒麟麦酒", "Kirin"],
+    "country": "JP",
+    "regionJa": "本社は東京都中野区",
+    "type": "major",
+    "foundedYear": 1907,
+    "officialUrl": "https://www.kirin.co.jp/alcohol/beer/",
+    "descriptionJa": "日本の大手ビール会社。前身は、1885年にできたジャパン・ブルワリー・カンパニー。1888年に「キリンビール」という名のドイツ風のラガーを売り出し、1907年に麒麟麦酒が事業を受け継いだ。2007年に麒麟麦酒は持ち株会社になり、ビールの事業は今のキリンビール株式会社が担っている。設立年には、麒麟麦酒ができた年を載せた。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ビール酒造組合「会員名簿」",
+        "url": "https://www.brewers.or.jp/outline/mebo.html",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "type"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "キリンホールディングス「沿革 1885年〜1949年」",
+        "url": "https://www.kirinholdings.com/jp/company/history/1885_1949/",
+        "fields": ["foundedYear", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "キリンホールディングス「キリンビール株式会社」",
+        "url": "https://www.kirinholdings.com/jp/company/group/kirinbrewery/",
+        "fields": ["regionJa", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "キリンの公式サイト「ビール・発泡酒」",
+        "url": "https://www.kirin.co.jp/alcohol/beer/",
+        "fields": ["officialUrl"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-sapporo",
+    "nameJa": "サッポロビール",
+    "nameOriginal": "サッポロビール",
+    "aliases": ["Sapporo"],
+    "country": "JP",
+    "regionJa": "本社は東京都渋谷区恵比寿",
+    "type": "major",
+    "foundedYear": 1949,
+    "officialUrl": "https://www.sapporobeer.jp/",
+    "descriptionJa": "日本の大手ビール会社。1876年に北海道の開拓使が開いた「開拓使麦酒醸造所」を始まりとしている。その流れをくむ札幌麦酒と、東京の日本麦酒、大阪麦酒の3社が1906年に一つになり、大日本麦酒が生まれた。1949年に2社に分かれたうちの1社が今の会社で、1964年にサッポロビールという名前になった。設立年には、分かれた年を載せた。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ビール酒造組合「会員名簿」",
+        "url": "https://www.brewers.or.jp/outline/mebo.html",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "type"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "サッポロビールの企業サイト「会社概要」",
+        "url": "https://www.sapporobreweries.com/who-we-are/company/overview/",
+        "fields": ["regionJa", "foundedYear"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "サッポロビールの企業サイト「ヒストリー」",
+        "url": "https://www.sapporobreweries.com/who-we-are/history/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "サッポロビールの公式サイト「ヱビスの歴史」",
+        "url": "https://www.sapporobeer.jp/yebisu/brand/history/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "サッポロビールの公式サイト",
+        "url": "https://www.sapporobeer.jp/",
+        "fields": ["officialUrl"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-orion",
+    "nameJa": "オリオンビール",
+    "nameOriginal": "オリオンビール",
+    "aliases": ["Orion"],
+    "country": "JP",
+    "regionJa": "沖縄県(本社は豊見城市、工場は名護市)",
+    "type": "major",
+    "foundedYear": 1957,
+    "officialUrl": "https://www.orionbeer.co.jp/",
+    "descriptionJa": "沖縄のビール会社。戦争のあとの沖縄に産業を興そうと、1957年に「沖縄ビール」という名で設立された。名護に工場を建て、1959年5月に最初のビールを売り出し、翌月に今の社名に変えた。「オリオン」は一般から募った名前で、南の空の星が沖縄らしいことなどから選ばれた。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ビール酒造組合「会員名簿」",
+        "url": "https://www.brewers.or.jp/outline/mebo.html",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "type"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "オリオンビールの公式サイト「会社沿革」",
+        "url": "https://www.orionbeer.co.jp/company/history2.html",
+        "fields": ["regionJa", "foundedYear", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "オリオンビールの公式サイト「オリオンビールのあゆみ」",
+        "url": "https://www.orionbeer.co.jp/company/history.html",
+        "fields": ["descriptionJa", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-yoho",
+    "nameJa": "ヤッホーブルーイング",
+    "nameOriginal": "ヤッホーブルーイング",
+    "aliases": ["Yo-Ho Brewing", "YOHO BREWING"],
+    "country": "JP",
+    "regionJa": "長野県(本社は軽井沢町、醸造所は御代田町と佐久市など)",
+    "type": "craft",
+    "foundedYear": 1996,
+    "officialUrl": "https://yohobrewing.com/",
+    "descriptionJa": "エールを中心に造るクラフトビールの会社。アメリカ留学中に小さな醸造所のエールと出会った創業者が、酒税法の改正で小規模な醸造ができるようになったのを受けて、1996年に設立した。地ビールの流行が去ると8年続けて赤字になったが、インターネットでの販売に力を入れて立ち直った。会社案内では、創業を1997年6月としている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ヤッホーブルーイングの公式サイト「会社概要」",
+        "url": "https://yohobrewing.com/company/",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "descriptionJa", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ヤッホーブルーイングの公式サイト「ヒストリー」",
+        "url": "https://yohobrewing.com/company/history/",
+        "fields": ["type", "foundedYear", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-coedo",
+    "nameJa": "コエドブルワリー",
+    "nameOriginal": "コエドブルワリー",
+    "aliases": ["COEDO", "COEDO BREWERY", "協同商事"],
+    "country": "JP",
+    "regionJa": "埼玉県川越市で誕生",
+    "type": "craft",
+    "foundedYear": 1996,
+    "officialUrl": "https://coedobrewery.com/",
+    "descriptionJa": "川越で有機農業に取り組んできた協同商事が母体の醸造所。畑の土を肥やすために植え、刈り取らずにすき込んでいた麦を生かせないかと考えたのが、ビール造りの始まり。1996年に開き、翌年からの5年間、ドイツから招いた職人に造り方を学んだ。2006年に、色の名前を付けた「COEDO」のビールを打ち出し、2016年に醸造所を移した。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "コエドブルワリーの公式サイト「歴史」",
+        "url": "https://coedobrewery.com/pages/history",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "type", "foundedYear", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "コエドブルワリーの公式サイト「COEDOのこだわりと商品」",
+        "url": "https://coedobrewery.com/pages/beer",
+        "fields": ["descriptionJa", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-sankt-gallen",
+    "nameJa": "サンクトガーレン",
+    "nameOriginal": "サンクトガーレン",
+    "aliases": ["Sankt Gallen"],
+    "country": "JP",
+    "regionJa": "神奈川県厚木市",
+    "type": "craft",
+    "foundedYear": 2002,
+    "officialUrl": "https://www.sanktgallenbrewery.com/",
+    "descriptionJa": "エールだけを造り続ける、日本の地ビールの草分け。日本で小さな醸造所が認められていなかった1993年に、サンフランシスコでビール造りを始めた。それが日本でも報じられ、1994年の規制緩和のきっかけになったと説明している。1997年に厚木に工場を構え、いったん造れなくなったあと、2002年に今の会社として出直した。名前は、スイスの修道院にちなむ。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "サンクトガーレンの公式サイト「サンクトガーレンについて」",
+        "url": "https://www.sanktgallenbrewery.com/about/",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "type", "descriptionJa", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "サンクトガーレンの公式サイト「サンクトガーレンの歴史」",
+        "url": "https://www.sanktgallenbrewery.com/about/history/",
+        "fields": ["foundedYear", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-baird",
+    "nameJa": "ベアードブルーイング",
+    "nameOriginal": "Baird Brewing",
+    "aliases": ["ベアードビール", "Baird Beer"],
+    "country": "JP",
+    "regionJa": "静岡県沼津市で創業",
+    "type": "craft",
+    "foundedYear": 2000,
+    "officialUrl": "https://bairdbeer.com/",
+    "descriptionJa": "夫婦が2000年に沼津で始めた醸造所。1回に仕込む量を少なくし、床に広げて発芽させる昔ながらの麦芽と、加工していない花のままのホップ、敷地の井戸水を使う。炭酸は、発酵のときに自然に生まれたものを閉じ込めている。釣り合いと複雑さがそろって個性になる、という考えで造っている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ベアードビールの公式サイト「The Baird Beer Way」",
+        "url": "https://bairdbeer.com/pages/the-baird-beer-way",
+        "fields": ["nameOriginal", "country", "regionJa", "type", "foundedYear", "descriptionJa", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-baeren",
+    "nameJa": "ベアレン醸造所",
+    "nameOriginal": "ベアレン醸造所",
+    "aliases": ["Baeren"],
+    "country": "JP",
+    "regionJa": "岩手県盛岡市",
+    "type": "craft",
+    "foundedYear": 2001,
+    "officialUrl": "https://www.baerenbier.co.jp/",
+    "descriptionJa": "盛岡にある、ドイツの流れをくむ醸造所。2001年に設立された。ドイツ南部の町で100年以上前に使われていた仕込みの設備を買い取り、船で運んで、今も造りに使っている。「ベアレン」はドイツ語で熊のこと。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ベアレン醸造所の公式サイト「会社概要」",
+        "url": "https://www.baerenbier.co.jp/corp-summary/",
+        "fields": ["nameJa", "nameOriginal", "country", "foundedYear", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ベアレン醸造所の公式サイト「醸造所」",
+        "url": "https://www.baerenbier.co.jp/about/brewery/",
+        "fields": ["regionJa", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ベアレン醸造所の公式サイト「商品のご紹介」",
+        "url": "https://www.baerenbier.co.jp/ourbeer/",
+        "fields": ["type", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]
