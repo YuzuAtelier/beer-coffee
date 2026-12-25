@@ -1,0 +1,99 @@
+[
+  {
+    "id": "brewery-be-cantillon",
+    "nameJa": "カンティヨン醸造所",
+    "nameOriginal": "Brasserie Cantillon",
+    "aliases": ["カンティヨン", "Cantillon"],
+    "country": "BE",
+    "regionJa": "ブリュッセル",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": "https://www.cantillon.be/",
+    "descriptionJa": "ブリュッセルにある、ランビックの醸造所。酵母を加えずに自然に発酵させ、木の樽で長く寝かせる造り方を続けている。市内に残る最後のランビックの醸造所だと名乗る。建物は「グーズ博物館」を兼ねていて、見学と試飲ができる。設立年は、確かめたページでは分からなかった。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "カンティヨン醸造所の公式サイト",
+        "url": "https://www.cantillon.be/",
+        "fields": ["nameOriginal", "country", "regionJa", "descriptionJa", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "カンティヨン醸造所の公式サイト「Visites」",
+        "url": "https://www.cantillon.be/visites",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "カンティヨン醸造所の公式サイト「Gueuze」",
+        "url": "https://www.cantillon.be/gueuze",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-be-senne",
+    "nameJa": "ブラッスリー・ド・ラ・センヌ",
+    "nameOriginal": "Brasserie de la Senne",
+    "aliases": ["ド・ラ・センヌ", "De la Senne"],
+    "country": "BE",
+    "regionJa": "ブリュッセル",
+    "type": "craft",
+    "foundedYear": 2003,
+    "officialUrl": "https://www.brasseriedelasenne.be/",
+    "descriptionJa": "苦味のきいたビールを得意とする、ブリュッセルの小さな醸造所。2002年に街の祭りで出会ったイヴァン・ド・バーツとベルナール・ルブックが、2003年の末に近くの町で開いた。2010年に市内へ移り、2019年には新しい醸造所を建てた。ビールはこさず、添加物も使わない。設立年には、近くの町で始めた年を載せた。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ブラッスリー・ド・ラ・センヌの公式サイト「Histoire & Philosophie」",
+        "url": "https://www.brasseriedelasenne.be/histoire-philosophie",
+        "fields": ["nameOriginal", "country", "regionJa", "type", "foundedYear", "descriptionJa", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ブラッスリー・ド・ラ・センヌの公式サイト「Bières」",
+        "url": "https://www.brasseriedelasenne.be/bieres",
+        "fields": ["type", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-be-de-dolle",
+    "nameJa": "デ・ドレ・ブラウワーズ",
+    "nameOriginal": "De Dolle Brouwers",
+    "aliases": ["ドゥ・ドレ・ブルワーズ", "デ・ドーレ・ブルワーズ"],
+    "country": "BE",
+    "regionJa": "西フランデレン州エーセン(ディクスマイデの近く)",
+    "type": null,
+    "foundedYear": 1980,
+    "officialUrl": "https://www.dedollebrouwers.be/",
+    "descriptionJa": "西フランデレンの村エーセンにある、独立した家族経営の醸造所。自転車の仲間から始まった造り手たちが、1835年からある村の醸造所を1980年に引き継いだ。1921年の銅の冷却槽と、ふたのない銅の発酵槽を今も使っている。ビールはこさずに、瓶の中でもう一度発酵させる。設立年には、引き継いだ年を載せた。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "デ・ドレ・ブラウワーズの公式サイト",
+        "url": "https://www.dedollebrouwers.be/",
+        "fields": ["nameOriginal", "country", "regionJa", "foundedYear", "descriptionJa", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "デ・ドレ・ブラウワーズの公式サイト「Oerbier」",
+        "url": "https://www.dedollebrouwers.be/bieren/oerbier",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

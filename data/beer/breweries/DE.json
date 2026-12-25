@@ -1,0 +1,244 @@
+[
+  {
+    "id": "brewery-de-schlenkerla",
+    "nameJa": "シュレンケルラ",
+    "nameOriginal": "Schlenkerla",
+    "aliases": ["アエヒト・シュレンケルラ"],
+    "country": "DE",
+    "regionJa": "バイエルン州バンベルク",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": "https://www.schlenkerla.de/",
+    "descriptionJa": "バンベルクの旧市街にある、ラオホビア(いぶした麦芽のビール)の醸造所と酒場。麦芽も自分の所で作り、ブナの薪の煙で乾かす昔ながらのやり方を守っている。店の名は、事故のあと体を揺らして歩くようになった昔の醸造家の、あだ名から付いた。今の造り手は6代目。設立年は、確かめたページでは分からなかった。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "シュレンケルラの公式サイト「Aecht Schlenkerla Rauchbier」",
+        "url": "https://www.schlenkerla.de/rauchbier/beschreibung.html",
+        "fields": ["nameOriginal", "country", "regionJa", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "シュレンケルラの公式サイト「ラオホビアの歴史」",
+        "url": "https://www.schlenkerla.de/rauchbier/geschichte.html",
+        "fields": ["descriptionJa", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-de-fuechschen",
+    "nameJa": "ブラウエライ・イム・フュクスヒェン",
+    "nameOriginal": "Brauerei Im Füchschen",
+    "aliases": ["フュクスヒェン", "Füchschen"],
+    "country": "DE",
+    "regionJa": "デュッセルドルフ",
+    "type": null,
+    "foundedYear": 1848,
+    "officialUrl": "https://fuechschen.de/",
+    "descriptionJa": "デュッセルドルフの旧市街で、自家製のビールを出す醸造所兼食堂。1848年の創業で、ケーニヒ家が4代にわたって営んでいる。看板は、上面発酵のアルトビア。2017年からはピルスも造っていて、街の自家醸造の店で自前のピルスがあるのはここだけだという。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "フュクスヒェンの公式サイト「Über uns」",
+        "url": "https://fuechschen.de/ueber-uns",
+        "fields": ["country", "regionJa", "foundedYear", "descriptionJa", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "フュクスヒェンの公式サイト「Unsere Biere」",
+        "url": "https://fuechschen.de/biere",
+        "fields": ["nameOriginal"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-de-bayerischer-bahnhof",
+    "nameJa": "バイエリッシャー・バーンホーフ",
+    "nameOriginal": "Bayerischer Bahnhof",
+    "aliases": ["Gasthaus & Gosebrauerei Bayerischer Bahnhof"],
+    "country": "DE",
+    "regionJa": "ライプツィヒ",
+    "type": null,
+    "foundedYear": 2000,
+    "officialUrl": "https://www.bayerischer-bahnhof.de/",
+    "descriptionJa": "ライプツィヒの古い駅の中にある、食堂つきの醸造所。1842年にさかのぼる駅の建物が荒れていたのを、ドイツ鉄道と醸造所主のトーマス・シュナイダーが直し、2000年に開いた。ライプツィヒに縁の深い、酸味のあるビール「ゴーゼ」で知られ、どのビールもこさずに出す。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "バイエリッシャー・バーンホーフの公式サイト「Geschichte」",
+        "url": "https://www.bayerischer-bahnhof.de/geschichte/",
+        "fields": ["nameOriginal", "country", "regionJa", "foundedYear", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "バイエリッシャー・バーンホーフの公式サイト「Brauerei & Destillerie」",
+        "url": "https://www.bayerischer-bahnhof.de/brauerei-destillerie/",
+        "fields": ["descriptionJa", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-de-haerle",
+    "nameJa": "クレメンス・ヘルレ醸造所",
+    "nameOriginal": "Brauerei Clemens Härle",
+    "aliases": ["ヘルレ", "Härle"],
+    "country": "DE",
+    "regionJa": "ロイトキルヒ・イム・アルゴイ",
+    "type": null,
+    "foundedYear": 1897,
+    "officialUrl": "https://www.haerle.de/",
+    "descriptionJa": "南ドイツのアルゴイ地方、ロイトキルヒの醸造所。最初の仕込みは1897年2月16日だった。有機の「クレメンス・ヴァイスビア」には、近くのオーバーシュヴァーベンとアルゴイの農家から直接仕入れた小麦、大麦、ホップを使う。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ヘルレ醸造所の公式サイト「Damals & Heute」",
+        "url": "https://www.haerle.de/unser-herzstueck/damals-heute",
+        "fields": ["nameOriginal", "country", "regionJa", "foundedYear", "descriptionJa", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ヘルレ醸造所の公式サイト「Bio Clemens Weissbier」",
+        "url": "https://www.haerle.de/unsere-lieblinge/clemens-weissbier",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-de-unertl",
+    "nameJa": "ウナートル醸造所",
+    "nameOriginal": "Brauerei UNERTL",
+    "aliases": ["ウナートル", "Unertl"],
+    "country": "DE",
+    "regionJa": "ハーグ・イン・オーバーバイエルン",
+    "type": null,
+    "foundedYear": 1948,
+    "officialUrl": "https://www.unertl.de/",
+    "descriptionJa": "ヴァイスビアを造る、家族だけで営む醸造所。戦争から戻った醸造家のアロイス2世が、1948年に、借りたソーセージ用の釜で300リットルを仕込んだのが始まり。1952年には、居酒屋の隣の土地を買って、自前の醸造所を建て始めた。今は4代目も働いている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ウナートル醸造所の公式サイト「Firmengeschichte」",
+        "url": "https://www.unertl.de/firmengeschichte",
+        "fields": ["nameOriginal", "country", "regionJa", "foundedYear", "descriptionJa", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-de-wernesgruener",
+    "nameJa": "ヴェルネスグリューナー醸造所",
+    "nameOriginal": "Wernesgrüner Brauerei",
+    "aliases": ["ヴェルネスグリューナー", "Wernesgrüner"],
+    "country": "DE",
+    "regionJa": "ザクセン州ヴェルネスグリューン",
+    "type": "major",
+    "foundedYear": 1436,
+    "officialUrl": "https://www.wernesgruener.de/",
+    "descriptionJa": "ザクセンの村ヴェルネスグリューンの醸造所。1436年3月に、ショーラー兄弟がビールを造って売る権利を得た時を始まりとしている。戦後は2つの家の醸造所が国に取り上げられ、1974年に一つにまとめられた。1994年に民営に戻り、ビットブルガーの傘下を経て、2021年からはカールスバーグ・ドイツのグループに入っている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ヴェルネスグリューナーの公式サイト「Geschichte」",
+        "url": "https://www.wernesgruener.de/brauerei/geschichte/index.html",
+        "fields": ["nameOriginal", "country", "regionJa", "type", "foundedYear", "descriptionJa", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-de-riegele",
+    "nameJa": "リーゲレ醸造所",
+    "nameOriginal": "Brauerei S. Riegele",
+    "aliases": ["リーゲレ", "Riegele"],
+    "country": "DE",
+    "regionJa": "アウクスブルク",
+    "type": null,
+    "foundedYear": 1386,
+    "officialUrl": "https://www.riegele.de/",
+    "descriptionJa": "アウクスブルクの醸造所。市の税の帳簿によると、前身の「金の馬」という醸造所は1386年までさかのぼれるという。1884年にセバスティアン・リーゲレが買い取り、1911年に駅の近くへ新しい醸造所を建てた。設立年には、さかのぼれる最も古い年を載せた。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "リーゲレ醸造所の公式サイト「Die Riegele Geschichte」",
+        "url": "https://www.riegele.de/geschichte/",
+        "fields": ["nameOriginal", "country", "regionJa", "foundedYear", "descriptionJa", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-de-stoertebeker",
+    "nameJa": "シュテルテベーカー醸造所",
+    "nameOriginal": "Störtebeker Braumanufaktur",
+    "aliases": ["シュテルテベーカー", "Störtebeker"],
+    "country": "DE",
+    "regionJa": "シュトラールズント",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": "https://www.stoertebeker.com/",
+    "descriptionJa": "シュトラールズントの醸造所。ケラービアやピルスのほか、エール、小麦のビール、ポーターなど、造るビールの幅が広い。敷地には、見学や試飲の催し、売店、食堂がある。設立年は、確かめたページでは分からなかった。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "シュテルテベーカーの公式サイト",
+        "url": "https://www.stoertebeker.com/",
+        "fields": ["nameOriginal", "country", "regionJa", "descriptionJa", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "シュテルテベーカーの公式サイト「Sorten」",
+        "url": "https://www.stoertebeker.com/brauspezialitaten/sorten",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-de-ayinger",
+    "nameJa": "アイインガー醸造所",
+    "nameOriginal": "Privatbrauerei Ayinger",
+    "aliases": ["アイインガー", "Ayinger"],
+    "country": "DE",
+    "regionJa": "バイエルン州アイイング",
+    "type": null,
+    "foundedYear": 1878,
+    "officialUrl": "https://www.brauerei-ayinger.de/",
+    "descriptionJa": "アイイング村の家族経営の醸造所。農業と居酒屋を営む家を継いだヨハン・リープハルトが1877年に建て始め、1878年2月2日に最初のビールを出した。1927年には初めてトラックを買い、ミュンヘンなど遠くへも運ぶようになった。今の醸造所の建物は1999年に完成した。設立年には、最初にビールを出した年を載せた。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "アイインガー醸造所の公式サイト「Die Geschichte der Privatbrauerei Ayinger」",
+        "url": "https://www.brauerei-ayinger.de/die-geschichte-der-privatbrauerei-ayinger/",
+        "fields": ["nameOriginal", "country", "regionJa", "foundedYear", "descriptionJa", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

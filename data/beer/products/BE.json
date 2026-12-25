@@ -1,0 +1,352 @@
+[
+  {
+    "id": "beer-be-cantillon-gueuze",
+    "nameJa": "カンティヨン・グーズ",
+    "nameOriginal": "Gueuze",
+    "aliases": ["カンティヨン グーズ", "Cantillon Gueuze"],
+    "breweryId": "brewery-be-cantillon",
+    "styleId": "style-gueuze",
+    "abv": { "value": 5.5, "market": "BE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "若いランビックと、3年寝かせたランビックを混ぜた、酸味のあるビール。若いほうに残った糖分が瓶の中で発酵し、泡になる。造り手は10樽ほどを味見して、使う5〜6樽を決める。瓶に詰めたあとも、横に寝かせて平均1年待つ。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "カンティヨン醸造所の公式サイト「Gueuze」",
+        "url": "https://www.cantillon.be/gueuze",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-be-cantillon-kriek",
+    "nameJa": "カンティヨン・クリーク",
+    "nameOriginal": "Kriek",
+    "aliases": ["カンティヨン クリーク", "Cantillon Kriek"],
+    "breweryId": "brewery-be-cantillon",
+    "styleId": "style-kriek",
+    "abv": { "value": 6, "market": "BE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "平均20か月寝かせたランビックに、酸味の強いさくらんぼ(グリオット)を、1リットルあたり200グラム漬け込む。2〜3か月置いて色と香りを移してから、1年もののランビックを足し、瓶で発酵させる。鮮やかな赤色で、アーモンドのような風味がわずかにある。果実の味は、若いうちほど強い。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "カンティヨン醸造所の公式サイト「Kriek」",
+        "url": "https://www.cantillon.be/kriek",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-be-cantillon-rose-de-gambrinus",
+    "nameJa": "ロゼ・ド・ガンブリヌス",
+    "nameOriginal": "Rosé de Gambrinus",
+    "aliases": ["カンティヨン ロゼ・ド・ガンブリヌス"],
+    "breweryId": "brewery-be-cantillon",
+    "styleId": "style-framboise",
+    "abv": { "value": 5, "market": "BE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ランビックにラズベリーを漬け込んだ、ルビー色のビール。香りが華やかで、酸味がある。ラズベリーは繊細な果実なので、負けてしまわないように、まろやかなランビックを選んで合わせる。長く置くと、果実よりもランビックの味が前に出てくる。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "カンティヨン醸造所の公式サイト「Rosé de Gambrinus」",
+        "url": "https://www.cantillon.be/rose-de-gambrinus",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-be-cantillon-iris",
+    "nameJa": "カンティヨン・イリス",
+    "nameOriginal": "Iris",
+    "aliases": ["イリス"],
+    "breweryId": "brewery-be-cantillon",
+    "styleId": null,
+    "abv": { "value": 6.5, "market": "BE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "自然に発酵させるのはランビックと同じだが、小麦を使わず、ペールエール用の麦芽だけで仕込む琥珀色のビール。ホップは、新しいものと、長く置いたものを半分ずつ。2年の樽熟成のあと、瓶詰めの2週間前に新しいホップをもう一度加える。酸味と苦味がどちらもはっきりしている。ランビックとは造り方が違うため、スタイルは空けた。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "カンティヨン醸造所の公式サイト「Iris」",
+        "url": "https://www.cantillon.be/iris",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-be-cantillon-grand-cru-bruocsella",
+    "nameJa": "グラン・クリュ・ブルオクセラ",
+    "nameOriginal": "Grand Cru Bruocsella",
+    "aliases": ["カンティヨン グラン・クリュ・ブルオクセラ"],
+    "breweryId": "brewery-be-cantillon",
+    "styleId": "style-lambic",
+    "abv": { "value": 5, "market": "BE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "樽で3年寝かせたランビックの中から、特に出来のよいものを選んで詰めたビール。同じ時期に仕込んだものだけを使う。瓶の中では発酵させないので、泡がない。りんごと蜂蜜のような香りがある。醸造所は、ワインとビールの世界をつなぐ一杯だと紹介し、ワイングラスを勧めている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "カンティヨン醸造所の公式サイト「Grand Cru Bruocsella」",
+        "url": "https://www.cantillon.be/grand-cru-bruocsella",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-be-senne-zinnebir",
+    "nameJa": "ジンネビア",
+    "nameOriginal": "Zinnebir",
+    "aliases": ["ジンネビール"],
+    "breweryId": "brewery-be-senne",
+    "styleId": "style-pale-ale",
+    "abv": { "value": 5.8, "market": "BE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "醸造所の出発点になったペールエール。2002年3月に、ブリュッセルの建物の地下で生まれた。色は金色から琥珀色で、干しあんずやオレンジのマーマレードに似た香りがある。麦芽はほのかにビスケットのようで、苦味がしっかり残る。醸造所は「ベルジャン・ペールエール」に分けている。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ブラッスリー・ド・ラ・センヌの公式サイト「Zinnebir」",
+        "url": "https://www.brasseriedelasenne.be/bieres/zinnebir",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ブラッスリー・ド・ラ・センヌの公式サイト「Bières」",
+        "url": "https://www.brasseriedelasenne.be/bieres",
+        "fields": ["availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-be-senne-taras-boulba",
+    "nameJa": "タラス・ブルバ",
+    "nameOriginal": "Taras Boulba",
+    "aliases": ["タラスブルバ"],
+    "breweryId": "brewery-be-senne",
+    "styleId": null,
+    "abv": { "value": 4.5, "market": "BE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "度数は低めで、苦味の強い金色のビール。発酵のあとにもホップを加え、草や花、レモンのような香りを付ける。後味はとても辛口。醸造所が得意とする軽いビールの代表で、公式サイトでは「セッション・ビール」(続けて飲める軽いビール)に分けている。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ブラッスリー・ド・ラ・センヌの公式サイト「Taras Boulba」",
+        "url": "https://www.brasseriedelasenne.be/bieres/taras-boulba",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ブラッスリー・ド・ラ・センヌの公式サイト「Bières」",
+        "url": "https://www.brasseriedelasenne.be/bieres",
+        "fields": ["availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-be-senne-jambe-de-bois",
+    "nameJa": "ジャンブ・ド・ボワ",
+    "nameOriginal": "Jambe-de-Bois",
+    "aliases": ["ジャンブドボワ"],
+    "breweryId": "brewery-be-senne",
+    "styleId": "style-tripel",
+    "abv": { "value": 8, "market": "BE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "トリペルに、ホップの個性を強めに加えた金色のビール。洋梨やバナナに似た果実の香りと、花やスパイスの香りの両方がある。8%と強いが、甘さをほとんど残さない造りなので、くどくならない。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ブラッスリー・ド・ラ・センヌの公式サイト「Jambe-de-Bois」",
+        "url": "https://www.brasseriedelasenne.be/bieres/jambe-de-bois",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ブラッスリー・ド・ラ・センヌの公式サイト「Bières」",
+        "url": "https://www.brasseriedelasenne.be/bieres",
+        "fields": ["availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-be-senne-stouterik",
+    "nameJa": "スタウテリク",
+    "nameOriginal": "Stouterik",
+    "aliases": ["ストウテリク"],
+    "breweryId": "brewery-be-senne",
+    "styleId": "style-stout",
+    "abv": { "value": 4.8, "market": "BE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "アイルランドの流れをくむ、辛口のスタウト。黒に近い色の奥に、赤みがのぞく。焙煎した麦芽の香りがはっきりしていて、モカのような風味もあるが、度数は高くなく、後味は軽くて飲みやすい。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ブラッスリー・ド・ラ・センヌの公式サイト「Stouterik」",
+        "url": "https://www.brasseriedelasenne.be/bieres/stouterik",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ブラッスリー・ド・ラ・センヌの公式サイト「Bières」",
+        "url": "https://www.brasseriedelasenne.be/bieres",
+        "fields": ["availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-be-de-dolle-oerbier",
+    "nameJa": "ウールビア",
+    "nameOriginal": "Oerbier",
+    "aliases": ["ウールビール"],
+    "breweryId": "brewery-be-de-dolle",
+    "styleId": null,
+    "abv": { "value": 9, "market": "BE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "醸造所の最初のビールで、初めての正式な仕込みは1980年11月15日。それまでの3年間は、薪の火にかけた銅の洗濯おけで試作を重ねた。7種類の麦芽を使う濃い色のビールで、麦芽の甘みを中心に、軽い苦味と酸味がある。2年以上もち、寝かせるあいだに味が変わっていく。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "デ・ドレ・ブラウワーズの公式サイト「Oerbier」",
+        "url": "https://www.dedollebrouwers.be/bieren/oerbier",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-be-de-dolle-arabier",
+    "nameJa": "アラビール",
+    "nameOriginal": "Arabier",
+    "aliases": ["アラビア"],
+    "breweryId": "brewery-be-de-dolle",
+    "styleId": null,
+    "abv": { "value": 8, "market": "BE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "濃い色のウールビアだけでなく、淡い色のビールも飲みたいという声に応えて生まれた、金色の強いビール。淡い色の麦芽1種類だけで造り、発酵のあとにホップを漬けて香りを付ける。辛口で、苦味が長く残る。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "デ・ドレ・ブラウワーズの公式サイト「Arabier」",
+        "url": "https://www.dedollebrouwers.be/bieren/arabier",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-be-de-dolle-boskeun",
+    "nameJa": "ボスクーン",
+    "nameOriginal": "Boskeun",
+    "aliases": ["ボスケウン"],
+    "breweryId": "brewery-be-de-dolle",
+    "styleId": null,
+    "abv": { "value": 9, "market": "BE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "復活祭に合わせて、年に一度だけ仕込む蜂蜜入りのビール。名前は、西フランドルの言葉で「森のうさぎ」。ヘルテレール兄弟の一人のあだ名「クーン」にもちなむ。淡い色の麦芽とポペリンゲ産のホップを使い、味はやわらかで、果実のような香りがする。",
+    "availability": "seasonal",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "デ・ドレ・ブラウワーズの公式サイト「Boskeun」",
+        "url": "https://www.dedollebrouwers.be/bieren/boskeun",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-be-de-dolle-stille-nacht",
+    "nameJa": "スティレ・ナハト",
+    "nameOriginal": "Stille Nacht",
+    "aliases": ["スティルナハト"],
+    "breweryId": "brewery-be-de-dolle",
+    "styleId": null,
+    "abv": { "value": 12, "market": "BE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "クリスマスに合わせて造る、醸造所の自慢の強いビール。たくさんの麦芽に、キャンディシュガー(ベルギーのビールによく使う氷砂糖のような糖)を加えて、長い時間煮る。熟した果実のような香りで、味は甘めで重く、飲むと体が温まる。瓶のまま長く寝かせることもできる。",
+    "availability": "seasonal",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "デ・ドレ・ブラウワーズの公式サイト「Stille Nacht」",
+        "url": "https://www.dedollebrouwers.be/bieren/stille-nacht",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-be-de-dolle-export-stout",
+    "nameJa": "デ・ドレ エクスポート・スタウト",
+    "nameOriginal": "Export Stout",
+    "aliases": ["エクスポートスタウト"],
+    "breweryId": "brewery-be-de-dolle",
+    "styleId": "style-stout",
+    "abv": { "value": 8, "market": "BE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "アメリカの輸入会社に頼まれて造り始めたスタウト。はじめはウールビアを土台にした9%のビールだったが、今はキャンディシュガーを使わず、辛口で8%になった。焙煎した麦芽の香りと、しっかりした苦味がある。造り方は仕込むたびに少しずつ変えているという。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "デ・ドレ・ブラウワーズの公式サイト「Export Stout」",
+        "url": "https://www.dedollebrouwers.be/bieren/export-stout",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

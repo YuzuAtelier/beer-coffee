@@ -8,18 +8,26 @@
 // 同じ場所を分け合い、ほかのアプリが更新のときにキャッシュを全部消すことがあるため。
 // お気に入りと記録(beer-coffee-zukan)とは、別の入れ物にしてある。
 const FILES = {
+  'data/beer/breweries/BE.json': '7df846af733bc63e',
+  'data/beer/breweries/CZ.json': 'b9f255d590be0c1f',
+  'data/beer/breweries/DE.json': '2862d3d0515cbbf0',
+  'data/beer/breweries/GB.json': 'aa63d680ca01c1a5',
   'data/beer/breweries/JP.json': 'cde668bb7860d50f',
-  'data/beer/products/JP.json': '2d99af77949123d2',
+  'data/beer/products/BE.json': '98d7226e40fa7322',
+  'data/beer/products/CZ.json': '8bb345a71b34b6d9',
+  'data/beer/products/DE.json': 'c9ee2fe10eab32fc',
+  'data/beer/products/GB.json': '42565ee45c420183',
+  'data/beer/products/JP.json': '515325c8ca49273a',
   'data/beer/styles.json': 'ac9c7e29cd59a59a',
   'data/coffee/origins.json': '6c4fe7a861ad03d8',
   'data/coffee/processes.json': 'c92396e0b9cad30d',
   'data/coffee/varieties.json': '7e9532aa7cca496c',
-  'data/coverage.json': '23e2a717a501f71f',
+  'data/coverage.json': 'a28414449bf1f6c9',
   'data/sources.json': '7cdb41a009616b36',
   'icons/apple-touch-icon.png': '1181aa7628f52172',
   'icons/icon-192.png': 'e90f424cf66d25ff',
   'icons/icon-512.png': 'be2716cb1310d943',
-  'index.html': 'f80013797c869b98',
+  'index.html': '21e151c381e42eb4',
   'manifest.webmanifest': '214393b1c5a65f4b',
 };
 

@@ -1,0 +1,366 @@
+[
+  {
+    "id": "beer-de-schlenkerla-rauchbier-maerzen",
+    "nameJa": "シュレンケルラ ラオホビア メルツェン",
+    "nameOriginal": "Aecht Schlenkerla Rauchbier Märzen",
+    "aliases": ["シュレンケルラ", "シュレンケルラ・ラオホビア"],
+    "breweryId": "brewery-de-schlenkerla",
+    "styleId": "style-smoked-beer",
+    "abv": { "value": 5.1, "market": "DE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "とても濃い色で、いぶした香りがする下面発酵のメルツェン。麦芽を乾かすときに、ブナの薪を燃やした煙を当てるので、燻製のような香りが付く。丘の下の岩をくり抜いた、600年以上前の貯蔵庫で寝かせる。煙を当てずに麦芽を乾かす技術は1635年にイギリスで特許になり、それが広まるにつれて、こうしたビールは珍しくなった。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "シュレンケルラの公式サイト「Aecht Schlenkerla Rauchbier」",
+        "url": "https://www.schlenkerla.de/rauchbier/beschreibung.html",
+        "fields": ["breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "シュレンケルラの公式サイト「Rauchbier Sorten」",
+        "url": "https://www.schlenkerla.de/rauchbier/sorten/sorten.html",
+        "fields": ["nameOriginal", "availability"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "シュレンケルラの公式サイト「ラオホビアの歴史」",
+        "url": "https://www.schlenkerla.de/rauchbier/geschichte.html",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-de-schlenkerla-urbock",
+    "nameJa": "シュレンケルラ ラオホビア ウアボック",
+    "nameOriginal": "Aecht Schlenkerla Rauchbier Urbock",
+    "aliases": ["シュレンケルラ ウアボック"],
+    "breweryId": "brewery-de-schlenkerla",
+    "styleId": "style-smoked-beer",
+    "abv": { "value": 6.5, "market": "DE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "いぶした香りのする、秋の強いボック。夏のうちに仕込み、丘の下の岩をくり抜いた貯蔵庫で何か月も寝かせる。10月から11月の終わりまで、醸造所の酒場で木の樽から注ぎ、その後は瓶で出す。",
+    "availability": "seasonal",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "シュレンケルラの公式サイト「Rauchbier Sorten」",
+        "url": "https://www.schlenkerla.de/rauchbier/sorten/sorten.html",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-de-fuechschen-pils",
+    "nameJa": "フュクスヒェン・ピルス",
+    "nameOriginal": "Füchschen Pils",
+    "aliases": ["フュクスヒェン ピルス"],
+    "breweryId": "brewery-de-fuechschen",
+    "styleId": "style-pilsner",
+    "abv": { "value": 5.2, "market": "DE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "アルトビアの町デュッセルドルフの醸造所が造る、下面発酵のピルス。金色で泡立ちがよく、ホップの苦味をはっきり出しながら、カラメルのような甘い香りも少し残す。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "フュクスヒェンの公式サイト「Unsere Biere」",
+        "url": "https://fuechschen.de/biere",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-de-fuechschen-alt",
+    "nameJa": "フュクスヒェン・アルト",
+    "nameOriginal": "Füchschen Alt",
+    "aliases": ["フュクスヒェン アルト"],
+    "breweryId": "brewery-de-fuechschen",
+    "styleId": "style-altbier",
+    "abv": { "value": 4.8, "market": "DE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "琥珀色の、上面発酵のアルトビア。麦芽の香ばしさがあり、飲みごたえはしっかりしている。造り方はケーニヒ家だけに伝わる秘伝で、1848年の創業から変えていないという。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "フュクスヒェンの公式サイト「Unsere Biere」",
+        "url": "https://fuechschen.de/biere",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "フュクスヒェンの公式サイト「Über uns」",
+        "url": "https://fuechschen.de/ueber-uns",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-de-original-leipziger-gose",
+    "nameJa": "オリジナル・ライプツィガー・ゴーゼ",
+    "nameOriginal": "Original Leipziger Gose",
+    "aliases": ["ライプツィガー・ゴーゼ", "バイエリッシャー・バーンホーフ ゴーゼ"],
+    "breweryId": "brewery-de-bayerischer-bahnhof",
+    "styleId": "style-gose",
+    "abv": { "value": 4.5, "market": "DE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "軽い酸味があり、のどの渇きをいやす上面発酵のビール。乳酸、コリアンダー、塩を加えて造り、こさずに出す。ゴーゼはゴスラーの町の生まれで、町を流れる川の名が付いた。1738年ごろに「アルター・デッサウアー(デッサウの老人)」と呼ばれた人物がライプツィヒに伝えた、という言い伝えがある。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "バイエリッシャー・バーンホーフの公式サイト「Brauerei & Destillerie」",
+        "url": "https://www.bayerischer-bahnhof.de/brauerei-destillerie/",
+        "fields": ["breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "バイエリッシャー・バーンホーフの公式サイト「Geschichte」",
+        "url": "https://www.bayerischer-bahnhof.de/geschichte/",
+        "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-de-haerle-clemens-weissbier",
+    "nameJa": "クレメンス・ヴァイスビア",
+    "nameOriginal": "Bio Clemens Weissbier",
+    "aliases": ["Clemens Weissbier"],
+    "breweryId": "brewery-de-haerle",
+    "styleId": "style-weissbier",
+    "abv": { "value": 5.4, "market": "DE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "琥珀色のヴァイスビア。バナナとクローブのような香りに、カラメルや焙煎の風味が重なる。酵母は自分の所で育てている。小麦、大麦、ホップは有機のもので、毎年検査を受けている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ヘルレ醸造所の公式サイト「Bio Clemens Weissbier」",
+        "url": "https://www.haerle.de/unsere-lieblinge/clemens-weissbier",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-de-unertl-weissbier-original",
+    "nameJa": "ウナートル・ヴァイスビア・オリジナル",
+    "nameOriginal": "Unertl Weißbier Original",
+    "aliases": ["ウナートル ヴァイスビア"],
+    "breweryId": "brewery-de-unertl",
+    "styleId": "style-weissbier",
+    "abv": { "value": 4.9, "market": "DE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "醸造所を代表するヴァイスビア。小麦の麦芽は、決まりの5割を大きく超える7割以上。楕円形のおけで、ふたをせずに発酵させ、瓶の中でもう一度発酵させる。加熱の殺菌はしないので日もちは短くなるが、醸造所は新鮮な味のほうを大切にしている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ウナートル醸造所の公式サイト「Unertl Weißbier Original」",
+        "url": "https://www.unertl.de/unertl-weissbier-original",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ウナートル醸造所の公式サイト「Firmengeschichte」",
+        "url": "https://www.unertl.de/firmengeschichte",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-de-wernesgruener-pils-legende",
+    "nameJa": "ヴェルネスグリューナー・ピルス・レゲンデ",
+    "nameOriginal": "Wernesgrüner Pils Legende",
+    "aliases": ["ヴェルネスグリューナー ピルス"],
+    "breweryId": "brewery-de-wernesgruener",
+    "styleId": "style-pilsner",
+    "abv": { "value": 4.9, "market": "DE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "明るい金色のピルスナー。炭酸がさわやかで、ホップの風味は控えめ、苦味はほどよい。麦汁の濃さ(発酵させる前の液に溶けている糖分などの割合)は11.3%。このビールを4割混ぜた、レモン風味のラドラーもある。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ヴェルネスグリューナーの公式サイト「Pils Legende」",
+        "url": "https://www.wernesgruener.de/produkte/pils-legende/index.html",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-de-commerzienrat-riegele-privat",
+    "nameJa": "コメルツィエンラート・リーゲレ・プリヴァート",
+    "nameOriginal": "Commerzienrat Riegele Privat",
+    "aliases": ["リーゲレ プリヴァート"],
+    "breweryId": "brewery-de-riegele",
+    "styleId": null,
+    "abv": { "value": 5.2, "market": "DE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "金色に澄んだ、下面発酵のビール。麦芽の殻を分けてから仕込む、手間のかかる古い方法で造る。苦味は10段階の4。名前は、1904年に醸造所を継いだセバスティアン・リーゲレと、その肩書き(商業顧問官)から。公式サイトに型の名前がないため、スタイルは空けた。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "リーゲレ醸造所の公式サイト「Commerzienrat Riegele Privat」",
+        "url": "https://www.riegele.de/bier/commerzienrat-riegele-privat/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "リーゲレ醸造所の公式サイト「Die Riegele Geschichte」",
+        "url": "https://www.riegele.de/geschichte/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-de-stoertebeker-keller-bier-1402",
+    "nameJa": "シュテルテベーカー ケラービア1402",
+    "nameOriginal": "Störtebeker Keller-Bier 1402",
+    "aliases": ["ケラービア1402"],
+    "breweryId": "brewery-de-stoertebeker",
+    "styleId": "style-zwickelbier-kellerbier",
+    "abv": { "value": 4.8, "market": "DE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "有機の原料で造る、酵母でにごった下面発酵のケラービア。造り方はピルスナーにならう。麦わらのような金色で、ほのかなパンの香りに、ホップから来るハーブの香りが加わる。2010年に、国際的な品評会のワールド・ビア・カップで、この種類の1位に選ばれたという。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "シュテルテベーカーの公式サイト「Keller-Bier 1402」",
+        "url": "https://www.stoertebeker.com/brauspezialitaten/sorten/keller-bier-1402",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-de-stoertebeker-atlantik-ale",
+    "nameJa": "シュテルテベーカー アトランティック・エール",
+    "nameOriginal": "Störtebeker Atlantik-Ale",
+    "aliases": ["アトランティック・エール", "Atlantik-Ale"],
+    "breweryId": "brewery-de-stoertebeker",
+    "styleId": null,
+    "abv": { "value": 5.1, "market": "DE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "麦わら色の、上面発酵のエール。カスケード、シトラ、アマリロなどのホップで、レモンやパイナップルに似た香りと、はっきりした苦味を付ける。麦芽は、ピルスナー用、小麦、色の淡い特別なものを合わせる。醸造所は「明るい色のエール」と呼ぶだけなので、スタイルは空けた。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "シュテルテベーカーの公式サイト「Atlantik-Ale」",
+        "url": "https://www.stoertebeker.com/brauspezialitaten/sorten/atlantik-ale",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-de-ayinger-altbairisch-dunkel",
+    "nameJa": "アイインガー・アルトバイリッシュ・ドゥンケル",
+    "nameOriginal": "Ayinger Altbairisch Dunkel",
+    "aliases": ["アルトバイリッシュ・ドゥンケル", "Altbairisch Dunkel"],
+    "breweryId": "brewery-de-ayinger",
+    "styleId": "style-dunkel",
+    "abv": { "value": 5, "market": "DE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "バイエルンの昔ながらのやり方を受け継ぐ、濃い色の下面発酵のビール。5種類の麦芽だけで、赤みのある深い茶色を出す。うち2種類は、濃い色に乾かした特別な麦芽。ナッツのような香りで口当たりはなめらか、後味にカカオやコーヒーを思わせる風味が少し残る。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "アイインガー醸造所の公式サイト「Altbairisch Dunkel」",
+        "url": "https://www.brauerei-ayinger.de/ayinger-bierspezialitaeten/ayinger-altbairisch-dunkel/",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-de-ayinger-celebrator",
+    "nameJa": "アイインガー・セレブレーター",
+    "nameOriginal": "Ayinger Celebrator",
+    "aliases": ["セレブレーター", "Celebrator"],
+    "breweryId": "brewery-de-ayinger",
+    "styleId": "style-doppelbock",
+    "abv": { "value": 6.7, "market": "DE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "濃い赤茶色のドッペルボック。ナッツやカラメルに似た香りがあり、口当たりはなめらかで、飲みごたえは重い。麦汁の濃さは18.5度と高い。醸造所は、食後の甘いものの代わりになる一杯だと紹介している。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "アイインガー醸造所の公式サイト「Ayinger Celebrator」",
+        "url": "https://www.brauerei-ayinger.de/ayinger-bierspezialitaeten/ayinger-celebrator/",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-de-ayinger-braeuweisse",
+    "nameJa": "アイインガー・ブロイヴァイセ",
+    "nameOriginal": "Ayinger Bräuweisse",
+    "aliases": ["ブロイヴァイセ", "Bräuweisse"],
+    "breweryId": "brewery-de-ayinger",
+    "styleId": "style-weissbier",
+    "abv": { "value": 5.1, "market": "DE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "酵母でにごった、明るい金色のヴァイスビア。バナナの香りがはっきりしていて、飲み終わりには柑橘のような風味がかすかに残る。炭酸は細かい。醸造所は、夏に合うビールだとしている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "アイインガー醸造所の公式サイト「Ayinger Bräuweisse」",
+        "url": "https://www.brauerei-ayinger.de/ayinger-bierspezialitaeten/ayinger-braeuweisse/",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

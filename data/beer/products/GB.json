@@ -1,0 +1,338 @@
+[
+  {
+    "id": "beer-gb-harveys-sussex-best",
+    "nameJa": "サセックス・ベスト",
+    "nameOriginal": "Sussex Best",
+    "aliases": ["Sussex Best Bitter", "ハーヴィーズ サセックス・ベスト・ビター"],
+    "breweryId": "brewery-gb-harveys",
+    "styleId": "style-bitter",
+    "abv": { "value": 4, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "地元の4種類のホップと、60年受け継いできた自前の酵母で造るベストビター。水は、サセックスの丘の地層で長い時間をかけてこされたもの。1950年代に生まれ、少しずつ変わってきた。パン生地やカラメルのような麦芽の味に、ホップの苦味がきく。2005年と2006年に、イギリスの大きなビール祭りで最優秀のベストビターに選ばれた。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ハーヴィーズの公式サイト「Sussex Best」",
+        "url": "https://www.harveys.org.uk/beer/sussex-best",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-harveys-old-ale",
+    "nameJa": "ハーヴィーズ オールドエール",
+    "nameOriginal": "Old Ale",
+    "aliases": ["ハーヴィーズ オールド・エール"],
+    "breweryId": "brewery-gb-harveys",
+    "styleId": "style-old-ale",
+    "abv": { "value": 4.3, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "干しぶどうやデーツのような風味の、濃い色のオールドエール。秋と冬に暖炉のそばで飲むビールとして勧めている。1952年に、この醸造所のビールで初めて全国の賞を取った。度数は樽のもので、10月から3月に出る。瓶のものは3.6%で、一年中売っている。",
+    "availability": "seasonal",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ハーヴィーズの公式サイト「Old Ale」",
+        "url": "https://www.harveys.org.uk/beer/old-ale",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-harveys-dark-mild",
+    "nameJa": "ハーヴィーズ ダークマイルド",
+    "nameOriginal": "Dark Mild",
+    "aliases": ["ハーヴィーズ マイルド"],
+    "breweryId": "brewery-gb-harveys",
+    "styleId": "style-mild-ale",
+    "abv": { "value": 3, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "麦芽が主役の、度数の低いダークマイルド。やわらかな甘みのあとに、砕いた木の実のような後味が残る。第二次大戦のあとの10年間は、この醸造所のビールの4分の3を占め、大衆酒場で親しまれた。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ハーヴィーズの公式サイト「Dark Mild」",
+        "url": "https://www.harveys.org.uk/beer/dark-mild",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-spitfire-amber-ale",
+    "nameJa": "スピットファイア アンバーエール",
+    "nameOriginal": "Spitfire Amber Ale",
+    "aliases": ["スピットファイア", "Spitfire"],
+    "breweryId": "brewery-gb-shepherd-neame",
+    "styleId": null,
+    "abv": { "value": 4.2, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ケントのホップだけで造る、琥珀色のエール。オレンジのマーマレードのような苦味に、ビスケットやカラメルのような甘みが重なる。1990年に、第二次大戦の空の戦い「バトル・オブ・ブリテン」の50周年を記念して造られたのが始まりで、名前は当時の戦闘機から。2014年に王室御用達の認定を受けた。「アンバーエール」は図鑑にないため、スタイルは空けた。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "シェパード・ニームの公式サイト「Spitfire Amber Ale」",
+        "url": "https://www.shepherdneame.co.uk/beers/spitfire-amber-ale",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "シェパード・ニームの公式サイト「Spitfire」",
+        "url": "https://www.shepherdneame.co.uk/beers/spitfire",
+        "fields": ["descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-bishops-finger",
+    "nameJa": "ビショップス・フィンガー",
+    "nameOriginal": "Bishops Finger",
+    "aliases": ["ビショップスフィンガー"],
+    "breweryId": "brewery-gb-shepherd-neame",
+    "styleId": "style-strong-ale",
+    "abv": { "value": 5.2, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ルビー色のストロングエール。プラムや干しあんずに似た味に、こしょうやシナモンのような刺激がある。麦芽の配給が20年ぶりに終わったあと、1958年に初めて造られた。仕込むのは金曜日だけ、担当は醸造長だけという決まりがある。名前は、カンタベリーへ向かう巡礼の道の、古い道しるべから。度数は瓶のもので、樽は4.6%。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "シェパード・ニームの公式サイト「Bishops Finger」",
+        "url": "https://www.shepherdneame.co.uk/beers/bishops-finger",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-shepherd-neame-double-stout",
+    "nameJa": "シェパード・ニーム ダブルスタウト",
+    "nameOriginal": "Double Stout",
+    "aliases": ["ダブル・スタウト"],
+    "breweryId": "brewery-gb-shepherd-neame",
+    "styleId": "style-stout",
+    "abv": { "value": 5.2, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "4種類の麦芽を合わせた、黒いスタウト。口当たりはビロードのようで、焦がした麦芽の香ばしさと、ココアやコーヒーの風味がある。苦味は、地元ケントのホップで付ける。度数は瓶のもので、樽は4.0%。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "シェパード・ニームの公式サイト「Double Stout」",
+        "url": "https://www.shepherdneame.co.uk/beers/double-stout",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-shepherd-neame-india-pale-ale",
+    "nameJa": "シェパード・ニーム インディア・ペールエール",
+    "nameOriginal": "India Pale Ale",
+    "aliases": ["シェパード・ニーム IPA"],
+    "breweryId": "brewery-gb-shepherd-neame",
+    "styleId": "style-india-pale-ale",
+    "abv": { "value": 6.1, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "濃い金色のIPA。たっぷりのホップから来る強い苦味を、多めの麦芽で支えている。スパイスと果実の香りがある。18世紀のIPAがもっていた強さと厚みを、今のビールとして造ったもの。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "シェパード・ニームの公式サイト「India Pale Ale」",
+        "url": "https://www.shepherdneame.co.uk/beers/india-pale-ale",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "シェパード・ニームの公式サイト「Double Stout」(ほかのビールの紹介)",
+        "url": "https://www.shepherdneame.co.uk/beers/double-stout",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-wadworth-6x",
+    "nameJa": "ワドワース 6X",
+    "nameOriginal": "6X",
+    "aliases": ["シックス・エックス", "Wadworth 6X"],
+    "breweryId": "brewery-gb-wadworth",
+    "styleId": null,
+    "abv": { "value": 4.1, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "100年を超えて造り続けている、醸造所の看板のエール。中くらいの茶色で、麦芽と果実の香りがあり、後味にも麦芽の風味が長く残る。もとは6%だったが、第二次大戦中の原料不足で4.3%に下がり、その後、樽のものは4.1%になった。公式サイトは「プレミアム・アンバーエール」と呼んでいて、図鑑にない型のため、スタイルは空けた。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ワドワースの公式サイト「6X」",
+        "url": "https://www.wadworth.co.uk/beers/6x",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-wadworth-corvus",
+    "nameJa": "コルヴス",
+    "nameOriginal": "Corvus",
+    "aliases": ["Corvus Milk Stout", "コルヴァス"],
+    "breweryId": "brewery-gb-wadworth",
+    "styleId": "style-sweet-stout",
+    "abv": { "value": 4.1, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "なめらかな口当たりのミルクスタウト。焙煎した麦芽とコーヒーの香りがほのかにあり、モカのような甘くて苦い後味が残る。名前は、19世紀からウィルトシャーで巣を作るというワタリガラスの学名(Corvus corax)から。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ワドワースの公式サイト「Corvus」",
+        "url": "https://www.wadworth.co.uk/beers/corvus-milk-stout",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-belhaven-best",
+    "nameJa": "ベルヘイヴン・ベスト",
+    "nameOriginal": "Belhaven Best",
+    "aliases": ["ベルヘイヴン ベスト"],
+    "breweryId": "brewery-gb-belhaven",
+    "styleId": null,
+    "abv": { "value": 3.2, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "度数を3.2%に抑えた、明るい琥珀色のエール。きめの細かいクリームのような泡が立つ。カラメルやトフィーのような麦芽の甘みがあり、軽く飲める。公式サイトは「セッションエール」(続けて飲める軽いエール)と呼んでいて、図鑑にない型のため、スタイルは空けた。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ベルヘイヴンの公式サイト「Belhaven Best」",
+        "url": "https://www.belhaven.co.uk/our-beers/belhaven-best",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-belhaven-80-shilling",
+    "nameJa": "ベルヘイヴン 80シリング",
+    "nameOriginal": "Belhaven 80 Shilling",
+    "aliases": ["80/-", "80シリング"],
+    "breweryId": "brewery-gb-belhaven",
+    "styleId": null,
+    "abv": { "value": 3.9, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "スコットランド東部で昔から造られてきた型のエール。やや高めの温度で発酵させ、麦芽の味に、やわらかな果実とトフィーのような風味を重ねる。色は濃い銅色。地元では「80ボブ」の愛称で呼ばれる。図鑑にない型のため、スタイルは空けた。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ベルヘイヴンの公式サイト「Belhaven 80 Shilling」",
+        "url": "https://www.belhaven.co.uk/our-beers/belhaven-80-shilling",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-black-sheep-ale",
+    "nameJa": "ブラックシープ・エール",
+    "nameOriginal": "Black Sheep Ale",
+    "aliases": ["ブラックシープ エール", "Black Sheep Premium Amber Ale"],
+    "breweryId": "brewery-gb-black-sheep",
+    "styleId": null,
+    "abv": { "value": 4.4, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "「ヨークシャー・スクエア」という、今では珍しい発酵槽で造る琥珀色のエール。味は麦芽の甘みが中心で、干しぶどうの入ったフルーツケーキに例えられる。ホップの苦味は控えめ。「アンバーエール」は図鑑にないため、スタイルは空けた。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ブラックシープ醸造所の公式サイト「Black Sheep Ale」",
+        "url": "https://blacksheepbrewery.com/products/black-sheep-premium-amber-ale",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-black-sheep-riggwelter",
+    "nameJa": "リグウェルター",
+    "nameOriginal": "Riggwelter",
+    "aliases": ["ブラックシープ リグウェルター"],
+    "breweryId": "brewery-gb-black-sheep",
+    "styleId": "style-strong-ale",
+    "abv": { "value": 5.7, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ルビー色の、強いエール。チョコレートやコーヒーのような香ばしさの中に、バナナや赤い果実の香りが混じる。名前は、背中から転んで起き上がれなくなった羊を指す、ヨークシャーの農家の言葉から。度数は商品の説明にある値で、同じページの題名には5.9%とある。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ブラックシープ醸造所の公式サイト「Riggwelter」",
+        "url": "https://blacksheepbrewery.com/products/black-sheep-riggwelter",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-black-sheep-milk-stout",
+    "nameJa": "ブラックシープ・ミルクスタウト",
+    "nameOriginal": "Black Sheep Milk Stout",
+    "aliases": ["ブラックシープ ミルクスタウト"],
+    "breweryId": "brewery-gb-black-sheep",
+    "styleId": "style-sweet-stout",
+    "abv": { "value": 4.4, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "乳糖(牛乳に含まれる糖)を加えて、甘くなめらかにしたスタウト。コーヒーとチョコレートのような風味があり、後味は意外に辛口。はじめは秋だけのビールだったが、人気が出て定番になった。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ブラックシープ醸造所の公式サイト「Black Sheep Milk Stout」",
+        "url": "https://blacksheepbrewery.com/products/black-sheep-milk-stout",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

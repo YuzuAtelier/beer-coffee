@@ -1,0 +1,278 @@
+[
+  {
+    "id": "beer-cz-matuska-raptor",
+    "nameJa": "ラプトル",
+    "nameOriginal": "Raptor",
+    "aliases": ["ラプター", "マトゥシュカ ラプトル"],
+    "breweryId": "brewery-cz-matuska",
+    "styleId": "style-india-pale-ale",
+    "abv": { "value": 6.3, "market": "CZ", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "この醸造所が最初に造ったIPA。チェコ、イギリス、アメリカの原料を取り合わせ、自分たちの仕込み方で造る。ホップは、チェコとアメリカの品種。苦味の数値(IBU)は55、麦汁の濃さは15度。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "マトゥシュカ醸造所の公式サイト「Raptor」",
+        "url": "https://www.pivovarmatuska.cz/pivo/raptor/",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-cz-matuska-california",
+    "nameJa": "カリフォルニア",
+    "nameOriginal": "California",
+    "aliases": ["マトゥシュカ カリフォルニア"],
+    "breweryId": "brewery-cz-matuska",
+    "styleId": null,
+    "abv": { "value": 5.3, "market": "CZ", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "アメリカの西海岸の明るさを込めたという、上面発酵のビール。イギリスのペールエールから生まれたアメリカ流に、チェコの感覚を少し足した。ホップはシトラとカスケードで、IBUは55。醸造所は「APA(アメリカン・ペールエール)」と呼んでいて、図鑑にない型のため、スタイルは空けた。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "マトゥシュカ醸造所の公式サイト「California」",
+        "url": "https://www.pivovarmatuska.cz/pivo/california/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-cz-matuska-apollo-galaxy",
+    "nameJa": "アポロ・ギャラクシー",
+    "nameOriginal": "Apollo Galaxy",
+    "aliases": ["アポロギャラクシー"],
+    "breweryId": "brewery-cz-matuska",
+    "styleId": "style-pale-ale",
+    "abv": { "value": 5.5, "market": "CZ", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "夏の夜に向けて造った、上面発酵のペールエール。ギャラクシーとシトラのホップで、南国の果物のような香りを付け、アメリカのホップのアポロで苦味を出す。IBUは60、麦汁の濃さは13度。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "マトゥシュカ醸造所の公式サイト「Apollo Galaxy」",
+        "url": "https://www.pivovarmatuska.cz/pivo/apollo-galaxy/",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-cz-matuska-cerna-raketa",
+    "nameJa": "チェルナー・ラケタ",
+    "nameOriginal": "Černá raketa",
+    "aliases": ["黒いロケット", "Cerna raketa"],
+    "breweryId": "brewery-cz-matuska",
+    "styleId": null,
+    "abv": { "value": 7, "market": "CZ", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "黒くて、ホップのきいたビール。チェコで最初にこの型を造ったのは自分たちだとしている。IBUは60、麦汁の濃さは17度。めったに出ない。醸造所は「IBA(インディア・ブラックエール)」と呼ぶ。図鑑の「ブラックIPA」に近いが、呼び名が違うため、スタイルは空けた。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "マトゥシュカ醸造所の公式サイト「Černá raketa」",
+        "url": "https://www.pivovarmatuska.cz/pivo/cerna-raketa/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-cz-matuska-desitka",
+    "nameJa": "デシートカ",
+    "nameOriginal": "Desítka",
+    "aliases": ["マトゥシュカ デシートカ"],
+    "breweryId": "brewery-cz-matuska",
+    "styleId": null,
+    "abv": { "value": 4.2, "market": "CZ", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "麦汁の濃さが10度の、チェコらしい日常のラガー。名前も、チェコ語で「10度のビール」を指す。麦芽の一部を煮て戻す作業を2回くり返す、手間のかかる方法で仕込む。IBUは38。醸造所は「ラガー」とだけ書いているため、スタイルは空けた。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "マトゥシュカ醸造所の公式サイト「Desítka」",
+        "url": "https://www.pivovarmatuska.cz/pivo/desitka/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-cz-matuska-dvanactka",
+    "nameJa": "ドヴァナーツトカ",
+    "nameOriginal": "Dvanáctka",
+    "aliases": ["マトゥシュカ ドヴァナーツトカ"],
+    "breweryId": "brewery-cz-matuska",
+    "styleId": null,
+    "abv": { "value": 5.1, "market": "CZ", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "名前は、チェコ語で「12度のビール」。麦汁の濃さが12度の、下面発酵のビールで、チェコのホップ「ザーツ」を使う。IBUは40。いつもあるわけではない。醸造所は「ラガー」とだけ書いているため、スタイルは空けた。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "マトゥシュカ醸造所の公式サイト「Dvanáctka」",
+        "url": "https://www.pivovarmatuska.cz/pivo/dvanactka/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-cz-matuska-double-ipa",
+    "nameJa": "マトゥシュカ ダブルIPA",
+    "nameOriginal": "Double IPA",
+    "aliases": ["マトゥシュカ DIPA"],
+    "breweryId": "brewery-cz-matuska",
+    "styleId": "style-double-ipa",
+    "abv": { "value": 7.6, "market": "CZ", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ココナッツやウイスキー、樽で寝かせたビールを思わせる香りの、実験的なホップを使ったダブルIPA。シトラ、アマリロ、エラ、サブロの4種類で香りを付ける。IBUは70、麦汁の濃さは18度。出るのはごくまれ。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "マトゥシュカ醸造所の公式サイト「Double IPA」",
+        "url": "https://www.pivovarmatuska.cz/pivo/double-ipa/",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-cz-chodovar-prezident-premium",
+    "nameJa": "プレジデント・プレミアム",
+    "nameOriginal": "Prezident Premium",
+    "aliases": ["ホドヴァル プレジデント"],
+    "breweryId": "brewery-cz-chodovar",
+    "styleId": "style-czech-pale-lager",
+    "abv": { "value": 5, "market": "CZ", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "長く醸造長を務めたイジー・プレフカ(父)のレシピで造る、チェコの淡色ラガー。南ボヘミアのラガーの甘みと、ピルゼンのビールの苦味を、一つに合わせることをねらった。2002年に「チェコの醸造家の賞」を取っている。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ホドヴァル醸造所の公式サイト「Pivo」",
+        "url": "https://www.chodovar.cz/id1060cz-pivo.htm",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-cz-chodovar-zlata-jedenactka",
+    "nameJa": "ズラター・イェデナーツトカ",
+    "nameOriginal": "Zlatá Jedenáctka",
+    "aliases": ["ホドヴァル 11度"],
+    "breweryId": "brewery-cz-chodovar",
+    "styleId": null,
+    "abv": { "value": 4.5, "market": "CZ", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "西ボヘミアで最も好まれている型だという、金色の下面発酵のビール。醸造所では150年以上造り続けている。炭酸はほどよく、麦芽のなめらかな味のあとに軽い苦味が残る。公式サイトは「レジャーク(チェコのラガー)」とだけ書いているため、スタイルは空けた。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ホドヴァル醸造所の公式サイト「Pivo」",
+        "url": "https://www.chodovar.cz/id1060cz-pivo.htm",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-cz-chodovar-zamecky-lezak-special",
+    "nameJa": "ザーメツキー・レジャーク・スペツィアール",
+    "nameOriginal": "Zámecký Ležák Speciál",
+    "aliases": ["ホドヴァル 13度"],
+    "breweryId": "brewery-cz-chodovar",
+    "styleId": "style-czech-pale-lager",
+    "abv": { "value": 5.1, "market": "CZ", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "麦汁の濃さが13度ある、しっかりした淡色ラガー。岩をくり抜いた地下の貯蔵庫で、2〜3か月寝かせる。ホップはチェコの香りのよい品種だけを使う。濃い金色で、麦芽の味に厚みがあり、苦味はやわらかい。名前は「城のラガー」という意味。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ホドヴァル醸造所の公式サイト「Pivo」",
+        "url": "https://www.chodovar.cz/id1060cz-pivo.htm",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-cz-chodovar-zamecke-cerne",
+    "nameJa": "ザーメツケー・チェルネー",
+    "nameOriginal": "Zámecké Černé Pivo",
+    "aliases": ["ホドヴァル 黒"],
+    "breweryId": "brewery-cz-chodovar",
+    "styleId": null,
+    "abv": { "value": 4.2, "market": "CZ", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "昔のレシピをもとに、色の濃い麦芽で造る黒いビール。カラメルの香りが豊かで、コーヒーやチョコレートのような味がする。2006年に「チェコ共和国のビール」という賞を取った。公式サイトは「黒ビール」とだけ書いているため、スタイルは空けた。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ホドヴァル醸造所の公式サイト「Pivo」",
+        "url": "https://www.chodovar.cz/id1060cz-pivo.htm",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-cz-chodovar-skalni-lezak",
+    "nameJa": "スカルニー・レジャーク",
+    "nameOriginal": "Kvasnicový Skalní Ležák",
+    "aliases": ["Skalní Ležák", "岩のラガー"],
+    "breweryId": "brewery-cz-chodovar",
+    "styleId": null,
+    "abv": { "value": 5, "market": "CZ", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "淡い色と濃い色の中間にあたる「ポロトマヴィー(半濃色)」のラガー。香りのよいホップの苦味に、果実とカラメルの風味が合わさる。名前は「酵母入りの、岩のラガー」という意味。2005年に、ヨーロッパの品評会で賞を取った。図鑑にない型のため、スタイルは空けた。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ホドヴァル醸造所の公式サイト「Pivo」",
+        "url": "https://www.chodovar.cz/id1060cz-pivo.htm",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

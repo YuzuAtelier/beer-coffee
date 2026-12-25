@@ -1,0 +1,124 @@
+[
+  {
+    "id": "brewery-gb-harveys",
+    "nameJa": "ハーヴィーズ醸造所",
+    "nameOriginal": "Harvey's Brewery",
+    "aliases": ["ハーヴェイズ", "Harvey's", "Harvey & Son"],
+    "country": "GB",
+    "regionJa": "イングランド南東部サセックスのルイス",
+    "type": null,
+    "foundedYear": 1790,
+    "officialUrl": "https://www.harveys.org.uk/",
+    "descriptionJa": "サセックスの町ルイスの醸造所。1790年代にワインや蒸留酒を扱っていたハーヴィー家が、1820年ごろにビール造りも始め、1838年に今の場所を手に入れた。今も7代目と8代目の子孫が働いている。サセックスで最も古い独立した醸造所だと名乗る。設立年には、公式サイトが家業の始まりとする1790年を載せた。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ハーヴィーズの公式サイト「Harvey's Story」",
+        "url": "https://www.harveys.org.uk/harveys-story",
+        "fields": ["nameOriginal", "country", "regionJa", "foundedYear", "descriptionJa", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-gb-shepherd-neame",
+    "nameJa": "シェパード・ニーム",
+    "nameOriginal": "Shepherd Neame",
+    "aliases": ["シェパードニーム"],
+    "country": "GB",
+    "regionJa": "イングランド南東部ケントのフェヴァーシャム",
+    "type": null,
+    "foundedYear": 1698,
+    "officialUrl": "https://www.shepherdneame.co.uk/",
+    "descriptionJa": "ケントの古い市場町フェヴァーシャムにある、家族経営の醸造所。1698年までさかのぼれるといい、イギリスで最も古いビール会社を名乗る。ロンドンとイングランド南東部に、300軒近いパブやホテルも持っている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "シェパード・ニームの公式サイト「About us」",
+        "url": "https://www.shepherdneame.co.uk/about-us",
+        "fields": ["nameOriginal", "country", "regionJa", "foundedYear", "descriptionJa", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-gb-wadworth",
+    "nameJa": "ワドワース醸造所",
+    "nameOriginal": "Wadworth",
+    "aliases": ["ワドワース", "Wadworth Brewery"],
+    "country": "GB",
+    "regionJa": "イングランド南部ウィルトシャーのディヴァイジズ",
+    "type": null,
+    "foundedYear": 1875,
+    "officialUrl": "https://www.wadworth.co.uk/",
+    "descriptionJa": "ウィルトシャーの町ディヴァイジズの醸造所。1875年にヘンリー・アルフレッド・ワドワースが始め、共同経営者だったバーソロミューの一族が、5代にわたって受け継いでいる。2023年に、1885年からの建物を出て、新しい醸造所に移った。自社のパブの看板を手で描く職人がいる。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ワドワースの公式サイト「About」",
+        "url": "https://www.wadworth.co.uk/about",
+        "fields": ["nameOriginal", "country", "regionJa", "foundedYear", "descriptionJa", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-gb-belhaven",
+    "nameJa": "ベルヘイヴン醸造所",
+    "nameOriginal": "Belhaven Brewery",
+    "aliases": ["ベルヘブン", "Belhaven"],
+    "country": "GB",
+    "regionJa": "スコットランドのダンバー",
+    "type": null,
+    "foundedYear": 1719,
+    "officialUrl": "https://www.belhaven.co.uk/",
+    "descriptionJa": "エディンバラの東、大麦畑の広がるダンバーの町にある醸造所。1719年の創業で、今も動いているスコットランドの醸造所では最も古いと名乗る。麦芽と近くのわき水を使い、エールのほか、スタウトやラガーも造る。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ベルヘイヴンの公式サイト「Our Brewery」",
+        "url": "https://www.belhaven.co.uk/our-brewery",
+        "fields": ["nameOriginal", "country", "regionJa", "foundedYear", "descriptionJa", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-gb-black-sheep",
+    "nameJa": "ブラックシープ醸造所",
+    "nameOriginal": "Black Sheep Brewery",
+    "aliases": ["ブラックシープ"],
+    "country": "GB",
+    "regionJa": "イングランド北部ヨークシャーのマッサム",
+    "type": null,
+    "foundedYear": 1992,
+    "officialUrl": "https://blacksheepbrewery.com/",
+    "descriptionJa": "ヨークシャーの町マッサムの醸造所。5代続く醸造の家に生まれたポール・シークストンが、家の会社を離れて自分で建て、1992年9月14日に最初のビールを仕込んだ。「黒い羊」は、一族の変わり者を指す英語の言い方で、家を出た自分に重ねている。閉じた醸造所から集めた設備を、今も使っている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ブラックシープ醸造所の公式サイト「Our Story」",
+        "url": "https://blacksheepbrewery.com/pages/our-story",
+        "fields": ["nameOriginal", "country", "regionJa", "foundedYear", "descriptionJa", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ブラックシープ醸造所の公式サイト「Our Beers」",
+        "url": "https://blacksheepbrewery.com/pages/our-beers",
+        "fields": ["foundedYear", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

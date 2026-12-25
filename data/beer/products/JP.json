@@ -584,5 +584,309 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-kirin-harekaze",
+    "nameJa": "キリンビール 晴れ風",
+    "nameOriginal": "キリンビール 晴れ風",
+    "aliases": ["晴れ風", "Kirin Harekaze"],
+    "breweryId": "brewery-jp-kirin",
+    "styleId": null,
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "うまみと飲みごたえを残しながら、飲みやすさも追ったビール。原料は麦芽とホップだけで、麦のもろみの一部を煮る「デコクション」という造り方をする。日本産のホップ「IBUKI」を使い、柑橘を思わせる香りをほのかに付けている。一番搾り、ラガーに続く看板商品を目指して開発された。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "キリンの公式サイト「キリンビール 晴れ風」",
+        "url": "https://www.kirin.co.jp/alcohol/beer/harekaze/",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "キリンの公式サイト「晴れ風 ブランドストーリー」",
+        "url": "https://www.kirin.co.jp/alcohol/beer/harekaze/quality/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-sapporo-lager",
+    "nameJa": "サッポロラガービール",
+    "nameOriginal": "サッポロラガービール",
+    "aliases": ["赤星", "サッポロラガー", "Sapporo Lager Beer"],
+    "breweryId": "brewery-jp-sapporo",
+    "styleId": null,
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "生ビールとは違い、熱処理をして仕上げる、厚みのある味のビール。1877年に開拓使麦酒醸造所が売り出した「札幌ビール」にさかのぼり、サッポロビールは、今も残る日本のビールの銘柄で最も古いとしている。ふだんは主に飲食店向けの瓶だけで、缶は数量を限って売られる。「赤星」と呼ばれるのは、ラベルに赤い北極星が描かれているため。この星は、もともと開拓使の印だった。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "サッポロビールのニュースリリース(2026年7月1日)",
+        "url": "https://www.sapporobreweries.com/newsroom/release/detail/20260701000003.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-orion-the-premium",
+    "nameJa": "オリオン ザ・プレミアム",
+    "nameOriginal": "オリオン ザ・プレミアム",
+    "aliases": ["オリオンプレミアム", "Orion The Premium"],
+    "breweryId": "brewery-jp-orion",
+    "styleId": null,
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "沖縄で見つけた酵母で造る、果物のような華やかな香りのビール。県内の花や草木から3年かけて約3000の酵母を集め、その中からシロツメクサに付いていた「OB-001」を選んだ。原料は麦芽、ホップ、大麦。今の缶の絵柄は、県民から募った約600点から投票で決めた。売られているのは主に沖縄県と奄美群島。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "オリオンビールの公式サイト「オリオン ザ・プレミアム」",
+        "url": "https://www.orionbeer.co.jp/brand/thepremium/",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-ginga-kogen-wheat",
+    "nameJa": "銀河高原ビール 小麦のビール",
+    "nameOriginal": "銀河高原ビール 小麦のビール",
+    "aliases": ["銀河高原ビール", "Ginga Kogen Beer"],
+    "breweryId": "brewery-jp-yoho",
+    "styleId": "style-weissbier",
+    "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ドイツの白ビール、ヘーフェヴァイツェンを手本にした、口当たりのまろやかなビール。小麦と酵母の風味が中心で、苦味の数値(IBU)は11と低い。1996年に発売された。今はヤッホーブルーイングが扱っている。2023年に、審査会「インターナショナル・ビアカップ」で金賞を受けた。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ヤッホーブルーイングの公式サイト「銀河高原ビール 小麦のビール」",
+        "url": "https://yohobrewing.com/products/gingakogen",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-boku-beer-kimi-beer",
+    "nameJa": "僕ビール君ビール",
+    "nameOriginal": "僕ビール君ビール",
+    "aliases": ["僕ビール、君ビール。", "Boku Beer Kimi Beer"],
+    "breweryId": "brewery-jp-yoho",
+    "styleId": "style-saison",
+    "abv": { "value": 4.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "レモンやハーブに似た香りの、軽やかなセゾン。苦味は後に残らず、すっと消える。苦味の数値(IBU)は28。大麦のほかに小麦の麦芽も使う。店頭では、ローソンの系列と成城石井だけで売られている。2022年に、審査会「ジャパン・グレート・ビア・アワーズ」で金賞を受けた。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ヤッホーブルーイングの公式サイト「僕ビール君ビール」",
+        "url": "https://yohobrewing.com/products/bokukimi",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-coedo-kyara",
+    "nameJa": "COEDO 伽羅",
+    "nameOriginal": "伽羅 -Kyara-",
+    "aliases": ["コエド 伽羅", "きゃら"],
+    "breweryId": "brewery-jp-coedo",
+    "styleId": null,
+    "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "白ぶどうや、香辛料のきいた柑橘を思わせる香りのラガー。色は赤みの濃い黄褐色。苦味ははっきりしているが、低い温度で発酵させるので、後味は切れがよい。醸造所は、型を「インディア・ペール・ラガー」と呼んでいる。受賞の記録には、2012年5月より前は別の型(メルツェン)だったとある。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "コエドブルワリーの公式サイト「COEDOのこだわりと商品」",
+        "url": "https://coedobrewery.com/pages/beer",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-coedo-shiro",
+    "nameJa": "COEDO 白",
+    "nameOriginal": "白 -Shiro-",
+    "aliases": ["コエド 白", "しろ"],
+    "breweryId": "brewery-jp-coedo",
+    "styleId": "style-weissbier",
+    "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "小麦の麦芽を使う、白く濁ったヘーフェ・ヴァイツェン。こさずに仕上げるので、瓶の底に酵母がたまることがある。専用に選んだ酵母が、果物のような甘い香りを生む。口当たりはなめらかで、さわやかさとコクの両方がある。2018年に、ビールの国際大会「World Beer Cup」で銀賞を受けた。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "コエドブルワリーの公式サイト「COEDOのこだわりと商品」",
+        "url": "https://coedobrewery.com/pages/beer",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-coedo-marihana",
+    "nameJa": "COEDO 毬花",
+    "nameOriginal": "毬花 -Marihana-",
+    "aliases": ["コエド 毬花", "まりはな"],
+    "breweryId": "brewery-jp-coedo",
+    "styleId": "style-session-ipa",
+    "abv": { "value": 4.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "度数を抑えたセッションIPA。柑橘に似たホップの香りを前に出し、苦味もしっかり効かせながら、すいすい飲める軽さに仕上げている。色は淡い金色。名前は、ホップの花を表す「毬花」から。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "コエドブルワリーの公式サイト「COEDOのこだわりと商品」",
+        "url": "https://coedobrewery.com/pages/beer",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-sankt-gallen-amber-ale",
+    "nameJa": "サンクトガーレン アンバーエール",
+    "nameOriginal": "Amber Ale",
+    "aliases": ["アンバーエール"],
+    "breweryId": "brewery-jp-sankt-gallen",
+    "styleId": null,
+    "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "焼いたパンのような香ばしさと、ほどよい甘みのある、赤みがかった褐色のエール。軽く焦がした麦芽でコクを出し、ザーツとウィラメットというホップで味を引き締める。苦味の数値(IBU)は24。醸造所は、型を「アメリカンアンバーエール」としている。アメリカで造っていたころに、最も人気があったビールだという。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "サンクトガーレンの公式サイト「アンバーエール」",
+        "url": "https://www.sanktgallenbrewery.com/beers/amber-ale.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "サンクトガーレンの公式サイト「ビールラインナップ」",
+        "url": "https://www.sanktgallenbrewery.com/beers/",
+        "fields": ["availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-sankt-gallen-pale-ale",
+    "nameJa": "サンクトガーレン ペールエール",
+    "nameOriginal": "Pale Ale",
+    "aliases": ["サンクトガーレン・ペールエール"],
+    "breweryId": "brewery-jp-sankt-gallen",
+    "styleId": "style-pale-ale",
+    "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "柑橘のようなホップの香りと、強めの苦味をもつアメリカン・ペールエール。色は赤みのある金色。一般的なビールと比べて、麦芽は約1.2倍、ホップは約2倍使う。苦味の数値(IBU)は36で、同じ醸造所のゴールデンエールの21より高い。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "サンクトガーレンの公式サイト「ペールエール」",
+        "url": "https://www.sanktgallenbrewery.com/beers/pale-ale.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "サンクトガーレンの公式サイト「ゴールデンエール」",
+        "url": "https://www.sanktgallenbrewery.com/beers/golden-ale.html",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "サンクトガーレンの公式サイト「ビールラインナップ」",
+        "url": "https://www.sanktgallenbrewery.com/beers/",
+        "fields": ["availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-baird-rising-sun-pale-ale",
+    "nameJa": "ライジングサン・ペールエール",
+    "nameOriginal": "Rising Sun Pale Ale",
+    "aliases": ["ライジングサンペールエール", "ベアードビール ライジングサン"],
+    "breweryId": "brewery-jp-baird",
+    "styleId": "style-pale-ale",
+    "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ホップがよく香り、味のつり合いを大切にしたペールエール。発酵のあとにもホップを漬けて香りを移す「ドライホップ」が特徴で、アメリカ北西部のホップを、花の形のまま使う。苦味の数値(IBU)は34。名前は、「日出づる国」と呼ばれる日本にちなむ。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ベアードビールの公式サイト「Rising Sun Pale Ale」",
+        "url": "https://bairdbeer.com/products/rising-sun-pale-ale",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-baeren-weizen",
+    "nameJa": "ベアレン ヴァイツェン",
+    "nameOriginal": "ヴァイツェン",
+    "aliases": ["ベアレンヴァイツェン", "Weizen"],
+    "breweryId": "brewery-jp-baeren",
+    "styleId": "style-weissbier",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "バナナやクローブに似た香りの、南ドイツ風の小麦のビール。麦芽の半分以上に小麦を使い、泡はきめ細かい。苦味を抑えているので、ビールの苦さが苦手な人にも向く。醸造所は、小麦のビール造りが宮廷などに限られていた時代の話を引いて、「貴族のビール」と紹介している。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ベアレン醸造所の公式通販「ヴァイツェン」",
+        "url": "https://baeren.jp/products/weizen",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
   }
 ]

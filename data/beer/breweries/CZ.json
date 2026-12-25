@@ -1,0 +1,48 @@
+[
+  {
+    "id": "brewery-cz-matuska",
+    "nameJa": "マトゥシュカ醸造所",
+    "nameOriginal": "Pivovar Matuška",
+    "aliases": ["マトゥシュカ", "Matuška"],
+    "country": "CZ",
+    "regionJa": "ブロウミ(クシヴォクラート地方)",
+    "type": "craft",
+    "foundedYear": 2009,
+    "officialUrl": "https://www.pivovarmatuska.cz/",
+    "descriptionJa": "自然保護地域の中の村ブロウミにある、家族経営の小さな醸造所。1981年から醸造の仕事をしてきたマルティン・マトゥシュカが、2009年4月の復活祭の月曜日に、濃い色のビールを仕込んで始めた。設備は、はじめ車庫に置いていた。チェコで早くからIPAを造った醸造所の一つ。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "マトゥシュカ醸造所の公式サイト「Náš příběh」",
+        "url": "https://www.pivovarmatuska.cz/nas-pribeh/",
+        "fields": ["nameOriginal", "country", "regionJa", "type", "foundedYear", "descriptionJa", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-cz-chodovar",
+    "nameJa": "ホドヴァル醸造所",
+    "nameOriginal": "Chodovar",
+    "aliases": ["ホドヴァル", "Pivovar Chodovar"],
+    "country": "CZ",
+    "regionJa": "チェコ西部のホドヴァー・プラナー",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": "https://www.chodovar.cz/",
+    "descriptionJa": "花こう岩をくり抜いた古い地下の貯蔵庫の上に建つ、家族経営の醸造所。最も古い記録は1573年のもので、いつ始まったかは分からないため、設立年は空けた。1992年からプレフカ家が営んでいる。麦芽も自分の所で作る。敷地には、食堂やホテルのほか、ビールの風呂もある。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ホドヴァル醸造所の公式サイト「Historie」",
+        "url": "https://www.chodovar.cz/id1055cz-historie.htm",
+        "fields": ["nameOriginal", "country", "regionJa", "descriptionJa", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]
