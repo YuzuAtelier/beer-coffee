@@ -1,5 +1,42 @@
 [
   {
+    "id": "brewery-jp-asahi",
+    "nameJa": "アサヒビール",
+    "nameOriginal": "アサヒビール",
+    "aliases": ["アサヒ", "Asahi"],
+    "country": "JP",
+    "regionJa": "本社は東京都墨田区",
+    "type": "major",
+    "foundedYear": 1949,
+    "officialUrl": "http://www.asahibeer.co.jp/",
+    "descriptionJa": "日本の大手ビール会社。前身の大阪麦酒会社は1889年にでき、1891年に、最初の工場を吹田村(今の大阪府吹田市)に建てた。この工場は、今も吹田工場として続いている。1987年に発売した「スーパードライ」が看板商品。設立年には、今の会社ができた年を載せた。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ビール酒造組合「会員名簿」",
+        "url": "https://www.brewers.or.jp/outline/mebo.html",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "type"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "press-release",
+        "name": "アサヒビールの発表「アサヒビール ミュージアム」(2022年)",
+        "url": "https://prtimes.jp/main/html/rd/p/000000868.000016166.html",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "press-release",
+        "name": "アサヒビールの発表「スーパードライ ブランド刷新」(2026年5月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001519.000016166.html",
+        "fields": ["foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
     "id": "brewery-jp-kirin",
     "nameJa": "キリンビール",
     "nameOriginal": "キリンビール",
@@ -8,7 +45,7 @@
     "regionJa": "本社は東京都中野区",
     "type": "major",
     "foundedYear": 1907,
-    "officialUrl": "https://www.kirin.co.jp/alcohol/beer/",
+    "officialUrl": "https://www.kirinholdings.com/jp/company/group/kirinbrewery/",
     "descriptionJa": "日本の大手ビール会社。前身は、1885年にできたジャパン・ブルワリー・カンパニー。1888年に「キリンビール」という名のドイツ風のラガーを売り出し、1907年に麒麟麦酒が事業を受け継いだ。2007年に麒麟麦酒は持ち株会社になり、ビールの事業は今のキリンビール株式会社が担っている。設立年には、麒麟麦酒ができた年を載せた。",
     "sources": [
       {
@@ -29,14 +66,7 @@
         "sourceId": "official-site",
         "name": "キリンホールディングス「キリンビール株式会社」",
         "url": "https://www.kirinholdings.com/jp/company/group/kirinbrewery/",
-        "fields": ["regionJa", "descriptionJa"],
-        "checkedAt": "2026-12-26"
-      },
-      {
-        "sourceId": "official-site",
-        "name": "キリンの公式サイト「ビール・発泡酒」",
-        "url": "https://www.kirin.co.jp/alcohol/beer/",
-        "fields": ["officialUrl"],
+        "fields": ["regionJa", "descriptionJa", "officialUrl"],
         "checkedAt": "2026-12-26"
       }
     ],
@@ -222,29 +252,6 @@
     "updatedAt": "2026-12-26"
   },
   {
-    "id": "brewery-jp-baird",
-    "nameJa": "ベアードブルーイング",
-    "nameOriginal": "Baird Brewing",
-    "aliases": ["ベアードビール", "Baird Beer"],
-    "country": "JP",
-    "regionJa": "静岡県沼津市で創業",
-    "type": "craft",
-    "foundedYear": 2000,
-    "officialUrl": "https://bairdbeer.com/",
-    "descriptionJa": "夫婦が2000年に沼津で始めた醸造所。1回に仕込む量を少なくし、床に広げて発芽させる昔ながらの麦芽と、加工していない花のままのホップ、敷地の井戸水を使う。炭酸は、発酵のときに自然に生まれたものを閉じ込めている。釣り合いと複雑さがそろって個性になる、という考えで造っている。",
-    "sources": [
-      {
-        "sourceId": "official-site",
-        "name": "ベアードビールの公式サイト「The Baird Beer Way」",
-        "url": "https://bairdbeer.com/pages/the-baird-beer-way",
-        "fields": ["nameOriginal", "country", "regionJa", "type", "foundedYear", "descriptionJa", "officialUrl"],
-        "checkedAt": "2026-12-26"
-      }
-    ],
-    "confidence": "verified",
-    "updatedAt": "2026-12-26"
-  },
-  {
     "id": "brewery-jp-baeren",
     "nameJa": "ベアレン醸造所",
     "nameOriginal": "ベアレン醸造所",
@@ -305,6 +312,50 @@
         "name": "箕面ビールの公式サイト「箕面ビールについて」",
         "url": "https://www.minoh-beer.jp/about/",
         "fields": ["type", "descriptionJa", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-suntory",
+    "nameJa": "サントリー",
+    "nameOriginal": "サントリー",
+    "aliases": ["Suntory"],
+    "country": "JP",
+    "regionJa": "本社は東京都港区",
+    "type": "major",
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": "日本の大手ビール会社。東京・武蔵野の工場でのビール造りは、2023年に60周年を迎えた。「ザ・プレミアム・モルツ」「サントリー生ビール」「金麦」などを売っている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ビール酒造組合「会員名簿」",
+        "url": "https://www.brewers.or.jp/outline/mebo.html",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "type"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "press-release",
+        "name": "サントリーの発表「東京・武蔵野 工場見学リニューアルオープン」(2024年)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001048.000042435.html",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "press-release",
+        "name": "サントリーの発表「ザ・プレミアム・モルツ ブランド3種リニューアル」(2025年12月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001438.000042435.html",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "press-release",
+        "name": "サントリーの発表「ビールになった新『金麦』誕生」(2026年7月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001567.000042435.html",
+        "fields": ["descriptionJa"],
         "checkedAt": "2026-12-26"
       }
     ],

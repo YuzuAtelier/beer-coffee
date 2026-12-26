@@ -152,6 +152,7 @@ a.row:hover, .menu a:hover, .today:hover { background: color-mix(in srgb, var(--
 .menu a > span:first-child { flex: 1; }
 .menu a > span:first-child b, .menu a > span:first-child span { display: block; }
 section > h3 { font-size: .9375rem; margin: 1rem 0 .4rem; }
+section > h4 { font-size: .875rem; line-height: 1.4; margin: .9rem 0 .35rem; display: flex; justify-content: space-between; align-items: baseline; gap: .5rem; }
 .colored > h2 { border-left: .4rem solid var(--accent); padding-left: .6rem; }
 .stack { display: flex; height: .7rem; border-radius: .35rem; background: var(--track); overflow: hidden; margin: .4rem 0; }
 .stack i { background: var(--accent); }
@@ -327,6 +328,9 @@ async function load() {
   }
   const order = Object.keys(KINDS);
   DB.items.sort((a, b) => order.indexOf(kindOf(a)) - order.indexOf(kindOf(b)) || byName(a.nameJa, b.nameJa));
+  // 銘柄は、対象一覧の順(会社ごとに、主要な商品から)に並べる
+  DB.order = new Map(coverage.categories['beer.products'].targets.map((t, i) => [t.id, i]));
+  for (const xs of DB.rel.beers.values()) xs.sort(byOrder);
   // まだ調べていない名前(対象一覧にあって、図鑑にはないもの)
   for (const [kind, k] of Object.entries(KINDS)) {
     const targets = coverage.categories[k.coverage]?.targets ?? [];
@@ -334,6 +338,7 @@ async function load() {
     for (const t of targets) if (!DB.byId.has(t.id)) DB.pending.push({ id: t.id, kind, nameJa: t.nameJa, nameOriginal: t.nameOriginal, country: t.country ?? null, names: [t.nameJa, t.nameOriginal].filter(Boolean).map(hard) });
   }
 }
+const byOrder = (a, b) => (DB.order.get(a.id) ?? Infinity) - (DB.order.get(b.id) ?? Infinity);
 // 国での絞り込みに使う国。品種と精製方法には、それを載せている産地の国も含める
 function countriesOf(x) {
   if (x.type === 'beer') { const b = DB.byId.get(x.breweryId); return b ? [b.country] : []; }
@@ -921,6 +926,14 @@ function renderCountries() {
 }
 // 国の画面での、分野ごとの見出し。品種と精製方法は、産地のデータから計算した関係なので言い添える
 const IN_COUNTRY = { style: 'この国で生まれたスタイル', country: '国のあらまし', variety: '品種(この国で生まれた、または育てている)', process: '使われている精製方法' };
+// 銘柄を醸造所ごとにまとめる。大手を先に出す。醸造所が1つだけなら、まとめない
+function byBrewery(xs, list) {
+  const groups = new Map();
+  for (const x of [...xs].sort(byOrder)) groups.set(x.breweryId, [...(groups.get(x.breweryId) ?? []), x]);
+  if (groups.size < 2) return list([...groups.values()][0]);
+  const big = ([id]) => (DB.byId.get(id)?.brewerType === 'major' ? 0 : 1);
+  return [...groups].sort((a, b) => big(a) - big(b)).map(([id, g]) => { const b = DB.byId.get(id); return `<h4>${esc(b?.nameJa ?? '醸造所が不明')}<span class="small muted">${[BREWER[b?.brewerType], `${num(g.length)}件`].filter(Boolean).join(' / ')}</span></h4>${list(g)}`; }).join('');
+}
 function renderCountry(code) {
   const known = /^[A-Z]{2}$/.test(code ?? '') && (DB.countryTarget.has(code) || inCountry(code).length || pendingIn(code).length);
   if (!known) {
@@ -930,7 +943,8 @@ function renderCountry(code) {
   const pending = pendingIn(code), all = inCountry(code);
   const part = (s) => {
     const kinds = Object.entries(KINDS).filter(([, k]) => k.side === s).map(([kind, k]) => [kind, k, all.filter((x) => kindOf(x) === kind)]).filter((k) => k[2].length);
-    return `<section class="colored" data-side="${s}"><h2>${SIDES[s]}</h2>${kinds.length ? kinds.map(([kind, k, xs]) => `<h3>${IN_COUNTRY[kind] ?? k.label}</h3><ul class="rows">${xs.map((x) => itemRow(x)).join('')}</ul>`).join('') : '<div class="notice"><p>まだ載せていません。</p></div>'}</section>`;
+    const list = (xs) => `<ul class="rows">${xs.map((x) => itemRow(x)).join('')}</ul>`;
+    return `<section class="colored" data-side="${s}"><h2>${SIDES[s]}</h2>${kinds.length ? kinds.map(([kind, k, xs]) => `<h3>${IN_COUNTRY[kind] ?? k.label}</h3>${kind === 'beer' ? byBrewery(xs, list) : list(xs)}`).join('') : '<div class="notice"><p>まだ載せていません。</p></div>'}</section>`;
   };
   view.innerHTML = `${BACK}<h1 class="brand" tabindex="-1">${esc(countryName(code))}</h1>${part('beer')}${part('coffee')}
     ${pending.length ? `<section><h2>まだ調べていない名前</h2><p class="small muted">対象の一覧にある名前です。内容はまだ確かめていません。</p><ul class="rows">${pending.map(pendingRow).join('')}</ul></section>` : ''}`;

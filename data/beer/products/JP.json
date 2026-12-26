@@ -1,28 +1,171 @@
 [
   {
+    "id": "beer-jp-asahi-super-dry",
+    "nameJa": "アサヒスーパードライ",
+    "nameOriginal": "アサヒスーパードライ",
+    "aliases": ["スーパードライ", "Asahi Super Dry"],
+    "breweryId": "brewery-jp-asahi",
+    "styleId": null,
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "1987年3月に発売された、アサヒの看板ビール。「辛口」という考え方をビールに持ち込み、後味の切れのよさを大切にしてきた。発売から36年目の2022年に、初めて中味を全面的に見直した。2026年8月からの製造分では、麦芽の割合を増やして飲みごたえを強め、よく冷やして飲む味を目指している。度数は、2026年4月に発売された限定デザイン缶の値。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "アサヒビールの発表「スーパードライ ブランド刷新」(2026年5月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001519.000016166.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "press-release",
+        "name": "アサヒビールの発表「阪神タイガースデザイン缶」(2026年4月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001490.000016166.html",
+        "fields": ["nameJa", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-asahi-nama",
+    "nameJa": "アサヒ生ビール",
+    "nameOriginal": "アサヒ生ビール",
+    "aliases": ["マルエフ", "アサヒ生ビール(マルエフ)"],
+    "breweryId": "brewery-jp-asahi",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": "口当たりがやわらかく、まろやかなうまみのあるビール。1986年に発売された。開発中の社内の呼び名「マルエフ」が、そのまま愛称になった。もとになったのは「幸運の不死鳥」を表す英語。長く飲食店向けの樽だけだったが、2021年9月に缶が復活した。2025年1月の製造分で、発売後はじめて中味を変えている。度数は、2021年と2023年の発表では4.5%、2026年の数量限定の缶の発表では5%。ふつうの缶の今の値を確かめられないため、「不明」にした。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "アサヒビールの発表「『アサヒ生ビール』の缶が復活」(2021年)",
+        "url": "https://prtimes.jp/main/html/rd/p/000000754.000016166.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "press-release",
+        "name": "アサヒビールの発表「まろやか日本プロジェクト」(2025年4月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001364.000016166.html",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "press-release",
+        "name": "アサヒビールの発表「『アサヒ生ビール』大瓶633ml」(2023年)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001091.000016166.html",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "press-release",
+        "name": "アサヒビールの発表「『アサヒ生ビール 生ジョッキ缶』」(2026年7月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001537.000016166.html",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-asahi-kuronama",
+    "nameJa": "アサヒ生ビール黒生",
+    "nameOriginal": "アサヒ生ビール黒生",
+    "aliases": ["黒生", "マルエフ 黒生"],
+    "breweryId": "brewery-jp-asahi",
+    "styleId": null,
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "香ばしい香りがあり、苦味が少なく、少し甘みを感じる黒いビール。黒麦芽、クリスタル麦芽、ミュンヘン麦芽の3種類を混ぜて使う。1982年に出た、日本で初めての缶入りの黒生ビールがもとになっている。2015年でいったん終わり、2021年11月に、同じ味で復活した。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "アサヒビールの発表「『アサヒ生ビール黒生』が復活」(2021年)",
+        "url": "https://prtimes.jp/main/html/rd/p/000000755.000016166.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-asahi-dry-crystal",
+    "nameJa": "アサヒスーパードライ ドライクリスタル",
+    "nameOriginal": "アサヒスーパードライ ドライクリスタル",
+    "aliases": ["ドライクリスタル"],
+    "breweryId": "brewery-jp-asahi",
+    "styleId": null,
+    "abv": { "value": 3.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "度数を3.5%に抑えたスーパードライ。2023年10月に発売された。2025年の見直しで、麦芽から来る成分を増やし、低い度数でも飲みごたえが出るようにした。2026年10月には、ホップの量を増やして、飲んだときの手ごたえを強めている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "アサヒビールの発表「ドライクリスタル フルリニューアル」(2025年9月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001426.000016166.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "press-release",
+        "name": "アサヒビールの発表「スーパードライ ブランド刷新」(2026年5月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001519.000016166.html",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-asahi-the-bitterist",
+    "nameJa": "アサヒ ザ・ビタリスト",
+    "nameOriginal": "アサヒ ザ・ビタリスト",
+    "aliases": ["ザ・ビタリスト", "BITTER-IST"],
+    "breweryId": "brewery-jp-asahi",
+    "styleId": null,
+    "abv": { "value": 6, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "さわやかな苦味を主役にした、後味のすっきりしたビール。2025年4月に発売された。ホップの一部に「タラス」と「ヘルスブルッカー」を使い、発酵には、スーパードライと同じ酵母を使う。名前は、苦味を好む大人を表す造語。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "アサヒビールの発表「『アサヒ ザ・ビタリスト』発売」(2025年2月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001337.000016166.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
     "id": "beer-jp-kirin-ichiban-shibori",
     "nameJa": "キリン一番搾り生ビール",
     "nameOriginal": "キリン一番搾り生ビール",
     "aliases": ["一番搾り", "Kirin Ichiban"],
     "breweryId": "brewery-jp-kirin",
-    "styleId": "style-pilsner",
+    "styleId": null,
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
     "flavor": null,
-    "descriptionJa": "渋みが少なく、すっきりと上品な味のビール。麦のもろみをこすとき、最初に自然と流れ出る汁(一番搾り麦汁)だけを使うことが、名前の由来になっている。原料は麦芽とホップだけ。1990年3月に発売された。キリンは、日本でなじみの深いピルスナーの例に挙げている。",
+    "descriptionJa": "麦のうまみがあり、飲みやすさも大切にしたビール。麦のもろみをこすとき、最初に自然と流れ出る汁(一番搾り麦汁)だけを使うことが、名前の由来になっている。この汁は、渋みが少ない。原料は麦芽100%。1990年3月に発売された。2026年8月の製造分から、ホップの配合と、麦の糖を引き出す方法を変えている。",
     "availability": "unknown",
     "sources": [
       {
         "sourceId": "official-site",
-        "name": "キリンの公式サイト「一番搾り」",
-        "url": "https://www.kirin.co.jp/alcohol/beer/ichiban/",
+        "name": "キリンのニュースリリース「キリン一番搾り生ビール」のリニューアル(2026年5月)",
+        "url": "https://www.kirinholdings.com/jp/newsroom/release/2026/0527_01.html",
         "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
-        "checkedAt": "2026-12-26"
-      },
-      {
-        "sourceId": "official-site",
-        "name": "キリンジャーナル「ビールの世界 ピルスナー」",
-        "url": "https://www.kirin.co.jp/journal/alcohol/stories/20231226_01/",
-        "fields": ["styleId", "abv", "descriptionJa"],
         "checkedAt": "2026-12-26"
       },
       {
@@ -44,36 +187,312 @@
     "updatedAt": "2026-12-26"
   },
   {
-    "id": "beer-jp-kirin-lager",
-    "nameJa": "キリンラガービール",
-    "nameOriginal": "キリンラガービール",
-    "aliases": ["キリンラガー", "Kirin Lager"],
+    "id": "beer-jp-kirin-harekaze",
+    "nameJa": "キリンビール 晴れ風",
+    "nameOriginal": "キリンビール 晴れ風",
+    "aliases": ["晴れ風", "Kirin Harekaze"],
     "breweryId": "brewery-jp-kirin",
-    "styleId": "style-pilsner",
+    "styleId": null,
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
     "flavor": null,
-    "descriptionJa": "ホップをしっかり効かせた、飲みごたえのあるビール。麦芽とホップのほかに、米、コーン、スターチを使い、約マイナス1℃で寝かせる。1888年に「キリンビール」の名で売り出され、当時は原料も機械もドイツから取り寄せていた。今の商品名になったのは1988年。キリンは、日本の大手が造るラガーはドイツのピルスナーを手本にしたものだと説明している。",
+    "descriptionJa": "うまみと飲みごたえを残しながら、飲みやすさも追ったビール。2024年4月に発売された。原料は麦芽100%。日本産のホップ「IBUKI」を使い、柑橘を思わせる香りをほのかに付けている。飲みにくさにつながる強い酸味は、造り方の工夫で抑えた。売上の一部は、花見や花火など、日本の風物詩を守る活動に使われる。",
     "availability": "unknown",
     "sources": [
       {
         "sourceId": "official-site",
-        "name": "キリンの公式サイト「キリンラガービール 商品ラインナップ」",
-        "url": "https://www.kirin.co.jp/alcohol/beer/lager/lineup/",
+        "name": "キリンのニュースリリース「キリンビール 晴れ風」の誕生(2024年3月)",
+        "url": "https://www.kirinholdings.com/jp/newsroom/release/2024/0326_01.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-kirin-good-ale",
+    "nameJa": "キリングッドエール",
+    "nameOriginal": "キリングッドエール",
+    "aliases": ["グッドエール", "KIRIN GOOD ALE"],
+    "breweryId": "brewery-jp-kirin",
+    "styleId": null,
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "果物のような香りと、後味のよさを両立させた、麦芽100%のビール。日本の大手に多いラガーではなく、上面発酵のエールの酵母で造る。ホップの香りの成分だけを取り出した「クライオホップ」を使っている。2025年10月に発売され、キリンは、一番搾り、晴れ風に続く3本目の柱と位置づけている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "キリンのニュースリリース「キリングッドエール」誕生(2025年9月)",
+        "url": "https://www.kirinholdings.com/jp/newsroom/release/2025/0922_01.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-kirin-ichiban-zero",
+    "nameJa": "キリン一番搾り 糖質ゼロ",
+    "nameOriginal": "キリン一番搾り 糖質ゼロ",
+    "aliases": ["一番搾り 糖質ゼロ"],
+    "breweryId": "brewery-jp-kirin",
+    "styleId": null,
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "一番搾りの仲間で、糖質をゼロにしたビール。2020年10月に発売された。2025年6月の製造分から、麦汁の一部を煮る工程を2回くり返す造り方に変え、ホップの種類も増やして、飲みごたえと飲みやすさを高めた。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "キリンのニュースリリース「キリン一番搾り 糖質ゼロ」のリニューアル(2025年6月)",
+        "url": "https://www.kirinholdings.com/jp/newsroom/release/2025/0625_01.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-kirin-hon-kirin",
+    "nameJa": "本麒麟",
+    "nameOriginal": "本麒麟",
+    "aliases": ["ほんきりん"],
+    "breweryId": "brewery-jp-kirin",
+    "styleId": null,
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "力強いコクと飲みごたえを目指した、日ごろ飲むための手ごろなビール。2018年に、当時の「新ジャンル」(ビールより税の安かった、ビールに似た酒)として発売された。2026年10月に酒税がそろうのに合わせ、11月に麦芽100%のビールへ生まれ変わった。このとき、度数は6%から5%になった。低い温度で、長めに寝かせる造り方は続けている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "キリンのニュースリリース「本麒麟」のリニューアル(2026年5月)",
+        "url": "https://www.kirinholdings.com/jp/newsroom/release/2026/0527_02.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-suntory-premium-malts",
+    "nameJa": "ザ・プレミアム・モルツ",
+    "nameOriginal": "ザ・プレミアム・モルツ",
+    "aliases": ["プレモル", "プレミアムモルツ", "The Premium Malt's"],
+    "breweryId": "brewery-jp-suntory",
+    "styleId": null,
+    "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "深いコクと、長く続く余韻を目指した、サントリーの上級ビール。チェコやその周りの国で育てて加工した「ダイヤモンド麦芽」を一部に使い、天然水で仕込む。2025年12月から中味と見た目を改め、基本の色を金から紺に変えた。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "サントリーの発表「ザ・プレミアム・モルツ ブランド3種リニューアル」(2025年12月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001438.000042435.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-suntory-kaoru-ale",
+    "nameJa": "ザ・プレミアム・モルツ〈ジャパニーズエール〉香るエール",
+    "nameOriginal": "ザ・プレミアム・モルツ〈ジャパニーズエール〉香るエール",
+    "aliases": ["香るエール", "ジャパニーズエール香るエール"],
+    "breweryId": "brewery-jp-suntory",
+    "styleId": null,
+    "abv": { "value": 6, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "プレミアム・モルツの仲間のエール。果物のような味わいと、ふくらみのある香りが特徴。2025年12月からの中味では、仕込みの条件を変えて、香りと余韻を強めた。缶は、青とピンクが移り変わる色づかい。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "サントリーの発表「ザ・プレミアム・モルツ ブランド3種リニューアル」(2025年12月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001438.000042435.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-suntory-masters-dream",
+    "nameJa": "ザ・プレミアム・モルツ マスターズドリーム",
+    "nameOriginal": "ザ・プレミアム・モルツ マスターズドリーム",
+    "aliases": ["マスターズドリーム"],
+    "breweryId": "brewery-jp-suntory",
+    "styleId": null,
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "プレミアム・モルツの仲間で、味の濃さと複雑さを追ったビール。2025年12月からは、床に広げて発芽させる昔ながらの方法で加工した「ダイヤモンド麦芽」を、一部に使う。缶は黒を基本に、金の蒔絵のような模様を付けている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "サントリーの発表「ザ・プレミアム・モルツ ブランド3種リニューアル」(2025年12月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001438.000042435.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-suntory-nama",
+    "nameJa": "サントリー生ビール",
+    "nameOriginal": "サントリー生ビール",
+    "aliases": ["サン生"],
+    "breweryId": "brewery-jp-suntory",
+    "styleId": null,
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "飲みごたえと飲みやすさの両立を目指した、毎日の食卓向けのビール。2025年12月から中味を改め、原料の配合と仕込みの条件を見直して、香ばしさと麦のうまみを引き出した。缶には、新しく青い色を取り入れている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "サントリーの発表「『サントリー生ビール』リニューアル」(2025年12月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001439.000042435.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-suntory-perfect",
+    "nameJa": "パーフェクトサントリービール",
+    "nameOriginal": "パーフェクトサントリービール",
+    "aliases": ["パーフェクトサントリー", "PSB"],
+    "breweryId": "brewery-jp-suntory",
+    "styleId": null,
+    "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "糖質ゼロと、力強い飲みごたえの両立を目指したビール。ここでの糖質ゼロは、100mlあたり0.5g未満という意味。2026年11月の製造分から、麦芽の量を増やして飲みごたえを強めた。後味はすっきりしている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "サントリーの発表「『パーフェクトサントリービール』リニューアル」(2026年10月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001637.000042435.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-suntory-kinmugi",
+    "nameJa": "金麦",
+    "nameOriginal": "金麦",
+    "aliases": ["きんむぎ", "Kinmugi"],
+    "breweryId": "brewery-jp-suntory",
+    "styleId": null,
+    "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "家での食事に合わせて飲む、手ごろなビール。2007年に発売され、長く「新ジャンル」(ビールより税の安かった、ビールに似た酒)として売られてきた。酒税が改まるのに合わせ、麦芽の割合を高めて、2026年10月6日からビールになった。麦のうまみを強めながら、後味は澄んでいる。糖質を75%減らしたもの(4%)と、「豊潤」(6%)もある。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "サントリーの発表「ビールになった新『金麦』誕生」(2026年7月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001567.000042435.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-sapporo-classic",
+    "nameJa": "サッポロ クラシック",
+    "nameOriginal": "サッポロ クラシック",
+    "aliases": ["サッポロクラシック", "Sapporo Classic"],
+    "breweryId": "brewery-jp-sapporo",
+    "styleId": null,
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "北海道だけで一年中売られている、麦芽100%のビール。1985年に、地域を限って売るビールの先がけとして生まれた。素材のうまみと、さわやかな飲み心地の両方を大切にしている。2022年からは、北海道産のホップと大麦麦芽も一部に使う。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "サッポロビールの発表「『サッポロ クラシック』を7年ぶりにリニューアル」(2022年)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001893.000012361.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "press-release",
+        "name": "サッポロビールの発表「サッポロ クラシック できたて出荷缶」(2026年)",
+        "url": "https://prtimes.jp/main/html/rd/p/000003073.000012361.html",
+        "fields": ["abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-sapporo-nanamaru",
+    "nameJa": "サッポロ生ビール ナナマル",
+    "nameOriginal": "サッポロ生ビール ナナマル",
+    "aliases": ["ナナマル"],
+    "breweryId": "brewery-jp-sapporo",
+    "styleId": null,
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "糖質とプリン体を、どちらも70%減らした生ビール。サッポロビールは、2つの減量をうたうビールは日本で初めてだと説明している。いくつかの種類の麦芽と、香りのよいホップを使い、飲みごたえを出した。2023年10月に発売された。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "サッポロビールの発表「『サッポロ生ビール ナナマル』新発売」(2023年)",
+        "url": "https://prtimes.jp/main/html/rd/p/000002405.000012361.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-yebisu-premium-black",
+    "nameJa": "ヱビス プレミアムブラック",
+    "nameOriginal": "ヱビス プレミアムブラック",
+    "aliases": ["エビス プレミアムブラック", "ヱビス黒"],
+    "breweryId": "brewery-jp-sapporo",
+    "styleId": null,
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ヱビスの黒ビール。備長炭で炭焼きにした黒い麦芽を一部に使う。ホップを2回に分けて加え、あとから入れる量を増やすことで、コクの余韻が続くようにしている。原料は麦芽とホップだけ。度数は2021年、造り方は2015年の発表による。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "サッポロビールの発表「ヱビスブランドリニューアル」(2021年)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001639.000012361.html",
         "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
         "checkedAt": "2026-12-26"
       },
       {
-        "sourceId": "official-site",
-        "name": "キリンの公式サイト「キリンラガービールの歴史」",
-        "url": "https://www.kirin.co.jp/alcohol/beer/lager/history/",
-        "fields": ["descriptionJa"],
-        "checkedAt": "2026-12-26"
-      },
-      {
-        "sourceId": "official-site",
-        "name": "キリンビール大学「ジャーマン・ピルスナー」",
-        "url": "https://www.kirin.co.jp/alcohol/beer/daigaku/ZMG/dst/no77/",
-        "fields": ["styleId", "descriptionJa"],
+        "sourceId": "press-release",
+        "name": "サッポロビールの発表「『ヱビス プレミアムブラック』リニューアル」(2015年)",
+        "url": "https://prtimes.jp/main/html/rd/p/000000129.000012361.html",
+        "fields": ["abv", "descriptionJa"],
         "checkedAt": "2026-12-26"
       }
     ],
@@ -261,29 +680,6 @@
     "updatedAt": "2026-12-26"
   },
   {
-    "id": "beer-jp-baird-shimaguni-stout",
-    "nameJa": "島国スタウト",
-    "nameOriginal": "Shimaguni Stout",
-    "aliases": ["ベアードビール 島国スタウト", "しまぐにスタウト"],
-    "breweryId": "brewery-jp-baird",
-    "styleId": "style-stout",
-    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
-    "flavor": null,
-    "descriptionJa": "焙煎した麦の香ばしさに、煙の香りがかすかに混じる、辛口の黒いビール。アイルランドの定番のドライスタウトを、ベアード流に仕上げた。見た目は真っ黒でも度数はほどほどで、日ごろから飲めるように造っている。苦味の数値(IBU)は38。日本もアイルランドも島国であることから名付けられ、ラベルには2つの国を結ぶ橋が描かれている。",
-    "availability": "year_round",
-    "sources": [
-      {
-        "sourceId": "official-site",
-        "name": "ベアードビールの公式サイト「Shimaguni Stout」",
-        "url": "https://bairdbeer.com/products/shimaguni-stout",
-        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "availability"],
-        "checkedAt": "2026-12-26"
-      }
-    ],
-    "confidence": "verified",
-    "updatedAt": "2026-12-26"
-  },
-  {
     "id": "beer-jp-baeren-classic",
     "nameJa": "ベアレン クラシック",
     "nameOriginal": "クラシック",
@@ -307,73 +703,6 @@
         "name": "ベアレン醸造所の公式サイト「商品のご紹介」",
         "url": "https://www.baerenbier.co.jp/ourbeer/",
         "fields": ["descriptionJa", "availability"],
-        "checkedAt": "2026-12-26"
-      }
-    ],
-    "confidence": "verified",
-    "updatedAt": "2026-12-26"
-  },
-  {
-    "id": "beer-jp-kirin-heartland",
-    "nameJa": "ハートランドビール",
-    "nameOriginal": "ハートランドビール",
-    "aliases": ["ハートランド", "Heartland Beer"],
-    "breweryId": "brewery-jp-kirin",
-    "styleId": "style-pilsner",
-    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
-    "flavor": null,
-    "descriptionJa": "麦のうまみに、ホップのおだやかな香りが寄り添うピルスナー。原料を麦、ホップ、水に絞り、米やコーンは加えない。1986年9月に発売された。",
-    "availability": "unknown",
-    "sources": [
-      {
-        "sourceId": "official-site",
-        "name": "キリンジャーナル「ビールの世界 ピルスナー」",
-        "url": "https://www.kirin.co.jp/journal/alcohol/stories/20231226_01/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
-        "checkedAt": "2026-12-26"
-      },
-      {
-        "sourceId": "official-site",
-        "name": "キリンホールディングス「沿革 1950年〜1989年」",
-        "url": "https://www.kirinholdings.com/jp/company/history/1950_1989/",
-        "fields": ["descriptionJa"],
-        "checkedAt": "2026-12-26"
-      }
-    ],
-    "confidence": "verified",
-    "updatedAt": "2026-12-26"
-  },
-  {
-    "id": "beer-jp-kirin-classic-lager",
-    "nameJa": "キリン クラシックラガー",
-    "nameOriginal": "キリン クラシックラガー",
-    "aliases": ["クラシックラガー", "Kirin Classic Lager"],
-    "breweryId": "brewery-jp-kirin",
-    "styleId": "style-pilsner",
-    "abv": { "value": 4.5, "market": "JP", "checkedAt": "2026-12-26" },
-    "flavor": null,
-    "descriptionJa": "1965年ごろのキリンラガービールの味を、当時と同じく熱処理をする造り方で再現したビール。コクと苦味を大切にしている。原料は、麦芽とホップのほかに、米、コーン、スターチ。度数は、今のキリンラガービールより0.5ポイント低い。2001年3月に発売された。",
-    "availability": "unknown",
-    "sources": [
-      {
-        "sourceId": "official-site",
-        "name": "キリンの公式サイト「キリンラガービール 商品ラインナップ」",
-        "url": "https://www.kirin.co.jp/alcohol/beer/lager/lineup/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
-        "checkedAt": "2026-12-26"
-      },
-      {
-        "sourceId": "official-site",
-        "name": "キリンビール大学「ジャーマン・ピルスナー」",
-        "url": "https://www.kirin.co.jp/alcohol/beer/daigaku/ZMG/dst/no77/",
-        "fields": ["styleId"],
-        "checkedAt": "2026-12-26"
-      },
-      {
-        "sourceId": "official-site",
-        "name": "キリンホールディングス「沿革 2000年〜2009年」",
-        "url": "https://www.kirinholdings.com/jp/company/history/2000_2009/",
-        "fields": ["descriptionJa"],
         "checkedAt": "2026-12-26"
       }
     ],
@@ -510,29 +839,6 @@
     "updatedAt": "2026-12-26"
   },
   {
-    "id": "beer-jp-baird-kurofune-porter",
-    "nameJa": "黒船ポーター",
-    "nameOriginal": "Kurofune Porter",
-    "aliases": ["ベアードビール 黒船ポーター", "くろふねポーター"],
-    "breweryId": "brewery-jp-baird",
-    "styleId": "style-porter",
-    "abv": { "value": 6, "market": "JP", "checkedAt": "2026-12-26" },
-    "flavor": null,
-    "descriptionJa": "チョコレートとコーヒーを思わせるほろ苦さがあり、舌ざわりのなめらかなポーター。醸造所を開いた造り手が、ごく初期に考えたビールのひとつ。日本の氷砂糖も原料に使う。苦味の数値(IBU)は35。名前は、19世紀に日本へ開国を迫ったアメリカの軍艦から。同じ世紀の半ばに、イギリスで人気だった型であることにも掛けている。",
-    "availability": "year_round",
-    "sources": [
-      {
-        "sourceId": "official-site",
-        "name": "ベアードビールの公式サイト「Kurofune Porter」",
-        "url": "https://bairdbeer.com/products/kurofune-porter",
-        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "availability"],
-        "checkedAt": "2026-12-26"
-      }
-    ],
-    "confidence": "verified",
-    "updatedAt": "2026-12-26"
-  },
-  {
     "id": "beer-jp-baeren-schwarz",
     "nameJa": "ベアレン シュバルツ",
     "nameOriginal": "シュバルツ",
@@ -579,36 +885,6 @@
         "name": "箕面ビールの公式サイト「商品紹介」",
         "url": "https://www.minoh-beer.jp/products/",
         "fields": ["availability"],
-        "checkedAt": "2026-12-26"
-      }
-    ],
-    "confidence": "verified",
-    "updatedAt": "2026-12-26"
-  },
-  {
-    "id": "beer-jp-kirin-harekaze",
-    "nameJa": "キリンビール 晴れ風",
-    "nameOriginal": "キリンビール 晴れ風",
-    "aliases": ["晴れ風", "Kirin Harekaze"],
-    "breweryId": "brewery-jp-kirin",
-    "styleId": null,
-    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
-    "flavor": null,
-    "descriptionJa": "うまみと飲みごたえを残しながら、飲みやすさも追ったビール。原料は麦芽とホップだけで、麦のもろみの一部を煮る「デコクション」という造り方をする。日本産のホップ「IBUKI」を使い、柑橘を思わせる香りをほのかに付けている。一番搾り、ラガーに続く看板商品を目指して開発された。",
-    "availability": "unknown",
-    "sources": [
-      {
-        "sourceId": "official-site",
-        "name": "キリンの公式サイト「キリンビール 晴れ風」",
-        "url": "https://www.kirin.co.jp/alcohol/beer/harekaze/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv"],
-        "checkedAt": "2026-12-26"
-      },
-      {
-        "sourceId": "official-site",
-        "name": "キリンの公式サイト「晴れ風 ブランドストーリー」",
-        "url": "https://www.kirin.co.jp/alcohol/beer/harekaze/quality/",
-        "fields": ["descriptionJa"],
         "checkedAt": "2026-12-26"
       }
     ],
@@ -837,29 +1113,6 @@
         "name": "サンクトガーレンの公式サイト「ビールラインナップ」",
         "url": "https://www.sanktgallenbrewery.com/beers/",
         "fields": ["availability"],
-        "checkedAt": "2026-12-26"
-      }
-    ],
-    "confidence": "verified",
-    "updatedAt": "2026-12-26"
-  },
-  {
-    "id": "beer-jp-baird-rising-sun-pale-ale",
-    "nameJa": "ライジングサン・ペールエール",
-    "nameOriginal": "Rising Sun Pale Ale",
-    "aliases": ["ライジングサンペールエール", "ベアードビール ライジングサン"],
-    "breweryId": "brewery-jp-baird",
-    "styleId": "style-pale-ale",
-    "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-26" },
-    "flavor": null,
-    "descriptionJa": "ホップがよく香り、味のつり合いを大切にしたペールエール。発酵のあとにもホップを漬けて香りを移す「ドライホップ」が特徴で、アメリカ北西部のホップを、花の形のまま使う。苦味の数値(IBU)は34。名前は、「日出づる国」と呼ばれる日本にちなむ。",
-    "availability": "year_round",
-    "sources": [
-      {
-        "sourceId": "official-site",
-        "name": "ベアードビールの公式サイト「Rising Sun Pale Ale」",
-        "url": "https://bairdbeer.com/products/rising-sun-pale-ale",
-        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "availability"],
         "checkedAt": "2026-12-26"
       }
     ],

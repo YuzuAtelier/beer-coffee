@@ -52,6 +52,19 @@
     "checkedAt": "2026-12-25"
   },
   {
+    "id": "press-release",
+    "nameJa": "PR TIMES(各社が出した公式の発表)",
+    "url": "https://prtimes.jp/",
+    "license": "facts-only",
+    "licenseUrl": "https://prtimes.com/main/html/kiyaku",
+    "usage": "facts",
+    "allowedIn": null,
+    "needsName": true,
+    "scopeJa": "日本の大手ビール会社の、商品の名前、度数、発売日などの事実の確認",
+    "noticeJa": "事実の確認だけに使い、文章と画像は載せていません。それぞれの発表のページは、項目ごとの出典に示しています。",
+    "checkedAt": "2026-12-26"
+  },
+  {
     "id": "academic-paper",
     "nameJa": "学術論文、大学や研究機関の報告",
     "url": null,

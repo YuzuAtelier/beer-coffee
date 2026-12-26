@@ -182,7 +182,7 @@
     "aromaJa": "麦芽の香りが強い。濃い色のものは、干した果物やパン、焙煎を思わせる香りが出やすい。",
     "tasteJa": "麦芽の風味が濃く、ホップは控えめ。",
     "mouthfeelJa": "コクがとても強い。",
-    "historyJa": "アインベックの強いビールがもとになった。17世紀の初め、この町の醸造家エリアス・ピヒラーがミュンヘンに招かれ、故郷の造り方を伝えた。「アインベックの」を意味する言葉がなまり、「ボック」になったとされる。",
+    "historyJa": "アインベックの強いビールがもとになった。この町のビールは、1351年にはもう知られていて、1615年に、町の醸造家とともに南のほうへ伝わった。町の名前にちなむ呼び名が変わっていき、「ボック」になったとされる。",
     "pairingJa": ["肉のロースト", "ステーキ", "ジビエ料理", "香りの強いチーズ", "ケーキ"],
     "sources": [
       {
@@ -204,17 +204,10 @@
         "url": "https://brauer-bund.de/bier/bock/",
         "fields": ["family", "originCountries", "originJa", "aromaJa", "tasteJa", "mouthfeelJa", "historyJa", "pairingJa"],
         "checkedAt": "2026-12-25"
-      },
-      {
-        "sourceId": "official-site",
-        "name": "アインベッカー醸造所「Bock Story」",
-        "url": "https://www.einbecker.de/echt-einbecker/bock-story",
-        "fields": ["originCountries", "originJa", "historyJa"],
-        "checkedAt": "2026-12-25"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-25"
+    "updatedAt": "2026-12-26"
   },
   {
     "id": "style-weissbier",
@@ -597,17 +590,10 @@
         "url": "https://brauer-bund.de/bier/schwarzbier/",
         "fields": ["nameOriginal", "family", "originCountries", "originJa", "aromaJa", "tasteJa", "mouthfeelJa", "historyJa", "pairingJa"],
         "checkedAt": "2026-12-25"
-      },
-      {
-        "sourceId": "official-site",
-        "name": "ビットブルガー醸造グループ「Köstritzer Brewery」",
-        "url": "https://www.bitburger-international.com/en/our-brands/koestritzer/koestritzer-brewery/",
-        "fields": ["originJa", "historyJa"],
-        "checkedAt": "2026-12-25"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-25"
+    "updatedAt": "2026-12-26"
   },
   {
     "id": "style-doppelbock",
@@ -617,47 +603,33 @@
     "kind": "style",
     "family": "lager",
     "originCountries": ["DE"],
-    "originJa": "ミュンヘン",
+    "originJa": null,
     "abv": { "min": 7, "max": 9.5 },
     "ibu": { "min": 15, "max": 35 },
     "color": { "min": 10, "max": 150, "unit": "EBC" },
     "aromaJa": "麦芽の香りが強く、カラメルを思わせる。濃い色のものは、干した果物やパンのような香りも出やすい。",
     "tasteJa": "麦芽の風味がとても濃く、ホップは控えめ。",
     "mouthfeelJa": "ボックよりさらにコクが強い。",
-    "historyJa": "ミュンヘンの修道士たちが造った強いビール「ザルヴァートル」が元祖だと、その流れをくむパウラーナー醸造所は説明している。1751年には、修道会の父をたたえる日に、このビールを人々に出すことが正式に認められた。ほかの醸造所のものにも、これにならって「〜アートル(-ator)」で終わる名前が多い。",
+    "historyJa": "ボックの仲間で、下面発酵の強いビール。淡い色のものと、濃い色のものがある。バイエルンのビールの規格では、ボックよりも度数が高く、麦芽の風味もいっそう濃いものとされている。",
     "pairingJa": ["肉のロースト", "ステーキ", "ジビエ料理", "香りの強いチーズ", "ケーキ"],
     "sources": [
       {
         "sourceId": "eu-official-journal",
         "name": "EU官報 規則2017/990「バイエルンビール」の規格(数値はバイエルン産のもの)",
         "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32017R0990",
-        "fields": ["nameOriginal", "family", "abv", "ibu", "color", "aromaJa", "tasteJa", "mouthfeelJa"],
+        "fields": ["nameOriginal", "family", "originCountries", "abv", "ibu", "color", "aromaJa", "tasteJa", "mouthfeelJa", "historyJa"],
         "checkedAt": "2026-12-25"
       },
       {
         "sourceId": "official-site",
         "name": "ドイツ醸造者連盟「Bockbier」",
         "url": "https://brauer-bund.de/bier/bockbier/",
-        "fields": ["nameOriginal", "family", "aromaJa", "tasteJa", "mouthfeelJa", "pairingJa"],
-        "checkedAt": "2026-12-25"
-      },
-      {
-        "sourceId": "official-site",
-        "name": "パウラーナー醸造所「Salvator」",
-        "url": "https://paulaner.com/our-products/salvator",
-        "fields": ["family", "originCountries", "originJa", "historyJa"],
-        "checkedAt": "2026-12-25"
-      },
-      {
-        "sourceId": "official-site",
-        "name": "パウラーナー醸造所の沿革",
-        "url": "https://www.paulaner.com/salvator",
-        "fields": ["originCountries", "originJa", "historyJa"],
+        "fields": ["nameOriginal", "family", "originCountries", "aromaJa", "tasteJa", "mouthfeelJa", "historyJa", "pairingJa"],
         "checkedAt": "2026-12-25"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-25"
+    "updatedAt": "2026-12-26"
   },
   {
     "id": "style-smoked-beer",
@@ -819,17 +791,17 @@
     "nameOriginal": "saison",
     "aliases": ["セゾン", "Saison"],
     "kind": "style",
-    "family": "ale",
-    "originCountries": ["BE"],
-    "originJa": "南部のワロン地方(リエージュ、エノー)",
+    "family": null,
+    "originCountries": ["BE", "FR"],
+    "originJa": "ベルギー南部とフランス北東部の、農村の多い地域",
     "abv": null,
     "ibu": null,
     "color": null,
-    "aromaJa": "柑橘のような果実の香りに、クローブに似たスパイスの香りが重なる。",
-    "tasteJa": "甘みは少なく、後味は乾いた印象になる。野生の酵母を使ったものには、酸味や土のような風味もある。",
-    "mouthfeelJa": "軽めから中くらい。瓶詰めのものは炭酸が強めになりやすい。",
-    "historyJa": "フランス語で「季節」という意味。冬に仕込んで樽で寝かせ、夏に農場の働き手が飲んだビールとして知られる。ただし、デュポン醸造所によると、記録に初めて出てくるのは1823年のリエージュで、飲んでいたのは主に労働者や鉱員だった。二度の世界大戦で町の醸造所が多く失われ、エノーの農場の醸造所に根づいたという。昔は琥珀色や茶色のものもあったが、20世紀の後半からは淡い色が中心になった。",
-    "pairingJa": ["ムール貝", "アスパラガス料理", "煮込み料理", "焼いた肉"],
+    "aromaJa": "花や柑橘を思わせる、やさしい香り。野生の酵母を使ったものには、土や農場を思わせる独特の香りも出る。",
+    "tasteJa": "麦芽もホップも控えめで、後味はほどよく乾いた印象になる。野生の酵母を使ったものには、酸味や土のような風味もある。",
+    "mouthfeelJa": "軽めから中くらい。瓶や缶のものは、炭酸が強めになりやすい。",
+    "historyJa": "もとは季節のビールで、春に仕込み、新しいうちに飲むことが多かった。軽くて、暑い時期に喉の渇きをいやす飲み物だったという。やがて季節に関わらず造られるようになり、今は木の樽で寝かせるものもある。",
+    "pairingJa": [],
     "sources": [
       {
         "sourceId": "wikidata",
@@ -841,33 +813,12 @@
         "sourceId": "official-site",
         "name": "CAMRA(イギリスのビール愛好者団体)「Saison」",
         "url": "https://learn.camra.org.uk/beer-styles/saison",
-        "fields": ["nameOriginal", "originCountries", "aromaJa", "tasteJa", "mouthfeelJa"],
-        "checkedAt": "2026-12-25"
-      },
-      {
-        "sourceId": "official-site",
-        "name": "デュポン醸造所「Saison Dupont」(自社のセゾンの説明)",
-        "url": "https://www.brasserie-dupont.com/en/beers/saison-dupont/",
-        "fields": ["nameOriginal", "family", "originCountries", "aromaJa", "tasteJa", "historyJa", "pairingJa"],
-        "checkedAt": "2026-12-25"
-      },
-      {
-        "sourceId": "official-site",
-        "name": "デュポン醸造所「Saison Dupont, the reference for Saison beers」",
-        "url": "https://www.brasserie-dupont.com/en/?p=2270",
-        "fields": ["originCountries", "originJa", "historyJa"],
-        "checkedAt": "2026-12-25"
-      },
-      {
-        "sourceId": "official-site",
-        "name": "デュポン醸造所のトップページ(セゾンの名前の説明)",
-        "url": "https://www.brasserie-dupont.com/en/",
-        "fields": ["historyJa"],
+        "fields": ["nameOriginal", "originCountries", "originJa", "aromaJa", "tasteJa", "mouthfeelJa", "historyJa"],
         "checkedAt": "2026-12-25"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-25"
+    "updatedAt": "2026-12-26"
   },
   {
     "id": "style-porter",
@@ -1177,10 +1128,10 @@
     "abv": null,
     "ibu": { "min": null, "max": 20 },
     "color": null,
-    "aromaJa": "熟した果実の香りが強く、ワインや樽、バニラを思わせるものがある。",
-    "tasteJa": "さくらんぼの果実味と、ランビックの酸味が合わさる。ほのかな甘みを感じるものもある。",
-    "mouthfeelJa": "伝統的なものは二度目の発酵をさせていて、瓶の中に澱がある。後味のまろやかなものもある。",
-    "historyJa": "ランビックに、さくらんぼを漬け込んで造る。EUの規格で「オード・クリーク」を名乗れるのは、平均で1年以上熟成させたランビックを使い、さくらんぼが重さの10〜25%を占めるものだけ。昔は、スハールベークの町で育つさくらんぼがよく使われた。同じ品種は、今はほかの土地で採れたものも、この町の名前で呼ばれている。",
+    "aromaJa": "寝かせるあいだに、野生の酵母(ブレタノミセス)が独特の香りを生む。",
+    "tasteJa": "ランビックのはっきりした酸味に、さくらんぼの風味が加わる。",
+    "mouthfeelJa": "伝統的なものは二度目の発酵をさせていて、瓶の中に澱がある。",
+    "historyJa": "ランビックに、さくらんぼを漬け込んで造る。EUの規格で「オード・クリーク」を名乗れるのは、平均で1年以上熟成させたランビックを使い、さくらんぼが重さの10〜25%を占めるものだけ。",
     "pairingJa": [],
     "sources": [
       {
@@ -1193,7 +1144,7 @@
         "sourceId": "eu-official-journal",
         "name": "EU官報 C 174(2016年)「オード・クリーク」の規格(数値は伝統製法のもの)",
         "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52016XC0514(04)",
-        "fields": ["family", "originCountries", "ibu", "tasteJa", "mouthfeelJa", "historyJa"],
+        "fields": ["nameOriginal", "family", "originCountries", "ibu", "aromaJa", "tasteJa", "mouthfeelJa", "historyJa"],
         "checkedAt": "2026-12-25"
       },
       {
@@ -1202,24 +1153,10 @@
         "url": "https://www.immaterieelerfgoed.be/nl/immaterieel-erfgoed/productie-van-lambiek-op-traditionele-wijze-oude-geuze-en-oude-kriek/",
         "fields": ["family", "originCountries", "originJa", "historyJa"],
         "checkedAt": "2026-12-25"
-      },
-      {
-        "sourceId": "official-site",
-        "name": "ブーン醸造所「Kriek Boon」(自社のクリークの説明)",
-        "url": "https://boon.be/en/our-beers/fruit-beers/kriek-boon",
-        "fields": ["nameOriginal", "family", "tasteJa"],
-        "checkedAt": "2026-12-25"
-      },
-      {
-        "sourceId": "official-site",
-        "name": "ブーン醸造所「Oude Schaarbeekse Kriek」(自社のクリークの説明)",
-        "url": "https://boon.be/en/our-beers/fruit-beers/oude-schaarbeekse-kriek-boon",
-        "fields": ["aromaJa", "mouthfeelJa", "historyJa"],
-        "checkedAt": "2026-12-25"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-25"
+    "updatedAt": "2026-12-26"
   },
   {
     "id": "style-dubbel",
@@ -1229,14 +1166,14 @@
     "kind": "style",
     "family": null,
     "originCountries": ["BE"],
-    "originJa": "ウェストマール修道院",
+    "originJa": null,
     "abv": null,
     "ibu": null,
     "color": null,
-    "aromaJa": "カラメルや麦芽の香りに、熟したバナナのような果実の香りが重なる。",
-    "tasteJa": "麦芽と果実の風味が中心で、後味は長く、乾いた印象になる。",
-    "mouthfeelJa": "口当たりはやわらかく、泡が厚い。",
-    "historyJa": "ベルギーの修道院で生まれた、茶色の強いビール。ウェストマール修道院では、1856年の帳簿に、少し強い茶色のビールが出てくる。1920年代に麦芽を倍に増やした「ドゥッベル・ブライン」が生まれ、1926年に今の造り方になった。この修道院のものは度数7%。ほかの修道院や、修道院風のビールを造る醸造所にも広まった。",
+    "aromaJa": "ベルギーの酵母が生む、バナナのような果実や、クローブのような香辛料を思わせる香り。",
+    "tasteJa": "果実や香辛料を思わせる、酵母から来る風味が特徴。",
+    "mouthfeelJa": null,
+    "historyJa": "ベルギーの、茶色で強めのビール。度数はトリペルほど高くない。トラピスト会の修道院や、修道院風のビールを造る醸造所のものがよく知られる。ベルギーのウェストマールにある、1794年にできた修道院は、デュッベルとトリペルで有名。",
     "pairingJa": [],
     "sources": [
       {
@@ -1247,28 +1184,21 @@
       },
       {
         "sourceId": "official-site",
-        "name": "ウェストマール修道院の醸造所「Westmalle Dubbel」(自社のデュッベルの説明)",
-        "url": "https://www.trappistwestmalle.be/en/trappist-beer/trappist-dubbel/",
-        "fields": ["nameOriginal", "originCountries", "originJa", "aromaJa", "tasteJa", "mouthfeelJa", "historyJa"],
-        "checkedAt": "2026-12-25"
-      },
-      {
-        "sourceId": "official-site",
-        "name": "ウェストマール修道院の醸造所「100 years of Westmalle Dubbel」",
-        "url": "https://www.trappistwestmalle.be/en/blog/100-years-of-westmalle-dubbel/",
-        "fields": ["nameOriginal", "originCountries", "originJa", "historyJa"],
-        "checkedAt": "2026-12-25"
-      },
-      {
-        "sourceId": "official-site",
         "name": "CAMRA(イギリスのビール愛好者団体)「Belgian Yeasts」",
         "url": "https://learn.camra.org.uk/beer-styles/belgian-yeasts",
-        "fields": ["originCountries", "aromaJa", "historyJa"],
+        "fields": ["nameOriginal", "originCountries", "aromaJa", "tasteJa", "historyJa"],
         "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "国際トラピスト協会「Abbeys」",
+        "url": "https://www.trappist.be/en/abbeys/",
+        "fields": ["nameOriginal", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-25"
+    "updatedAt": "2026-12-26"
   },
   {
     "id": "style-tripel",
@@ -1278,14 +1208,14 @@
     "kind": "style",
     "family": null,
     "originCountries": ["BE"],
-    "originJa": "ウェストマール修道院",
+    "originJa": null,
     "abv": null,
     "ibu": null,
     "color": null,
-    "aromaJa": "熟したバナナのような果実の香りに、ホップの香りが重なる。",
-    "tasteJa": "果実味があり、ほどよい苦味がそれを引き締める。後味は長く、乾いた印象になる。",
-    "mouthfeelJa": "やわらかく、クリームのようになめらか。",
-    "historyJa": "ベルギーの修道院で生まれた、金色の強いビール。1934年に、ウェストマール修道院の中で初めて造られた。この修道院のものは度数9.5%で、「すべてのトリペルの母」と呼ばれることもある。ほかの修道院や、修道院風のビールを造る醸造所にも広まり、ベルギーのビールの中でも特に強い種類とされる。",
+    "aromaJa": "ベルギーの酵母が生む、バナナのような果実や、クローブのような香辛料を思わせる香り。",
+    "tasteJa": "果実や香辛料を思わせる、酵母から来る風味が特徴。",
+    "mouthfeelJa": null,
+    "historyJa": "ベルギーのビールの中でも、特に度数の高い種類。デュッベルよりも強い。トラピスト会の修道院や、修道院風のビールを造る醸造所のものがよく知られる。ベルギーのウェストマールにある修道院は、このトリペルとデュッベルで有名。",
     "pairingJa": [],
     "sources": [
       {
@@ -1296,21 +1226,21 @@
       },
       {
         "sourceId": "official-site",
-        "name": "ウェストマール修道院の醸造所「Westmalle Tripel」(自社のトリペルの説明)",
-        "url": "https://www.trappistwestmalle.be/trappistenbieren/westmalle-tripel/",
-        "fields": ["nameOriginal", "originCountries", "originJa", "aromaJa", "tasteJa", "mouthfeelJa", "historyJa"],
+        "name": "CAMRA(イギリスのビール愛好者団体)「Belgian Yeasts」",
+        "url": "https://learn.camra.org.uk/beer-styles/belgian-yeasts",
+        "fields": ["nameOriginal", "originCountries", "aromaJa", "tasteJa", "historyJa"],
         "checkedAt": "2026-12-25"
       },
       {
         "sourceId": "official-site",
-        "name": "CAMRA(イギリスのビール愛好者団体)「Belgian Yeasts」",
-        "url": "https://learn.camra.org.uk/beer-styles/belgian-yeasts",
-        "fields": ["originCountries", "aromaJa", "historyJa"],
-        "checkedAt": "2026-12-25"
+        "name": "国際トラピスト協会「Abbeys」",
+        "url": "https://www.trappist.be/en/abbeys/",
+        "fields": ["nameOriginal", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-25"
+    "updatedAt": "2026-12-26"
   },
   {
     "id": "style-pale-ale",
@@ -1412,7 +1342,7 @@
     "aromaJa": "コーヒーやチョコレートの香りに、カラメルや木の実、干した果物を思わせる香りが重なる。",
     "tasteJa": "はじめに甘みを感じ、あとからホップと焙煎の苦味が出てくる。",
     "mouthfeelJa": "コクが強く、なめらか。",
-    "historyJa": "18〜19世紀に、ロンドンからロシアやバルト海沿岸の国々に送られた強いポーターがもとになった。寒い冬に栄養をとれる飲み物としても親しまれた。ポーランドのジヴィエツでは、1881年からポーターを造っている。もとのポーターは上面発酵だが、ドイツの醸造者連盟やエストニアの醸造所は、バルティック・ポーターを下面発酵のビールとしている。度数は、6%ほどのものから9.5%のものまである。",
+    "historyJa": "18〜19世紀に、ロンドンからロシアやバルト海沿岸の国々に送られた強いポーターがもとになった。寒い冬に栄養をとれる飲み物としても親しまれた。もとのポーターは上面発酵だが、ドイツの醸造者連盟やエストニアの醸造所は、バルティック・ポーターを下面発酵のビールとしている。度数は、ドイツの醸造者連盟の説明では6〜7.2%。",
     "pairingJa": ["羊や牛のステーキ", "ジビエ料理", "きのこ料理", "香りの強いチーズ"],
     "sources": [
       {
@@ -1431,13 +1361,6 @@
       },
       {
         "sourceId": "official-site",
-        "name": "ジヴィエツ醸造グループ「Żywiec Porter」(自社のポーターの説明)",
-        "url": "https://grupazywiec.pl/en/marki/zywiec-porter/",
-        "fields": ["historyJa"],
-        "checkedAt": "2026-12-25"
-      },
-      {
-        "sourceId": "official-site",
         "name": "ア・ル・コック醸造所(エストニア)「Baltic Porter」(自社のポーターの説明)",
         "url": "https://www.alecoq.ee/en/product/baltic-porter/",
         "fields": ["nameOriginal", "family", "aromaJa", "tasteJa", "historyJa"],
@@ -1445,7 +1368,7 @@
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-25"
+    "updatedAt": "2026-12-26"
   },
   {
     "id": "style-dortmunder-export",
@@ -1537,30 +1460,16 @@
     "abv": null,
     "ibu": null,
     "color": null,
-    "aromaJa": "カラメルを思わせる、麦芽の香り。",
-    "tasteJa": "麦芽の風味に、ホップの苦味がほどよく重なる。甘ったるくはない。",
+    "aromaJa": null,
+    "tasteJa": "雑味のない麦芽の風味に、ホップの苦味が重なる。",
     "mouthfeelJa": "コクは軽めから中くらい。炭酸は中くらいから強め。",
-    "historyJa": "1841年の春、ウィーン近くのシュヴェヒャートの醸造所で、アントン・ドレーアが下面発酵のビールを造った。低い温度で発酵させ、冷たい蔵で寝かせたので「ラガービール」と呼ばれた。ウィーンの酒場で評判になり、やがて世界に知られるようになった。今のウインナーラガーは琥珀色。この醸造所も2016年に、当時のビールをもとにした「ウィーナー・ラガー」を出している。",
+    "historyJa": "1840年から41年にかけて、ウィーン近くのシュヴェヒャートで、醸造家のアントン・ドレーアが下面発酵のラガーを造り出した。大きな蔵に天然の氷を詰めて、冷やしながら寝かせた。ウィーンで人気になり、のちに世界へ広まった。ドレーアは、イギリスの麦芽造りをいち早く取り入れたことでも知られる。今のウインナーラガーは琥珀色。",
     "pairingJa": [],
     "sources": [
       {
         "sourceId": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q2395665",
         "fields": ["nameJa"],
-        "checkedAt": "2026-12-25"
-      },
-      {
-        "sourceId": "official-site",
-        "name": "シュヴェヒャート醸造所「Geschichte」",
-        "url": "https://www.schwechater.at/geschichte/",
-        "fields": ["family", "originCountries", "originJa", "historyJa"],
-        "checkedAt": "2026-12-25"
-      },
-      {
-        "sourceId": "official-site",
-        "name": "シュヴェヒャート醸造所「Schwechater Wiener Lager」(自社のウィーナー・ラガーの説明)",
-        "url": "https://www.schwechater.at/newsbeitrag/jublilaeumsbier-schwechter-wiener-lager/",
-        "fields": ["family", "originCountries", "aromaJa", "tasteJa", "historyJa"],
         "checkedAt": "2026-12-25"
       },
       {
@@ -1576,10 +1485,24 @@
         "url": "https://norwich.camra.org.uk/beercider/beer/beerstyles/",
         "fields": ["nameOriginal", "family", "tasteJa", "historyJa"],
         "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "オーストリア・フォーラム(グラーツ工科大学)「Brauereien」",
+        "url": "https://austria-forum.org/af/AEIOU/Brauereien",
+        "fields": ["family", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "ドイツ人物事典(Deutsche Biographie)「Dreher, Anton」",
+        "url": "https://www.deutsche-biographie.de/gnd135718201.html",
+        "fields": ["originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-25"
+    "updatedAt": "2026-12-26"
   },
   {
     "id": "style-witbier",
@@ -1589,40 +1512,26 @@
     "kind": "style",
     "family": null,
     "originCountries": ["BE"],
-    "originJa": "フーガルデン",
+    "originJa": null,
     "abv": null,
     "ibu": null,
     "color": null,
-    "aromaJa": "コリアンダーとオレンジの皮の香りがほのかにする。花や果実のような香りもある。",
-    "tasteJa": "さわやかな風味に、やさしい苦味が重なる。",
-    "mouthfeelJa": "まろやかで、やわらかい。",
-    "historyJa": "小麦を多く使った、にごったビール。名前は「白いビール」という意味で、コリアンダーやオレンジの皮で風味をつけるものが多い。フーガルデンの村には、1726年には36の醸造所があったが、1957年に最後の1軒が閉まった。1960年代に、牛乳配達をしていたピエール・セリスが、村のビールをよみがえらせた。その後、海外でも飲まれるようになった。",
+    "aromaJa": null,
+    "tasteJa": "コリアンダーやオレンジの皮の風味が、さりげなく加わる。",
+    "mouthfeelJa": null,
+    "historyJa": "小麦を多く使った、にごったビール。名前は「白いビール」という意味で、ベルギーではこの名前がよく使われる。コリアンダーやオレンジの皮で、風味をつけることが多い。",
     "pairingJa": [],
     "sources": [
       {
         "sourceId": "official-site",
-        "name": "フーガルデン醸造所「History」",
-        "url": "https://www.hoegaarden.com/en/history",
-        "fields": ["originCountries", "originJa", "historyJa"],
-        "checkedAt": "2026-12-25"
-      },
-      {
-        "sourceId": "official-site",
-        "name": "デュ・ボック醸造所(自社の「ブランシュ・ド・ナミュール」の説明)",
-        "url": "https://www.bocq.be/en/",
-        "fields": ["aromaJa", "tasteJa", "mouthfeelJa", "historyJa"],
-        "checkedAt": "2026-12-25"
-      },
-      {
-        "sourceId": "official-site",
         "name": "CAMRA(イギリスのビール愛好者団体)「Wheat Beer」",
         "url": "https://learn.camra.org.uk/beer-styles/wheat-beer",
-        "fields": ["nameOriginal", "originCountries", "aromaJa", "historyJa"],
+        "fields": ["nameOriginal", "originCountries", "tasteJa", "historyJa"],
         "checkedAt": "2026-12-25"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-25"
+    "updatedAt": "2026-12-26"
   },
   {
     "id": "style-brown-ale",
@@ -2172,16 +2081,16 @@
     "ibu": { "min": null, "max": 20 },
     "color": null,
     "aromaJa": null,
-    "tasteJa": "ラズベリーの果実味がはっきり出て、味わいはおだやか。",
-    "mouthfeelJa": "さわやかで、コクもある。",
-    "historyJa": "ランビックに、ラズベリーを加えて造る。「フランボワーズ」は、フランス語でラズベリーのこと。ブーン醸造所では、1リットルにラズベリーを300グラムと、味をやわらげるさくらんぼを50グラム使い、若いランビックと一緒に発酵させる。EUの規格で、伝統製法を示す「オード」や「ヴィエイユ」を名乗れるのは、平均で1年以上熟成させたランビックを使い、果実が重さの10〜25%を占めるもの。",
+    "tasteJa": "ランビックのはっきりした酸味に、ラズベリーの風味が加わる。",
+    "mouthfeelJa": null,
+    "historyJa": "ランビックに、ラズベリーを加えて造る。「フランボワーズ」は、フランス語でラズベリーのこと。EUの規格で、伝統製法を示す「オード」や「ヴィエイユ」を名乗れるのは、平均で1年以上熟成させたランビックを使い、果実が重さの10〜25%を占めるもの。",
     "pairingJa": [],
     "sources": [
       {
         "sourceId": "eu-official-journal",
         "name": "EU官報 C 174(2016年)「オード・フランボーゼンランビーク」の規格(数値は伝統製法のもの)",
         "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52016XC0514(04)",
-        "fields": ["family", "originCountries", "ibu", "historyJa"],
+        "fields": ["nameOriginal", "family", "originCountries", "ibu", "tasteJa", "historyJa"],
         "checkedAt": "2026-12-25"
       },
       {
@@ -2190,17 +2099,10 @@
         "url": "https://www.immaterieelerfgoed.be/nl/immaterieel-erfgoed/productie-van-lambiek-op-traditionele-wijze-oude-geuze-en-oude-kriek/",
         "fields": ["originCountries", "originJa"],
         "checkedAt": "2026-12-25"
-      },
-      {
-        "sourceId": "official-site",
-        "name": "ブーン醸造所「Framboise Boon」(自社のフランボワーズの説明)",
-        "url": "https://boon.be/en/our-beers/fruit-beers/framboise-boon",
-        "fields": ["nameOriginal", "family", "tasteJa", "mouthfeelJa", "historyJa"],
-        "checkedAt": "2026-12-25"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-25"
+    "updatedAt": "2026-12-26"
   },
   {
     "id": "style-faro",
@@ -2215,18 +2117,11 @@
     "ibu": null,
     "color": null,
     "aromaJa": null,
-    "tasteJa": "甘みと酸味が合わさった味。",
-    "mouthfeelJa": "コクがある。昔のものは、とても飲みやすかったという。",
-    "historyJa": "ランビックに氷砂糖を加えて、甘くしたビール。色は明るい茶色。18世紀にはもう造られていたとされる。20世紀の初めのベルギーでは、度数が低く飲みやすい、普段のビールとして親しまれた。ブーン醸造所の今のものは、3年寝かせたランビックも使い、度数は5%ある。",
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "ランビックの仲間のビール。18世紀には、もう造られていたという記録がある。1997年に、EUの伝統製法の登録簿に、ランビックやクリークとともに名前が載った。甘みをつけたランビックとして知られるが、その造り方は、使ってよい資料でまだ確かめられていない。",
     "pairingJa": [],
     "sources": [
-      {
-        "sourceId": "official-site",
-        "name": "ブーン醸造所「Faro」(自社のファロの説明)",
-        "url": "https://boon.be/en/our-beers/faro",
-        "fields": ["nameOriginal", "family", "originCountries", "tasteJa", "mouthfeelJa", "historyJa"],
-        "checkedAt": "2026-12-25"
-      },
       {
         "sourceId": "eu-official-journal",
         "name": "EU官報 C 174(2016年)(ランビックを使うビールの規格)",
@@ -2240,10 +2135,17 @@
         "url": "https://www.immaterieelerfgoed.be/nl/immaterieel-erfgoed/productie-van-lambiek-op-traditionele-wijze-oude-geuze-en-oude-kriek/",
         "fields": ["originCountries", "originJa"],
         "checkedAt": "2026-12-25"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ランビック生産者の団体 HORAL「Traditionele Lambiekbieren」",
+        "url": "https://horal.be/traditionele-lambiekbieren/",
+        "fields": ["nameOriginal", "family", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-26"
       }
     ],
-    "confidence": "verified",
-    "updatedAt": "2026-12-25"
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-26"
   },
   {
     "id": "style-flanders-red-ale",
@@ -3537,41 +3439,34 @@
     "nameOriginal": "Flanders oud bruin",
     "aliases": ["アウトブライン", "フランダース・ブラウン", "オウトブライン"],
     "kind": "style",
-    "family": "mixed",
+    "family": null,
     "originCountries": ["BE"],
     "originJa": "アウデナールデ",
     "abv": null,
     "ibu": null,
     "color": null,
-    "aromaJa": "カラメル、りんご、サクランボなどを思わせる、軽く酸っぱい香り。",
-    "tasteJa": "カラメルのような麦芽の風味に、果物、ナッツ、干しぶどうの風味が加わる。",
-    "mouthfeelJa": "後味は乾いている。",
-    "historyJa": "混合発酵(種類の違う酵母や菌による発酵)のあと、長く寝かせる赤茶色のビール。アウデナールデのリーフマンス醸造所の「ハウデンバンド」(8%)は、4〜12か月寝かせて造る。香りと味は、この銘柄を例にしている。",
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "アウデナールデの町で知られる、茶色のビール。町のビール造りは中世にさかのぼり、多いときは、町とその周りに17の醸造所があった。町は、鉄分とカルシウムの多い地下水が、このビールの評判を支えたと説明している。今も、町の醸造所が昔ながらの茶色いビールを造っている。",
     "pairingJa": [],
     "sources": [
       {
         "sourceId": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q2790699",
-        "fields": ["nameJa"],
+        "fields": ["nameJa", "nameOriginal"],
         "checkedAt": "2026-12-25"
       },
       {
         "sourceId": "official-site",
-        "name": "リーフマンス醸造所「Goudenband」",
-        "url": "https://www.liefmans.com/en/craft-blends/goudenband",
-        "fields": ["nameOriginal", "family", "originCountries", "aromaJa", "tasteJa", "mouthfeelJa", "historyJa"],
-        "checkedAt": "2026-12-25"
-      },
-      {
-        "sourceId": "official-site",
-        "name": "リーフマンス醸造所「Brewery」",
-        "url": "https://www.liefmans.com/en/brewery",
-        "fields": ["originCountries", "originJa"],
-        "checkedAt": "2026-12-25"
+        "name": "アウデナールデ市の公式サイト「Regional products」",
+        "url": "https://oudenaarde.be/en/node/404",
+        "fields": ["originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-26"
       }
     ],
-    "confidence": "verified",
-    "updatedAt": "2026-12-25"
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-26"
   },
   {
     "id": "style-gluten-free-beer",
@@ -3867,13 +3762,13 @@
       {
         "sourceId": "official-site",
         "name": "キリン歴史ミュージアム「1994年 酒税法改正により日本全国で『地ビール』が誕生する」",
-        "url": "https://www.kirin.co.jp/entertainment/museum/history/column/bd099_1994.html",
+        "url": "https://museum.kirinholdings.com/history/column/bd099_1994.html",
         "fields": ["nameOriginal", "originCountries", "historyJa"],
-        "checkedAt": "2026-12-25"
+        "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-25"
+    "updatedAt": "2026-12-26"
   },
   {
     "id": "style-italian-grape-ale",
