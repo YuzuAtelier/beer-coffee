@@ -1,0 +1,186 @@
+[
+  {
+    "id": "beer-us-avery-white-rascal",
+    "nameJa": "ホワイト・ラスカル",
+    "nameOriginal": "White Rascal",
+    "aliases": ["ホワイトラスカル", "Avery White Rascal"],
+    "breweryId": "brewery-us-avery",
+    "styleId": "style-witbier",
+    "abv": { "value": 5.6, "market": "US", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ベルギー流の白ビールで、醸造所の看板。コリアンダーとキュラソー産のオレンジの皮で香りを付け、こさずに出す。2023年に、アメリカの審査会「Great American Beer Festival」と「World Beer Cup」の両方で金賞を受けた。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "エイブリー醸造所の公式サイト「White Rascal」",
+        "url": "https://www.averybrewing.com/brews/white-rascal",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-us-avery-ipa",
+    "nameJa": "エイブリーIPA",
+    "nameOriginal": "Avery IPA",
+    "aliases": ["エーブリーIPA"],
+    "breweryId": "brewery-us-avery",
+    "styleId": "style-india-pale-ale",
+    "abv": { "value": 6.5, "market": "US", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "1990年代の初めから造る、醸造所を代表するIPA。コロラド州で初めて容器に詰めて売られたIPAだという。花や松やにのような香りに、カラメルのような甘みが続く。近年は、アイダホ7とシムコーのホップを発酵のあとに加えるようになった。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "エイブリー醸造所の公式サイト「Avery IPA」",
+        "url": "https://www.averybrewing.com/brews/avery-ipa",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-us-avery-ellies-brown-ale",
+    "nameJa": "エリーズ・ブラウンエール",
+    "nameOriginal": "Ellie's Brown Ale",
+    "aliases": ["エリーズブラウンエール"],
+    "breweryId": "brewery-us-avery",
+    "styleId": "style-brown-ale",
+    "abv": { "value": 5.5, "market": "US", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "名前は、創業のころ毎日いっしょに醸造所へ通った、創業者の愛犬から。ラベルにもその犬がいる。深い赤茶色で、チョコレートや黒砂糖に似た麦芽の甘みがあり、木の実のような風味も少しする。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "エイブリー醸造所の公式サイト「Ellie's Brown Ale」",
+        "url": "https://www.averybrewing.com/brews/ellies-brown-ale",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-us-avery-maharaja",
+    "nameJa": "マハラジャIPA",
+    "nameOriginal": "Maharaja IPA",
+    "aliases": ["マハラジャ", "The Maharaja"],
+    "breweryId": "brewery-us-avery",
+    "styleId": "style-double-ipa",
+    "abv": { "value": 10, "market": "US", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "名前はサンスクリット語の「偉大な王」から。その名のとおり、大量のホップと麦芽をつぎ込んだ、度数10%の強いIPA。濃い琥珀色で、柑橘のようなホップの香りに、カラメルに似た甘みが重なる。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "エイブリー醸造所の公式サイト「Maharaja IPA」",
+        "url": "https://www.averybrewing.com/brews/maharaja-ipa",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-us-avery-the-reverend",
+    "nameJa": "ザ・レヴェレンド",
+    "nameOriginal": "The Reverend",
+    "aliases": ["レヴェレンド"],
+    "breweryId": "brewery-us-avery",
+    "styleId": null,
+    "abv": { "value": 10, "market": "US", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "名前は「牧師」の敬称。創業者の友人の、牧師だった祖父にささげて造った。ベルギーのトラピストの修道士が造るビールを手本にした濃い色のエールで、さくらんぼや糖蜜のような風味がある。醸造所は「クアドルペル」(トリペルより強い型)に分けていて、図鑑にない型のため、スタイルは空けた。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "エイブリー醸造所の公式サイト「The Reverend」",
+        "url": "https://www.averybrewing.com/brews/the-reverend",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-us-avery-old-jubilation",
+    "nameJa": "オールド・ジュビレーション・エール",
+    "nameOriginal": "Old Jubilation Ale",
+    "aliases": ["オールド・ジュビレーション", "Old Jube"],
+    "breweryId": "brewery-us-avery",
+    "styleId": "style-strong-ale",
+    "abv": { "value": 8.3, "market": "US", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "イギリスのストロングエールが好きだった創業者が、1997年に造った冬のビール。香辛料は使わず、5種類の特別な麦芽だけで、ヘーゼルナッツやモカのような風味を出す。色は赤みのある濃い茶色。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "エイブリー醸造所の公式サイト「Old Jubilation Ale」",
+        "url": "https://www.averybrewing.com/brews/old-jubilation-ale",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-us-avery-the-kaiser",
+    "nameJa": "ザ・カイザー",
+    "nameOriginal": "The Kaiser",
+    "aliases": ["カイザー"],
+    "breweryId": "brewery-us-avery",
+    "styleId": null,
+    "abv": { "value": 8, "market": "US", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "8月から10月だけ出る、秋のラガー。ドイツの祭り「オクトーバーフェスト」のビールを、度数も麦芽の味もぐっと強くした。銅色で、焼いたパンや木の実のような香りがある。醸造所は「インペリアル・オクトーバーフェスト」と呼んでいて、図鑑にない型のため、スタイルは空けた。",
+    "availability": "seasonal",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "エイブリー醸造所の公式サイト「The Kaiser」",
+        "url": "https://www.averybrewing.com/brews/the-kaiser",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-us-avery-uncle-jacobs-stout",
+    "nameJa": "アンクル・ジェイコブズ・スタウト",
+    "nameOriginal": "Uncle Jacob's Stout",
+    "aliases": ["アンクルジェイコブズスタウト"],
+    "breweryId": "brewery-us-avery",
+    "styleId": "style-imperial-stout",
+    "abv": { "value": 15, "market": "US", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "バーボンウイスキーの樽で6か月寝かせる、度数15%のインペリアル・スタウト。名前は、自分のウイスキーに初めて「バーボン」と記した人とされる、創業者の遠い先祖ジェイコブ・スピアーズにちなむ。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "エイブリー醸造所の公式サイト「Uncle Jacob's Stout」",
+        "url": "https://www.averybrewing.com/brews/uncle-jacobs-stout",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

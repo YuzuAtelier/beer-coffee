@@ -1,0 +1,32 @@
+[
+  {
+    "id": "brewery-no-aass",
+    "nameJa": "オース醸造所",
+    "nameOriginal": "Aass Bryggeri",
+    "aliases": ["オース", "Aass"],
+    "country": "NO",
+    "regionJa": "南東部の町ドランメン",
+    "type": null,
+    "foundedYear": 1834,
+    "officialUrl": "https://www.aass.no/",
+    "descriptionJa": "ノルウェーで最も古い醸造所だと名乗る。1834年にオーレ・ペールソンが始め、1860年にポウル・ラウリッツ・オースが仲間と買い取った。今も同じ場所にあり、オース家の5代目が営む。ビールのほかに、サイダーやミネラルウォーターも造る。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "オース醸造所の公式サイト「Om Aass」",
+        "url": "https://www.aass.no/om-aass/",
+        "fields": ["nameOriginal", "country", "regionJa", "foundedYear", "descriptionJa", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "オース醸造所の公式サイト「Generasjoner」",
+        "url": "https://www.aass.no/om-aass/generasjoner/",
+        "fields": ["foundedYear", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

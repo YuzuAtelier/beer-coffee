@@ -1,0 +1,78 @@
+[
+  {
+    "id": "brewery-at-zwettl",
+    "nameJa": "ツヴェットル醸造所",
+    "nameOriginal": "Privatbrauerei Zwettl",
+    "aliases": ["ツヴェットラー", "Zwettler"],
+    "country": "AT",
+    "regionJa": "北東部ニーダーエスターライヒ州、ヴァルトフィアテル地方のツヴェットル",
+    "type": null,
+    "foundedYear": 1708,
+    "officialUrl": "https://www.zwettler.at/",
+    "descriptionJa": "花こう岩の台地が広がるヴァルトフィアテル地方の、家族経営の醸造所。1708年の文書に初めて出てくる醸造人を始まりとし、1890年にバイエルンの醸造長ゲオルク・シュヴァルツが買い取って、今も一族が営む。地元の大麦とホップ、石灰分の少ない軟らかいわき水を使う。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ツヴェットル醸造所の公式サイト「Brauerei im Waldviertel」",
+        "url": "https://www.zwettler.at/brauerei-im-waldviertel/",
+        "fields": ["nameOriginal", "country", "regionJa", "foundedYear", "descriptionJa", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-at-mohren",
+    "nameJa": "モーレンブロイ",
+    "nameOriginal": "Mohrenbrauerei",
+    "aliases": ["モーレン醸造所", "Mohrenbräu"],
+    "country": "AT",
+    "regionJa": "西端フォアアールベルク州のドルンビルン",
+    "type": null,
+    "foundedYear": 1763,
+    "officialUrl": "https://www.mohrenbrauerei.at/",
+    "descriptionJa": "この地で最も古い、家族経営の醸造所だと名乗る。1763年にヨハン・モーアが開いた、醸造所つきの宿屋が始まりで、名前も創業者の名字から来ていると説明している。1834年からフーバー家が受け継ぎ、今は6代目。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "モーレンブロイの公式サイト「Wir sind Mohrenbräu」",
+        "url": "https://www.mohrenbrauerei.at/die-mohrenbrauerei/wir-sind-mohrenbraeu/",
+        "fields": ["nameOriginal", "country", "regionJa", "foundedYear", "descriptionJa", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-at-engelszell",
+    "nameJa": "エンゲルスツェル醸造所",
+    "nameOriginal": "Engelszeller Likör- & Brau GmbH",
+    "aliases": ["エンゲルスツェラー", "エンゲルスツェル修道院", "Stift Engelszell"],
+    "country": "AT",
+    "regionJa": "北部オーバーエスターライヒ州、ドナウ川沿いのエンゲルハルツツェル",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": "https://engelszeller.com/",
+    "descriptionJa": "1293年に始まった修道院の建物で、ビールとリキュールを造る。1925年からトラピスト会の修道士が暮らしていたが、2024年にトラピストの修道院ではなくなった。今はパミンガー家が事業を引き継ぎ、修道士が残したレシピを使っている。今の会社ができた年は、公式サイトでは分からない。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "エンゲルスツェル醸造所の公式サイト「Mythos」",
+        "url": "https://engelszeller.com/mythos/",
+        "fields": ["nameOriginal", "country", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "エンゲルスツェル醸造所の公式サイト「Über uns」",
+        "url": "https://engelszeller.com/ueberuns/",
+        "fields": ["nameOriginal", "regionJa", "descriptionJa", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

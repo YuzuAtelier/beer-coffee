@@ -1,0 +1,124 @@
+[
+  {
+    "id": "beer-no-aass-pilsner",
+    "nameJa": "オース・ピルスナー",
+    "nameOriginal": "Aass Pilsner",
+    "aliases": ["オース ピルスナー"],
+    "breweryId": "brewery-no-aass",
+    "styleId": "style-pilsner",
+    "abv": { "value": 4.7, "market": "NO", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "1890年代から造り続けている、麦わら色のピルスナー。ザーツのホップで苦味を付け、地元の水と、醸造所が受け継いできた酵母で仕込む。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "オース醸造所の公式サイト「Aass Pilsner」",
+        "url": "https://www.aass.no/produkter/aass-pilsner/",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-no-aass-bayer",
+    "nameJa": "オース・バイエル",
+    "nameOriginal": "Aass Bayer",
+    "aliases": ["オース バイエル", "バイヤー"],
+    "breweryId": "brewery-no-aass",
+    "styleId": "style-dunkel",
+    "abv": { "value": 4.7, "market": "NO", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "木の実のような茶色のラガー。「バイエル」はバイエルンにちなむノルウェー独特の呼び名で、本場ではドゥンケルと呼ばれる型だと醸造所は説明している。焙煎した麦芽の甘い香りがある。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "オース醸造所の公式サイト「Aass Bayer」",
+        "url": "https://www.aass.no/produkter/aass-bayer/",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-no-aass-bock",
+    "nameJa": "オース・ボック",
+    "nameOriginal": "Aass Bock",
+    "aliases": ["オース ボック"],
+    "breweryId": "brewery-no-aass",
+    "styleId": "style-bock",
+    "abv": { "value": 6.5, "market": "NO", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "栗のような色をした、濃い色のラガー。焙煎した穀物と果物の香りが強く、甘みがはっきりしている。12度くらいの、少し高めの温度で飲むことをすすめている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "オース醸造所の公式サイト「Aass Bock」",
+        "url": "https://www.aass.no/produkter/aass-bock/",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-no-aass-halling",
+    "nameJa": "オース・ハリング",
+    "nameOriginal": "Aass Halling",
+    "aliases": ["オース ハリング"],
+    "breweryId": "brewery-no-aass",
+    "styleId": "style-pale-lager",
+    "abv": { "value": 4.7, "market": "NO", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "1998年に、ハリングダール地方に向けて生まれた淡い色のラガー。今はもっと広い地域で飲まれている。大麦に加えて小麦の麦芽も使い、麦芽の甘みがよく出ている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "オース醸造所の公式サイト「Aass Halling」",
+        "url": "https://www.aass.no/produkter/aass-halling/",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-no-aass-juleoel",
+    "nameJa": "オース・ユーレウル",
+    "nameOriginal": "Aass Juleøl",
+    "aliases": ["ユールオール", "オース クリスマスビール", "Aass Juleol"],
+    "breweryId": "brewery-no-aass",
+    "styleId": "style-christmas-beer",
+    "abv": { "value": 4.7, "market": "NO", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "名前は「クリスマスのビール」。茶色のラガーで、焙煎した麦芽の甘い香りがある。公式サイトは、中世の農家にはクリスマスのビールを仕込む決まりがあった、と紹介している。昔の度数で造る6.5%の「プレミアム」もある。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "オース醸造所の公式サイト「Aass Juleøl」",
+        "url": "https://www.aass.no/produkter/aass-juleoel/",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "オース醸造所の公式サイト「Aass Juleøl Premium」",
+        "url": "https://www.aass.no/produkter/aass-juleoel-premium/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

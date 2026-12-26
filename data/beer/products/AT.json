@@ -1,0 +1,299 @@
+[
+  {
+    "id": "beer-at-zwettler-original",
+    "nameJa": "ツヴェットラー・オリジナル",
+    "nameOriginal": "Zwettler Original",
+    "aliases": ["Zwettler", "ツヴェットラー"],
+    "breweryId": "brewery-at-zwettl",
+    "styleId": "style-marzen",
+    "abv": { "value": 5.1, "market": "AT", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "醸造所に伝わるレシピで造る、濃い金色の下面発酵のビール。醸造所は「オーストリアのメルツェン」に分けている。ホップがよく香り、細かい泡が立つ。苦味の数値(IBU)は22。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ツヴェットル醸造所の公式サイト「Sortiment」",
+        "url": "https://www.zwettler.at/sortiment/",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-at-zwettler-saphir",
+    "nameJa": "ツヴェットラー・ザフィーア",
+    "nameOriginal": "Zwettler Saphir",
+    "aliases": ["ザフィーア", "サファイア"],
+    "breweryId": "brewery-at-zwettl",
+    "styleId": "style-pilsner",
+    "abv": { "value": 5.3, "market": "AT", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "北ドイツ流の、苦味のきいたピルス。淡い麦わら色で、山の牧草地を思わせる花や草の香りがする。後味は辛口で、IBUは40と高め。2024年の審査会「European Beer Star」で、ドイツ流ピルスナーの金賞を受けた。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ツヴェットル醸造所の公式サイト「Sortiment」",
+        "url": "https://www.zwettler.at/sortiment/",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-at-zwettler-zwickl",
+    "nameJa": "ツヴェットラー・ツヴィックル",
+    "nameOriginal": "Zwettler Zwickl",
+    "aliases": ["ツヴィックル"],
+    "breweryId": "brewery-at-zwettl",
+    "styleId": "style-zwickelbier-kellerbier",
+    "abv": { "value": 5.5, "market": "AT", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "こさずに詰める、にごりのあるビール。酵母の香りがはっきりしていて、軽い酸味とほろ苦さがあり、口当たりはやわらかい。色はアカシアの蜂蜜にたとえられる。醸造所の店では、2リットルの瓶や5リットルの樽でも売る。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ツヴェットル醸造所の公式サイト「Sortiment」",
+        "url": "https://www.zwettler.at/sortiment/",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-at-zwettler-dunkles",
+    "nameJa": "ツヴェットラー・ドゥンクレス",
+    "nameOriginal": "Zwettler Dunkles",
+    "aliases": ["ツヴェットラー 濃色"],
+    "breweryId": "brewery-at-zwettl",
+    "styleId": "style-dunkel",
+    "abv": { "value": 3.4, "market": "AT", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "濃い色の麦芽を使った、赤茶色のラガー。干したプラムやコーヒーに似た香りがあり、カラメルのような甘みが広がる。度数は低く、炭酸もごく弱い。IBUは16。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ツヴェットル醸造所の公式サイト「Sortiment」",
+        "url": "https://www.zwettler.at/sortiment/",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-at-kuenringer-festbock",
+    "nameJa": "クーエンリンガー・フェストボック",
+    "nameOriginal": "Kuenringer Festbock",
+    "aliases": ["フェストボック", "Zwettler Festbock"],
+    "breweryId": "brewery-at-zwettl",
+    "styleId": "style-bock",
+    "abv": { "value": 6.8, "market": "AT", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "深い金色の、淡い色のボック。とろりとした口当たりで、ホップに果物のような香りがあり、苦い余韻が長く続く。麦汁の濃さは16.2度。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ツヴェットル醸造所の公式サイト「Sortiment」",
+        "url": "https://www.zwettler.at/sortiment/",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-at-mohrenbraeu-spezial",
+    "nameJa": "モーレンブロイ シュペツィアル",
+    "nameOriginal": "Mohrenbräu Spezial",
+    "aliases": ["モーレン シュペツィアル"],
+    "breweryId": "brewery-at-mohren",
+    "styleId": null,
+    "abv": { "value": 5.6, "market": "AT", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "麦芽の厚みと上品な苦味を合わせた、伝統の製法のビール。余韻は長い。公式サイトによると、しっかりした味の「シュペツィアル」は、フォアアールベルクらしいビールの一つ。図鑑にない型のため、スタイルは空けた。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "モーレンブロイの公式サイト「Mohrenbräu Spezial」",
+        "url": "https://www.mohrenbrauerei.at/unser-bier/mohren-biersortiment/mohren-spezial/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "モーレンブロイの公式サイト「Mohrenbräu Helles」",
+        "url": "https://www.mohrenbrauerei.at/unser-bier/mohren-biersortiment/mohren-helles/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-at-mohrenbraeu-pilsner",
+    "nameJa": "モーレンブロイ ピルスナー",
+    "nameOriginal": "Mohrenbräu Pilsner",
+    "aliases": ["モーレン ピルスナー"],
+    "breweryId": "brewery-at-mohren",
+    "styleId": "style-pilsner",
+    "abv": { "value": 4.8, "market": "AT", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "1956年から造っていて、オーストリアで最も古いピルスナーだと醸造所はいう。ピルスナー用の麦芽で軽めに仕上げ、ペルレ、タウルス、シュパルター・ゼレクトのホップを使う。後味は苦い。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "モーレンブロイの公式サイト「Mohrenbräu Pilsner」",
+        "url": "https://www.mohrenbrauerei.at/unser-bier/mohren-biersortiment/mohren-pilsner/",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-at-mohrenbraeu-kellerbier",
+    "nameJa": "モーレンブロイ ケラービア",
+    "nameOriginal": "Mohrenbräu Kellerbier",
+    "aliases": ["モーレン ケラービア"],
+    "breweryId": "brewery-at-mohren",
+    "styleId": "style-zwickelbier-kellerbier",
+    "abv": { "value": 5.7, "market": "AT", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "下面発酵のあと冷やして寝かせ、こさずに出す、にごったビール。大麦のほかに小麦の麦芽も使う。メロンのような果物の香りと、カラメルや焙煎した麦芽の風味があり、飲みごたえがある。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "モーレンブロイの公式サイト「Mohrenbräu Kellerbier」",
+        "url": "https://www.mohrenbrauerei.at/unser-bier/mohren-biersortiment/mohren-kellerbier/",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-at-mohrenbraeu-gambrinus",
+    "nameJa": "モーレンブロイ ガンブリヌス",
+    "nameOriginal": "Mohrenbräu Gambrinus",
+    "aliases": ["モーレン ガンブリヌス"],
+    "breweryId": "brewery-at-mohren",
+    "styleId": "style-dunkel",
+    "abv": { "value": 4.3, "market": "AT", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ミュンヘン流に造る、濃い色のビール。麦芽の甘みが中心で、トフィーのような風味があり、苦味は弱い。度数は控えめで、煮込みや焼いた肉に合うという。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "モーレンブロイの公式サイト「Mohrenbräu Gambrinus」",
+        "url": "https://www.mohrenbrauerei.at/unser-bier/mohren-biersortiment/mohren-gambrinus/",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-at-mohrenbraeu-eisbock",
+    "nameJa": "モーレンブロイ アイスボック",
+    "nameOriginal": "Mohrenbräu Eisbock",
+    "aliases": ["モーレン アイスボック"],
+    "breweryId": "brewery-at-mohren",
+    "styleId": "style-eisbock",
+    "abv": { "value": 10, "market": "AT", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "季節限定で、少しだけ造る強いボック。麦汁の濃さは24%もある。蜂蜜、干しぶどう、マジパンを思わせる香りで、シェリー酒に似た味わいが長く残る。10年もつといい、食後酒にもすすめている。",
+    "availability": "seasonal",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "モーレンブロイの公式サイト「Mohrenbräu Eisbock」",
+        "url": "https://www.mohrenbrauerei.at/unser-bier/mohren-biersortiment/mohren-eisbock/",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-at-engelszeller-gregorius",
+    "nameJa": "グレゴリウス",
+    "nameOriginal": "Gregorius",
+    "aliases": ["エンゲルスツェラー・グレゴリウス", "Engelszeller Gregorius"],
+    "breweryId": "brewery-at-engelszell",
+    "styleId": null,
+    "abv": { "value": 10.5, "market": "AT", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "蜂蜜を使った、度数10.5%の強いビール。原料は水、大麦麦芽、蜂蜜、ホップ、酵母。醸造所は、トラピスト会の修道士から受け継いだレシピでビールを造っている。公式サイトでは「蜂蜜の強いビール」に分けていて、図鑑にない型のため、スタイルは空けた。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "エンゲルスツェル醸造所の公式通販「Gregorius」",
+        "url": "https://engelszeller.com/produkt/gregorius-20er-karton/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "エンゲルスツェル醸造所の公式サイト「Mythos」",
+        "url": "https://engelszeller.com/mythos/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-at-engelszeller-benno",
+    "nameJa": "ベンノ",
+    "nameOriginal": "Benno",
+    "aliases": ["エンゲルスツェラー・ベンノ", "Engelszeller Benno"],
+    "breweryId": "brewery-at-engelszell",
+    "styleId": null,
+    "abv": { "value": 6.7, "market": "AT", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "大麦麦芽とホップに、蜂蜜を加えて造るビール。同じ醸造所の「グレゴリウス」と原料は同じで、度数はこちらの方が低い。公式サイトでは「蜂蜜の特別なビール」に分けていて、図鑑にない型のため、スタイルは空けた。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "エンゲルスツェル醸造所の公式通販「Benno」",
+        "url": "https://engelszeller.com/produkt/benno-20er-karton/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "エンゲルスツェル醸造所の公式通販「Gregorius」",
+        "url": "https://engelszeller.com/produkt/gregorius-20er-karton/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]
