@@ -1,0 +1,32 @@
+[
+  {
+    "id": "brewery-dk-svaneke",
+    "nameJa": "スヴァネケ醸造所",
+    "nameOriginal": "Svaneke Bryghus",
+    "aliases": ["スヴァネケ", "Svaneke"],
+    "country": "DK",
+    "regionJa": "バルト海のボーンホルム島、スヴァネケの町",
+    "type": "craft",
+    "foundedYear": null,
+    "officialUrl": "https://www.svanekebryghus.dk/",
+    "descriptionJa": "町の広場に面した商家で、小さな食堂つきの醸造所として始まった。20年以上前のことで、デンマークの小規模醸造所の先がけの一つだという。どのビールもこさず、島の水で仕込む。2018年からは、有機の原料だけを使う。始まった年は、公式サイトに書かれていない。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "スヴァネケ醸造所の公式サイト「Bryggeriet」",
+        "url": "https://www.svanekebryghus.dk/bryggeriet",
+        "fields": ["nameOriginal", "country", "regionJa", "type", "descriptionJa", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "スヴァネケ醸造所の公式サイト「Ansvarlighed」",
+        "url": "https://www.svanekebryghus.dk/ansvarlighed",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

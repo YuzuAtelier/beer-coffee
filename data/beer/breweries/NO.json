@@ -28,5 +28,28 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-no-nogne-o",
+    "nameJa": "ヌグネ・エウ",
+    "nameOriginal": "Nøgne Ø",
+    "aliases": ["ヌグネ・エウ醸造所", "Nogne O", "Nøgne Ø Det Kompromissløse Bryggeri"],
+    "country": "NO",
+    "regionJa": "南部の町グリムスタ",
+    "type": "craft",
+    "foundedYear": 2002,
+    "officialUrl": "https://en.nogne-o.no/",
+    "descriptionJa": "2002年にグリムスタのガレージで始まった、ノルウェーのクラフトビールの草分けの一つ。名前は、若いころこの町で暮らした作家イプセンの長い詩「テリエ・ヴィーゲン」から取った。ワインやウイスキーなどに使われた約240の木の樽で、ビールを寝かせてもいる。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ヌグネ・エウの公式サイト「The story」",
+        "url": "https://en.nogne-o.no/historien",
+        "fields": ["nameOriginal", "country", "regionJa", "type", "foundedYear", "descriptionJa", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
   }
 ]

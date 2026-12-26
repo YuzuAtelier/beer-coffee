@@ -1,0 +1,147 @@
+[
+  {
+    "id": "beer-dk-svaneke-classic",
+    "nameJa": "スヴァネケ クラシック",
+    "nameOriginal": "Classic",
+    "aliases": ["Svaneke Classic"],
+    "breweryId": "brewery-dk-svaneke",
+    "styleId": "style-vienna-lager",
+    "abv": { "value": 4.6, "market": "DK", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ウィーン風のラガーで、味は丸くおだやか。ふつうのピルスナーより麦芽の甘みがあり、デンマークの昼食に合わせる一杯として親しまれている。苦味の数値(IBU)は19。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "スヴァネケ醸造所の公式サイト「Lager」",
+        "url": "https://www.svanekebryghus.dk/ollet/lager",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-dk-svaneke-morkguld",
+    "nameJa": "スヴァネケ メルク・グル",
+    "nameOriginal": "Mørk Guld",
+    "aliases": ["メルクグル", "Svaneke Mørk Guld", "Mork Guld"],
+    "breweryId": "brewery-dk-svaneke",
+    "styleId": "style-dunkel",
+    "abv": { "value": 5.7, "market": "DK", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "名前は「濃い金色」という意味。ミュンヘン風のドゥンケルで、木の実のような香ばしさとカラメルの風味がある。クリスマスには、柑橘の香りを足した別の版も出る。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "スヴァネケ醸造所の公式サイト「Lager」",
+        "url": "https://www.svanekebryghus.dk/ollet/lager",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "スヴァネケ醸造所の公式サイト「Sæson」",
+        "url": "https://www.svanekebryghus.dk/ollet/saeson",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-dk-svaneke-sweet-mary",
+    "nameJa": "スウィート・メアリー",
+    "nameOriginal": "Sweet Mary",
+    "aliases": ["スヴァネケ スウィートメアリー"],
+    "breweryId": "brewery-dk-svaneke",
+    "styleId": "style-doppelbock",
+    "abv": { "value": 7.9, "market": "DK", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "2004年の王室の結婚式に合わせ、デンマークの王妃にささげて造ったドッペルボック。木の実のような茶色で、味は濃い。デザートやチーズに合わせるほか、料理に使うのもよいという。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "スヴァネケ醸造所の公式サイト「Lager」",
+        "url": "https://www.svanekebryghus.dk/ollet/lager",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-dk-svaneke-juicy-island",
+    "nameJa": "ジューシー・アイランド",
+    "nameOriginal": "Juicy Island New England IPA",
+    "aliases": ["Juicy Island"],
+    "breweryId": "brewery-dk-svaneke",
+    "styleId": "style-new-england-ipa",
+    "abv": { "value": 5.6, "market": "DK", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "モザイク、カシミア、シムコーの3種のホップを使ったヘイジーIPA。パパイアやパッションフルーツ、マンゴーを思わせる香りがたっぷりあり、柑橘の風味も少し加わる。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "スヴァネケ醸造所の公式サイト「Ale」",
+        "url": "https://www.svanekebryghus.dk/ollet/ale",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-dk-svaneke-choko-stout",
+    "nameJa": "チョコ・スタウト",
+    "nameOriginal": "Choko Stout",
+    "aliases": ["スヴァネケ チョコスタウト"],
+    "breweryId": "brewery-dk-svaneke",
+    "styleId": "style-stout",
+    "abv": { "value": 5.7, "market": "DK", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "真っ黒で、舌ざわりのなめらかなスタウト。チョコレートやコーヒー、焙煎した麦芽の味がする。何も合わせずに飲むか、デザートと一緒に楽しむことをすすめている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "スヴァネケ醸造所の公式サイト「Stout/Porter」",
+        "url": "https://www.svanekebryghus.dk/ollet/stoutporter",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-dk-svaneke-julebryg",
+    "nameJa": "スヴァネケ ユーレブリュグ",
+    "nameOriginal": "Julebryg",
+    "aliases": ["ユールブリュグ", "Svaneke Julebryg"],
+    "breweryId": "brewery-dk-svaneke",
+    "styleId": "style-christmas-beer",
+    "abv": { "value": 5.7, "market": "DK", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "名前は「クリスマスの仕込み」。木の実のような茶色のラガーで、色の濃いカラメル麦芽が厚みを出す。砂糖で固めた木の実の菓子に似た風味があり、後味では、ひかえめな甘みとホップがつり合う。",
+    "availability": "seasonal",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "スヴァネケ醸造所の公式サイト「Sæson」",
+        "url": "https://www.svanekebryghus.dk/ollet/saeson",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

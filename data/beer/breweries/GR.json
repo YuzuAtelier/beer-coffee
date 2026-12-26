@@ -1,0 +1,25 @@
+[
+  {
+    "id": "brewery-gr-septem",
+    "nameJa": "セプテム醸造所",
+    "nameOriginal": "Septem Microbrewery",
+    "aliases": ["セプテム", "Septem"],
+    "country": "GR",
+    "regionJa": "エヴィア島、キミ・アリヴェリ市のオロロギオ",
+    "type": "craft",
+    "foundedYear": null,
+    "officialUrl": "https://www.septem.gr/",
+    "descriptionJa": "ワイン造りの専門家で化学者のソフォクレス・パナギオトゥと、経済の専門家ヨルゴス・パナギオトゥが開いた小さな醸造所。2009年6月に出荷を始めた。名前はラテン語の「7」で、曜日の名前を付けたビールを造る。ホップの香りを守るため、熱による殺菌はしない。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "セプテム醸造所の公式サイト(英語版のトップページ)",
+        "url": "https://www.septem.gr/index-en.html",
+        "fields": ["nameOriginal", "country", "regionJa", "type", "descriptionJa", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

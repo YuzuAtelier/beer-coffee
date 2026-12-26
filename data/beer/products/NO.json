@@ -120,5 +120,97 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-no-nogne-o-india-pale-ale",
+    "nameJa": "ヌグネ・エウ インディア・ペールエール",
+    "nameOriginal": "India Pale Ale",
+    "aliases": ["ヌグネ・エウ IPA", "Nøgne Ø India Pale Ale", "Nogne O IPA"],
+    "breweryId": "brewery-no-nogne-o",
+    "styleId": "style-american-ipa",
+    "abv": { "value": 7.5, "market": "NO", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "2003年6月6日に初めて仕込み、今もそのときのレシピのまま造っている。アメリカ流のIPAで、大麦のほかに小麦の麦芽も使う。苦味の数値(IBU)は60。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ヌグネ・エウの公式サイト「India Pale Ale」",
+        "url": "https://en.nogne-o.no/vare-ol/india-pale-ale",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-no-nogne-o-porter",
+    "nameJa": "ヌグネ・エウ ポーター",
+    "nameOriginal": "Porter",
+    "aliases": ["Nøgne Ø Porter", "Nogne O Porter"],
+    "breweryId": "brewery-no-nogne-o",
+    "styleId": "style-porter",
+    "abv": { "value": 7, "market": "NO", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "イギリスで生まれた伝統の型を、自分たちなりに造ったポーター。口当たりはなめらかで、コーヒーとチョコレートの両方の風味がある。羊や鹿の肉、デザートに合わせるとよいという。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ヌグネ・エウの公式サイト「Porter」",
+        "url": "https://en.nogne-o.no/vare-ol/porter",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-no-nogne-o-god-jul",
+    "nameJa": "ヌグネ・エウ ゴー・ユール",
+    "nameOriginal": "God Jul",
+    "aliases": ["Nøgne Ø God Jul", "Nogne O God Jul"],
+    "breweryId": "brewery-no-nogne-o",
+    "styleId": "style-christmas-beer",
+    "abv": { "value": 8.5, "market": "NO", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "名前はノルウェー語の「メリークリスマス」。クリスマスのために造る濃い色のエールで、カラメルの風味に厚みがあり、やや甘い。豚のあばら肉や七面鳥など、祝いの料理に合わせる。",
+    "availability": "seasonal",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ヌグネ・エウの公式サイト「God Jul」",
+        "url": "https://en.nogne-o.no/vare-ol/godjul",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-no-nogne-o-imperial-stout",
+    "nameJa": "ヌグネ・エウ インペリアルスタウト",
+    "nameOriginal": "Imperial Stout",
+    "aliases": ["Nøgne Ø Imperial Stout", "Nogne O Imperial Stout"],
+    "breweryId": "brewery-no-nogne-o",
+    "styleId": "style-imperial-stout",
+    "abv": { "value": 10, "market": "NO", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "黒く、飲みごたえの重いスタウト。コーヒーやチョコレートに加えて、革や濃い色の果物を思わせる風味がある。大麦、小麦、オーツ麦の3種の麦芽を使う。IBUは75。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ヌグネ・エウの公式サイト「Imperial Stout」",
+        "url": "https://en.nogne-o.no/vare-ol/imperial-stoutf",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
   }
 ]

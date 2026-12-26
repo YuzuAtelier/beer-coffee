@@ -1,0 +1,117 @@
+[
+  {
+    "id": "beer-lv-valmiermuiza-gaisais",
+    "nameJa": "ヴァルミエルムイジャ ガイシャイス",
+    "nameOriginal": "Valmiermuižas gaišais alus",
+    "aliases": ["ヴァルミエルムイジャ 淡色", "Valmiermuizas gaisais alus"],
+    "breweryId": "brewery-lv-valmiermuiza",
+    "styleId": null,
+    "abv": { "value": 5.2, "market": "LV", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "この醸造所が初めて世に出したビール。建物ができたあと、味が決まるまでさらに1年かけた。ひと月寝かせ、熱による殺菌はしない。カラメルの甘みとホップの苦味に、そばの蜂蜜のような香りが重なる。醸造所は「アンバーラガー」に分けていて、図鑑にない型のため、スタイルは空けた。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ヴァルミエルムイジャ醸造所の公式サイト「Valmiermuižas gaišais alus」",
+        "url": "https://valmiermuiza.lv/products/valmiermuizas-gaisais-alus-0-5",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-lv-valmiermuiza-tumsais",
+    "nameJa": "ヴァルミエルムイジャ トゥムシャイス",
+    "nameOriginal": "Valmiermuižas tumšais alus",
+    "aliases": ["ヴァルミエルムイジャ 濃色", "Valmiermuizas tumsais alus"],
+    "breweryId": "brewery-lv-valmiermuiza",
+    "styleId": "style-dark-lager",
+    "abv": { "value": 5.8, "market": "LV", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "半世紀ほど前、近くの集団農場の醸造所で造られて評判だった、濃くて甘いビールが手がかりになった。ルビーのような赤色のラガーで、45日寝かせる。夕食のあと、デザートの代わりに飲むのもよいという。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ヴァルミエルムイジャ醸造所の公式サイト「Valmiermuižas tumšais alus」",
+        "url": "https://valmiermuiza.lv/products/valmiermuizas-tumsais-alus-0-5",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-lv-valmiermuiza-pils",
+    "nameJa": "ヴァルミエルムイジャ ピルス",
+    "nameOriginal": "Valmiermuižas pils alus",
+    "aliases": ["Valmiermuizas pils alus"],
+    "breweryId": "brewery-lv-valmiermuiza",
+    "styleId": "style-pilsner",
+    "abv": { "value": 4.6, "market": "LV", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "金色で飲みやすい、伝統のピルスナーをもとにしたビール。ドイツの4種のホップを使い、草や松やにのような香りが前に出る。苦味はおだやかで、花の咲く草地の蜂蜜を思わせる後味がある。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ヴァルミエルムイジャ醸造所の公式サイト「Valmiermuižas pils alus」",
+        "url": "https://valmiermuiza.lv/products/valmiermuizas-pils-alus",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-lv-valmiermuiza-klostera",
+    "nameJa": "ヴァルミエルムイジャ クロステラ",
+    "nameOriginal": "Valmiermuižas klostera alus",
+    "aliases": ["Valmiermuizas klostera alus"],
+    "breweryId": "brewery-lv-valmiermuiza",
+    "styleId": "style-abbey-beer",
+    "abv": { "value": 6.7, "market": "LV", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "名前は「修道院のビール」。13世紀、リガの町ができてすぐにシトー会の修道士が建てた修道院の話から生まれた。ベルギーの修道院エールの酵母で発酵させ、最後にコリアンダーを少し加える。焼いたバナナや蜂蜜のような甘い香りで、苦味は弱い。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ヴァルミエルムイジャ醸造所の公式サイト「Valmiermuižas klostera alus」",
+        "url": "https://valmiermuiza.lv/products/valmiermuizas-klostera-alus",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-lv-valmiermuiza-krogus",
+    "nameJa": "ヴァルミエルムイジャ クルオグス",
+    "nameOriginal": "Valmiermuižas krogus alus",
+    "aliases": ["Valmiermuizas krogus alus"],
+    "breweryId": "brewery-lv-valmiermuiza",
+    "styleId": "style-pale-lager",
+    "abv": { "value": 5.3, "market": "LV", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "この地でビールを造っていたことを示す、1688年の最も古い記録が見つかったのを祝って造った。名前は「居酒屋のビール」で、昔の居酒屋への敬意を込めている。金色のラガーで、パンのような麦芽の甘みがあり、ラトビアで昔から好まれる、やや甘くて濃いめの味。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ヴァルミエルムイジャ醸造所の公式サイト「Valmiermuižas krogus alus」",
+        "url": "https://valmiermuiza.lv/products/valmiermuizas-krogus-alus-1-l",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

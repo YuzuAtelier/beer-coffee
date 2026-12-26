@@ -1,0 +1,117 @@
+[
+  {
+    "id": "beer-gr-septem-mondays-pilsner",
+    "nameJa": "セプテム マンデーズ・ピルスナー",
+    "nameOriginal": "Septem Monday's Pilsner",
+    "aliases": ["マンデーズピルスナー", "Monday's Pilsner"],
+    "breweryId": "brewery-gr-septem",
+    "styleId": "style-pilsner",
+    "abv": { "value": 5, "market": "GR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "曜日シリーズの「月曜日」。金色のピルスナーで、ニュージーランドのモトゥエカなど3種のホップが、花や柑橘の香りを出す。低い温度で6週間寝かせてから出荷する。IBUは27。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "セプテム醸造所の公式サイト「Septem Monday's Pilsner」",
+        "url": "https://www.septem.gr/s-beers-monday-en.html",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gr-septem-fridays-pale-ale",
+    "nameJa": "セプテム フライデーズ・ペールエール",
+    "nameOriginal": "Septem Friday's Pale Ale",
+    "aliases": ["フライデーズペールエール", "Friday's Pale Ale"],
+    "breweryId": "brewery-gr-septem",
+    "styleId": "style-pale-ale",
+    "abv": { "value": 4.7, "market": "GR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "「金曜日」のペールエール。チェコのザーツと、白ワインに似た香りを持つニュージーランドのホップ、ネルソン・ソーヴィンを使う。桃やライムのような香りで、柑橘と花の後味が長く続く。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "セプテム醸造所の公式サイト「Septem Friday's Pale Ale」",
+        "url": "https://www.septem.gr/s-beers-friday-en.html",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gr-septem-saturdays-porter",
+    "nameJa": "セプテム サタデーズ・ポーター",
+    "nameOriginal": "Septem Saturday's Porter",
+    "aliases": ["サタデーズポーター", "Saturday's Porter"],
+    "breweryId": "brewery-gr-septem",
+    "styleId": "style-porter",
+    "abv": { "value": 5.5, "market": "GR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "「土曜日」のポーター。5種類の麦芽で黒っぽい色を出し、ホップはイギリスのファグルだけを使う。いりたてのコーヒーや苦いチョコレート、ヘーゼルナッツを思わせる香りがする。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "セプテム醸造所の公式サイト「Septem Saturday's Porter」",
+        "url": "https://www.septem.gr/s-beers-saturday-en.html",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gr-septem-sundays-honey-golden-ale",
+    "nameJa": "セプテム サンデーズ・ハニーゴールデンエール",
+    "nameOriginal": "Septem Sunday's Honey Golden Ale",
+    "aliases": ["サンデーズ・ハニーゴールデンエール", "Sunday's Honey Golden Ale"],
+    "breweryId": "brewery-gr-septem",
+    "styleId": null,
+    "abv": { "value": 6.5, "market": "GR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "「日曜日」のビール。花の蜂蜜を使い、発酵を2回行う金色のエール。オレンジや桃に似た香りがあり、苦味は弱い。醸造所は「ハニー・ゴールデンエール」に分けていて、図鑑にない型のため、スタイルは空けた。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "セプテム醸造所の公式サイト「Septem Sunday's Honey Golden Ale」",
+        "url": "https://www.septem.gr/s-beers-sunday-en.html",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gr-septem-8th-day-ipa",
+    "nameJa": "セプテム エイス・デイ IPA",
+    "nameOriginal": "Septem 8th Day IPA",
+    "aliases": ["8th Day", "エイスデイ"],
+    "breweryId": "brewery-gr-septem",
+    "styleId": "style-india-pale-ale",
+    "abv": { "value": 7, "market": "GR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "7つの曜日の次に来る「8日目」と名付けたIPA。モザイク、シトラ、シムコーというアメリカのホップ3種を使い、みかんや桃、マンゴーのような香りがする。IBUは65と高いが、香りの強さが苦味を包むという。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "セプテム醸造所の公式サイト「Septem 8th Day IPA」",
+        "url": "https://www.septem.gr/s-beers-8thday-en.html",
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

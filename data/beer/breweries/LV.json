@@ -1,0 +1,25 @@
+[
+  {
+    "id": "brewery-lv-valmiermuiza",
+    "nameJa": "ヴァルミエルムイジャ醸造所",
+    "nameOriginal": "Valmiermuižas alus darītava",
+    "aliases": ["ヴァルミエルムイジャ", "Valmiermuiža", "Valmiermuiza", "Valmiermuižas alus"],
+    "country": "LV",
+    "regionJa": "北部の町ヴァルミエラに近いヴァルミエルムイジャ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": "https://valmiermuiza.lv/",
+    "descriptionJa": "戦争でほとんどの建物を失った古い領主の館の地に、地元生まれのアイガルス・ルンギスが建てた醸造所。2006年に工事を始め、2008年に完成し、2009年に最初のビールができた。2026年1月からは、フィンランドの飲料会社オルヴィの仲間に入っている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ヴァルミエルムイジャ醸造所の公式サイト「Valmiermuižas stāsts」",
+        "url": "https://valmiermuiza.lv/pages/valmiermuizas-stasts",
+        "fields": ["nameOriginal", "country", "regionJa", "descriptionJa", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

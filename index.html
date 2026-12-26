@@ -896,7 +896,7 @@ function renderSettings() {
 const countryLink = (c) => `#/country/${c}`;
 const inCountry = (c, s) => DB.items.filter((x) => x.countries.includes(c) && (!s || sideOf(x) === s));
 const pendingIn = (c) => DB.pending.filter((t) => t.country === c);
-const allCountries = () => [...new Set([...DB.items.flatMap((x) => x.countries), ...DB.countryTarget.keys()])].map((c) => ({ code: c, name: countryName(c), beer: inCountry(c, 'beer').length, coffee: inCountry(c, 'coffee').length, pending: pendingIn(c).length })).sort((a, b) => byName(a.name, b.name));
+const allCountries = () => [...new Set([...DB.items.flatMap((x) => x.countries), ...DB.countryTarget.keys(), ...DB.pending.map((t) => t.country).filter(Boolean)])].map((c) => ({ code: c, name: countryName(c), beer: inCountry(c, 'beer').length, coffee: inCountry(c, 'coffee').length, pending: pendingIn(c).length })).sort((a, b) => byName(a.name, b.name));
 function renderCountries() {
   const all = allCountries();
   view.innerHTML = `<h1 class="brand" tabindex="-1">国から探す</h1>
@@ -922,7 +922,7 @@ function renderCountries() {
 // 国の画面での、分野ごとの見出し。品種と精製方法は、産地のデータから計算した関係なので言い添える
 const IN_COUNTRY = { style: 'この国で生まれたスタイル', country: '国のあらまし', variety: '品種(この国で生まれた、または育てている)', process: '使われている精製方法' };
 function renderCountry(code) {
-  const known = /^[A-Z]{2}$/.test(code ?? '') && (DB.countryTarget.has(code) || inCountry(code).length);
+  const known = /^[A-Z]{2}$/.test(code ?? '') && (DB.countryTarget.has(code) || inCountry(code).length || pendingIn(code).length);
   if (!known) {
     view.innerHTML = `<h1 class="brand" tabindex="-1">この国は見つかりませんでした</h1><p><a href="#/countries">国の一覧に戻る</a></p>`;
     return '見つかりません';
