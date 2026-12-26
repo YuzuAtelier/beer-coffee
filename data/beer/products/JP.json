@@ -1895,7 +1895,7 @@
     "styleId": "style-pilsner",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
     "flavor": null,
-    "descriptionJa": "100年ほど前の大正時代、門司の工場から出荷されていたビールを、残っていた成分の記録を手がかりに再現した。うっすらと琥珀色をしたラガーで、香ばしい。もとの「サクラビール」は、1913年に、九州で最初のビール工場で生まれた。売り上げの一部は、その工場の建物を残す活動に使われる。苦味の数値(IBU)は21。",
+    "descriptionJa": "100年ほど前の大正時代、門司の工場から出荷されていたビールを、残っていた成分の記録を手がかりに再現した。うっすらと琥珀色をしたラガーで、香ばしい。もとの「サクラビール」は、1913年に、九州で最初のビール工場で生まれた。売り上げの一部は、その工場の建物を残す活動に使われる。度数は、公式サイトでは「約5.0%」と書かれている。苦味の数値(IBU)は21。",
     "availability": "unknown",
     "sources": [
       {
@@ -1903,6 +1903,250 @@
         "name": "門司港ビールの公式サイト「ビール」",
         "url": "https://mojibeer.ntf.ne.jp/mojikobeer/",
         "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-karuizawa-clear",
+    "nameJa": "THE軽井沢ビール クリア",
+    "nameOriginal": "THE軽井沢ビール クリア",
+    "aliases": ["軽井沢ビール クリア"],
+    "breweryId": "brewery-jp-karuizawa",
+    "styleId": "style-pilsner",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ピルスナーの型で造る、すっきりしたビール。地元の佐久でとれた米などを副原料に使い、軽くてやわらかな味にしている。ホップの香りがあり、後味は切れがよい。造り手は、焼肉のような脂の多い料理と合わせることを勧めている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "THE軽井沢ビールの公式サイト「クリア」",
+        "url": "https://brewery.co.jp/product/clear/",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-karuizawa-dark",
+    "nameJa": "THE軽井沢ビール ダーク",
+    "nameOriginal": "THE軽井沢ビール ダーク",
+    "aliases": ["軽井沢ビール ダーク"],
+    "breweryId": "brewery-jp-karuizawa",
+    "styleId": null,
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "淡い「クリア」に対して、色を濃くしたほうのラガー。焙煎した麦芽が香ばしく、飲んだあとに、甘みがかすかに残る。公式サイトは、型を「デュンケルまたはアンバーラガー」と書いている。造り手は、鍋や煮込みのような温かい料理と、ゆっくり味わうことを勧めている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "THE軽井沢ビールの公式サイト「ダーク」",
+        "url": "https://brewery.co.jp/product/dark/",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-karuizawa-premium-clear",
+    "nameJa": "THE軽井沢ビール プレミアム・クリア",
+    "nameOriginal": "THE軽井沢ビール プレミアム・クリア",
+    "aliases": ["軽井沢ビール プレミアムクリア"],
+    "breweryId": "brewery-jp-karuizawa",
+    "styleId": "style-pilsner",
+    "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "麦芽100%で造る、金色のピルスナー。麦芽のうまみを引き出す「デコクション法」という仕込み方と、ホップの香りを生かす煮方を使う。ホップは「ザーツ」。苦味は引き締まり、後味は切れがよい。ラベルと缶には、日本画家の千住博の絵「星のふる夜に」を使っている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "THE軽井沢ビールの公式サイト「プレミアム・クリア」",
+        "url": "https://brewery.co.jp/product/premium-clear/",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-karuizawa-black",
+    "nameJa": "THE軽井沢ビール 黒ビール(ブラック)",
+    "nameOriginal": "THE軽井沢ビール 黒ビール(ブラック)",
+    "aliases": ["軽井沢ビール 黒ビール", "軽井沢ビール ブラック"],
+    "breweryId": "brewery-jp-karuizawa",
+    "styleId": "style-schwarzbier",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "シュバルツの型で造る黒ビール。チョコレート麦芽から出るコーヒーのような香ばしさと苦味が、甘みとつり合っている。しっかりした味なのに、重く感じにくい。温めた「ホットブラック」を、食後のコーヒーの代わりに飲む楽しみ方も紹介されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "THE軽井沢ビールの公式サイト「黒ビール(ブラック)」",
+        "url": "https://brewery.co.jp/product/black/",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-kamakura-tsuki",
+    "nameJa": "鎌倉ビール 月",
+    "nameOriginal": "鎌倉ビール 月",
+    "aliases": ["鎌倉ビール 月(アルト)", "Moon"],
+    "breweryId": "brewery-jp-kamakura",
+    "styleId": "style-altbier",
+    "abv": { "value": 6, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "赤みのある褐色をした、アルトの型のビール。カラメル麦芽の風味が心地よく、香りは落ち着いていて、苦味は控えめ。月の光を浴びて咲くといわれ、「月草」とも呼ばれる露草の花から名付けた。2010年に、国際的な品評会「ワールド・ビア・アワード」で、アルトの世界最高賞を取った。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "鎌倉ビールの公式サイト「月(アルト)」",
+        "url": "https://www.kamakura-beer.co.jp/product/moon/",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-kamakura-hoshi",
+    "nameJa": "鎌倉ビール 星",
+    "nameOriginal": "鎌倉ビール 星",
+    "aliases": ["鎌倉ビール 星(ペールエール)", "Star"],
+    "breweryId": "brewery-jp-kamakura",
+    "styleId": "style-pale-ale",
+    "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "淡い黄金色のペールエール。柑橘のようなホップの香りがあり、のどごしはおだやかで、苦味がほのかに残る。谷あいの日陰に咲く「しゃが」の花を、夜空の星に見立てて名付けた。造り手は、刺身のようなさっぱりした和食や、カマンベールチーズと合わせることを勧めている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "鎌倉ビールの公式サイト「星(ペールエール)」",
+        "url": "https://www.kamakura-beer.co.jp/product/star/",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-kamakura-hana",
+    "nameJa": "鎌倉ビール 花",
+    "nameOriginal": "鎌倉ビール 花",
+    "aliases": ["鎌倉ビール 花(ブラウン)", "Flower"],
+    "breweryId": "brewery-jp-kamakura",
+    "styleId": "style-brown-ale",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "深い褐色のブラウンエール。麦芽の甘みと香ばしさがあり、味は濃いが、口当たりはおだやか。鎌倉の市の花、りんどうにちなむ。2011年に「ワールド・ビア・アワード」で、濃い色のブラウンエールの世界最高賞を取った。肉料理のほか、チョコレートケーキなどの菓子とも合うという。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "鎌倉ビールの公式サイト「花(ブラウン)」",
+        "url": "https://www.kamakura-beer.co.jp/product/flower/",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-brewmaster",
+    "nameJa": "ブルーマスター",
+    "nameOriginal": "ブルーマスター",
+    "aliases": ["ブルーマスター ブロンドドライエール"],
+    "breweryId": "brewery-jp-brewmaster",
+    "styleId": "style-blonde-ale",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "醸造所と同じ名前の、看板のビール。果物のような香りはおとなしめで、料理の種類を選ばずに合わせやすい。エールの酵母を、低めの温度で時間をかけて働かせる。そのあいだ、温度は1℃きざみで細かく変えていくという。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ブルーマスターの公式サイト「製品ラインナップ」",
+        "url": "https://www.brewmaster2002.com/products/",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ブルーマスターの公式サイト「ストーリー オブ ブルーマスター」",
+        "url": "https://www.brewmaster2002.com/story-of-brewmaster/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-brewmaster-premium-ice",
+    "nameJa": "プレミアム アイス ブルーマスター",
+    "nameOriginal": "プレミアム アイス ブルーマスター",
+    "aliases": ["プレミアムアイス", "ブルーマスター エクストラスペシャルビター"],
+    "breweryId": "brewery-jp-brewmaster",
+    "styleId": "style-bitter",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "凍る寸前の低い温度で寝かせて、うまみを濃くしたビール。福岡県久留米市の特産のはと麦も使う。香りはおだやかで、ホップの苦味はまろやか。型は、イギリスのビターの仲間「エクストラスペシャルビター」。苦味の数値(IBU)は40。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ブルーマスターの公式サイト「製品ラインナップ」",
+        "url": "https://www.brewmaster2002.com/products/",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-brewmaster-kabosu-honey",
+    "nameJa": "かぼす&ハニー",
+    "nameOriginal": "かぼす&ハニー",
+    "aliases": ["ブルーマスター かぼす&ハニー", "かぼすアンドハニー"],
+    "breweryId": "brewery-jp-brewmaster",
+    "styleId": "style-fruit-beer",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "大分の名産のかぼすと、はちみつを使ったフルーツビール。さわやかな甘みがあり、のどが渇いたときに向く。2002年に開業したこの醸造所は、はじめから九州の果物のビールに力を入れてきた。かぼすのビールは、今も続く定番の1つ。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ブルーマスターの公式サイト「製品ラインナップ」",
+        "url": "https://www.brewmaster2002.com/products/",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ブルーマスターの公式サイト「ストーリー オブ ブルーマスター」",
+        "url": "https://www.brewmaster2002.com/story-of-brewmaster/",
+        "fields": ["descriptionJa", "availability"],
         "checkedAt": "2026-12-26"
       }
     ],

@@ -698,5 +698,116 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-karuizawa",
+    "nameJa": "軽井沢ブルワリー",
+    "nameOriginal": "軽井沢ブルワリー",
+    "aliases": ["THE軽井沢ビール", "軽井沢ビール"],
+    "country": "JP",
+    "regionJa": "長野県佐久市",
+    "type": "craft",
+    "foundedYear": 2011,
+    "officialUrl": "https://brewery.co.jp/",
+    "descriptionJa": "「THE軽井沢ビール」を造る会社。2011年に設立され、会社は軽井沢町に、工場は同じ長野県の佐久市にある。菓子作りに使う洋酒の「ドーバー」と同じグループに入る。仕込みには浅間山の水を使い、工場は見学できる。日本画家の千住博の絵を、瓶のラベルや缶に使ったビールもある。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "THE軽井沢ビールの公式サイト「会社概要」",
+        "url": "https://brewery.co.jp/about-company/",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "type", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "THE軽井沢ビールの公式サイト「工場理念」",
+        "url": "https://brewery.co.jp/about-factory/",
+        "fields": ["type", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "THE軽井沢ビールの公式サイト「プレミアム・クリア」",
+        "url": "https://brewery.co.jp/product/premium-clear/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-kamakura",
+    "nameJa": "鎌倉ビール醸造",
+    "nameOriginal": "鎌倉ビール醸造",
+    "aliases": ["鎌倉ビール", "Kamakura Beer"],
+    "country": "JP",
+    "regionJa": "神奈川県鎌倉市",
+    "type": "craft",
+    "foundedYear": 1997,
+    "officialUrl": "https://www.kamakura-beer.co.jp/",
+    "descriptionJa": "鎌倉で最初のクラフトビールの醸造所。大正時代から続いた町の酒屋が前身で、1997年に創業した。酒屋は、近所の人が集まって話をする場所だったといい、ビールでも、暮らしやすい町づくりに役立つことを目指している。「月」「星」「花」の3つは、鎌倉に咲く花にちなむ。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "鎌倉ビールの公式サイト「会社案内」",
+        "url": "https://www.kamakura-beer.co.jp/about/",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "type", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "鎌倉ビールの公式サイト「月(アルト)」",
+        "url": "https://www.kamakura-beer.co.jp/product/moon/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "鎌倉ビールの公式サイト「星(ペールエール)」",
+        "url": "https://www.kamakura-beer.co.jp/product/star/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "鎌倉ビールの公式サイト「花(ブラウン)」",
+        "url": "https://www.kamakura-beer.co.jp/product/flower/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-brewmaster",
+    "nameJa": "ブルーマスター",
+    "nameOriginal": "ブルーマスター",
+    "aliases": ["BREWMASTER", "ケイズブルーイングカンパニー"],
+    "country": "JP",
+    "regionJa": "福岡県福岡市",
+    "type": "craft",
+    "foundedYear": 2002,
+    "officialUrl": "https://www.brewmaster2002.com/",
+    "descriptionJa": "福岡市の醸造所。2002年に開業した。日本の食べ物や気候に合うビールを目指している。早くから九州の果物や野菜に目を付け、開業したときから、10種類を超えるフルーツビールをそろえた。福岡の苺や大分のかぼすを使ったものは、今も定番として続いている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ブルーマスターの公式サイト「会社概要」",
+        "url": "https://www.brewmaster2002.com/company-profile/",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "type", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ブルーマスターの公式サイト「ストーリー オブ ブルーマスター」",
+        "url": "https://www.brewmaster2002.com/story-of-brewmaster/",
+        "fields": ["foundedYear", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
   }
 ]
