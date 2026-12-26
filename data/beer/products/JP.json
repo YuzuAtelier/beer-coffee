@@ -1664,5 +1664,249 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-doppo-pilsner",
+    "nameJa": "独歩 ピルスナー",
+    "nameOriginal": "独歩 ピルスナー",
+    "aliases": ["独歩ビール ピルスナー", "どっぽ"],
+    "breweryId": "brewery-jp-miyashita",
+    "styleId": "style-pilsner",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "地ビール「独歩」の、淡い色のビール。ホップの香りと苦味をはっきり出していて、生きた酵母が入っている。原材料は麦芽とホップだけ。国内の品評会「全国酒類コンクール」の地ビール部門で、2020年などに1位を取った。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "宮下酒造の公式サイト「ピルスナー瓶」",
+        "url": "https://www.msb.co.jp/product/1331/",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-doppo-dunkel",
+    "nameJa": "独歩 デュンケル",
+    "nameOriginal": "独歩 デュンケル",
+    "aliases": ["独歩ビール デュンケル"],
+    "breweryId": "brewery-jp-miyashita",
+    "styleId": "style-dunkel",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ミュンヘンで育った濃い色のビール、デュンケルの型で造る。色はこい茶色で、苦味は弱め、味わいは濃い。飲み終えたあとも、麦芽の甘さと香ばしさがかすかに残る。2025年に、国際的な品評会「ワールド・ビア・アワード」のラガー部門で、日本の銀賞を取った。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "宮下酒造の公式サイト「デュンケル瓶」",
+        "url": "https://www.msb.co.jp/product/1334/",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-doppo-schwarz",
+    "nameJa": "独歩 シュバルツ",
+    "nameOriginal": "独歩 シュバルツ",
+    "aliases": ["独歩ビール シュバルツ"],
+    "breweryId": "brewery-jp-miyashita",
+    "styleId": "style-schwarzbier",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "麦芽の甘さと香ばしさをしっかり感じる、濃いめの黒ビール。「独歩」を造り始めた翌年の1996年に、もう品評会で金賞を取っている。2026年にも、国内の「全国地ビール品質審査会」で優秀賞に選ばれた。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "宮下酒造の公式サイト「シュバルツ瓶」",
+        "url": "https://www.msb.co.jp/product/1340/",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "宮下酒造の公式サイト「宮下酒造の歩み」",
+        "url": "https://www.msb.co.jp/aboutus/evolvement/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-doppo-omachi-lager",
+    "nameJa": "独歩 雄町米ラガービール",
+    "nameOriginal": "独歩 雄町米ラガービール",
+    "aliases": ["雄町米ラガー", "独歩ビール 雄町米ラガービール"],
+    "breweryId": "brewery-jp-miyashita",
+    "styleId": "style-rice-beer",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "「雄町米」という米を、吟醸酒と同じくらい(精米歩合60%)まで磨いて、副原料にしたビール。日本酒造りの考え方を取り入れ、ふつうより低い温度で発酵させてから、時間をかけて寝かせる。軽やかで、澄んだ味わいになる。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "宮下酒造の公式サイト「雄町米ラガービール瓶」",
+        "url": "https://www.msb.co.jp/product/1351/",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-zumona-golden-pilsner",
+    "nameJa": "遠野麦酒ZUMONA ゴールデンピルスナー",
+    "nameOriginal": "遠野麦酒ZUMONA ゴールデンピルスナー",
+    "aliases": ["ズモナビール ピルスナー"],
+    "breweryId": "brewery-jp-kamihei",
+    "styleId": "style-pilsner",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ズモナの顔といえるビール。遠野で育ったホップ「IBUKI」をたっぷり使い、柑橘のような香りがある。後味は軽くて切れがよく、麦の味もしっかり感じられる。国際的な品評会「インターナショナル・ビアカップ」で、2018年と2021年に金賞を取った。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "上閉伊酒造の公式サイト「遠野麦酒ZUMONA ゴールデンピルスナー」",
+        "url": "https://kamihei-shuzo.jp/product/zumona_pilsner/",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "上閉伊酒造の公式サイト「ビール」",
+        "url": "https://kamihei-shuzo.jp/beer",
+        "fields": ["styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-zumona-weizen",
+    "nameJa": "遠野麦酒ZUMONA ヴァイツェン",
+    "nameOriginal": "遠野麦酒ZUMONA ヴァイツェン",
+    "aliases": ["ズモナビール ヴァイツェン"],
+    "breweryId": "brewery-jp-kamihei",
+    "styleId": "style-weissbier",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "大麦と小麦の麦芽で造る、上面発酵のビール。バナナのような果物の香りに、地元のホップ「IBUKI」の香りが加わる。口当たりはやわらかく、苦味は弱い。2015年に「インターナショナル・ビアカップ」で金賞を取った。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "上閉伊酒造の公式サイト「遠野麦酒ZUMONA ヴァイツェン」",
+        "url": "https://kamihei-shuzo.jp/product/zumona_weizen/",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-zumona-alt",
+    "nameJa": "遠野麦酒ZUMONA アルト",
+    "nameOriginal": "遠野麦酒ZUMONA アルト",
+    "aliases": ["ズモナビール アルト"],
+    "breweryId": "brewery-jp-kamihei",
+    "styleId": "style-altbier",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "デュッセルドルフに伝わる「アルト」の型で造る、赤みがかった銅色のビール。焙煎した麦芽の香ばしさと、深みのある甘みを持ち、地元のホップ「IBUKI」がおだやかに香る。造り手は、肉料理だけでなく、デザートとも合わせてほしいと勧めている。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "上閉伊酒造の公式サイト「遠野麦酒ZUMONA アルト」",
+        "url": "https://kamihei-shuzo.jp/product/zumona_alt/",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-mojiko-weizen",
+    "nameJa": "門司港ビール ヴァイツェン",
+    "nameOriginal": "門司港ビール ヴァイツェン",
+    "aliases": ["MOJIKO BEER ヴァイツェン"],
+    "breweryId": "brewery-jp-mojiko",
+    "styleId": "style-weissbier",
+    "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "門司港ビールで一番人気の、白くにごったビール。小麦の麦芽を60%使い、果物のような香りがある。苦味はごく弱い。国内の「全国地ビール品質審査会」で、2019年と2021年に最優秀賞を取った。度数は、公式サイトでは「約5.5%」と書かれている。苦味の数値(IBU)は10。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "門司港ビールの公式サイト「ビール」",
+        "url": "https://mojibeer.ntf.ne.jp/mojikobeer/",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-mojiko-pale-ale",
+    "nameJa": "門司港ビール ペールエール",
+    "nameOriginal": "門司港ビール ペールエール",
+    "aliases": ["MOJIKO BEER ペールエール"],
+    "breweryId": "brewery-jp-mojiko",
+    "styleId": "style-pale-ale",
+    "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "イギリスの型で造る、琥珀色のエール。中心になるのは、麦芽の深い味わいと、カラメル麦芽から来る香ばしさ。そこに、ほどよい苦味と、柑橘のような香りが加わる。公式サイトは、この色を関門海峡の夕暮れにたとえている。度数は、公式サイトでは「約5.5%」と書かれている。苦味の数値(IBU)は26。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "門司港ビールの公式サイト「ビール」",
+        "url": "https://mojibeer.ntf.ne.jp/mojikobeer/",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-mojiko-sakura-beer",
+    "nameJa": "サクラビール",
+    "nameOriginal": "サクラビール",
+    "aliases": ["門司港ビール サクラビール", "帝国麦酒"],
+    "breweryId": "brewery-jp-mojiko",
+    "styleId": "style-pilsner",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "100年ほど前の大正時代、門司の工場から出荷されていたビールを、残っていた成分の記録を手がかりに再現した。うっすらと琥珀色をしたラガーで、香ばしい。もとの「サクラビール」は、1913年に、九州で最初のビール工場で生まれた。売り上げの一部は、その工場の建物を残す活動に使われる。苦味の数値(IBU)は21。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "門司港ビールの公式サイト「ビール」",
+        "url": "https://mojibeer.ntf.ne.jp/mojikobeer/",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
   }
 ]

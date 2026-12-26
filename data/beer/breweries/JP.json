@@ -608,5 +608,95 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-miyashita",
+    "nameJa": "宮下酒造",
+    "nameOriginal": "宮下酒造",
+    "aliases": ["独歩", "独歩ビール", "倉敷麦酒"],
+    "country": "JP",
+    "regionJa": "岡山県岡山市",
+    "type": "craft",
+    "foundedYear": 1915,
+    "officialUrl": "https://www.msb.co.jp/",
+    "descriptionJa": "1915年に、今の岡山県玉野市で兄弟が始めた日本酒の蔵。1967年に岡山市へ移り、旭川の地下水で仕込んでいる。1995年に、中国地方で最初の地ビール「独歩(どっぽ)」を造り始めた。名前には、独立した小さな醸造所として、自分たちらしいビールを造るという決意を込めた。焼酎やウイスキーも造る。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "宮下酒造の公式サイト「宮下酒造の歩み」",
+        "url": "https://www.msb.co.jp/aboutus/evolvement/",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "type", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-kamihei",
+    "nameJa": "上閉伊酒造",
+    "nameOriginal": "上閉伊酒造",
+    "aliases": ["遠野麦酒ZUMONA", "ズモナビール", "ZUMONA"],
+    "country": "JP",
+    "regionJa": "岩手県遠野市",
+    "type": "craft",
+    "foundedYear": 1789,
+    "officialUrl": "https://kamihei-shuzo.jp/",
+    "descriptionJa": "岩手県の遠野市に、ただ1つ残る酒蔵。1789年創業の「建屋酒造」の流れをくみ、200年以上、日本酒を造ってきた。1999年に、ビールも造り始めた。遠野は国内でも有数のホップの産地で、そのホップをビールに使う。ビールの名前「ZUMONA(ズモナ)」は、「〜だそうだ」という意味の遠野の言葉から付けた。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "上閉伊酒造の公式サイト「上閉伊酒造について」",
+        "url": "https://kamihei-shuzo.jp/about/",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "type", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "上閉伊酒造の公式サイト「ビール」",
+        "url": "https://kamihei-shuzo.jp/beer",
+        "fields": ["type", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-mojiko",
+    "nameJa": "門司港ビール",
+    "nameOriginal": "門司港ビール",
+    "aliases": ["門司港レトロビール", "門司港地ビール工房", "MOJIKO BEER"],
+    "country": "JP",
+    "regionJa": "福岡県北九州市",
+    "type": "craft",
+    "foundedYear": null,
+    "officialUrl": "https://mojibeer.ntf.ne.jp/",
+    "descriptionJa": "北九州市の醸造所。会社を起こした人が、アメリカのタコマの店で飲んだヴァイツェンに心を動かされ、地元でも飲めるようにと始めた。その店の建物は、昔の消防署。そこで、今のラベルには、ビールのタンクを引く馬を描いている。1回に造るのは700リットルほどで、加熱も、酵母を取り除くろ過もしない。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "門司港ビールの公式サイト「特定商取引法に基づく表示」",
+        "url": "https://mojibeer.ntf.ne.jp/shoplaw/",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "門司港ビールの公式サイト「門司港ビール新ラベルができました」",
+        "url": "https://mojibeer.ntf.ne.jp/newlabel/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "門司港ビールの公式サイト「門司港地ビール」",
+        "url": "https://mojibeer.ntf.ne.jp/%E3%83%93%E3%83%BC%E3%83%AB%E9%80%A0%E3%82%8A/",
+        "fields": ["type", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
   }
 ]
