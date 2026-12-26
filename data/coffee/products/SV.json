@@ -1,0 +1,219 @@
+[
+  {
+    "id": "coffee-sv-montecarlos",
+    "nameJa": "モンテカルロス農園",
+    "nameOriginal": "Montecarlos Estate",
+    "aliases": [],
+    "country": "SV",
+    "originIds": [],
+    "altitudeM": { "min": 1000, "max": 1800 },
+    "varietyIds": ["variety-pacamara", "variety-geisha", "variety-bourbon", "variety-caturra", "variety-catuai", "variety-marsellesa", "variety-centroamericano"],
+    "processIds": ["process-washed"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://www.montecarlosestate.com/",
+    "descriptionJa": "活動を休んでいる火山が、そのまま農園になっている。火口には森が残り、底にはスイレンの池がある。始まりは1870年代。コーヒーの畑は400haで、すべて木陰で育てる。パカマラを世界で初めて植えて育てた農園だと名乗り、1987年から1990年にかけて苗を集め、1992年から翌年の収穫で初めて売り出した。摘んだ実は、農園に湧く炭酸を含んだ水で3回洗う。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "モンテカルロス農園の公式サイト",
+        "url": "https://www.montecarlosestate.com/",
+        "fields": ["nameOriginal", "country", "altitudeM", "varietyIds", "processIds", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-sv-santa-leticia",
+    "nameJa": "サンタ・レティシア",
+    "nameOriginal": "Finca Santa Leticia",
+    "aliases": [],
+    "country": "SV",
+    "originIds": [],
+    "altitudeM": { "min": 1400, "max": 1700 },
+    "varietyIds": ["variety-bourbon", "variety-pacamara"],
+    "processIds": [],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://hotelsantaleticia.com/",
+    "descriptionJa": "アパネカ=イラマテペク山脈にある、ホテルも営む農園。230エーカー(約93ha)で、木陰のコーヒーだけを作る。1965年から木の植え替えを続け、1992年からは、強い根を持つロブスタの苗に、ブルボンやパカマラをつぐ方法も使う。渡り鳥を含め、120種を超える鳥がすむ。畑の斜面には、紀元前から人が住んだマヤの遺跡も残っている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "サンタ・レティシアの公式サイト",
+        "url": "https://hotelsantaleticia.com/",
+        "fields": ["nameOriginal", "country", "varietyIds", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "サンタ・レティシアの公式サイト「Café」",
+        "url": "https://hotelsantaleticia.com/es_cafe.html",
+        "fields": ["altitudeM", "varietyIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "サンタ・レティシアの公式サイト「Arqueología」",
+        "url": "https://hotelsantaleticia.com/es_arqueologia.html",
+        "fields": ["country", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-sv-himalaya",
+    "nameJa": "カフェ・ヒマラヤ",
+    "nameOriginal": "Café Himalaya",
+    "aliases": [],
+    "country": "SV",
+    "originIds": [],
+    "altitudeM": null,
+    "varietyIds": [],
+    "processIds": ["process-washed"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": 1990,
+    "officialUrl": "https://cafehimalaya.com/",
+    "descriptionJa": "5つの農園を持つ家族の会社。中心のヒマラヤ農園からは、アタコの町が見える。会社は1990年にできたが、一家は100年以上コーヒーを作ってきたという。どの農園も、木陰でコーヒーを育てる。摘んだ実は皮をむいて洗い、日なたに広げて乾かす。農園の仕事から加工、輸出までを自分たちで行い、ほかの人の豆の加工も引き受けている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "カフェ・ヒマラヤの公式サイト",
+        "url": "https://cafehimalaya.com/",
+        "fields": ["nameOriginal", "country", "processIds", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-sv-borja-nathan",
+    "nameJa": "ボルハ・ナタン",
+    "nameOriginal": "J.J. Borja Nathan",
+    "aliases": [],
+    "country": "SV",
+    "originIds": [],
+    "altitudeM": null,
+    "varietyIds": ["variety-bourbon", "variety-pacas"],
+    "processIds": ["process-washed"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": 1890,
+    "officialUrl": "https://elsalvadorcoffee.com/",
+    "descriptionJa": "アパネカ=イラマテペク山脈に農園を持つ、家族の会社。1890年からコーヒーを輸出してきた。畑の中心はブルボン。ほかにパカスやサンパチョ、「ABM」も育てる。ABMはブルボンの変わり種で、さび病に強く、早く実がなる。長い年月をかけて自分たちで育てた品種だという。摘んだ実は、近くに湧く水で洗い、日なたか機械で乾かす。2018年には、エルネスト・イリーの国際コーヒー賞を受けた。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ボルハ・ナタンの公式サイト",
+        "url": "https://elsalvadorcoffee.com/",
+        "fields": ["nameOriginal", "country", "varietyIds", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ボルハ・ナタンの公式サイト「About Us」",
+        "url": "https://elsalvadorcoffee.com/aboutus/",
+        "fields": ["nameOriginal", "country", "varietyIds", "processIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ボルハ・ナタンの公式サイト(紹介のページ)",
+        "url": "https://elsalvadorcoffee.com/landing/",
+        "fields": ["foundedYear", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-sv-cafe-pacas",
+    "nameJa": "カフェ・パカス",
+    "nameOriginal": "Café Pacas",
+    "aliases": [],
+    "country": "SV",
+    "originIds": [],
+    "altitudeM": null,
+    "varietyIds": ["variety-bourbon", "variety-pacas", "variety-pacamara"],
+    "processIds": ["process-washed", "process-honey", "process-natural"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://cafepacas.com/",
+    "descriptionJa": "エルサルバドル西部、アパネカ=イラマテペク山脈にいくつもの農園を持つ家族の会社。一家の名字は、品種「パカス」と同じ。2012年に買った農園からは「ベルナルディーナ」という品種も生まれた。加工場「ビバグア」では、豆を農園ごとに追えるように分け、すべて日なたで乾かす。最後は人の目で、傷んだ豆を1粒ずつ取り除く。収穫は10月から3月まで。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "カフェ・パカスの公式サイト",
+        "url": "https://cafepacas.com/",
+        "fields": ["nameOriginal", "country", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "カフェ・パカスの公式サイト「Fincas」",
+        "url": "https://cafepacas.com/website/?page_id=8",
+        "fields": ["country", "varietyIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "カフェ・パカスの公式サイト「Beneficio」",
+        "url": "https://cafepacas.com/website/?page_id=20",
+        "fields": ["processIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "カフェ・パカスの公式サイト「Historias」",
+        "url": "https://cafepacas.com/website/?page_id=62",
+        "fields": ["varietyIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-sv-santa-isabel",
+    "nameJa": "サンタ・イサベル",
+    "nameOriginal": "Santa Isabel Coffee",
+    "aliases": [],
+    "country": "SV",
+    "originIds": [],
+    "altitudeM": null,
+    "varietyIds": ["variety-bourbon", "variety-pacas", "variety-catimor"],
+    "processIds": [],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://santaisabelcoffee.com/",
+    "descriptionJa": "カカワティケ山地に、合わせて約210エーカー(約85ha)の農園を持つエルナンデス家。曽祖父が1950年代に、5エーカーの土地でブルボンを植えたのが始まりで、今は4代目になる。いちばん広いラ・パウリナの農園は、標高1,200m。摘んだ実は、もう1つの農園サンタ・イサベルに運んで仕上げる。この名前は、たまたま祖父の名前と同じだった。1年に作る豆は、約800袋。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "サンタ・イサベルの公式サイト",
+        "url": "https://santaisabelcoffee.com/",
+        "fields": ["nameOriginal", "country", "varietyIds", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

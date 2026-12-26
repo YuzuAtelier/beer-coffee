@@ -94,11 +94,14 @@ const SCHEMA = {
   coffee: shape({
     country: ['country', { must }],
     originIds: refs('origin'),
+    altitudeM: range(0, 4000),
     varietyIds: refs('variety'),
     processIds: refs('process'),
     gradeJa: ['text', {}],
     flavor: ['flavor', { keys: ['acidity', 'bitter', 'sweet', 'body', 'aroma'] }],
     roast: ['roast', { values: ['light', 'medium', 'medium_dark', 'dark'] }],
+    foundedYear: ['int', { lo: 1500, hi: Number(TODAY.slice(0, 4)) }],
+    officialUrl: ['url', {}],
     descriptionJa: ['text', {}],
   }),
 };
@@ -127,6 +130,7 @@ const CATEGORIES = {
   'coffee.regions': { type: 'origin', has: (x) => x.kind === 'region', byCountry: true },
   'coffee.varieties': { type: 'variety', has: () => true },
   'coffee.processes': { type: 'process', has: () => true },
+  'coffee.products': { type: 'coffee', has: () => true, byCountry: true },
 };
 const NO_EVIDENCE_NEEDED = new Set(['id', 'kind', 'aliases', 'sources', 'confidence', 'updatedAt']);
 const LIST_TYPES = new Set(['texts', 'countries', 'refs', 'harvest', 'roast']);
@@ -458,7 +462,7 @@ for (const { label, total, n } of summary) {
 line(['合計', sum.total, sum.verified, sum.needs_check, sum.unconfirmed, pct(sum.verified + sum.needs_check, sum.total)]);
 console.log('※収録率=(登録済み+要確認)÷対象');
 if (countriesWithoutRegion !== null) console.log(`産地の対象がまだない生産国:${countriesWithoutRegion}`);
-console.log(`醸造所:${byType.brewery.length}件/ビールの銘柄:${byType.beer.length}件/コーヒーの銘柄:${byType.coffee.length}件`);
+console.log(`醸造所:${byType.brewery.length}件/ビールの銘柄:${byType.beer.length}件/コーヒーの農園:${byType.coffee.length}件`);
 console.log(`日本語名に出典がない項目(仮の読み):${provisionalNames.length}件`);
 show('エラー', errors);
 show('注意', warnings);

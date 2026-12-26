@@ -1,0 +1,247 @@
+[
+  {
+    "id": "coffee-cr-aquiares",
+    "nameJa": "アキアレス農園",
+    "nameOriginal": "Aquiares",
+    "aliases": [],
+    "country": "CR",
+    "originIds": ["origin-cr-turrialba"],
+    "altitudeM": { "min": 820, "max": 1400 },
+    "varietyIds": ["variety-caturra", "variety-centroamericano"],
+    "processIds": ["process-washed", "process-honey", "process-natural", "process-anaerobic"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": 1890,
+    "officialUrl": "https://www.aquiares.com/",
+    "descriptionJa": "トゥリアルバ火山の斜面で、2本の川に挟まれた農園。名前は、先住民の言葉で「川の間の土地」という意味。港へ向かう鉄道ができたのを生かそうと、1890年に農家たちが開いた。自前の加工場を建て、水洗式の豆をヨーロッパやアメリカ、日本へ売ってきた。ひと続きのコーヒー農園としては、国内で最も広いという。長く育ててきたカトゥーラのほか、標高の高い区画の豆を、ハニーなどに仕上げる。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "アキアレス農園の公式サイト「Our Story」",
+        "url": "https://www.aquiares.com/our-story",
+        "fields": ["nameOriginal", "country", "originIds", "altitudeM", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "アキアレス農園の公式サイト「Varietals & Processes」",
+        "url": "https://www.aquiares.com/varietals-processes",
+        "fields": ["varietyIds", "processIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-cr-volcan-azul",
+    "nameJa": "ボルカン・アスル",
+    "nameOriginal": "Volcán Azul",
+    "aliases": [],
+    "country": "CR",
+    "originIds": ["origin-cr-valle-central", "origin-cr-valle-occidental", "origin-cr-los-santos"],
+    "altitudeM": { "min": 1400, "max": null },
+    "varietyIds": ["variety-caturra", "variety-geisha", "variety-sl28", "variety-villa-sarchi", "variety-sarchimor"],
+    "processIds": ["process-washed", "process-honey", "process-natural"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://volcanazul.com/",
+    "descriptionJa": "バルバ火山とポアス火山の斜面など、3つの地方に畑を持つ家族の農園。19世紀の初めにコーヒー作りを始めた、コスタリカのアレホ・C・ヒメネスと、メキシコ南部のウィルヘルム・カーレの子孫が営む。粒の小さいモカなど、珍しい品種も育てる。1980年代からは熱帯雨林を買って守っていて、その広さは1,500haを超えた。森は、畑のある地方のほか、南部のオサ半島にもある。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ボルカン・アスルの公式サイト",
+        "url": "https://volcanazul.com/",
+        "fields": ["nameOriginal", "country", "originIds", "altitudeM", "varietyIds", "processIds", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-cr-la-minita",
+    "nameJa": "ラ・ミニータ",
+    "nameOriginal": "Hacienda La Minita",
+    "aliases": [],
+    "country": "CR",
+    "originIds": ["origin-cr-los-santos", "origin-cr-coto-brus"],
+    "altitudeM": null,
+    "varietyIds": ["variety-caturra", "variety-catuai"],
+    "processIds": [],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://www.laminita.com/",
+    "descriptionJa": "ロス・サントス地方の農園。1960年代の終わりに始まり、1985年から「ラ・ミニータ」の名で輸出する。1つの農園の豆だけを、その名前で売る方法を、早くから広めた農園の1つ。会社は、カトゥーラを中心に植えるラ・プラデーラ(標高1,550m)や、南部のリオ・ネグロの農園も手がける。リオ・ネグロは2001年に、国内で初めてレインフォレスト・アライアンスの認証を受けた。2014年に伊藤園のグループに入った。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ラ・ミニータの公式サイト",
+        "url": "https://www.laminita.com/",
+        "fields": ["nameOriginal", "country", "originIds", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ラ・ミニータの公式サイト「History」",
+        "url": "https://www.laminita.com/history",
+        "fields": ["originIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ラ・ミニータの公式サイト「Hacienda La Pradera」",
+        "url": "https://www.laminita.com/hacienda-la-pradera",
+        "fields": ["originIds", "varietyIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ラ・ミニータの公式サイト「Hacienda Rio Negro」",
+        "url": "https://www.laminita.com/hacienda-rio-negro",
+        "fields": ["varietyIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-cr-rio-conejo",
+    "nameJa": "リオ・コネホ農園",
+    "nameOriginal": "Rio Conejo Estate",
+    "aliases": ["Café La Martina"],
+    "country": "CR",
+    "originIds": [],
+    "altitudeM": null,
+    "varietyIds": [],
+    "processIds": ["process-washed", "process-honey"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://rioconejoestate.com/",
+    "descriptionJa": "カルタゴ県コラリージョのリオ・コネホにある、家族の農園。曽祖父の代からコーヒーを作ってきた。2011年に、父と母が小さな加工場を建て、実を売るだけでなく、豆に仕上げるところまで自分たちで行うようになった。さび病の大きな被害を受けたあとは、品種の植え替えも進めた。2018年に父が亡くなってからは、母と子どもたちが、農園と加工場を受け継いでいる。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "リオ・コネホ農園の公式サイト",
+        "url": "https://rioconejoestate.com/",
+        "fields": ["nameOriginal", "processIds", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "リオ・コネホ農園の公式サイト「About」",
+        "url": "https://rioconejoestate.com/about/",
+        "fields": ["country", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "リオ・コネホ農園の公式サイト「Cómo llegar」",
+        "url": "https://rioconejoestate.com/como-llegar/",
+        "fields": ["country", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-cr-rosa-blanca",
+    "nameJa": "フィンカ・ロサ・ブランカ",
+    "nameOriginal": "Finca Rosa Blanca",
+    "aliases": [],
+    "country": "CR",
+    "originIds": ["origin-cr-valle-central"],
+    "altitudeM": null,
+    "varietyIds": ["variety-caturra", "variety-obata", "variety-bourbon", "variety-catuai", "variety-catimor", "variety-geisha"],
+    "processIds": [],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": 1985,
+    "officialUrl": "https://fincarosablanca.com/",
+    "descriptionJa": "セントラル・バレーにある、小さな宿と有機栽培の農園。1985年に、母と息子夫婦が、オートバイの競技に使われていた荒れたコーヒー畑から始めた。のちに30エーカー(約12ha)のコーヒー畑を加え、地元の木を数千本植えて、木陰を作った。1999年には、環境に配慮した観光を認める国の制度で、国内のホテルとして初めて認証された。2023年の品評会、ワールド・コーヒー・チャレンジでは、5つの賞を受けた。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "フィンカ・ロサ・ブランカの公式サイト",
+        "url": "https://fincarosablanca.com/",
+        "fields": ["nameOriginal", "country", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "フィンカ・ロサ・ブランカの公式サイト「Our Story」",
+        "url": "https://fincarosablanca.com/en/our-story/",
+        "fields": ["foundedYear", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "フィンカ・ロサ・ブランカの公式サイト「Costa Rican Coffee」",
+        "url": "https://fincarosablanca.com/en/costa-rican-coffee/",
+        "fields": ["varietyIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "フィンカ・ロサ・ブランカの公式サイト「Activities」",
+        "url": "https://fincarosablanca.com/en/activities/",
+        "fields": ["originIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-cr-cristina",
+    "nameJa": "フィンカ・クリスティーナ",
+    "nameOriginal": "Finca Cristina",
+    "aliases": ["Café Cristina"],
+    "country": "CR",
+    "originIds": [],
+    "altitudeM": null,
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://cafecristina.com/",
+    "descriptionJa": "イラス火山の南斜面にある、家族の小さな農園。加工場と焙煎所も自分たちで持つ。有機栽培で、木陰を作る木を残し、コーヒーだけが並ぶ畑ではなく、自然の森に近い姿を目指す。北アメリカで子を育てる鳥が、冬を越しに来る通り道にあたり、28エーカー(約11ha)の土地で350種を超える鳥が見つかった。チョウは250種、ランは55種が確かめられている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "フィンカ・クリスティーナの公式サイト",
+        "url": "https://cafecristina.com/",
+        "fields": ["nameOriginal", "country", "varietyIds", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "フィンカ・クリスティーナの公式サイト「Our Farm」",
+        "url": "https://cafecristina.com/pages/our-farm",
+        "fields": ["nameOriginal", "country", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "フィンカ・クリスティーナの公式サイト「Conservation」",
+        "url": "https://cafecristina.com/pages/conservation",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

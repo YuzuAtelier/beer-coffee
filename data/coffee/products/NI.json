@@ -1,0 +1,114 @@
+[
+  {
+    "id": "coffee-ni-mierisch",
+    "nameJa": "フィンカス・ミエリッシュ",
+    "nameOriginal": "Fincas Mierisch",
+    "aliases": [],
+    "country": "NI",
+    "originIds": ["origin-ni-matagalpa", "origin-ni-jinotega"],
+    "altitudeM": null,
+    "varietyIds": ["variety-geisha", "variety-java", "variety-pacamara", "variety-laurina", "variety-centroamericano", "variety-catuai", "variety-bourbon", "variety-caturra", "variety-pacas", "variety-maragogipe", "variety-parainema"],
+    "processIds": ["process-washed", "process-natural"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": 1908,
+    "officialUrl": "https://www.fincasmierisch.com/",
+    "descriptionJa": "ニカラグアに9つ、ホンジュラスに3つの農園を持つ家族の会社。鉄道の工事のために招かれたドイツの技師が、国から給料の代わりに土地をもらい、1908年に最初のコーヒーの木を植えた。育てる品種が多く、2004年には、リモンシジョ農園のパカマラの畑で、黄色く熟す変わり種を見つけて増やしている。ゲイシャの種は、パナマのドン・パチ農園から譲り受けた。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "フィンカス・ミエリッシュの公式サイト「History」",
+        "url": "https://www.fincasmierisch.com/history",
+        "fields": ["nameOriginal", "country", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "フィンカス・ミエリッシュの公式サイト「Varieties」",
+        "url": "https://www.fincasmierisch.com/varieties",
+        "fields": ["varietyIds", "processIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "フィンカス・ミエリッシュの公式サイト「Team」",
+        "url": "https://www.fincasmierisch.com/team-2",
+        "fields": ["country", "originIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-ni-santa-rita",
+    "nameJa": "サンタ・リタ農園",
+    "nameOriginal": "Santa Rita Coffee Estate",
+    "aliases": [],
+    "country": "NI",
+    "originIds": ["origin-ni-jinotega"],
+    "altitudeM": { "min": 1100, "max": 1250 },
+    "varietyIds": [],
+    "processIds": ["process-washed"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": 1998,
+    "officialUrl": "https://www.santaritacoffee.com/",
+    "descriptionJa": "1998年に、コーヒー農家の4代目にあたる2人の女性が始めた農園。1980年代の内戦のころに捨てられ、木も切られていた土地を、長い年月をかけて畑に戻した。収穫は11月の終わりから2月の初めで、約500人が赤い実だけを手で摘む。発酵させて洗った豆は、日なたで7〜8日乾かし、さらに60〜90日休ませてから出荷する。使った水は、池を通して土に返す。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "サンタ・リタ農園の公式サイト「Our Story」",
+        "url": "https://www.santaritacoffee.com/our-story",
+        "fields": ["nameOriginal", "country", "originIds", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "サンタ・リタ農園の公式サイト「The Farm」",
+        "url": "https://www.santaritacoffee.com/the-farm",
+        "fields": ["altitudeM", "processIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-ni-santa-rosa",
+    "nameJa": "サンタ・ロサ農園",
+    "nameOriginal": "Santa Rosa Estate",
+    "aliases": ["Aranjuez Premium Coffee"],
+    "country": "NI",
+    "originIds": ["origin-ni-matagalpa"],
+    "altitudeM": { "min": 1350, "max": 1350 },
+    "varietyIds": [],
+    "processIds": ["process-washed"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://cafearanjuez.com/",
+    "descriptionJa": "マタガルパのアランフエス、セロ・エル・アレナル自然保護区の中にある農園。まわりは雲の多い森で、気温が低く、土には落ち葉などの養分が多い。そのため実はゆっくり熟し、粒が大きく、かたく締まった豆になるという。摘んだ実は水洗式で仕上げ、乾き方を確かめながら、少しずつ水分を抜く。「アランフエス・プレミアム・コーヒー」の名でも紹介している。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "サンタ・ロサ農園の公式サイト",
+        "url": "https://cafearanjuez.com/",
+        "fields": ["nameOriginal", "country", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "サンタ・ロサ農園の公式サイト「History」",
+        "url": "https://cafearanjuez.com/history/",
+        "fields": ["nameOriginal", "originIds", "altitudeM", "processIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

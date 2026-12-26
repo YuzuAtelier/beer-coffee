@@ -1,0 +1,30 @@
+[
+  {
+    "id": "coffee-la-dao-heuang",
+    "nameJa": "ダオフアン農園",
+    "nameOriginal": "Dao Heuang Plantation",
+    "aliases": ["Dao Coffee", "ダオ・コーヒー"],
+    "country": "LA",
+    "originIds": ["origin-la-bolaven"],
+    "altitudeM": { "min": 1200, "max": 1200 },
+    "varietyIds": ["species-arabica", "species-canephora", "variety-typica"],
+    "processIds": [],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://cafedao.la/",
+    "descriptionJa": "ラオス南部、ボラベン高原のパクソンにある250haの農園。「ダオ・コーヒー」の名で知られる会社が持つ。アラビカとロブスタ、それにティピカを育て、地元の農家とも組んで豆を集める。農園から41km離れた所に、2012年に建てた大きな工場があり、焙煎から袋詰めまで行う。豆や粉、カップにのせていれる小分けの品として、国の外にも売っている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ダオフアン農園の公式サイト",
+        "url": "https://cafedao.la/",
+        "fields": ["nameOriginal", "country", "originIds", "altitudeM", "varietyIds", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

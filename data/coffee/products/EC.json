@@ -1,0 +1,79 @@
+[
+  {
+    "id": "coffee-ec-la-arcadia",
+    "nameJa": "アシエンダ・ラ・アルカディア",
+    "nameOriginal": "Hacienda La Arcadia",
+    "aliases": [],
+    "country": "EC",
+    "originIds": ["origin-ec-galapagos"],
+    "altitudeM": null,
+    "varietyIds": [],
+    "processIds": ["process-washed", "process-honey", "process-natural"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": 2016,
+    "officialUrl": "https://cafegalapagos.com/",
+    "descriptionJa": "ガラパゴス諸島のサン・クリストバル島で、2016年に始まった農園。標高は約300mと低いが、海に囲まれて涼しいため、実はゆっくり熟し、長いものでは14か月かかる。ガラパゴスで、真水が一年中流れるのはこの島だけで、畑もその流れの恵みを受けている。雨が少ない時期は、木ごとに水の量を調節する。豆は3つの精製方法で仕上げ、発酵の長さも試している。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "アシエンダ・ラ・アルカディアの公式サイト「The Farm」",
+        "url": "https://cafegalapagos.com/the-farm",
+        "fields": ["nameOriginal", "country", "originIds", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "アシエンダ・ラ・アルカディアの公式サイト「Growing Coffee」",
+        "url": "https://cafegalapagos.com/growing-coffee",
+        "fields": ["nameOriginal", "country", "originIds", "processIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-ec-la-florida",
+    "nameJa": "アシエンダ・ラ・フロリダ",
+    "nameOriginal": "Hacienda La Florida",
+    "aliases": [],
+    "country": "EC",
+    "originIds": ["origin-ec-loja"],
+    "altitudeM": { "min": 1500, "max": 1700 },
+    "varietyIds": ["variety-sidra", "variety-catucai"],
+    "processIds": ["process-washed", "process-honey", "process-natural"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://haciendalaflorida.com/",
+    "descriptionJa": "ロハ県ソソランガにある農園。両親が1994年に買った土地で、農学を学んだ兄弟が2014年にコーヒーを作ると決め、2016年にシドラを初めて植えた。130haのうち87haは、今では世界に少ししか残っていない熱帯の乾いた森で、手を付けずに守る。コーヒーの畑は8ha。6月から11月は雨が降らず、実が熟すまで8か月ほどかかる。2025年には、仕上げの加工場も建てた。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "アシエンダ・ラ・フロリダの公式サイト",
+        "url": "https://haciendalaflorida.com/en/",
+        "fields": ["nameOriginal", "country", "originIds", "altitudeM", "processIds", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "アシエンダ・ラ・フロリダの公式サイト「The Hacienda La Florida Story」",
+        "url": "https://haciendalaflorida.com/en/blog/hacienda-la-florida-story/",
+        "fields": ["originIds", "altitudeM", "varietyIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "アシエンダ・ラ・フロリダの公式サイト「Processing Plant」",
+        "url": "https://haciendalaflorida.com/en/processing-plant/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

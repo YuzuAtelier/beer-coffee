@@ -1,0 +1,205 @@
+[
+  {
+    "id": "coffee-us-kona-rainforest",
+    "nameJa": "コナ・レインフォレスト・ファーム",
+    "nameOriginal": "Kona Rainforest Farm",
+    "aliases": ["Kona Rainforest Coffee"],
+    "country": "US",
+    "originIds": ["origin-us-kona"],
+    "altitudeM": null,
+    "varietyIds": ["variety-k7", "variety-sl34"],
+    "processIds": [],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://konarainforestcoffee.com/",
+    "descriptionJa": "ハワイ島コナ地方の、有機栽培の農園。有機のコーヒー農園を探して20年以上前にこの土地を買い、5エーカーだった畑を80エーカー(約32ha)以上に広げた。コナで有機の認証を受けて営む商業農園は、もう数少ないという。ケニア生まれの「K7」や、「SL34」という品種を育て、品種ごとに分けた豆も売る。K7は、農園の低い場所でよく育ち、粒が大きい。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "コナ・レインフォレスト・ファームの公式サイト「Farm」",
+        "url": "https://konarainforestcoffee.com/farm/",
+        "fields": ["nameOriginal", "country", "originIds", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "コナ・レインフォレスト・ファームの公式サイト「K7」",
+        "url": "https://konarainforestcoffee.com/coffee/k7",
+        "fields": ["nameOriginal", "varietyIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "コナ・レインフォレスト・ファームの公式サイト「SL34」",
+        "url": "https://konarainforestcoffee.com/coffee/sl34",
+        "fields": ["varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-us-kupaa",
+    "nameJa": "クパア・ファームズ",
+    "nameOriginal": "Kupa'a Farms",
+    "aliases": [],
+    "country": "US",
+    "originIds": ["origin-us-maui"],
+    "altitudeM": { "min": 580, "max": 580 },
+    "varietyIds": [],
+    "processIds": [],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://www.kupaafarms.com/",
+    "descriptionJa": "マウイ島ハレアカラ山の斜面、標高1,900フィート(約580m)にある6エーカー(約2.4ha)の農園。カナダの寒い冬を離れ、コーヒー農園を持つことを夢見た夫婦が、1998年に最初の木を植え、2003年に移り住んだ。名前はハワイの言葉で「しっかりさせる」という意味。土の学問を修めた夫が、手作りの堆肥でやせた土をよみがえらせた。木陰で8つの品種を育て、野菜や果物、カカオも作る。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "クパア・ファームズの公式サイト「About」",
+        "url": "https://www.kupaafarms.com/about",
+        "fields": ["nameOriginal", "country", "originIds", "altitudeM", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "クパア・ファームズの公式サイト「Tours」",
+        "url": "https://www.kupaafarms.com/tours",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-us-mauka-meadows",
+    "nameJa": "マウカ・メドウズ",
+    "nameOriginal": "Mauka Meadows",
+    "aliases": [],
+    "country": "US",
+    "originIds": ["origin-us-kona"],
+    "altitudeM": null,
+    "varietyIds": [],
+    "processIds": [],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://maukameadows.com/",
+    "descriptionJa": "ハワイ島フアラライ山の斜面に続くコーヒー地帯、「コナ・コーヒー・ベルト」の中ほどにある農園。赤く熟した実を1粒ずつ摘み、香りを引き出すようにていねいに焙煎する。農園は、植物を見て歩ける庭にもなっている。いちばん高い所にある駐車場からコナの町と海が見え、50種を超える花の間を通る、約500mの散歩道が続く。予約なしで、畑の見学と試飲ができる。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "マウカ・メドウズの公式サイト",
+        "url": "https://maukameadows.com/",
+        "fields": ["nameOriginal", "country", "originIds", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "マウカ・メドウズの公式サイト「Garden Tour」",
+        "url": "https://maukameadows.com/tour-en.html",
+        "fields": ["nameOriginal", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-us-original-kau",
+    "nameJa": "オリジナル・カウ・コーヒー・ファームズ",
+    "nameOriginal": "Original Ka'u Coffee Farms",
+    "aliases": [],
+    "country": "US",
+    "originIds": ["origin-us-kau"],
+    "altitudeM": null,
+    "varietyIds": [],
+    "processIds": [],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://www.kaucoffee.com/",
+    "descriptionJa": "ハワイ島南部のカウ地方で、ダカリオ家のリサとジミーが営む2つの小さな農園。ジミーはもとサトウキビ農園の働き手で、砂糖の産業がなくなったとき、仕事を失った人への支援を受けて、5エーカーの土地を借りた。これが、霧がよくかかる山の上のモアウラ農園。もう1つのジョン・ブル農園は1.7エーカーで、太陽光の電気を使う。実は手で摘み、水を使う独自の方法で洗って、口当たりのなめらかな味にする。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "オリジナル・カウ・コーヒー・ファームズの公式サイト「Our Farm」",
+        "url": "https://www.kaucoffee.com/our-farm.html",
+        "fields": ["nameOriginal", "country", "originIds", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "オリジナル・カウ・コーヒー・ファームズの公式サイト「Our Coffee」",
+        "url": "https://www.kaucoffee.com/our-coffee.html",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-us-coffees-of-hawaii",
+    "nameJa": "コーヒーズ・オブ・ハワイ",
+    "nameOriginal": "Coffees of Hawaii",
+    "aliases": [],
+    "country": "US",
+    "originIds": ["origin-us-molokai"],
+    "altitudeM": null,
+    "varietyIds": [],
+    "processIds": [],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://coffeesofhawaii.com/",
+    "descriptionJa": "モロカイ島の村、クアラプウにある農園。標高は約850フィート(約260m)で、畑と加工場、店が1つの場所に集まっている。自分の島のコーヒーのほか、コナやマウイ島の豆も選んで売る。「土地を大切にする」というハワイの考え方を受け継ぎ、島の文化と自然を守り、よみがえらせることも、自分たちの仕事だとしている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "コーヒーズ・オブ・ハワイの公式サイト「About」",
+        "url": "https://coffeesofhawaii.com/pages/about",
+        "fields": ["nameOriginal", "country", "originIds", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-us-hawaiian-cloud-forest",
+    "nameJa": "ハワイアン・クラウド・フォレスト・コーヒー",
+    "nameOriginal": "Hawaiian Cloud Forest Coffee",
+    "aliases": [],
+    "country": "US",
+    "originIds": ["origin-us-hawaii-island"],
+    "altitudeM": null,
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://hawaiiancloudforestcoffee.com/",
+    "descriptionJa": "ハワイ島の火山、マウナ・ケアの高い斜面にある家族の農園。すべて有機栽培で、もとからハワイに生えるコアの木の陰で育てる。コアの木は土を元気にし、鳥やハチのすみかにもなる。農園では、絶滅のおそれがあるハワイの生き物のために、すむ場所を豊かにする活動にも取り組む。実は手で摘み、中くらいから深めまで、3種類の焼き方で焙煎して、農園から直接届ける。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ハワイアン・クラウド・フォレスト・コーヒーの公式サイト",
+        "url": "https://hawaiiancloudforestcoffee.com/",
+        "fields": ["nameOriginal", "country", "originIds", "varietyIds", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

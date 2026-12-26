@@ -1,0 +1,37 @@
+[
+  {
+    "id": "coffee-st-nova-moca",
+    "nameJa": "ノバ・モカ",
+    "nameOriginal": "Nova Moca",
+    "aliases": ["Claudio Corallo", "クラウディオ・コラロ"],
+    "country": "ST",
+    "originIds": [],
+    "altitudeM": null,
+    "varietyIds": ["species-arabica", "species-liberica"],
+    "processIds": ["process-washed"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://claudiocorallo.com/",
+    "descriptionJa": "クラウディオ・コラロが、サントメ島で営む農園。1974年に今のコンゴ民主共和国へ渡ってコーヒーを作り、国が荒れたため、90年代にサントメ・プリンシペへ移った。島でいちばん高い山の中腹で、石垣を積んだ段々畑にアラビカのいろいろな品種を植える。プリンシペ島の別の農園では、今では育てる人の少ないリベリカを、カカオと一緒に育て、主にチョコレートと合わせて使う。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ノバ・モカの公式サイト(創業者の紹介)",
+        "url": "https://claudiocorallo.com/index.php?option=com_content&view=article&id=100&Itemid=831&lang=en",
+        "fields": ["country", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ノバ・モカの公式サイト(コーヒーのページ)",
+        "url": "https://claudiocorallo.com/index.php?option=com_content&view=article&id=104&Itemid=965&lang=en",
+        "fields": ["nameOriginal", "country", "varietyIds", "processIds", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

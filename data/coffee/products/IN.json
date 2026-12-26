@@ -1,0 +1,156 @@
+[
+  {
+    "id": "coffee-in-bettadamalali",
+    "nameJa": "ベッタダマラリ農園",
+    "nameOriginal": "Bettadamalali Estate",
+    "aliases": [],
+    "country": "IN",
+    "originIds": ["origin-in-chikmagalur"],
+    "altitudeM": { "min": null, "max": 1350 },
+    "varietyIds": ["variety-s-795", "variety-sln-9", "variety-chandragiri", "species-canephora"],
+    "processIds": [],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://bettadamalaliestate.com/",
+    "descriptionJa": "カルナータカ州チクマガルール地方の農園。1900年代の初めにヨーロッパ人が開き、1946年に、近くの村で米を作っていたラメ・ゴウダが買い取った。広さは450エーカー(約180ha)。もとからある木と、あとから植えた木の陰で、標高1,100〜1,350mではアラビカを、それより低い所ではロブスタを育てる。今は創業者の息子の一家が営む。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ベッタダマラリ農園の公式サイト",
+        "url": "https://bettadamalaliestate.com/",
+        "fields": ["nameOriginal", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ベッタダマラリ農園の公式サイト「History」",
+        "url": "https://bettadamalaliestate.com/history.html",
+        "fields": ["nameOriginal", "country", "originIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ベッタダマラリ農園の公式サイト「Estate Facts」",
+        "url": "https://bettadamalaliestate.com/estate-facts.html",
+        "fields": ["originIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ベッタダマラリ農園の公式サイト「Coffee Varieties」",
+        "url": "https://bettadamalaliestate.com/coffee-varieties.html",
+        "fields": ["altitudeM", "varietyIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-in-riverdale",
+    "nameJa": "リバーデール農園",
+    "nameOriginal": "Riverdale Estate",
+    "aliases": [],
+    "country": "IN",
+    "originIds": ["origin-in-sheveroys"],
+    "altitudeM": { "min": 1450, "max": 1450 },
+    "varietyIds": ["variety-geisha", "variety-sln-9", "variety-sln-5"],
+    "processIds": ["process-washed", "process-natural", "process-honey", "process-anaerobic", "process-carbonic-maceration"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": 1920,
+    "officialUrl": "https://riverdalecoffee.com/",
+    "descriptionJa": "タミル・ナードゥ州イェルカード、シェバロイ丘陵にある農園。1920年から3代にわたって続く。インドで初めてゲイシャを育てた農園だと名乗り、2016年にパナマとコロンビアから苗を取り寄せて、いちばん高い場所に植えた。この10年で、味を確かめる部屋や、水と電気をあまり使わない加工場、豆を乾かす高い台などをそろえた。畑では、オレンジやジャックフルーツ、コショウも育つ。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "リバーデール農園の公式サイト",
+        "url": "https://riverdalecoffee.com/",
+        "fields": ["nameOriginal", "processIds", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "リバーデール農園の公式サイト「Our Farm」",
+        "url": "https://riverdalecoffee.com/our-farm/",
+        "fields": ["nameOriginal", "country", "originIds", "altitudeM", "varietyIds", "foundedYear", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-in-kelachandra",
+    "nameJa": "ケラチャンドラ・コーヒー",
+    "nameOriginal": "Kelachandra Coffee",
+    "aliases": [],
+    "country": "IN",
+    "originIds": ["origin-in-chikmagalur", "origin-in-wayanad"],
+    "altitudeM": null,
+    "varietyIds": ["variety-sln-5", "variety-sln-6", "variety-sln-9", "variety-chandragiri", "species-canephora"],
+    "processIds": ["process-natural"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://kelachandracoffee.com/",
+    "descriptionJa": "1786年に農園の仕事を始めた一族の会社。西ガーツ山脈のチクマガルールとワヤナードに、合わせて15の農園を持つ。どこも大きな木の陰で育て、実は手で摘む。畑ではコショウやジャックフルーツも作り、トラやゾウ、クジャクもすむ。1906年に買ったという古い農園もあれば、2017年に買って植え替えを進めた農園は、15の中で初めてレインフォレスト・アライアンスの認証を受けた。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ケラチャンドラ・コーヒーの公式サイト",
+        "url": "https://kelachandracoffee.com/",
+        "fields": ["nameOriginal", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ケラチャンドラ・コーヒーの公式サイト「About」",
+        "url": "https://kelachandracoffee.com/about/",
+        "fields": ["country", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ケラチャンドラ・コーヒーの公式サイト「Our Estates」",
+        "url": "https://kelachandracoffee.com/our-estates/",
+        "fields": ["originIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ケラチャンドラ・コーヒーの公式サイト「Kumergode」",
+        "url": "https://kelachandracoffee.com/kumergode/",
+        "fields": ["varietyIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ケラチャンドラ・コーヒーの公式サイト「Kuttinkhan」",
+        "url": "https://kelachandracoffee.com/kuttinkhan/",
+        "fields": ["varietyIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ケラチャンドラ・コーヒーの公式サイト「Varieties」",
+        "url": "https://kelachandracoffee.com/varieties/",
+        "fields": ["varietyIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ケラチャンドラ・コーヒーの公式サイト「Processing」",
+        "url": "https://kelachandracoffee.com/processing/",
+        "fields": ["processIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

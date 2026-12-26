@@ -1,0 +1,44 @@
+[
+  {
+    "id": "coffee-bo-agricafe",
+    "nameJa": "フィンカス・ロス・ロドリゲス",
+    "nameOriginal": "Fincas Los Rodriguez",
+    "aliases": ["Agricafe", "アグリカフェ"],
+    "country": "BO",
+    "originIds": [],
+    "altitudeM": { "min": 1400, "max": 1850 },
+    "varietyIds": ["variety-geisha"],
+    "processIds": ["process-washed", "process-honey", "process-natural"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://agricafe.com.bo/",
+    "descriptionJa": "1986年にコーヒーの仕事を始めたペドロ・ロドリゲスが、娘と息子とともに営む会社「アグリカフェ」の農園。豆を25年にわたって集めて輸出してきたが、国内の生産が減ったため、自分たちでも畑を開いた。2020年の時点で、ラパス県のロス・ユンガスに8つ、サンタクルス県のサマイパタに4つの農園がある。地元の農家に育て方を伝える活動もしている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "フィンカス・ロス・ロドリゲスの公式サイト「About」",
+        "url": "https://agricafe.com.bo/about/",
+        "fields": ["country", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "フィンカス・ロス・ロドリゲスの公式サイト「Our Farms」",
+        "url": "https://agricafe.com.bo/our-farms-buena-vista/",
+        "fields": ["nameOriginal", "country", "altitudeM", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "フィンカス・ロス・ロドリゲスの公式サイト「PCA」",
+        "url": "https://agricafe.com.bo/pca/",
+        "fields": ["varietyIds", "processIds", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

@@ -1,0 +1,373 @@
+[
+  {
+    "id": "coffee-br-daterra",
+    "nameJa": "ダテーラ農園",
+    "nameOriginal": "Daterra Coffee",
+    "aliases": ["ダテーラ"],
+    "country": "BR",
+    "originIds": ["origin-br-regiao-do-cerrado-mineiro"],
+    "altitudeM": null,
+    "varietyIds": ["variety-bourbon", "variety-laurina"],
+    "processIds": ["process-natural"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://daterracoffee.com.br/",
+    "descriptionJa": "セラードのパトロシーニオにある農園。イタリアから来てコーヒー豆の店を開いた一家が、自動車部品の仕事を経て、1976年に農業へ戻ったのがきっかけになった。畑を5〜15haの小さな区画216個に分け、それぞれの記録を残す。平均の標高は3,000フィート(約900m)を超える。2003年に、ブラジルの農園で初めてレインフォレスト・アライアンスの認証を受けた。カフェインの少ない品種の研究も、20年以上続けている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ダテーラ農園の公式サイト(日本語の画面)",
+        "url": "https://daterracoffee.com.br/?lang=ja",
+        "fields": ["nameJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ダテーラ農園の公式サイト「Who We Are」",
+        "url": "https://daterracoffee.com.br/who-we-are/",
+        "fields": ["nameOriginal", "country", "originIds", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ダテーラ農園の公式サイト「What We Do」",
+        "url": "https://daterracoffee.com.br/what-we-do/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ダテーラ農園の公式サイト「Collection Daterra」",
+        "url": "https://daterracoffee.com.br/collection-daterra/",
+        "fields": ["varietyIds", "processIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ダテーラ農園の公式サイト「30周年」(2023年)",
+        "url": "https://daterracoffee.com.br/2023/12/07/daterra-celebrates-its-30th-anniversary/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-br-ocoffee",
+    "nameJa": "オーコーヒー",
+    "nameOriginal": "O'Coffee",
+    "aliases": [],
+    "country": "BR",
+    "originIds": ["origin-br-alta-mogiana"],
+    "altitudeM": null,
+    "varietyIds": ["variety-bourbon", "variety-catuai", "variety-catucai", "variety-mundo-novo"],
+    "processIds": ["process-natural", "process-washed", "process-pulped-natural"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://www.ocoffee.com.br/",
+    "descriptionJa": "アルタ・モジアナ地方のペドレグーリョにある、7つの農園の集まり。全部で5,300haあり、そのうち1,523haがコーヒーの畑。標高は平均で1,000m。土の場所ごとの違いを調べて、肥料などの量を変える方法で育てる。品種と精製方法の組み合わせで8種類の豆を作り、その一部には、ブラジルでとれる宝石の名前を付けている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "オーコーヒーの公式サイト",
+        "url": "https://www.ocoffee.com.br/",
+        "fields": ["nameOriginal", "country", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "オーコーヒーの公式サイト「Farms」",
+        "url": "https://www.ocoffee.com.br/farms",
+        "fields": ["originIds", "varietyIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "オーコーヒーの公式サイト「Products」",
+        "url": "https://www.ocoffee.com.br/products",
+        "fields": ["varietyIds", "processIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-br-tozan",
+    "nameJa": "東山農場",
+    "nameOriginal": "Fazenda Tozan",
+    "aliases": ["ファゼンダ・トーザン", "Fazenda Monte D'Este", "ファゼンダ・モンテ・デステ"],
+    "country": "BR",
+    "originIds": [],
+    "altitudeM": null,
+    "varietyIds": [],
+    "processIds": [],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": 1798,
+    "officialUrl": "https://www.fazendatozan.com.br/",
+    "descriptionJa": "カンピーナスにある、日本とゆかりの深い農園。1798年に砂糖の農園として始まり、のちにコーヒーへ移った。1927年に岩崎久彌が買い、日本から来た農学の専門家が、やせた土を元気にする育て方を広めた。第二次世界大戦のときは国に差し押さえられ、戦後に一部が戻された。今は800haのうち300haがコーヒーの畑で、120万本の木がある。古い建物を直し、見学も受け入れる。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "東山農場の公式サイト「Sobre」",
+        "url": "https://www.fazendatozan.com.br/sobre",
+        "fields": ["nameOriginal", "country", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "東山農場の公式サイト「Sobre(歴史のページ)」",
+        "url": "https://www.fazendatozan.com.br/c%C3%B3pia-sobre",
+        "fields": ["foundedYear", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-br-rodomunho",
+    "nameJa": "ファゼンダ・ホドムーニョ",
+    "nameOriginal": "Fazenda Rodomunho",
+    "aliases": [],
+    "country": "BR",
+    "originIds": ["origin-br-regiao-do-cerrado-mineiro"],
+    "altitudeM": { "min": 1100, "max": 1350 },
+    "varietyIds": ["variety-pacamara"],
+    "processIds": ["process-natural"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://fazendarodomunho.com/",
+    "descriptionJa": "セラード・ミネイロ地方の高原にある家族の農園。今の園主は、コーヒー農家の3代目にあたる。苗を植えるところから、すべての仕事を農園の中で行う。リオ・パラナイバの高原にあり、天気が安定し、まわりの地形が風をさえぎる。生豆は、実のまま乾かすナチュラルと、発酵させて仕上げるものがあり、オレンジ色に熟すパカマラも扱う。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ファゼンダ・ホドムーニョの公式サイト「Nossa História」",
+        "url": "https://fazendarodomunho.com/nossa-historia/",
+        "fields": ["nameOriginal", "country", "originIds", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ファゼンダ・ホドムーニョの公式サイト「Café verde」",
+        "url": "https://fazendarodomunho.com/cafe-verde-para-torrefacoes/",
+        "fields": ["originIds", "altitudeM", "varietyIds", "processIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-br-dutra",
+    "nameJa": "ファゼンダス・ドゥトラ",
+    "nameOriginal": "Fazendas Dutra",
+    "aliases": ["Dutra Farms"],
+    "country": "BR",
+    "originIds": ["origin-br-matas-de-minas"],
+    "altitudeM": null,
+    "varietyIds": ["variety-catuai", "variety-bourbon"],
+    "processIds": ["process-natural", "process-washed", "process-anaerobic", "process-honey", "process-pulped-natural"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": 1950,
+    "officialUrl": "https://www.fazendasdutra.com.br/",
+    "descriptionJa": "マタス・デ・ミナス地方、サン・ジョアン・ド・マニュアスにある農園。1950年に、ゼカ・ドゥトラが1haの土地から始め、今は家族が300haを超える畑を守る。豆は有機栽培で、精製方法は5つを使い分ける。農園の電気は太陽光の発電でまかない、5,000本を超えるアボカドの木が、畑に日陰を作り、土を豊かにする。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ファゼンダス・ドゥトラの公式サイト",
+        "url": "https://www.fazendasdutra.com.br/",
+        "fields": ["nameOriginal", "country", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ファゼンダス・ドゥトラの公式サイト「About Us」",
+        "url": "https://www.fazendasdutra.com.br/about-us/",
+        "fields": ["originIds", "foundedYear", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ファゼンダス・ドゥトラの公式サイト「Coffee」",
+        "url": "https://www.fazendasdutra.com.br/coffee/",
+        "fields": ["processIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ファゼンダス・ドゥトラの公式サイト「Loja(店)」",
+        "url": "https://loja.cafedutra.com.br/",
+        "fields": ["varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-br-venturim",
+    "nameJa": "ファゼンダ・ヴェントゥリン",
+    "nameOriginal": "Fazenda Venturim",
+    "aliases": [],
+    "country": "BR",
+    "originIds": ["origin-br-espirito-santo"],
+    "altitudeM": null,
+    "varietyIds": [],
+    "processIds": ["process-pulped-natural"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://fazendaventurim.com.br/",
+    "descriptionJa": "エスピリトサント州サン・ガブリエル・ダ・パーリャにある家族の農園。先祖は1880年に、イタリアのベネト地方から船で渡ってきた。最初に自分たちの名で売り出した豆には、そのふるさとの名を付けた。皮をむいてから乾かす、甘みの強い豆だという。2016年からは発酵の方法も試し、少量ずつ、香りの違う豆を作っている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ファゼンダ・ヴェントゥリンの公式サイト",
+        "url": "https://fazendaventurim.com.br/",
+        "fields": ["nameOriginal", "country", "originIds", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ファゼンダ・ヴェントゥリンの公式サイト「Nossos Produtos」",
+        "url": "https://fazendaventurim.com.br/nossos-produtos/",
+        "fields": ["processIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-br-veloso",
+    "nameJa": "ヴェローゾ",
+    "nameOriginal": "Veloso Green Coffee",
+    "aliases": [],
+    "country": "BR",
+    "originIds": ["origin-br-regiao-do-cerrado-mineiro"],
+    "altitudeM": null,
+    "varietyIds": ["species-arabica"],
+    "processIds": ["process-natural"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": 1971,
+    "officialUrl": "https://veloso.com.br/",
+    "descriptionJa": "セラード・ミネイロ地方に7つの農園を持つ、家族の会社。1971年にパウロ・ヴェローゾが始め、1990年代に農園を7つに広げた。今は3世代で仕事をしている。畑の標高は平均で1,000m。生豆の多くは、実のまま乾かして作る。元からある森を守りながら、失われた森も200ha以上もとに戻し、あわせて500haまで増やす計画がある。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ヴェローゾの公式サイト",
+        "url": "https://veloso.com.br/",
+        "fields": ["nameOriginal", "country", "originIds", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ヴェローゾの公式サイト「Our History」",
+        "url": "https://veloso.com.br/our-history/",
+        "fields": ["originIds", "foundedYear", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ヴェローゾの公式サイト「Green Coffee」",
+        "url": "https://veloso.com.br/green-coffee/",
+        "fields": ["originIds", "varietyIds", "processIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-br-cetec",
+    "nameJa": "ファゼンダCETEC",
+    "nameOriginal": "Fazenda CETEC",
+    "aliases": [],
+    "country": "BR",
+    "originIds": ["origin-br-sul-de-minas"],
+    "altitudeM": null,
+    "varietyIds": [],
+    "processIds": [],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://fazendacetec.com.br/",
+    "descriptionJa": "ミナス・ジェライス州南部のイトゥミリンにある、家族から受け継いだ農園。作る豆の9割以上が、質の高いスペシャルティコーヒーだという。豆のまとまりごとに「デジタルの旅券」を付け、どの畑でどう作られたかをたどれるようにしている。加工で出た豆の殻は、捨てずに燃料として使う。今は取引先を通して売っていて、いずれは直接の輸出も目指す。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ファゼンダCETECの公式サイト",
+        "url": "https://fazendacetec.com.br/",
+        "fields": ["nameOriginal", "country", "originIds", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-br-santa-monica",
+    "nameJa": "サンタ・モニカ",
+    "nameOriginal": "Fazenda Sta Monica",
+    "aliases": ["Café Santa Monica"],
+    "country": "BR",
+    "originIds": ["origin-br-sul-de-minas"],
+    "altitudeM": null,
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": 1985,
+    "officialUrl": "https://cafesantamonica.com.br/",
+    "descriptionJa": "ミナス・ジェライス州南部のマシャードにある農園で、1985年に始まったコーヒーの会社「サンタ・モニカ」の出発点。創業者は国内外の焙煎所や農園を訪ねて学び、質の高いコーヒーを広めた。畑の標高は平均1,100mで、収穫は6月から8月。ためた雨水を畑にまき、土を傷めない自然の薬を使う。今の会社は、組んでいるほかの農園の豆も使っている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "サンタ・モニカの公式サイト",
+        "url": "https://cafesantamonica.com.br/",
+        "fields": ["nameOriginal", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "サンタ・モニカの公式サイト「A Fazenda」",
+        "url": "https://cafesantamonica.com.br/pages/a-fazenda",
+        "fields": ["nameOriginal", "country", "originIds", "varietyIds", "foundedYear", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "サンタ・モニカの公式サイト「Cultivo」",
+        "url": "https://cafesantamonica.com.br/pages/cultivo",
+        "fields": ["originIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "サンタ・モニカの公式サイト「Sobre nós」",
+        "url": "https://cafesantamonica.com.br/pages/sobre-nos",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

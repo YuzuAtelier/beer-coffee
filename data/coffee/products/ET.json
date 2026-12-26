@@ -1,0 +1,72 @@
+[
+  {
+    "id": "coffee-et-gesha-village",
+    "nameJa": "ゲシャ・ビレッジ",
+    "nameOriginal": "Gesha Village Coffee Estate",
+    "aliases": ["ゲシャビレッジ", "ゲイシャ・ビレッジ"],
+    "country": "ET",
+    "originIds": [],
+    "altitudeM": { "min": 1909, "max": 2069 },
+    "varietyIds": ["variety-geisha"],
+    "processIds": ["process-washed", "process-natural"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://www.geshavillage.com/",
+    "descriptionJa": "エチオピア南西部、南スーダンとの国境に近い西オモ地方の農園。2007年に記録映画を撮りに来た2人が、コーヒーに引かれて土地を探し、一から切り開いた。広さは471ha。20km離れたゴリ・ゲシャの森で集めた野生の種を植えていて、農園によると、この森はパナマのゲイシャの種が採られた場所でもある。パナマのものに近い「ゲシャ1931」など3つの系統を、8つの区画に分けて育てる。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ゲシャ・ビレッジの公式サイト「Our Story」",
+        "url": "https://www.geshavillage.com/our-story/",
+        "fields": ["nameOriginal", "country", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ゲシャ・ビレッジの公式サイト「The Village」",
+        "url": "https://www.geshavillage.com/the-village/",
+        "fields": ["altitudeM", "varietyIds", "processIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-et-burka-gudina",
+    "nameJa": "ブルカ・グディナ",
+    "nameOriginal": "Burka Gudina",
+    "aliases": ["Limmu Specialty Coffee", "リム・スペシャルティ・コーヒー"],
+    "country": "ET",
+    "originIds": ["origin-et-limu"],
+    "altitudeM": { "min": 1800, "max": 2000 },
+    "varietyIds": ["variety-74110", "variety-74165"],
+    "processIds": ["process-washed", "process-natural"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://limmucoffee.com/",
+    "descriptionJa": "ジンマ県リム・コサにある、個人が持つ農園。持ち主のイブラヒム・フセインは、祖父と父の農園でコーヒーに親しんで育った。1970年代に国の仕組みが変わって家族は農園を失い、90年代の初めに205haを買って、もう一度始めた。畑は標高1,800〜2,000mの、森におおわれたなだらかな丘にある。水洗式と、実のまま乾かす方法の両方で仕上げ、有機栽培の豆を輸出している。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ブルカ・グディナの公式サイト「About Us」",
+        "url": "https://limmucoffee.com/About-Us",
+        "fields": ["nameOriginal", "country", "originIds", "altitudeM", "varietyIds", "processIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ブルカ・グディナの公式サイト",
+        "url": "https://limmucoffee.com/",
+        "fields": ["officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

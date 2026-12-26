@@ -1,0 +1,37 @@
+[
+  {
+    "id": "coffee-vn-kho",
+    "nameJa": "コホー・コーヒー",
+    "nameOriginal": "K'Ho Coffee",
+    "aliases": [],
+    "country": "VN",
+    "originIds": ["origin-vn-lam-dong"],
+    "altitudeM": null,
+    "varietyIds": ["variety-typica", "variety-bourbon", "variety-caturra"],
+    "processIds": ["process-washed", "process-natural", "process-honey"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://www.khocoffee.com/",
+    "descriptionJa": "ダラットのランビアン山にある、先住民コホーの家族たちの協同組合。先祖から受け継いだ古いアラビカの種を守り、植え続けている。ティピカやブルボンなどを、ほかの木と一緒に有機栽培で育てる。摘み取りから、皮むき、乾燥、焙煎、味の確認まで、すべてを自分たちの手で行う。農家が直接売ることで、村に仕事を作り、得たお金が地元に残るようにしている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "コホー・コーヒーの公式サイト",
+        "url": "https://www.khocoffee.com/",
+        "fields": ["nameOriginal", "country", "originIds", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "コホー・コーヒーの公式サイト(コーヒーのページ)",
+        "url": "https://www.khocoffee.com/new-page",
+        "fields": ["varietyIds", "processIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "coffee-ve-el-recreo",
+    "nameJa": "アシエンダ・エル・レクレオ",
+    "nameOriginal": "Hacienda El Recreo",
+    "aliases": [],
+    "country": "VE",
+    "originIds": [],
+    "altitudeM": null,
+    "varietyIds": ["variety-geisha", "variety-catuai", "variety-castillo", "variety-typica", "variety-bourbon", "variety-caturra"],
+    "processIds": [],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": 1843,
+    "officialUrl": "https://elrecreoestate.com/",
+    "descriptionJa": "カラボボ州モンタルバンにある、1843年からの農園。このあたりの山では1800年代からコーヒーがあり、農園の中には今も野生の木が残る。まわりは長くオレンジの産地だったが、2015年から農園を立て直し、13の品種を植えた。「ビジャヌエバ27」や、この土地に昔からある「レクレオ」など、国内の品種も育て、日本へ輸出している。カカオも作り、古い家は宿にした。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "アシエンダ・エル・レクレオの公式サイト",
+        "url": "https://elrecreoestate.com/",
+        "fields": ["nameOriginal", "country", "varietyIds", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

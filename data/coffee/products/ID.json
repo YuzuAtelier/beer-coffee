@@ -1,0 +1,79 @@
+[
+  {
+    "id": "coffee-id-padamaran",
+    "nameJa": "パダマラン農園",
+    "nameOriginal": "Pedamaran",
+    "aliases": ["トアルコ トラジャ", "Toarco Toraja"],
+    "country": "ID",
+    "originIds": ["origin-id-toraja"],
+    "altitudeM": { "min": 1000, "max": 1800 },
+    "varietyIds": [],
+    "processIds": [],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://www.keycoffee.co.jp/toarcotoraja/about.html",
+    "descriptionJa": "キーコーヒーがスラウェシ島の山の中に持つ、直営の農園。銘柄「トアルコ トラジャ」の豆を作っていて、530haに約35万本の木を育てる。実が赤くなる7月ごろから2か月ほどは、約500人を雇って摘み取る。ここでとれるのは、この銘柄全体の20%。残りは周りの農家などから買い、苗木を無償で配って育て方も伝えている。2016年からは、国際的な品種の栽培試験にも加わる。標高は、周りの農家の畑も合わせた数字。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "キーコーヒー「トアルコ トラジャとは」",
+        "url": "https://www.keycoffee.co.jp/toarcotoraja/about.html",
+        "fields": ["nameJa", "country", "originIds", "altitudeM", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "トアルコ・ジャヤの公式サイト「History」",
+        "url": "https://toarco.com/history/",
+        "fields": ["nameOriginal", "country", "originIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-id-munduk-moding",
+    "nameJa": "ムンドゥック・モディン農園",
+    "nameOriginal": "Munduk Moding Plantation",
+    "aliases": ["Munduk Coffee"],
+    "country": "ID",
+    "originIds": [],
+    "altitudeM": null,
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": 2007,
+    "officialUrl": "https://mundukmodingplantation.com/",
+    "descriptionJa": "バリ島北部の丘にある、宿を営む有機栽培の農園。2007年に、使われなくなった5haのコーヒー畑から始まった。標高は約1,200m。まわりの村は、1980年代まで島で特に多くのコーヒーを作っていたが、1990年代の値下がりで、多くの農家がやめてしまった。農園は、近くの農家と有機のコーヒー作りをよみがえらせようとしている。木陰を作る木は、水をため、雨で土が流れるのも防ぐ。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ムンドゥック・モディン農園の公式サイト",
+        "url": "https://mundukmodingplantation.com/",
+        "fields": ["nameOriginal", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ムンドゥック・モディン農園の公式サイト「Our Story」",
+        "url": "https://mundukmodingplantation.com/our-story/",
+        "fields": ["nameOriginal", "country", "foundedYear", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ムンドゥック・モディン農園の公式サイト「Munduk Coffee」",
+        "url": "https://mundukmodingplantation.com/munduk-coffee/",
+        "fields": ["varietyIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

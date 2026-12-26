@@ -1,0 +1,44 @@
+[
+  {
+    "id": "coffee-zm-mubuyu",
+    "nameJa": "ムブユ農園",
+    "nameOriginal": "Mubuyu Farm",
+    "aliases": ["Munali Coffee", "ムナリ・コーヒー"],
+    "country": "ZM",
+    "originIds": [],
+    "altitudeM": { "min": 1108, "max": 1108 },
+    "varietyIds": ["species-arabica"],
+    "processIds": ["process-washed"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://www.munalicoffee.com/",
+    "descriptionJa": "ザンビアの首都ルサカの南80km、ムナリの丘のふもとにある家族の農園。オランダから来た創業者とデンマーク出身の妻が、1971年に小麦や大豆の畑として始め、のちにコーヒーを加えた。畑は30ha。4月から9月の乾いた季節に、赤く熟した実だけを手で摘み、水で洗って日なたで乾かす。丘の名前は、探検家で宣教師のリビングストンにちなむ。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ムブユ農園の公式サイト",
+        "url": "https://www.munalicoffee.com/",
+        "fields": ["nameOriginal", "altitudeM", "varietyIds", "processIds", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ムブユ農園の公式サイト「Mubuyu Farm」",
+        "url": "https://www.munalicoffee.com/mubuyu-farm/",
+        "fields": ["nameOriginal", "country", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ムブユ農園の公式サイト「Our Coffee」",
+        "url": "https://www.munalicoffee.com/our-coffee/",
+        "fields": ["processIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

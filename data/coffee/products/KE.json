@@ -1,0 +1,156 @@
+[
+  {
+    "id": "coffee-ke-tatu",
+    "nameJa": "タトゥ・コーヒー",
+    "nameOriginal": "Tatu Coffee",
+    "aliases": [],
+    "country": "KE",
+    "originIds": ["origin-ke-kiambu"],
+    "altitudeM": null,
+    "varietyIds": ["variety-sl28", "variety-sl34", "variety-ruiru-11", "variety-batian", "variety-k7"],
+    "processIds": ["process-washed"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://tatucoffee.com/",
+    "descriptionJa": "ナイロビの北、キアンブに6つの農園を持つ会社。この土地のコーヒー作りは100年を超え、国内で最も大きい作り手だという。農園の1つエアガッズは、1900年代の初めに宣教師が開いた。2008年からは、アフリカで新しい町を作る会社レンデバーが持ち主となり、農園のとなりでは「タトゥ・シティ」の開発が進む。それでも名前のもとになった農園では、今もコーヒーを育てている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "タトゥ・コーヒーの公式サイト",
+        "url": "https://tatucoffee.com/",
+        "fields": ["nameOriginal", "country", "originIds", "varietyIds", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "タトゥ・コーヒーの公式サイト「Authentic Legacy」",
+        "url": "https://tatucoffee.com/authentic-legacy/",
+        "fields": ["country", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "タトゥ・コーヒーの公式サイト「Single Origin Green Coffee」",
+        "url": "https://tatucoffee.com/single-origin-green-coffee/",
+        "fields": ["varietyIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "タトゥ・コーヒーの公式サイト「Cultivating and Processing」",
+        "url": "https://tatucoffee.com/cultivating-and-processing/",
+        "fields": ["processIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-ke-karunguru",
+    "nameJa": "カルングル農園",
+    "nameOriginal": "Karunguru Coffee Estate",
+    "aliases": [],
+    "country": "KE",
+    "originIds": ["origin-ke-kiambu"],
+    "altitudeM": { "min": 1500, "max": null },
+    "varietyIds": ["variety-sl28"],
+    "processIds": [],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": 1928,
+    "officialUrl": "https://karunguruestate.com/",
+    "descriptionJa": "キアンブの赤い土の丘にある農園。1920年代の初めに、ニュージーランドから来た元兵士グラスフォードが「ザ・リッジ」の名で開き、農園は自分たちの歴史を1928年から数えている。1974年に今の一家が受け継ぎ、野菜などの栽培にも広げた。広さは300エーカー(約120ha)。昔からのSL28の木を残しながら、病気に強い品種も加えた。たくさんの農家の豆を混ぜず、すべてこの農園の中で育て、皮をむき、発酵させて乾かす。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "カルングル農園の公式サイト",
+        "url": "https://karunguruestate.com/",
+        "fields": ["nameOriginal", "country", "originIds", "varietyIds", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "カルングル農園の公式サイト「About」",
+        "url": "https://karunguruestate.com/about/",
+        "fields": ["nameOriginal", "country", "altitudeM", "foundedYear", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-ke-fairview",
+    "nameJa": "フェアビュー農園",
+    "nameOriginal": "Fairview Coffee Estate",
+    "aliases": [],
+    "country": "KE",
+    "originIds": ["origin-ke-kiambu"],
+    "altitudeM": { "min": 1750, "max": 1750 },
+    "varietyIds": ["variety-sl28"],
+    "processIds": ["process-washed"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": 1909,
+    "officialUrl": "https://fairviewestate.co.ke/",
+    "descriptionJa": "ナイロビの近く、キアンブにある農園。1900年代の初めから続き、今は約100エーカー(約40ha)にコーヒーを植えている。畑には、高地のわき水を集めたリアラ川の水を引く。熟した実だけを手で選んで摘み、水洗式で仕上げ、焙煎も農園の中で行う。コーヒーの育て方や加工を、案内を受けながら見て回れ、実を摘んだり、焙煎を習ったりもできる。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "フェアビュー農園の公式サイト",
+        "url": "https://fairviewestate.co.ke/",
+        "fields": ["nameOriginal", "country", "originIds", "altitudeM", "varietyIds", "processIds", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "フェアビュー農園の公式サイト「About」",
+        "url": "https://fairviewestate.co.ke/about-2/",
+        "fields": ["nameOriginal", "country", "foundedYear", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-ke-sasini",
+    "nameJa": "サシニ",
+    "nameOriginal": "Sasini",
+    "aliases": [],
+    "country": "KE",
+    "originIds": ["origin-ke-kiambu"],
+    "altitudeM": null,
+    "varietyIds": ["variety-sl28", "variety-k7", "variety-blue-mountain", "variety-ruiru-11", "variety-geisha"],
+    "processIds": ["process-washed"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": 1952,
+    "officialUrl": "https://sasini.co.ke/",
+    "descriptionJa": "コーヒーのほか、紅茶やアボカド、マカダミアも作る会社。1952年に、キアンブの1つのコーヒー農園から始まり、1959年に、近くの3つを買い足した。今は6つの農園を持ち、どこも自分の水洗式の加工場を備える。畑の広さは、公式サイトの中でも775haと710haに分かれている。豆の多くは、ヨーロッパやアジア、アメリカの焙煎所や商社へ直接送る。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "サシニの公式サイト",
+        "url": "https://sasini.co.ke/",
+        "fields": ["nameOriginal", "country", "originIds", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "サシニの公式サイト「Coffee Operations」",
+        "url": "https://sasini.co.ke/coffee-operations/",
+        "fields": ["country", "originIds", "varietyIds", "processIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

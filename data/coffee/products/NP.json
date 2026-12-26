@@ -1,0 +1,79 @@
+[
+  {
+    "id": "coffee-np-greenland",
+    "nameJa": "グリーンランド有機農園",
+    "nameOriginal": "Greenland Organic Farm",
+    "aliases": ["Himalayan Arabica", "ヒマラヤン・アラビカ"],
+    "country": "NP",
+    "originIds": [],
+    "altitudeM": { "min": 1100, "max": 1690 },
+    "varietyIds": ["variety-bourbon", "variety-pacamara"],
+    "processIds": ["process-washed", "process-natural", "process-honey"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://himalayanarabica.com/",
+    "descriptionJa": "カトマンズの南東、カブレ郡にある2つの農園。1つは標高1,690mの丘の上で、ネパールでいちばん高い農園だろうという。もう1つは1,100〜1,300mにある。協同組合を土台にした作り手で、カブレ、ラムジュン、カスキの3つの郡の465戸の農家と一緒に栽培する。1,200m以上で育った豆だけを選び、「ヒマラヤン・アラビカ」の名で出す。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "グリーンランド有機農園の公式サイト",
+        "url": "https://himalayanarabica.com/",
+        "fields": ["nameOriginal", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "グリーンランド有機農園の公式サイト「About」",
+        "url": "https://himalayanarabica.com/about/",
+        "fields": ["nameOriginal", "country", "altitudeM", "varietyIds", "processIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-np-lekali",
+    "nameJa": "レカリ・コーヒー農園",
+    "nameOriginal": "Lekali Coffee Estate",
+    "aliases": [],
+    "country": "NP",
+    "originIds": [],
+    "altitudeM": { "min": 1300, "max": 1600 },
+    "varietyIds": ["species-arabica"],
+    "processIds": ["process-washed"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://www.lekalicoffee.com/",
+    "descriptionJa": "カトマンズの北40km、ガネッシュ・ヒマールのふもとの村にあるシェルパの一家の農園。名前は「高地」や「山」という意味。長く旅行の仕事をしてきた父と、外国から帰った息子が、畑を歩いて地元の農家の話を聞くところから始めた。苗は自分たちで育て、2万本以上を植えた。化学肥料などを使わない有機栽培で、摘んだ実の加工も同じ村で行う。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "レカリ・コーヒー農園の公式サイト「Our Story」",
+        "url": "https://www.lekalicoffee.com/our-story",
+        "fields": ["nameOriginal", "country", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "レカリ・コーヒー農園の公式サイト「Growing and Processing」",
+        "url": "https://www.lekalicoffee.com/growing-and-processing",
+        "fields": ["varietyIds", "processIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "レカリ・コーヒー農園の公式サイト「Lekali Beans」",
+        "url": "https://www.lekalicoffee.com/lekali-beans",
+        "fields": ["country", "altitudeM", "varietyIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

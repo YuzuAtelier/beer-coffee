@@ -1,0 +1,121 @@
+[
+  {
+    "id": "coffee-jp-matayoshi",
+    "nameJa": "又吉コーヒー園",
+    "nameOriginal": "又吉コーヒー園",
+    "aliases": ["MATAYOSHI COFFEE FARM"],
+    "country": "JP",
+    "originIds": ["origin-jp-okinawa-honto"],
+    "altitudeM": null,
+    "varietyIds": [],
+    "processIds": [],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://www.matayoshicoffee.jp/",
+    "descriptionJa": "沖縄本島の北部、東村にある農園。東京ドーム2つ分ほどの土地で、コーヒーとマンゴーを育てる。台風に負けない育て方を何度も試し、夏の強い日ざしは、網を張った畑でやわらげる。農薬は使わない。2025年4月には、国内で4例目となる「Q認証」を82.67点で受けた。11月から4月には、実を摘んで焙煎するまでを体験でき、宿やキャンプ場もある。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "又吉コーヒー園の公式サイト",
+        "url": "https://www.matayoshicoffee.jp/",
+        "fields": ["nameOriginal", "nameJa", "country", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "又吉コーヒー園の公式サイト「会社案内」",
+        "url": "https://www.matayoshicoffee.jp/company.html",
+        "fields": ["nameOriginal", "nameJa", "country", "originIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "又吉コーヒー園の公式サイト「農園のご案内」",
+        "url": "https://www.matayoshicoffee.jp/farm.html",
+        "fields": ["nameOriginal", "nameJa", "country", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-jp-nakayama",
+    "nameJa": "中山コーヒー園",
+    "nameOriginal": "中山コーヒー園",
+    "aliases": [],
+    "country": "JP",
+    "originIds": ["origin-jp-okinawa-honto"],
+    "altitudeM": null,
+    "varietyIds": [],
+    "processIds": [],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://nakayama-coffee.com/",
+    "descriptionJa": "沖縄県名護市、やんばるの山の中にある農園。300本の苗から始まった。シダや大きなヒカゲヘゴが茂る森の、斜面と谷間を畑にし、風をさえぎる林も整えて、台風の害を受けにくくしている。農薬はまったく使わない。11月の終わりから4月の終わりごろまでは、摘んだ実を自分で豆にして焙煎し、1杯をいれるまでを体験できる。ハーブ園もあわせて営む。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "中山コーヒー園の公式サイト",
+        "url": "https://nakayama-coffee.com/",
+        "fields": ["nameOriginal", "nameJa", "country", "originIds", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "中山コーヒー園の公式サイト「収穫と焙煎の体験」",
+        "url": "https://nakayama-coffee.com/user_data/discover",
+        "fields": ["nameOriginal", "nameJa", "country", "originIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-jp-nose",
+    "nameJa": "ノセズ・ファームガーデン",
+    "nameOriginal": "Nose's FarmGarden",
+    "aliases": [],
+    "country": "JP",
+    "originIds": ["origin-jp-ogasawara"],
+    "altitudeM": null,
+    "varietyIds": [],
+    "processIds": [],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://www.nosefarm.com/",
+    "descriptionJa": "小笠原諸島の父島にある農園。先祖は明治の初めに島へ渡り、畑を開いた。戦争で島を離れ、返還のあとに戻った園主が、ジャングルになっていた畑を立て直した。畑のあとには、先祖が残したコーヒーの木が、自分で種を落として生き続けていた。その種を集めて苗を育て、今の畑にした。実は10月ごろから摘み始め、日に干して仕上げる。豆の販売は、しばらく休んでいる。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ノセズ・ファームガーデンの公式サイト",
+        "url": "https://www.nosefarm.com/",
+        "fields": ["nameOriginal", "country", "originIds", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ノセズ・ファームガーデンの公式サイト「Coffee」",
+        "url": "https://www.nosefarm.com/coffee",
+        "fields": ["originIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ノセズ・ファームガーデンの公式サイト「History」",
+        "url": "https://www.nosefarm.com/history",
+        "fields": ["nameOriginal", "country", "originIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

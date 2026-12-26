@@ -249,7 +249,7 @@ const KINDS = {
   region:  { side: 'coffee', label: '主要産地', coverage: 'coffee.regions' },
   variety: { side: 'coffee', label: '品種', coverage: 'coffee.varieties' },
   process: { side: 'coffee', label: '精製方法', coverage: 'coffee.processes' },
-  coffee:  { side: 'coffee', label: 'コーヒーの銘柄' },
+  coffee:  { side: 'coffee', label: 'コーヒーの農園', coverage: 'coffee.products' },
 };
 const FILE_TYPES = [
   [/beer\/styles\.json$/, 'style'], [/beer\/breweries\//, 'brewery'], [/beer\/products\//, 'beer'],
@@ -327,6 +327,7 @@ async function load() {
     if (x.type === 'variety') for (const id of x.parentIds) push(rel.children, id, x);
     if (x.type === 'beer') for (const id of [x.breweryId, x.styleId]) if (id) push(rel.beers, id, x);
     if (x.type === 'coffee') for (const id of [...x.originIds, ...x.varietyIds, ...x.processIds]) push(rel.coffees, id, x);
+    if (x.type === 'coffee' && DB.countryItem.has(x.country)) push(rel.coffees, DB.countryItem.get(x.country).id, x);
   }
   for (const x of DB.items) {
     x.countries = countriesOf(x);
@@ -655,7 +656,7 @@ const DETAIL = {
     row('等級の付け方', text(x.gradingJa)), row('歴史と背景', text(x.historyJa)),
     x.kind === 'country' ? row('この国の産地', linkList(DB.rel.regions.get(x.country) ?? []) || NONE_YET) : '',
     x.kind === 'country' && inCountry(x.country, 'beer').length ? row('この国のビール', `<a href="${countryLink(x.country)}">${num(inCountry(x.country, 'beer').length)}件を見る</a>`) : '',
-    DB.rel.coffees.has(x.id) ? row('銘柄', linkList(DB.rel.coffees.get(x.id))) : '',
+    DB.rel.coffees.has(x.id) ? row(x.kind === 'country' ? 'この国の農園' : 'この産地の農園', linkList(DB.rel.coffees.get(x.id))) : '',
   ],
   variety: (x) => {
     const used = DB.rel.origins.get(x.id) ?? [], children = DB.rel.children.get(x.id) ?? [];
@@ -667,6 +668,7 @@ const DETAIL = {
       children.length ? row('この品種から生まれた品種', linkList(children)) : '',
       row('主な栽培国(図鑑に載っている国から)', linkList(used.filter((o) => o.kind === 'country')) || NONE_YET),
       used.some((o) => o.kind === 'region') ? row('育てている主な産地', linkList(used.filter((o) => o.kind === 'region'))) : '',
+      DB.rel.coffees.has(x.id) ? row('育てている農園', linkList(DB.rel.coffees.get(x.id))) : '',
     ];
   },
   process: (x) => {
@@ -675,11 +677,14 @@ const DETAIL = {
       row('工程', text(x.stepsJa)), row('味への影響', text(x.effectJa)),
       row('よく使われる国(図鑑に載っている国から)', linkList(used.filter((o) => o.kind === 'country')) || NONE_YET),
       used.some((o) => o.kind === 'region') ? row('使っている主な産地', linkList(used.filter((o) => o.kind === 'region'))) : '',
+      DB.rel.coffees.has(x.id) ? row('使っている農園', linkList(DB.rel.coffees.get(x.id))) : '',
     ];
   },
   coffee: (x) => [
-    row('国', countryLinks([x.country])), row('産地', linkList(items(x.originIds))), row('品種', linkList(items(x.varietyIds))), row('精製方法', linkList(items(x.processIds))), row('等級', text(x.gradeJa)),
-    row('風味の図', taste(x.flavor, ['acidity', 'bitter', 'sweet', 'body', 'aroma'])), row('おすすめの焙煎度', (x.roast ?? []).map((r) => ROAST[r]).join('、')), row('説明と背景', text(x.descriptionJa)),
+    row('国', countryLinks([x.country])), row('産地', linkList(items(x.originIds))), row('標高', bar(x.altitudeM, 'm', ALT_TOP)), row('品種', linkList(items(x.varietyIds))), row('精製方法', linkList(items(x.processIds))),
+    row('始まった年', x.foundedYear ? `${x.foundedYear}年` : ''), row('説明と背景', text(x.descriptionJa)), row('公式サイト', x.officialUrl ? outside(x.officialUrl, x.officialUrl) : ''),
+    // 等級、風味、焙煎度は豆ごとに違うので、わかるときだけ出す
+    x.gradeJa ? row('等級', text(x.gradeJa)) : '', x.flavor ? row('風味の図', taste(x.flavor, ['acidity', 'bitter', 'sweet', 'body', 'aroma'])) : '', x.roast.length ? row('おすすめの焙煎度', x.roast.map((r) => ROAST[r]).join('、')) : '',
   ],
 };
 // リンクに決まりがあるサイト。UCCと共同通信PRワイヤーは先に連絡するよう求め、ワドワースは商標の許可が条件、プルゼニュスキー・プラズドロイは無断のリンクを断っているので、名前だけを出す。ドトールはトップページにつなぐ
@@ -1102,7 +1107,7 @@ function renderCoverage() {
   view.innerHTML = `${BACK}<h1 class="brand" tabindex="-1">収録状況</h1>
     <div class="notice"><p><span class="value">${num(done(total))}件</span> / 対象 ${num(total.all)}件(${percent(done(total), total.all)})</p>${stack(total)}<p class="small muted">${tallyText(total)}</p></div>
     <section><h2>分野別</h2><ul class="menu">${kinds.map((kind) => { const n = tally(targetsOf(kind).targets); return `<li data-side="${KINDS[kind].side}"><a href="#/coverage/${kind}"><span><b>${KINDS[kind].label}</b>${stack(n)}<span class="small muted">${num(done(n))} / ${num(n.all)}件(${percent(done(n), n.all)})</span></span><i class="arrow"></i></a></li>`; }).join('')}</ul>
-      <p class="small muted" style="margin-top:.5rem">醸造所は、銘柄と一緒に載せています(${num(breweries)}件)。コーヒーの銘柄は、これから加えます。</p></section>
+      <p class="small muted" style="margin-top:.5rem">醸造所は、銘柄と一緒に載せています(${num(breweries)}件)。コーヒーの農園は、公式サイトで確かめられたものから、少しずつ加えています。</p></section>
     <section><h2>国別</h2><ul class="menu"><li><a href="#/coverage/countries"><span><b>国ごとの件数</b><span class="small muted">${num(allCountries().length)}か国・地域</span></span><i class="arrow"></i></a></li></ul></section>
     <section class="prose"><h2>言葉の意味</h2><div class="notice small"><p><b>対象</b> 資料を調べて作った、図鑑に載せたい名前の一覧です。世界のすべてではなく、これからも増えます。</p><p><b>登録済み</b> 出典で事実を確かめて、図鑑に載せています。</p><p><b>要確認</b> 図鑑に載せていますが、出典がまだ足りません。</p><p><b>未確認</b> 名前だけがわかっていて、内容はまだ調べていません。</p></div></section>`;
   bindBack('#/menu');

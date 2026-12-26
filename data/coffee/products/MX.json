@@ -1,0 +1,72 @@
+[
+  {
+    "id": "coffee-mx-hamburgo",
+    "nameJa": "フィンカ・ハンブルゴ",
+    "nameOriginal": "Finca Hamburgo",
+    "aliases": [],
+    "country": "MX",
+    "originIds": ["origin-mx-chiapas"],
+    "altitudeM": null,
+    "varietyIds": [],
+    "processIds": [],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": 1888,
+    "officialUrl": "https://fincahamburgo.com/",
+    "descriptionJa": "チアパス州ソコヌスコ地方の山にある農園。1888年に、ドイツから来たアルトゥール・エーデルマンが、政府の招きに応じて始めた。第二次世界大戦のときは国に土地を取り上げられ、7年後に、買い戻してやり直した。1989年の値下がりも乗り越え、今はエーデルマン家の5代目までが営む。ホテルや農園の歴史の展示があり、畑から焙煎までを見て回れる。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "フィンカ・ハンブルゴの公式サイト",
+        "url": "https://fincahamburgo.com/",
+        "fields": ["nameOriginal", "country", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "フィンカ・ハンブルゴの公式サイト「Historia」",
+        "url": "https://fincahamburgo.com/historia/",
+        "fields": ["nameOriginal", "country", "originIds", "foundedYear", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "フィンカ・ハンブルゴの公式サイト「Tour Vive el Café」",
+        "url": "https://fincahamburgo.com/actividades/tour-vive-el-cafe/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-mx-el-oriente",
+    "nameJa": "フィンカ・エル・オリエンテ",
+    "nameOriginal": "Finca El Oriente",
+    "aliases": [],
+    "country": "MX",
+    "originIds": ["origin-mx-chiapas"],
+    "altitudeM": { "min": 810, "max": 1060 },
+    "varietyIds": ["variety-bourbon", "variety-mundo-novo", "variety-caturra", "variety-sarchimor", "variety-marsellesa"],
+    "processIds": [],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": 1963,
+    "officialUrl": "https://fincaeloriente.com/",
+    "descriptionJa": "タカナ山とタフムルコ山、2つの火山を望む120haの農園。1963年に始まった。スペイン語で「東」という意味の名前で、2つの山の間から昇る朝日にちなむ。ドイツから来た一家と、九州にルーツのあるヤマサキ家が結婚で結ばれ、農園のしるしには漢字の「東」を使う。14の区画には30年以上たつ古い木も残し、病気に強い品種へ少しずつ植え替えている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "フィンカ・エル・オリエンテの公式サイト",
+        "url": "https://fincaeloriente.com/",
+        "fields": ["nameOriginal", "country", "originIds", "altitudeM", "varietyIds", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

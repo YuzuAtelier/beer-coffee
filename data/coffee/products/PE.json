@@ -1,0 +1,51 @@
+[
+  {
+    "id": "coffee-pe-rosenheim",
+    "nameJa": "フィンカ・ローゼンハイム",
+    "nameOriginal": "Finca Rosenheim",
+    "aliases": [],
+    "country": "PE",
+    "originIds": ["origin-pe-villa-rica"],
+    "altitudeM": null,
+    "varietyIds": ["variety-catimor", "variety-caturra", "variety-colombia", "variety-bourbon", "variety-typica"],
+    "processIds": ["process-washed"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://en.fincarosenheim.com/",
+    "descriptionJa": "ペルー中部、ビジャ・リカの町から2kmの所にある家族の農園。広さは40haで、標高は5,300フィート(約1,620m)。摘んだ実は農園の中で仕上げる。ふだんは5つの品種を混ぜるが、品種や作り方の違いがわかるように、少量だけ分けた豆も作り始めた。コーヒーの花から集めたはちみつも売る。宿があり、5月から9月の収穫の時期には、実を摘んで洗い、乾かすところを見られる。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "フィンカ・ローゼンハイムの公式サイト",
+        "url": "https://en.fincarosenheim.com/",
+        "fields": ["nameOriginal", "country", "originIds", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "フィンカ・ローゼンハイムの公式サイト「Café」",
+        "url": "https://en.fincarosenheim.com/cafe",
+        "fields": ["varietyIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "フィンカ・ローゼンハイムの公式サイト「Finca」",
+        "url": "https://en.fincarosenheim.com/finca",
+        "fields": ["originIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "フィンカ・ローゼンハイムの公式サイト「Microlotes」",
+        "url": "https://en.fincarosenheim.com/microlotes",
+        "fields": ["processIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

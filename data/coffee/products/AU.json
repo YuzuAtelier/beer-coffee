@@ -1,0 +1,149 @@
+[
+  {
+    "id": "coffee-au-skybury",
+    "nameJa": "スカイバリー",
+    "nameOriginal": "Skybury",
+    "aliases": ["Skybury Coffee", "Skybury Farms"],
+    "country": "AU",
+    "originIds": ["origin-au-tropical-north-queensland"],
+    "altitudeM": null,
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": 1987,
+    "officialUrl": "https://skybury.com.au/",
+    "descriptionJa": "クイーンズランド州北部、マリーバの近くにある家族の農園。ジンバブエで育ったイアン・マクラフリンが、妻のマリオンと1987年にオーストラリアへ移り、その年に始めた。コーヒーのすぐ横にパパイアを植え、暑い時期はその木陰でコーヒーを守る。畑の水は、南の高原にあるティナルー湖から引く。生豆は年に約40トン。パパイアの産出も多く、農園の見学もできる。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "スカイバリーの公式サイト「Our Story」",
+        "url": "https://skybury.com.au/pages/our-story",
+        "fields": ["nameOriginal", "country", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "スカイバリーの公式サイト「FAQs」",
+        "url": "https://skybury.com.au/pages/faqs",
+        "fields": ["varietyIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "スカイバリーの公式サイト「Media」",
+        "url": "https://skybury.com.au/pages/media",
+        "fields": ["originIds", "foundedYear", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-au-mackellar",
+    "nameJa": "マッケラー・レンジ・コーヒー",
+    "nameOriginal": "Mackellar Range Coffee",
+    "aliases": [],
+    "country": "AU",
+    "originIds": ["origin-au-northern-new-south-wales-south-east-queensland"],
+    "altitudeM": null,
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://mackellarcoffee.com.au/",
+    "descriptionJa": "ニューサウスウェールズ州北部、海辺の町バイロンベイから70km内陸に入ったホガース・レンジの農園。2000年に家族の農場の一部を買った夫婦が、新しい仕事としてコーヒーを植え始めた。実は手と機械で収穫し、日なたで乾かす。農薬は使わず、加工にも化学薬品を使わない。焙煎は週に2回、注文を受けた分だけ行う。標高は、公式サイトのページによって約215mと250mに分かれている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "マッケラー・レンジ・コーヒーの公式サイト",
+        "url": "https://mackellarcoffee.com.au/",
+        "fields": ["nameOriginal", "country", "originIds", "varietyIds", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "マッケラー・レンジ・コーヒーの公式サイト「Our Story」",
+        "url": "https://mackellarcoffee.com.au/our-story/",
+        "fields": ["country", "varietyIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-au-kahawa",
+    "nameJa": "カハワ農園",
+    "nameOriginal": "Kahawa Estate",
+    "aliases": [],
+    "country": "AU",
+    "originIds": ["origin-au-northern-new-south-wales-south-east-queensland"],
+    "altitudeM": null,
+    "varietyIds": ["variety-k7"],
+    "processIds": ["process-washed", "process-natural"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": 2004,
+    "officialUrl": "https://kahawaestate.com.au/",
+    "descriptionJa": "バイロンベイの内陸、アルストンビル高原にある家族の農園。2004年に別の一家が開き、アフリカにゆかりのある今の園主が受け継いだ。名前の「カハワ」は、東アフリカのスワヒリ語でコーヒーのこと。品種もケニア生まれのK7だけを育てる。木を生け垣のように並べ、その上をまたいで進む機械で、熟した実だけを落として集める。農薬は使わない。焙煎も農園の中で、週に1回行う。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "カハワ農園の公式サイト「About」",
+        "url": "https://kahawaestate.com.au/about",
+        "fields": ["nameOriginal", "country", "originIds", "varietyIds", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "カハワ農園の公式サイト「Coffee Process」",
+        "url": "https://kahawaestate.com.au/coffee-process",
+        "fields": ["processIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-au-howe",
+    "nameJa": "ハウ・ファーミング",
+    "nameOriginal": "Howe Farming",
+    "aliases": [],
+    "country": "AU",
+    "originIds": ["origin-au-tropical-north-queensland"],
+    "altitudeM": { "min": 550, "max": null },
+    "varietyIds": ["species-arabica"],
+    "processIds": ["process-washed"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://www.howefarms.com/",
+    "descriptionJa": "クイーンズランド州北部、アサートン高原にいくつもの農場を持つ家族の会社。1950年代の初めに、たばこと野菜を育て始め、のちにアボカド、ピーナッツ、バナナと広げて、2000年にコーヒーを植えた。畑は標高550mより上にある。8月から9月に機械で収穫し、水につけてから皮とぬめりを取り、豆だけを乾燥機へ送る。生豆のまま、国内の焙煎所に売っている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ハウ・ファーミングの公式サイト",
+        "url": "https://www.howefarms.com/",
+        "fields": ["nameOriginal", "country", "originIds", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ハウ・ファーミングの公式サイト「Coffee With Altitude」",
+        "url": "https://www.howefarms.com/coffee-with-altitude/",
+        "fields": ["altitudeM", "varietyIds", "processIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "coffee-pg-sigri",
+    "nameJa": "シグリ",
+    "nameOriginal": "Sigri Estate",
+    "aliases": [],
+    "country": "PG",
+    "originIds": [],
+    "altitudeM": null,
+    "varietyIds": ["species-arabica"],
+    "processIds": ["process-washed"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://sigricoffee.com/",
+    "descriptionJa": "パプアニューギニアの西ハイランド、ワギ渓谷にある農園。広さは約750haで、国内で最も大きいコーヒー農園だという。標高は5,000フィート(約1,520m)以上。2種類の木で日陰を作り、90種を超える地元の鳥がすむ。摘んだ実は3日間、24時間ごとに洗いながら発酵させ、さらに1日、水に沈める。それから21日以上かけて、日なたで乾かす。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "シグリの公式サイト",
+        "url": "https://sigricoffee.com/",
+        "fields": ["nameOriginal", "country", "varietyIds", "processIds", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

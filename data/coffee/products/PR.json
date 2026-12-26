@@ -1,0 +1,72 @@
+[
+  {
+    "id": "coffee-pr-lucero",
+    "nameJa": "カフェ・ルセロ",
+    "nameOriginal": "Café Lucero",
+    "aliases": [],
+    "country": "PR",
+    "originIds": [],
+    "altitudeM": null,
+    "varietyIds": [],
+    "processIds": [],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://www.cafelucero.com/",
+    "descriptionJa": "プエルトリコ南部、ポンセの山にある農園。場所は、アドフンタスとハユヤの町に近いサン・パトリシオ。216エーカー(約87ha)の土地に、コーヒーとかんきつの木を植えている。標高は約2,500フィート(約760m)で、質の良い豆を作るのに向いた高さだという。2009年には、土や水を守る取り組みがアメリカの農務省の部局に認められ、南部地区のその年の農家に選ばれた。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "カフェ・ルセロの公式サイト",
+        "url": "https://www.cafelucero.com/",
+        "fields": ["nameOriginal", "country", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "カフェ・ルセロの公式サイト「About Us」",
+        "url": "https://www.cafelucero.com/about-us",
+        "fields": ["nameOriginal", "country", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-pr-luz-de-luna",
+    "nameJa": "アシエンダ・ルス・デ・ルナ",
+    "nameOriginal": "Hacienda Luz de Luna",
+    "aliases": [],
+    "country": "PR",
+    "originIds": [],
+    "altitudeM": null,
+    "varietyIds": [],
+    "processIds": [],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://haciendaluzdeluna.com/",
+    "descriptionJa": "山あいの町アドフンタスにある、1887年からのコーヒー農園。町を訪ねた夫婦が、祖父母の家によく似た古い建物にひかれて移り住み、1991年に直して今の名前を付けた。コーヒーのほか、かんきつやバナナの仲間も育てる。農園や庭を案内し、家の歴史を語り、そのあとに料理を出す店を営んでいて、2012年からは自分の農園のコーヒーを焙煎して売っている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "アシエンダ・ルス・デ・ルナの公式サイト",
+        "url": "https://haciendaluzdeluna.com/",
+        "fields": ["nameOriginal", "country", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "アシエンダ・ルス・デ・ルナの公式サイト「Quiénes somos」",
+        "url": "https://haciendaluzdeluna.com/pages/quienes.html",
+        "fields": ["nameOriginal", "country", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

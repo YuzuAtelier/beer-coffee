@@ -1,0 +1,51 @@
+[
+  {
+    "id": "coffee-za-beaver-creek",
+    "nameJa": "ビーバー・クリーク農園",
+    "nameOriginal": "Beaver Creek Coffee Estate",
+    "aliases": [],
+    "country": "ZA",
+    "originIds": [],
+    "altitudeM": null,
+    "varietyIds": ["variety-sl28", "variety-catuai"],
+    "processIds": ["process-washed"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://beavercreek.co.za/",
+    "descriptionJa": "南アフリカのクワズール・ナタール州、海に近いポート・エドワードにある農園。家族3世代で営む。世界で最も南にあるコーヒー農園だと名乗っている。SL28とカトゥアイ、さび病に強い「F6」の3つを植え、品種ごとに分けて摘む。収穫は5月から9月。皮をむいて発酵させた豆を棚で日に干し、半年ほど休ませてから殻を取る。農園の中で焙煎し、店と見学の案内もある。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ビーバー・クリーク農園の公式サイト",
+        "url": "https://beavercreek.co.za/",
+        "fields": ["nameOriginal", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ビーバー・クリーク農園の公式サイト「Story」",
+        "url": "https://beavercreek.co.za/story/",
+        "fields": ["nameOriginal", "country", "varietyIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ビーバー・クリーク農園の公式サイト「Coffee Estate」",
+        "url": "https://beavercreek.co.za/coffee-estate/",
+        "fields": ["country", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ビーバー・クリーク農園の公式サイト「Coffee Cultivars」",
+        "url": "https://beavercreek.co.za/coffee-cultivars/",
+        "fields": ["varietyIds", "processIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

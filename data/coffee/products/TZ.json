@@ -1,0 +1,149 @@
+[
+  {
+    "id": "coffee-tz-acacia-hills",
+    "nameJa": "アカシア・ヒルズ",
+    "nameOriginal": "Acacia Hills Coffee Estate",
+    "aliases": [],
+    "country": "TZ",
+    "originIds": [],
+    "altitudeM": null,
+    "varietyIds": ["variety-geisha", "variety-kents", "variety-pacamara", "variety-sl28", "variety-bourbon"],
+    "processIds": ["process-washed", "process-honey", "process-natural"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://acaciahillscoffee.com/",
+    "descriptionJa": "タンザニア北部、ンゴロンゴロの涼しい高地にある農園。標高は約1,900m。家がタンザニアでコーヒーを作ってきたレオン・クリスチャナキスとアイディーンが、荒れて手入れもされていなかった土地を2007年に買い、賞を受ける農園に育てた。森の木陰で、ゲイシャやケントなどを育てる。炭を土に混ぜるなど、土と森を守る方法も試していて、見学や学びの人も受け入れている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "アカシア・ヒルズの公式サイト",
+        "url": "https://acaciahillscoffee.com/",
+        "fields": ["nameOriginal", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "アカシア・ヒルズの公式サイト「Our Story」",
+        "url": "https://acaciahillscoffee.com/our-story",
+        "fields": ["nameOriginal", "country", "varietyIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "アカシア・ヒルズの公式サイト「Our Coffee」",
+        "url": "https://acaciahillscoffee.com/our-coffee",
+        "fields": ["country", "varietyIds", "processIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-tz-kongoni",
+    "nameJa": "コンゴニ農園",
+    "nameOriginal": "Kongoni Estate",
+    "aliases": ["Kiran Coffee Estate", "Kilimani Coffee Estate"],
+    "country": "TZ",
+    "originIds": [],
+    "altitudeM": { "min": 1600, "max": 1700 },
+    "varietyIds": ["variety-kents"],
+    "processIds": ["process-washed"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://www.kongoni.co.tz/",
+    "descriptionJa": "ンゴロンゴロの火口の外側の斜面にある、古い農園。1920年代にドイツ人がこのあたりでコーヒーを始め、第二次世界大戦のあと、小さな農園がまとめられた。インドの軍を退いた大佐が「コンゴニ」と名付け、今はアガルワル家が営む。約500エーカー(約200ha)の畑は、ほとんどがケント。皮をむいた豆を36時間発酵させてから洗い、2週間ほどかけて日なたで乾かす。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "コンゴニ農園の公式サイト",
+        "url": "https://www.kongoni.co.tz/",
+        "fields": ["nameOriginal", "country", "altitudeM", "varietyIds", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "コンゴニ農園の公式サイト「Our Farm」",
+        "url": "https://www.kongoni.co.tz/copy-of-our-farm",
+        "fields": ["processIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-tz-machare",
+    "nameJa": "マチャレ農園",
+    "nameOriginal": "Machare Coffee Estate",
+    "aliases": [],
+    "country": "TZ",
+    "originIds": ["origin-tz-kilimanjaro"],
+    "altitudeM": { "min": null, "max": 1550 },
+    "varietyIds": ["species-arabica"],
+    "processIds": ["process-washed", "process-anaerobic", "process-honey"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": 1998,
+    "officialUrl": "https://macharecoffee.com/",
+    "descriptionJa": "キリマンジャロの斜面にある有機栽培の農園。ドイツから移り住んだベンテ・ルター=メドックが、1998年に、国がコーヒー作りのために開放した土地で始めた。コーヒー作りの経験はまったくなかったという。236haのうち140haに、31万本を超える木を植えている。この地方でいちばん高い所にある農園で、北側は山の森に接する。水洗式のほか、空気を断つ発酵やハニーも試している。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "マチャレ農園の公式サイト「About」",
+        "url": "https://macharecoffee.com/en/about",
+        "fields": ["nameOriginal", "country", "originIds", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "マチャレ農園の公式サイト「Coffee Farm」",
+        "url": "https://macharecoffee.com/en/coffee-farm",
+        "fields": ["originIds", "altitudeM", "varietyIds", "processIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-tz-utengule",
+    "nameJa": "ウテングレ農園",
+    "nameOriginal": "Utengule Coffee Estate",
+    "aliases": [],
+    "country": "TZ",
+    "originIds": ["origin-tz-mbeya"],
+    "altitudeM": null,
+    "varietyIds": ["variety-bourbon"],
+    "processIds": ["process-washed"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": 1919,
+    "officialUrl": "https://www.utengule.com/",
+    "descriptionJa": "タンザニア南部、ムベヤ山地のふもとにある農園。1919年に栽培が始まり、1934年にスイスの一家が会社にした。1986年に今の家族が買い、設備を新しくしながら広げている。約300haのうち130haほどがコーヒーで、ブルボンの仲間を育てる。農園を流れる山の水は、乾いた季節に畑へまき、収穫のときは豆を洗うのに使う。大地溝帯を見渡す宿もある。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ウテングレ農園の公式サイト",
+        "url": "https://www.utengule.com/",
+        "fields": ["nameOriginal", "country", "processIds", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ウテングレ農園の公式サイト「Coffee Farm」",
+        "url": "https://www.utengule.com/coffee-farm",
+        "fields": ["originIds", "varietyIds", "processIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

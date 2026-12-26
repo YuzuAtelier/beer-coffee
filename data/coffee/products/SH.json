@@ -1,0 +1,37 @@
+[
+  {
+    "id": "coffee-sh-wranghams",
+    "nameJa": "ランガムズ",
+    "nameOriginal": "Wranghams",
+    "aliases": [],
+    "country": "SH",
+    "originIds": [],
+    "altitudeM": null,
+    "varietyIds": ["variety-bourbon"],
+    "processIds": ["process-washed"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://wranghams.com/",
+    "descriptionJa": "南大西洋の島、セントヘレナのサンディ・ベイにある小さな農園。建物は18世紀のもの。2014年に今の持ち主が買ったとき、茂みにおおわれたコーヒー畑が見つかった。生き残っていた約30本を切り戻し、その根元に生えていた苗を350本ほど植えて、畑を広げた。標高は約520m。島のコーヒーは、1733年にイエメンのモカから運ばれた種が始まりとされる。毎週の見学もある。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ランガムズの公式サイト",
+        "url": "https://wranghams.com/",
+        "fields": ["nameOriginal", "country", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ランガムズの公式サイト「Try Our Coffee」",
+        "url": "https://wranghams.com/try-our-coffee/",
+        "fields": ["country", "varietyIds", "processIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

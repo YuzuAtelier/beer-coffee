@@ -1,0 +1,37 @@
+[
+  {
+    "id": "coffee-mw-satemwa",
+    "nameJa": "サテムワ農園",
+    "nameOriginal": "Satemwa",
+    "aliases": [],
+    "country": "MW",
+    "originIds": [],
+    "altitudeM": { "min": 900, "max": 1000 },
+    "varietyIds": ["variety-geisha"],
+    "processIds": ["process-washed", "process-pulped-natural", "process-natural"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://www.satemwa.com/",
+    "descriptionJa": "マラウイ南部の高地にある、紅茶とコーヒーの農園。スコットランドの若者マクリーン・ケイが、1920年代の初めに、たばこ農家から土地を買って紅茶を植えた。今もケイ家が営む。コーヒーは1971年からで、畑は約45ha。畑の間に川沿いの森を残し、2008年からは日陰を作る木も植えてきた。手で摘んだ実を3通りの方法で仕上げ、15〜30日かけて天日で乾かす。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "サテムワ農園の公式サイト「Our Story」",
+        "url": "https://www.satemwa.com/our-story",
+        "fields": ["nameOriginal", "country", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "サテムワ農園の公式サイト「Coffee Break」",
+        "url": "https://www.satemwa.com/coffee-break",
+        "fields": ["altitudeM", "varietyIds", "processIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

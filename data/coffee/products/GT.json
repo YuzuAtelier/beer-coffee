@@ -1,0 +1,303 @@
+[
+  {
+    "id": "coffee-gt-santa-felisa",
+    "nameJa": "サンタ・フェリサ",
+    "nameOriginal": "Santa Felisa",
+    "aliases": [],
+    "country": "GT",
+    "originIds": ["origin-gt-acatenango-valley"],
+    "altitudeM": { "min": 1530, "max": 1920 },
+    "varietyIds": [],
+    "processIds": [],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": 1904,
+    "officialUrl": "https://santafelisacoffee.com/",
+    "descriptionJa": "アカテナンゴの高地にある農園。1904年にトリニダード・E・クルスが始め、今はメネセス家のきょうだいが営む。標高は5,018〜6,300フィート(約1,530〜1,920m)。エチオピアの森を手本にして、日陰の木がある涼しい畑を作り、除草剤は使わない。実に入る害虫は、わなを置いたり、残った実を拾ったりして減らす。品評会のカップ・オブ・エクセレンスでは、2017年に「エル・パラシャフ」の豆が1位になった。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "サンタ・フェリサの公式サイト",
+        "url": "https://santafelisacoffee.com/",
+        "fields": ["nameOriginal", "country", "originIds", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "サンタ・フェリサの公式サイト「Sustainability」",
+        "url": "https://santafelisacoffee.com/sustainability",
+        "fields": ["altitudeM", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "サンタ・フェリサの公式サイト「CoE Awards」",
+        "url": "https://santafelisacoffee.com/coe-awards",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-gt-pampojila",
+    "nameJa": "パンポヒラ",
+    "nameOriginal": "Pampojilá",
+    "aliases": [],
+    "country": "GT",
+    "originIds": ["origin-gt-traditional-atitlan"],
+    "altitudeM": { "min": 1500, "max": 1700 },
+    "varietyIds": [],
+    "processIds": ["process-washed", "process-honey"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://www.pampojila.com/",
+    "descriptionJa": "アティトラン湖の南側、アティトラン火山の中腹にある農園。名前は、マヤの人たちの言葉で「霧の雲がのぼる土地」という意味。1800年代の終わりに登録され、150年以上コーヒーを作ってきた。2012年に今の家族が買い、熱帯の嵐による水害で傷んだ農園を直して、木も植え替えた。南の風が毎日のように雲を運び、午後の畑に日陰を作る。土地の多くは、民間の自然保護区に登録している。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "パンポヒラの公式サイト",
+        "url": "https://www.pampojila.com/",
+        "fields": ["nameOriginal", "country", "originIds", "altitudeM", "processIds", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-gt-medina",
+    "nameJa": "フィンカ・メディナ",
+    "nameOriginal": "Finca Medina",
+    "aliases": [],
+    "country": "GT",
+    "originIds": ["origin-gt-antigua-coffee"],
+    "altitudeM": null,
+    "varietyIds": ["variety-bourbon", "variety-caturra", "variety-sarchimor", "variety-marsellesa"],
+    "processIds": ["process-natural", "process-honey"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": 1842,
+    "officialUrl": "https://www.fincamedina.com/",
+    "descriptionJa": "アンティグアの町のはずれ、アグア火山のふもとにある農園。1842年に始まった。ふだんは30人が働き、収穫の時期には、さらに200人を雇う。加工に使った水は、いくつかの池を通してきれいにし、実の皮は落ち葉や木くずと混ぜて堆肥にする。働く人の子どもには、学用品や学費の援助もある。農園の広さは、公式サイトの英語のページが100エーカー(約40ha)、スペイン語のページが74haで、食い違っている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "フィンカ・メディナの公式サイト",
+        "url": "https://www.fincamedina.com/",
+        "fields": ["nameOriginal", "country", "originIds", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "フィンカ・メディナの公式サイト「Coffee Varieties」",
+        "url": "https://www.fincamedina.com/coffee-varieties/",
+        "fields": ["varietyIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "フィンカ・メディナの公式サイト「Preparatory」",
+        "url": "https://www.fincamedina.com/preparatory/",
+        "fields": ["processIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "フィンカ・メディナの公式サイト「Water and Pulp」",
+        "url": "https://www.fincamedina.com/water-and-pulp/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "フィンカ・メディナの公式サイト「Inicio(スペイン語)」",
+        "url": "https://www.fincamedina.com/es/inicio/",
+        "fields": ["foundedYear", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-gt-el-pintado",
+    "nameJa": "エル・ピンタード",
+    "nameOriginal": "El Pintado",
+    "aliases": ["Finca El Pintado"],
+    "country": "GT",
+    "originIds": ["origin-gt-antigua-coffee"],
+    "altitudeM": null,
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://mariadelpintado.com/",
+    "descriptionJa": "アンティグアの谷の中心にある、有機栽培の農園。植民地時代から400年続く土地で、1940年代にコーヒーを作り始め、2000年に有機栽培の認証を受けた。アンティグアで認証を受けた農園は、ここだけだという。広さは17エーカー(約7ha)、標高は5,000フィート(約1,520m)。5,000万匹のミミズを飼って肥料を作り、アボカドやビワ、イチジクなどの木で日陰を作る。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "エル・ピンタードの公式サイト",
+        "url": "https://mariadelpintado.com/",
+        "fields": ["nameOriginal", "country", "originIds", "varietyIds", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-gt-filadelfia",
+    "nameJa": "フィンカ・フィラデルフィア",
+    "nameOriginal": "Finca Filadelfia",
+    "aliases": ["R. Dalton Coffee"],
+    "country": "GT",
+    "originIds": ["origin-gt-antigua-coffee"],
+    "altitudeM": { "min": 1570, "max": 2290 },
+    "varietyIds": ["species-arabica"],
+    "processIds": ["process-washed"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://rdaltoncoffee.com/en",
+    "descriptionJa": "アンティグアにある、ダルトン家の農園。1860年ごろは、赤い染料がとれる虫、コチニールを育てていた。1870年に、フスト・ルフィノ・バリオスに勧められてコーヒーに切り替え、それから150年以上、作り続けている。畑の標高は5,150〜7,500フィート(約1,570〜2,290m)。家族の名をとった「R・ダルトン・コーヒー」の名で売り、品評会のカップ・オブ・エクセレンスでは、2000年から何度も賞を受けた。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "フィンカ・フィラデルフィアの公式サイト",
+        "url": "https://rdaltoncoffee.com/en",
+        "fields": ["nameOriginal", "country", "originIds", "varietyIds", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "フィンカ・フィラデルフィアの公式サイト「Nosotros」",
+        "url": "https://rdaltoncoffee.com/en/pages/nosotros",
+        "fields": ["nameOriginal", "country", "originIds", "altitudeM", "processIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-gt-rosma",
+    "nameJa": "フィンカ・ロスマ",
+    "nameOriginal": "Finca Rosma",
+    "aliases": ["Rosma Coffee Land"],
+    "country": "GT",
+    "originIds": ["origin-gt-highland-huehue"],
+    "altitudeM": null,
+    "varietyIds": ["variety-bourbon", "variety-typica"],
+    "processIds": ["process-washed"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://www.fincarosma.com/",
+    "descriptionJa": "ウエウエテナンゴにある、モラレス家の農園。1963年に、古いブルボンとティピカが植わった土地を買った。1980年に継いだ息子が、妻のローズ・メアリーの名を縮めて「ロスマ」と名付けた。当時は道がなく、荷物はラバで運んだという。5km離れた泉から水を引き、質の良い水洗式の豆を作れるようになった。2010年には、品評会のカップ・オブ・エクセレンスで2位に入った。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "フィンカ・ロスマの公式サイト",
+        "url": "https://www.fincarosma.com/",
+        "fields": ["nameOriginal", "country", "originIds", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "フィンカ・ロスマの公式サイト「Finca Rosma」",
+        "url": "https://www.fincarosma.com/copia-de-los-aguacatones-3",
+        "fields": ["nameOriginal", "varietyIds", "processIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "フィンカ・ロスマの公式サイト「Quiénes somos」",
+        "url": "https://www.fincarosma.com/quienes-somos",
+        "fields": ["originIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-gt-el-socorro",
+    "nameJa": "エル・ソコロ",
+    "nameOriginal": "Finca El Socorro",
+    "aliases": ["DLC Coffee"],
+    "country": "GT",
+    "originIds": [],
+    "altitudeM": null,
+    "varietyIds": [],
+    "processIds": [],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://elsocorrocoffee.com/",
+    "descriptionJa": "パレンシアの山にある農園。350haを、マツやカシ、イトスギの森のまま残していて、個人が持つ森としては地域で最も広いという。コーヒーの畑は150haで、12の品種を植えてある。品種ごとに分けて豆を売り、味の違いを比べられるセットもある。この農園の豆を出す焙煎所は、4つの大陸に24ある。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "エル・ソコロの公式サイト",
+        "url": "https://elsocorrocoffee.com/",
+        "fields": ["nameOriginal", "country", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "エル・ソコロの公式サイト「Varieties」",
+        "url": "https://elsocorrocoffee.com/varieties/",
+        "fields": ["nameOriginal", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-gt-gascon",
+    "nameJa": "フィンカ・ガスコン",
+    "nameOriginal": "Finca Gascón",
+    "aliases": [],
+    "country": "GT",
+    "originIds": [],
+    "altitudeM": { "min": 1800, "max": 2050 },
+    "varietyIds": ["variety-bourbon", "variety-geisha"],
+    "processIds": ["process-washed", "process-anaerobic"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": 2012,
+    "officialUrl": "https://fincagascon.com/",
+    "descriptionJa": "アンティグアの近くで、2012年に始まった新しい農園。土地を買ったあとで、コーヒーに向くと気づいたという。2014年にブルボンの仲間「ブルボン300」を、2016年にゲイシャを2ha植えた。2019年からは息子が、新しい作り方を取り入れている。水洗式では、皮をむいた豆を48時間積んで発酵させ、それから洗う。2022年には、土を元気に保つための資材を、自分たちで作る施設も建てた。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "フィンカ・ガスコンの公式サイト",
+        "url": "https://fincagascon.com/",
+        "fields": ["nameOriginal", "country", "altitudeM", "varietyIds", "processIds", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "フィンカ・ガスコンの公式サイト(スペイン語)",
+        "url": "https://fincagascon.com/indexes.html",
+        "fields": ["altitudeM", "varietyIds", "processIds", "foundedYear", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

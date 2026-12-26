@@ -1,0 +1,296 @@
+[
+  {
+    "id": "coffee-co-granja-la-esperanza",
+    "nameJa": "グランハ・ラ・エスペランサ",
+    "nameOriginal": "Café Granja La Esperanza",
+    "aliases": ["Granja La Esperanza"],
+    "country": "CO",
+    "originIds": [],
+    "altitudeM": { "min": 1400, "max": 2000 },
+    "varietyIds": ["variety-geisha", "variety-pink-bourbon", "variety-java", "variety-pacamara"],
+    "processIds": ["process-washed", "process-natural", "process-anaerobic"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": 1945,
+    "officialUrl": "https://cafegranjalaesperanza.com/",
+    "descriptionJa": "バジェ・デル・カウカ県のトルヒーヨとカイセドニアに、5つの農園を持つ。始まりは1945年。ポトシ農園に住み込んだ夫婦が、ティピカの畑にブルボンとカトゥーラを加えた。子どもの1人が2007年にパナマのボケテで農園を借り、次の年にパナマの品評会で1位になる。そこからゲイシャの種を持ち帰り、コロンビアでも育て始めた。標高は、5つの農園を合わせた数字。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "グランハ・ラ・エスペランサの公式サイト「History」",
+        "url": "https://cafegranjalaesperanza.com/pages/history",
+        "fields": ["nameOriginal", "country", "foundedYear", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "グランハ・ラ・エスペランサの公式サイト「Farms」",
+        "url": "https://cafegranjalaesperanza.com/pages/farms",
+        "fields": ["altitudeM", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "グランハ・ラ・エスペランサの公式サイト(商品の一覧)",
+        "url": "https://cafegranjalaesperanza.com/",
+        "fields": ["varietyIds", "processIds", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-co-inmaculada",
+    "nameJa": "インマクラダ",
+    "nameOriginal": "Inmaculada Coffee Farms",
+    "aliases": [],
+    "country": "CO",
+    "originIds": [],
+    "altitudeM": { "min": 1750, "max": 2000 },
+    "varietyIds": ["variety-geisha", "variety-laurina", "species-eugenioides"],
+    "processIds": [],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": 2010,
+    "officialUrl": "https://www.inmaculadacoffeefarms.com/",
+    "descriptionJa": "カリの山あい、ピチンデにあるオルギン家の農園。2010年に、ゲイシャやスーダンルメ、ユーゲニオイデス、ラウリーナといった珍しいコーヒーを5haに植えて始めた。農園を買い足し、今は35haを植えている。この農園のスーダンルメとユーゲニオイデスは、コーヒーをいれる腕を競う世界大会で優勝した人にも使われた。近くのウイラ県やカウカ県の農家からも、実を買って仕上げている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "インマクラダの公式サイト「About Us」",
+        "url": "https://www.inmaculadacoffeefarms.com/about-us",
+        "fields": ["nameOriginal", "country", "varietyIds", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "インマクラダの公式サイト「Our Coffees」",
+        "url": "https://www.inmaculadacoffeefarms.com/our-coffees",
+        "fields": ["altitudeM", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-co-el-roble",
+    "nameJa": "エル・ロブレ・カフェ",
+    "nameOriginal": "El Roble Café",
+    "aliases": [],
+    "country": "CO",
+    "originIds": [],
+    "altitudeM": { "min": 1980, "max": 1980 },
+    "varietyIds": [],
+    "processIds": ["process-washed", "process-honey", "process-natural"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": 1995,
+    "officialUrl": "https://cafeelroble.com/",
+    "descriptionJa": "カルダス県ネイラで、1995年からコーヒーを作る家族の会社。標高1,980mに、ラス・トロハスとラ・アマポーラの2つの農園を持つ。2018年に「エル・ロブレ・カフェ」の名を立ち上げた。国内の多くの農家が行う水洗式だけでなく、実のまま乾かす方法や、ぬめりを残して乾かすハニーにも取り組み、外国で売れる豆を目指している。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "エル・ロブレ・カフェの公式サイト",
+        "url": "https://cafeelroble.com/",
+        "fields": ["nameOriginal", "country", "altitudeM", "processIds", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-co-santa-ines",
+    "nameJa": "サンタ・イネス",
+    "nameOriginal": "Café Santa Inés",
+    "aliases": [],
+    "country": "CO",
+    "originIds": [],
+    "altitudeM": { "min": 1900, "max": 1900 },
+    "varietyIds": ["variety-pink-bourbon", "variety-bourbon", "variety-geisha", "variety-castillo"],
+    "processIds": ["process-washed"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": 2021,
+    "officialUrl": "https://cafesantaines.com/",
+    "descriptionJa": "カルダス県リオスシオの山にある、家族の新しい農園。2021年に最初の苗を植えた。実を摘むのは、この土地の山をよく知る女性たち。熟した実を1粒ずつ選び、発酵させて洗ったあと、日なたでゆっくり乾かす。どの豆も、出荷の前に味を確かめる。見本の豆は、中国やアメリカ、スペイン、スイス、カナダへも渡った。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "サンタ・イネスの公式サイト",
+        "url": "https://cafesantaines.com/",
+        "fields": ["nameOriginal", "country", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "サンタ・イネスの公式サイト「Sobre nosotros」",
+        "url": "https://cafesantaines.com/about",
+        "fields": ["country", "altitudeM", "processIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "サンタ・イネスの公式サイト「Geisha」",
+        "url": "https://cafesantaines.com/varietales/geisha",
+        "fields": ["varietyIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "サンタ・イネスの公式サイト「Castillo」",
+        "url": "https://cafesantaines.com/varietales/castillo",
+        "fields": ["varietyIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "サンタ・イネスの公式サイト「Bourbon Rosado」",
+        "url": "https://cafesantaines.com/varietales/bourbon-rosado",
+        "fields": ["varietyIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "サンタ・イネスの公式サイト「Bourbon Amarillo」",
+        "url": "https://cafesantaines.com/varietales/bourbon-amarillo",
+        "fields": ["varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-co-paraiso-92",
+    "nameJa": "グランハ・パライソ92",
+    "nameOriginal": "Granja Paraíso 92",
+    "aliases": ["Finca El Paraíso-92"],
+    "country": "CO",
+    "originIds": [],
+    "altitudeM": null,
+    "varietyIds": ["variety-java", "variety-pink-bourbon", "variety-geisha", "variety-pacamara", "variety-caturra", "variety-tabi", "variety-castillo", "variety-colombia"],
+    "processIds": ["process-washed", "process-honey", "process-natural", "process-anaerobic", "process-extended-fermentation"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://www.granjaparaiso92.com/",
+    "descriptionJa": "生産者ウィルトン・ベニテスの、家族の農園。山の斜面を段々畑にし、木の根元へ少しずつ水を送り、養分の量は研究室で計算する。微生物の研究室と、豆の質を調べる研究室、自分たちの加工場を持つ。実を選んで消毒し、決めた微生物を加えて空気のない所で発酵させ、皮をむいてからもう一度発酵させる。ジャバやタビ、ピンクブルボンなど、育てる品種も多い。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "グランハ・パライソ92の公式サイト",
+        "url": "https://www.granjaparaiso92.com/",
+        "fields": ["nameOriginal", "country", "varietyIds", "processIds", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "グランハ・パライソ92の公式サイト「Sobre nosotros」",
+        "url": "https://www.granjaparaiso92.com/sobre-nosotros",
+        "fields": ["varietyIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "グランハ・パライソ92の公式サイト(豆の一覧)",
+        "url": "https://www.granjaparaiso92.com/general-7",
+        "fields": ["processIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-co-cafe-1959",
+    "nameJa": "カフェ1959",
+    "nameOriginal": "Café 1959",
+    "aliases": ["Finca Las Marias"],
+    "country": "CO",
+    "originIds": [],
+    "altitudeM": null,
+    "varietyIds": ["variety-geisha", "variety-pink-bourbon", "variety-wush-wush", "variety-typica"],
+    "processIds": ["process-natural"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://www.cafe1959.com/",
+    "descriptionJa": "キンディオ県の会社。50年ほど、ふつうの取引用のコーヒーを売ってきたが、3代目のホセ・ヒラルドの代で、質の高い豆づくりに切り替えた。中心は、2017年に手に入れたラス・マリアス農園。急な斜面を分けて、ゲイシャやピンクブルボン、モカ、ウシュウシュを植えている。茂みを片付けたときには、樹齢70年のティピカも見つかり、切り戻してもう一度育てた。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "カフェ1959の公式サイト「Our Story」",
+        "url": "https://www.cafe1959.com/our-story",
+        "fields": ["nameOriginal", "country", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "カフェ1959の公式サイト(農園の訪問記)",
+        "url": "https://www.cafe1959.com/post/unveiling-cafe-1959-a-journey-through-finca-las-marias---la-clarita-lab-with-jose-giraldo-a-field-report-by-little-waves",
+        "fields": ["varietyIds", "processIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-co-mesa-de-los-santos",
+    "nameJa": "アシエンダ・エル・ロブレ",
+    "nameOriginal": "Hacienda El Roble",
+    "aliases": ["Café Mesa de los Santos", "メサ・デ・ロス・サントス"],
+    "country": "CO",
+    "originIds": ["origin-co-santander"],
+    "altitudeM": null,
+    "varietyIds": ["variety-typica", "variety-caturra", "variety-geisha"],
+    "processIds": [],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://www.cafemesadelossantos.com/",
+    "descriptionJa": "サンタンデール県メサ・デ・ロス・サントスにある、有機栽培の農園。300haの森の木陰でコーヒーを育て、鳥がすめる畑を示す「バードフレンドリー」の認証も受けている。一年中、いろいろな鳥が見られる。品種ごとに分けた豆を「カフェ・メサ・デ・ロス・サントス」の名で売り、2018年の国際的な競売では、1ポンドあたりの値段が最も高かったという。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "アシエンダ・エル・ロブレの公式サイト",
+        "url": "https://www.cafemesadelossantos.com/",
+        "fields": ["nameOriginal", "country", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "アシエンダ・エル・ロブレの公式サイト「Green Coffee」",
+        "url": "https://www.cafemesadelossantos.com/green-coffee/",
+        "fields": ["originIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "アシエンダ・エル・ロブレの公式サイト「Kit históricos」",
+        "url": "https://www.cafemesadelossantos.com/producto/kithistoricos/",
+        "fields": ["varietyIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "アシエンダ・エル・ロブレの公式サイト「Coffee Sampler」",
+        "url": "https://www.cafemesadelossantos.com/producto/coffee-sampler-bird-friendly-2/",
+        "fields": ["nameOriginal", "varietyIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

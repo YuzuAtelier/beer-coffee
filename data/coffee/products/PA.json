@@ -1,0 +1,506 @@
+[
+  {
+    "id": "coffee-pa-esmeralda",
+    "nameJa": "エスメラルダ農園",
+    "nameOriginal": "Hacienda La Esmeralda",
+    "aliases": ["アシエンダ・ラ・エスメラルダ"],
+    "country": "PA",
+    "originIds": ["origin-pa-boquete"],
+    "altitudeM": { "min": 1400, "max": null },
+    "varietyIds": ["variety-geisha", "variety-catuai", "variety-laurina", "variety-pacamara", "variety-sl34"],
+    "processIds": ["process-washed", "process-natural"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": 1940,
+    "officialUrl": "https://haciendaesmeralda.com/",
+    "descriptionJa": "バル火山のふもと、ボケテの山にある、ピーターソン家の農園。1940年に1つの農園としてまとまり、1967年に一家が買ったころは、ほとんどが牧場だった。コーヒーに力を入れたのは1980年代から。1997年に加えた高地の畑で、さび病の害が軽かったゲイシャを増やし、2004年の品評会で優勝した。カトゥアイは標高1,400〜1,600m、ゲイシャは1,600m以上で育てる。今も土地の半分は酪農に使う。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "エスメラルダ農園の公式サイト「Our Story」",
+        "url": "https://haciendaesmeralda.com/our-story/",
+        "fields": ["nameOriginal", "country", "originIds", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "エスメラルダ農園の公式サイト「El Velo Farm」",
+        "url": "https://haciendaesmeralda.com/el-velo-farm/",
+        "fields": ["varietyIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "エスメラルダ農園の公式サイト「Geisha」",
+        "url": "https://haciendaesmeralda.com/geisha-2/",
+        "fields": ["originIds", "altitudeM", "processIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "エスメラルダ農園の公式サイト「Catuai」",
+        "url": "https://haciendaesmeralda.com/catuai/",
+        "fields": ["altitudeM", "varietyIds", "processIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-pa-janson",
+    "nameJa": "ジャンソン・コーヒー",
+    "nameOriginal": "Janson Coffee",
+    "aliases": [],
+    "country": "PA",
+    "originIds": [],
+    "altitudeM": null,
+    "varietyIds": ["variety-geisha", "variety-catuai", "variety-caturra", "variety-pacamara"],
+    "processIds": ["process-washed", "process-natural"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": 1990,
+    "officialUrl": "https://jansoncoffee.com/",
+    "descriptionJa": "チリキ県の高地、ボルカンにある家族の農園。1926年にスウェーデンから来た若者が、土地を買って酪農を始めた。1980年代の半ばに土を調べ、コーヒーに向くと分かって畑を開き、1990年に息子たちが会社にした。1993年には、スペシャルティコーヒー専用の加工場を建てている。畑は2つの火山の斜面にあり、平均の標高は1,350〜1,700m。区画の間に森を残し、害虫が広がるのを防ぐ。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ジャンソン・コーヒーの公式サイト「About Us」",
+        "url": "https://jansoncoffee.com/about-us/",
+        "fields": ["nameOriginal", "country", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ジャンソン・コーヒーの公式サイト「Story」",
+        "url": "https://jansoncoffee.com/story/",
+        "fields": ["varietyIds", "processIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-pa-ninety-plus",
+    "nameJa": "ナインティ・プラス",
+    "nameOriginal": "Ninety Plus Coffee",
+    "aliases": ["ナインティプラス"],
+    "country": "PA",
+    "originIds": [],
+    "altitudeM": null,
+    "varietyIds": ["variety-geisha"],
+    "processIds": ["process-washed", "process-honey", "process-natural"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://www.ninetypluscoffee.com/",
+    "descriptionJa": "エチオピアの農家と豆を作っていたジョセフ・ブロドスキーが、パナマで営む農園。2009年に手に入れた土地は、木を切り払った牧場の跡だった。何年もかけて地元の木を植え直し、その木陰で、間を広く空けてゲイシャを育てる。2019年には、バル火山の近くに2つ目の農園を加えた。太陽の熱で実を温めたり、冷たい川に沈めたりして、発酵の速さを変える独自の方法も使う。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ナインティ・プラスの公式サイト(農園の地図)",
+        "url": "https://www.ninetypluscoffee.com/",
+        "fields": ["nameOriginal", "country", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ナインティ・プラスの公式サイト「Our Story」",
+        "url": "https://www.ninetypluscoffee.com/blogs/journal/our-story",
+        "fields": ["country", "varietyIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ナインティ・プラスの公式サイト「Guide to Processing」",
+        "url": "https://www.ninetypluscoffee.com/blogs/journal/guide-to-processing",
+        "fields": ["varietyIds", "processIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-pa-deborah",
+    "nameJa": "フィンカ・デボラ",
+    "nameOriginal": "Finca Deborah",
+    "aliases": [],
+    "country": "PA",
+    "originIds": [],
+    "altitudeM": { "min": 1900, "max": null },
+    "varietyIds": ["variety-geisha"],
+    "processIds": [],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://www.fincadeborah.com/",
+    "descriptionJa": "チリキ県ボルカンの山奥、標高1,900mを超える所にある農園。国内でも特に高く、行きにくい農園の1つだと紹介している。一年の多くは森の雲に包まれ、ゲイシャを木陰で育てる。ふつうの電気が届かないので、加工場は太陽光の発電で動かす。気温が低いためカビなどの病気が少なく、実はゆっくりと育つ。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "フィンカ・デボラの公式サイト",
+        "url": "https://www.fincadeborah.com/",
+        "fields": ["nameOriginal", "country", "altitudeM", "varietyIds", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "フィンカ・デボラの公式サイト「About Finca Deborah」",
+        "url": "https://www.fincadeborah.com/about-finca-deborah/",
+        "fields": ["country", "altitudeM", "varietyIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-pa-damarli",
+    "nameJa": "ダマルリ農園",
+    "nameOriginal": "Damarli Estate",
+    "aliases": [],
+    "country": "PA",
+    "originIds": ["origin-pa-boquete"],
+    "altitudeM": { "min": 1450, "max": 1500 },
+    "varietyIds": ["variety-geisha", "variety-bourbon", "variety-pacamara", "variety-catuai", "variety-caturra", "variety-typica", "variety-marsellesa", "variety-sl28"],
+    "processIds": ["process-natural", "process-anaerobic"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": 1996,
+    "officialUrl": "https://www.damarliestate.com/",
+    "descriptionJa": "ボケテの谷にある、2つの家族の農園。片方の一家は、1800年代の終わりからコーヒーを作ってきた。1994年に家族で土地を探し始め、1996年に開いた。広さは18haで、畑は12ha。残りの6haは手つかずの森のまま残す。畑を11の区画に分け、品種と区画ごとに、その日に摘んだ実を分けて仕上げる。品評会のベスト・オブ・パナマでは、パカマラの部門で1位になった。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ダマルリ農園の公式サイト",
+        "url": "https://www.damarliestate.com/",
+        "fields": ["nameOriginal", "country", "originIds", "altitudeM", "varietyIds", "foundedYear", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ダマルリ農園の公式サイト「History」",
+        "url": "https://www.damarliestate.com/copy-of-about",
+        "fields": ["originIds", "varietyIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ダマルリ農園の公式サイト「Location」",
+        "url": "https://www.damarliestate.com/copy-of-history",
+        "fields": ["originIds", "altitudeM", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ダマルリ農園の公式サイト「Estate」",
+        "url": "https://www.damarliestate.com/copy-of-estate",
+        "fields": ["varietyIds", "processIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-pa-la-mula",
+    "nameJa": "フィンカ・ラ・ムラ",
+    "nameOriginal": "Finca La Mula",
+    "aliases": [],
+    "country": "PA",
+    "originIds": [],
+    "altitudeM": { "min": 1700, "max": 1800 },
+    "varietyIds": ["variety-geisha"],
+    "processIds": [],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": null,
+    "officialUrl": "https://lamulacoffee.com/",
+    "descriptionJa": "バル火山の斜面、霧の多い森の中にある農園。園主は2004年の催しでゲイシャを味わって心を奪われ、仲間の農家からこの土地を教わった。2006年に初めて訪ねたときに乗ったのがラバで、それがそのまま農園の名前になった。森に囲まれた急な斜面に、コーヒーの木を6,000本以上植えてある。木の世話をするのは、先住民ノベ・ブグレの人たち。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "フィンカ・ラ・ムラの公式サイト",
+        "url": "https://lamulacoffee.com/",
+        "fields": ["nameOriginal", "country", "altitudeM", "varietyIds", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "フィンカ・ラ・ムラの公式サイト「About Us」",
+        "url": "https://lamulacoffee.com/about-us-3/",
+        "fields": ["nameOriginal", "altitudeM", "varietyIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-pa-sophia",
+    "nameJa": "フィンカ・ソフィア",
+    "nameOriginal": "Finca Sophia",
+    "aliases": [],
+    "country": "PA",
+    "originIds": [],
+    "altitudeM": { "min": 2130, "max": 2130 },
+    "varietyIds": ["variety-geisha", "variety-catuai"],
+    "processIds": ["process-washed", "process-honey", "process-natural"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": 2008,
+    "officialUrl": "https://fincasophia.com/",
+    "descriptionJa": "セロ・プンタの町とバル火山を見渡す、霧の多い森の農園。どこまで高い所でコーヒーを育てられるかを試そうと、2008年に仲間どうしで始めた。もとは野菜の畑だった。高い所は気温が低く、日の光も足りないので、栽培は難しい。摘んだ実は、標高1,900mの高い台の上で乾かす。品評会のベスト・オブ・パナマでは、水洗式のゲイシャで2017年と2020年に1位になった。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "フィンカ・ソフィアの公式サイト",
+        "url": "https://fincasophia.com/",
+        "fields": ["nameOriginal", "country", "altitudeM", "varietyIds", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "フィンカ・ソフィアの公式サイト「The Farm」",
+        "url": "https://fincasophia.com/the-farm",
+        "fields": ["foundedYear", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "フィンカ・ソフィアの公式サイト「The Coffee」",
+        "url": "https://fincasophia.com/the-coffee",
+        "fields": ["varietyIds", "processIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-pa-lerida",
+    "nameJa": "フィンカ・レリダ",
+    "nameOriginal": "Finca Lérida",
+    "aliases": [],
+    "country": "PA",
+    "originIds": ["origin-pa-boquete"],
+    "altitudeM": null,
+    "varietyIds": ["variety-geisha"],
+    "processIds": ["process-washed", "process-honey", "process-natural"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": 1917,
+    "officialUrl": "https://hotelfincalerida.com/",
+    "descriptionJa": "ボケテの山にある、歴史の長い農園。パナマ運河の仕事で来ていたノルウェーの技師が、1911年にこの土地を知り、1917年に農園を始めた。山の傾きを使って実を流す仕組みを作り、傷んだ豆を取り除く「シフォン」という道具も考え出した。1929年にドイツへ送った豆には、市場の4倍の値が付いたという。今はホテルも営み、294エーカー(約119ha)の土地を守る。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "フィンカ・レリダの公式サイト",
+        "url": "https://hotelfincalerida.com/",
+        "fields": ["nameOriginal", "country", "originIds", "varietyIds", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "フィンカ・レリダの公式サイト「Coffee History」",
+        "url": "https://hotelfincalerida.com/finca-lerida-coffee-history/",
+        "fields": ["nameOriginal", "foundedYear", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "フィンカ・レリダの公式サイト「Coffee Tour」",
+        "url": "https://hotelfincalerida.com/finca-lerida-coffee-tour-boquete/",
+        "fields": ["originIds", "varietyIds", "processIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-pa-garrido",
+    "nameJa": "ガリード",
+    "nameOriginal": "Garrido Specialty Coffee",
+    "aliases": [],
+    "country": "PA",
+    "originIds": ["origin-pa-boquete"],
+    "altitudeM": { "min": 900, "max": 1700 },
+    "varietyIds": ["variety-catuai", "variety-geisha", "variety-caturra", "variety-typica", "variety-centroamericano"],
+    "processIds": ["process-washed"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": 1959,
+    "officialUrl": "https://www.garridocoffee.com/",
+    "descriptionJa": "ボケテに4つの農園を持つ、ガリード家の農園。スペインから来たテオドロ・ガリードが始め、バラの栽培からコーヒーへ移った。今は3代目が営む。粒の小さい「モッキータ」を20年近く守り、増やしてきた。この品種は、2021年の品評会ベスト・オブ・パナマの品種の部門で1位になっている。いちばん高い1,700mほどの農園は、新しい栽培を試す場にしている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ガリードの公式サイト",
+        "url": "https://www.garridocoffee.com/",
+        "fields": ["nameOriginal", "country", "originIds", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ガリードの公式サイト「Nuestro Café」",
+        "url": "https://www.garridocoffee.com/cafe",
+        "fields": ["originIds", "varietyIds", "processIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ガリードの公式サイト「Nuestras Fincas」",
+        "url": "https://www.garridocoffee.com/fincas",
+        "fields": ["originIds", "altitudeM", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ガリードの公式サイト「Nuestra Historia」",
+        "url": "https://www.garridocoffee.com/historia",
+        "fields": ["varietyIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-pa-altieri",
+    "nameJa": "アルティエリ",
+    "nameOriginal": "Altieri Specialty Coffee",
+    "aliases": [],
+    "country": "PA",
+    "originIds": ["origin-pa-boquete"],
+    "altitudeM": null,
+    "varietyIds": ["variety-caturra", "variety-catuai", "variety-typica", "variety-bourbon", "variety-geisha"],
+    "processIds": [],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": 2005,
+    "officialUrl": "https://www.altiericoffee.com/",
+    "descriptionJa": "1973年にパナマへ移ったイタリア系アメリカ人が、2005年に始めた家族の農園。ボケテの2つの農園を買ったときは、良いコーヒーが育つ土地だと知らなかったという。アルト・リノの農園ではカトゥーラとカトゥアイを育て、苗もここで作る。アルト・キエルの農園は、標高1,700〜1,800mで、バル火山の森のとなりにある。区画には、創業者の孫たちの愛称を付けている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "アルティエリの公式サイト",
+        "url": "https://www.altiericoffee.com/",
+        "fields": ["nameOriginal", "country", "originIds", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "アルティエリの公式サイト「Variedades」",
+        "url": "https://www.altiericoffee.com/variedades",
+        "fields": ["originIds", "varietyIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "アルティエリの公式サイト「Store」",
+        "url": "https://www.altiericoffee.com/store",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-pa-cuatro-caminos",
+    "nameJa": "クアトロ・カミノス",
+    "nameOriginal": "Cuatro Caminos Coffee Estates",
+    "aliases": [],
+    "country": "PA",
+    "originIds": ["origin-pa-boquete"],
+    "altitudeM": { "min": 1500, "max": null },
+    "varietyIds": ["variety-geisha", "variety-catuai", "variety-caturra", "variety-bourbon", "variety-typica", "variety-pacamara"],
+    "processIds": ["process-washed", "process-natural"],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": 2015,
+    "officialUrl": "https://cuatrocaminoscoffee.com/",
+    "descriptionJa": "ボケテの高地に、11の農園を持つ会社。2015年1月に買った最初の農園の名前を、そのまま会社の名前にした。中心はゲイシャで、2万9,000本以上を植えたという。急な斜面の土が流れないように、山の形に沿って横向きに木を並べ、風を受け流す木で畑を囲む。2016年からは、働く人の子どもが学校へ通うための奨学金も出している。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "クアトロ・カミノスの公式サイト",
+        "url": "https://cuatrocaminoscoffee.com/",
+        "fields": ["nameOriginal", "country", "originIds", "altitudeM", "processIds", "officialUrl"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "クアトロ・カミノスの公式サイト「Learn」",
+        "url": "https://cuatrocaminoscoffee.com/learn/",
+        "fields": ["varietyIds", "processIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "クアトロ・カミノスの公式サイト「About Us」",
+        "url": "https://cuatrocaminoscoffee.com/about-us/",
+        "fields": ["originIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "クアトロ・カミノスの公式サイト「Farm Tour」",
+        "url": "https://cuatrocaminoscoffee.com/farm-tour/",
+        "fields": ["originIds", "foundedYear", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "クアトロ・カミノスの公式サイト「Why Cuatro Caminos」",
+        "url": "https://cuatrocaminoscoffee.com/why-cuatro-caminos/",
+        "fields": ["originIds", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "coffee-pa-suarez",
+    "nameJa": "カフェ・スアレス",
+    "nameOriginal": "Café Suárez",
+    "aliases": [],
+    "country": "PA",
+    "originIds": ["origin-pa-boquete"],
+    "altitudeM": null,
+    "varietyIds": [],
+    "processIds": [],
+    "gradeJa": null,
+    "flavor": null,
+    "roast": [],
+    "foundedYear": 1900,
+    "officialUrl": "https://www.cafesuarez.com/",
+    "descriptionJa": "ボケテのアルト・キエルにある、スアレス家の農園。1900年に中東から来た先祖が、この高地で家族の仕事を始めた。今は4代目と5代目が、木を育てるところから、加工、包装、販売までを行う。畑があるのは、先祖が最初の種をまいた70haの土地。昔からこの地に住む先住民ノベの人たちが、知恵を貸し、一緒に働く。バル火山のふもとに立つ黄色い家は、100年を超える歴史を持つ。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "カフェ・スアレスの公式サイト「About」",
+        "url": "https://www.cafesuarez.com/about",
+        "fields": ["nameOriginal", "country", "originIds", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]
