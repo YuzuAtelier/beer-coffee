@@ -1,0 +1,39 @@
+[
+  {
+    "id": "brewery-it-mastino",
+    "nameJa": "ビッラ・マスティーノ",
+    "nameOriginal": "Birra Mastino",
+    "aliases": ["マスティーノ"],
+    "country": "IT",
+    "regionJa": "北部ヴェローナ県のブッソレンゴ",
+    "type": "craft",
+    "foundedYear": null,
+    "officialUrl": "https://www.birramastino.it/",
+    "descriptionJa": "ヴェローナの近くにある手作りの醸造所。中世にこの町を治めたスカラ家や、ゴート族の王など、土地の歴史の人物をビールの名前にしている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ビッラ・マスティーノの公式サイト「Birre in bottiglia」",
+        "url": "https://www.birramastino.it/birre-in-bottiglia/",
+        "fields": ["nameOriginal", "country", "regionJa", "type", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ビッラ・マスティーノの公式サイト「Helles Cangrande」",
+        "url": "https://www.birramastino.it/birre/helles-cangrande/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ビッラ・マスティーノの公式サイト「Baltic Porter Teodorico」",
+        "url": "https://www.birramastino.it/birre/baltic-porter-teodorico/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

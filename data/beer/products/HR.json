@@ -1,0 +1,600 @@
+[
+  {
+    "id": "beer-hr-medvedgrad-zlatni-medvjed",
+    "nameJa": "メドヴェドグラード ズラトニ・メドヴィエド",
+    "nameOriginal": "Zlatni medvjed",
+    "aliases": [],
+    "breweryId": "brewery-hr-medvedgrad",
+    "styleId": "style-pilsner",
+    "abv": { "value": 4.4, "market": "HR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "「金の熊」という名のピルスナー。オーロラ、ゴールディング、ザーツの3種のホップで香りを付けた、自然な仕上がりのラガー。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "メドヴェドグラード醸造所の公式サイト「Our beers」",
+        "url": "https://pivovara-medvedgrad.hr/en/beer/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-hr-medvedgrad-gricka-vjestica",
+    "nameJa": "メドヴェドグラード グリチュカ・ヴィエシュティツァ",
+    "nameOriginal": "Grička vještica",
+    "aliases": [],
+    "breweryId": "brewery-hr-medvedgrad",
+    "styleId": "style-dark-lager",
+    "abv": { "value": 7.5, "market": "HR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "「グリチュの魔女」という名の、強くて濃い色のラガー。クリームのようになめらかで、甘い香りと、豊かな麦芽の味がある。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "メドヴェドグラード醸造所の公式サイト「Our beers」",
+        "url": "https://pivovara-medvedgrad.hr/en/beer/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-hr-medvedgrad-baltazar",
+    "nameJa": "メドヴェドグラード バルタザル",
+    "nameOriginal": "Baltazar",
+    "aliases": [],
+    "breweryId": "brewery-hr-medvedgrad",
+    "styleId": "style-pale-lager",
+    "abv": { "value": 5, "market": "HR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ラガーのさわやかさに、エールのようなホップの香りを合わせたビール。果物を思わせる香りと、心地よい苦味が前に出る。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "メドヴェドグラード醸造所の公式サイト「Our beers」",
+        "url": "https://pivovara-medvedgrad.hr/en/beer/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-hr-medvedgrad-fakin-ipa",
+    "nameJa": "メドヴェドグラード ファキンIPA",
+    "nameOriginal": "Fakin IPA",
+    "aliases": [],
+    "breweryId": "brewery-hr-medvedgrad",
+    "styleId": "style-india-pale-ale",
+    "abv": { "value": 6.5, "market": "HR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "名前は「いたずら者」のこと。しっかりした麦芽の味と苦味に、果物のような香りを重ねたIPA。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "メドヴェドグラード醸造所の公式サイト「Our beers」",
+        "url": "https://pivovara-medvedgrad.hr/en/beer/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-hr-medvedgrad-crna-kraljica",
+    "nameJa": "メドヴェドグラード ツルナ・クラリツァ",
+    "nameOriginal": "Crna kraljica",
+    "aliases": [],
+    "breweryId": "brewery-hr-medvedgrad",
+    "styleId": "style-schwarzbier",
+    "abv": { "value": 4.8, "market": "HR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "「黒の女王」という名のシュヴァルツビア。焙煎した麦芽と大麦の風味が強いが、全体の釣り合いがよく、飲みやすい。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "メドヴェドグラード醸造所の公式サイト「Our beers」",
+        "url": "https://pivovara-medvedgrad.hr/en/beer/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-hr-medvedgrad-dva-klasa",
+    "nameJa": "メドヴェドグラード ドヴァ・クラサ",
+    "nameOriginal": "Dva klasa",
+    "aliases": [],
+    "breweryId": "brewery-hr-medvedgrad",
+    "styleId": "style-weissbier",
+    "abv": { "value": 4.6, "market": "HR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "「2本の麦の穂」という名の、にごった小麦のビール。小麦の麦芽と専用の酵母から、独特の香りが生まれる。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "メドヴェドグラード醸造所の公式サイト「Our beers」",
+        "url": "https://pivovara-medvedgrad.hr/en/beer/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-hr-medvedgrad-agram-stout",
+    "nameJa": "メドヴェドグラード アグラム・スタウト",
+    "nameOriginal": "Agram Stout",
+    "aliases": [],
+    "breweryId": "brewery-hr-medvedgrad",
+    "styleId": "style-stout",
+    "abv": { "value": 5.5, "market": "HR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "2月に出す、昔ながらのスタウト。コーヒーの風味が主で、かすかにチョコレートの味もする。後味は乾いている。",
+    "availability": "seasonal",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "メドヴェドグラード醸造所の公式サイト「Our beers」",
+        "url": "https://pivovara-medvedgrad.hr/en/beer/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-hr-medvedgrad-novi-val",
+    "nameJa": "メドヴェドグラード ノヴィ・ヴァル",
+    "nameOriginal": "Novi val",
+    "aliases": [],
+    "breweryId": "brewery-hr-medvedgrad",
+    "styleId": "style-india-pale-ale",
+    "abv": { "value": 5.7, "market": "HR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "「ニューウェーブ」という名のIPA。1980年代にザグレブで栄えた音楽の流れをたたえて造る。4月から出回る。",
+    "availability": "seasonal",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "メドヴェドグラード醸造所の公式サイト「Our beers」",
+        "url": "https://pivovara-medvedgrad.hr/en/beer/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-hr-medvedgrad-ljeto-u-zagrebu",
+    "nameJa": "メドヴェドグラード リェト・ウ・ザグレブ",
+    "nameOriginal": "Ljeto u Zagrebu",
+    "aliases": [],
+    "breweryId": "brewery-hr-medvedgrad",
+    "styleId": "style-witbier",
+    "abv": { "value": 4.8, "market": "HR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "「ザグレブの夏」という名の、ベルギー風の白ビール。苦いオレンジの皮とコリアンダーで風味を付け、6月の末に出す。",
+    "availability": "seasonal",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "メドヴェドグラード醸造所の公式サイト「Our beers」",
+        "url": "https://pivovara-medvedgrad.hr/en/beer/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-hr-medvedgrad-vragec",
+    "nameJa": "メドヴェドグラード ヴラゲツ",
+    "nameOriginal": "Vragec",
+    "aliases": [],
+    "breweryId": "brewery-hr-medvedgrad",
+    "styleId": "style-session-ipa",
+    "abv": { "value": 4.8, "market": "HR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "「小さな悪魔」という名の、度数を抑えたIPA。4種類のホップから出る、果物のような香りがたっぷりある。8月の末に出る。",
+    "availability": "seasonal",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "メドヴェドグラード醸造所の公式サイト「Our beers」",
+        "url": "https://pivovara-medvedgrad.hr/en/beer/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-hr-medvedgrad-crni-jack",
+    "nameJa": "メドヴェドグラード ツルニ・ジャック",
+    "nameOriginal": "Crni Jack",
+    "aliases": [],
+    "breweryId": "brewery-hr-medvedgrad",
+    "styleId": "style-black-ipa",
+    "abv": { "value": 6.3, "market": "HR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "10月の初めに出る黒いIPA。コーヒーとチョコレートの風味に、ホップの強い香りをぶつけている。",
+    "availability": "seasonal",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "メドヴェドグラード醸造所の公式サイト「Our beers」",
+        "url": "https://pivovara-medvedgrad.hr/en/beer/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-hr-medvedgrad-bozicno-pivo",
+    "nameJa": "メドヴェドグラード ボジチュノ・ピヴォ",
+    "nameOriginal": "Božićno pivo",
+    "aliases": [],
+    "breweryId": "brewery-hr-medvedgrad",
+    "styleId": "style-christmas-beer",
+    "abv": { "value": 6.9, "market": "HR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "クリスマスの時期に向けて、何種類もの麦芽で造る、強くて濃い色のラガー。11月の半ばから楽しめる。",
+    "availability": "seasonal",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "メドヴェドグラード醸造所の公式サイト「Our beers」",
+        "url": "https://pivovara-medvedgrad.hr/en/beer/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-hr-medvedgrad-gospons-martin",
+    "nameJa": "メドヴェドグラード 聖マルティンのビール",
+    "nameOriginal": "St. Martin's beer",
+    "aliases": [],
+    "breweryId": "brewery-hr-medvedgrad",
+    "styleId": "style-barley-wine",
+    "abv": { "value": 10.3, "market": "HR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "半年より長く寝かせる、とても強いバーレイワイン。複雑な麦芽の味と、果物のような香りがある。自家醸造家と一緒に造った。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "メドヴェドグラード醸造所の公式サイト「Our beers」",
+        "url": "https://pivovara-medvedgrad.hr/en/beer/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-hr-zmajska-pale-ale",
+    "nameJa": "ズマイスカ ペールエール",
+    "nameOriginal": "Pale Ale",
+    "aliases": [],
+    "breweryId": "brewery-hr-zmajska",
+    "styleId": "style-pale-ale",
+    "abv": { "value": 5.3, "market": "HR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "アメリカの型の、明るい琥珀色のペールエール。マンゴーとグレープフルーツを思わせる香りがする。地元のクラフトビールの広まりを象徴する、醸造所の代表作。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ズマイスカ醸造所の公式サイト「Core range」",
+        "url": "https://zmajskapivovara.hr/pivo/stalna-ponuda/?lang=en",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-hr-zmajska-pils",
+    "nameJa": "ズマイスカ ピルス",
+    "nameOriginal": "Pils",
+    "aliases": [],
+    "breweryId": "brewery-hr-zmajska",
+    "styleId": "style-pilsner",
+    "abv": { "value": 4.8, "market": "HR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "クロアチア東部、スラヴォニア産の大麦で造るピルスナー。40日寝かせ、花のようなホップの香りと、さわやかさ、苦味をそろえている。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ズマイスカ醸造所の公式サイト「Core range」",
+        "url": "https://zmajskapivovara.hr/pivo/stalna-ponuda/?lang=en",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-hr-zmajska-pozoj",
+    "nameJa": "ズマイスカ ポゾイ",
+    "nameOriginal": "Pozoj",
+    "aliases": [],
+    "breweryId": "brewery-hr-zmajska",
+    "styleId": "style-west-coast-ipa",
+    "abv": { "value": 6.3, "market": "HR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "伝説の怪物の名を付けた、ホップの多いIPA。強い苦味と、グレープフルーツやパイナップルのような香りがある。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ズマイスカ醸造所の公式サイト「Core range」",
+        "url": "https://zmajskapivovara.hr/pivo/stalna-ponuda/?lang=en",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-hr-zmajska-therapy",
+    "nameJa": "ズマイスカ セラピー",
+    "nameOriginal": "Therapy Session IPA",
+    "aliases": [],
+    "breweryId": "brewery-hr-zmajska",
+    "styleId": "style-session-ipa",
+    "abv": { "value": 3.9, "market": "HR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "度数を抑えたIPA。グレープフルーツ、オレンジ、松などの香りがし、一日のどんな場面にも合うようにしている。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ズマイスカ醸造所の公式サイト「Core range」",
+        "url": "https://zmajskapivovara.hr/pivo/stalna-ponuda/?lang=en",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-hr-zmajska-party-prophet",
+    "nameJa": "パーティー・プロフェット",
+    "nameOriginal": "Party Prophet",
+    "aliases": [],
+    "breweryId": "brewery-hr-zmajska",
+    "styleId": "style-double-ipa",
+    "abv": { "value": 8.3, "market": "HR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "13周年を祝うダブルIPA。創業の日にちなんで、誕生日のビールは必ず8.3%にするのが、この醸造所のならわし。桃やマンゴーのような香りがあふれる。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ズマイスカ醸造所の公式サイト「Concoction」",
+        "url": "https://zmajskapivovara.hr/pivo/concoction/?lang=en",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-hr-zmajska-13th-omen",
+    "nameJa": "サーティーンス・オーメン",
+    "nameOriginal": "13th Omen",
+    "aliases": [],
+    "breweryId": "brewery-hr-zmajska",
+    "styleId": "style-imperial-stout",
+    "abv": { "value": 11, "market": "HR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "醸造所の13周年を祝う、とても強い黒いビール。自分たちのウイスキーと同じオークの樽で寝かせた。どっしりとして、あと味はほどよく甘い。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ズマイスカ醸造所の公式サイト「Concoction」",
+        "url": "https://zmajskapivovara.hr/pivo/concoction/?lang=en",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-hr-zmajska-rouge-22",
+    "nameJa": "ズマイスカ ルージュ22",
+    "nameOriginal": "Rouge 22",
+    "aliases": [],
+    "breweryId": "brewery-hr-zmajska",
+    "styleId": "style-flanders-red-ale",
+    "abv": { "value": 5.6, "market": "HR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "オークの樽で2年近く寝かせた、ベルギーのフランドル風の赤いビール。すっぱさは軽く、干した果物やさくらんぼのような風味がある。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ズマイスカ醸造所の公式サイト「Concoction」",
+        "url": "https://zmajskapivovara.hr/pivo/concoction/?lang=en",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-hr-zmajska-nitro-noir",
+    "nameJa": "ズマイスカ ニトロ・ノワール",
+    "nameOriginal": "Nitro Noir",
+    "aliases": [],
+    "breweryId": "brewery-hr-zmajska",
+    "styleId": "style-stout",
+    "abv": { "value": 4.5, "market": "HR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "アイルランドの型の、軽いスタウト。注ぐときに窒素を使い、泡立てたクリームのような泡を作る。たるでしか飲めない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ズマイスカ醸造所の公式サイト「Concoction」",
+        "url": "https://zmajskapivovara.hr/pivo/concoction/?lang=en",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-hr-zmajska-hop-selection-in-action",
+    "nameJa": "ホップ・セレクション・イン・アクション",
+    "nameOriginal": "Hop Selection In Action",
+    "aliases": [],
+    "breweryId": "brewery-hr-zmajska",
+    "styleId": "style-new-england-ipa",
+    "abv": { "value": 5.4, "market": "HR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "造り手がアメリカのヤキマへ出向き、自分たちで選んだホップで造る、にごりのあるIPA。柑橘、パイナップル、マンゴーのような香りに、松の香りが少し重なる。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ズマイスカ醸造所の公式サイト「Concoction」",
+        "url": "https://zmajskapivovara.hr/pivo/concoction/?lang=en",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-hr-zmajska-luck-of-the-dark",
+    "nameJa": "ラック・オブ・ザ・ダーク",
+    "nameOriginal": "Luck of the Dark",
+    "aliases": [],
+    "breweryId": "brewery-hr-zmajska",
+    "styleId": "style-black-ipa",
+    "abv": { "value": 6.5, "market": "HR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "聖パトリックの日に合わせて出した黒いIPA。柑橘と松の香りが強く、奥にコーヒーやキャラメルのような風味がある。苦味ははっきりしている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ズマイスカ醸造所の公式サイト「Concoction」",
+        "url": "https://zmajskapivovara.hr/pivo/concoction/?lang=en",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-hr-zmajska-bunny-passion",
+    "nameJa": "バニー・パッション",
+    "nameOriginal": "Bunny Passion",
+    "aliases": [],
+    "breweryId": "brewery-hr-zmajska",
+    "styleId": "style-fruit-beer",
+    "abv": { "value": 4.9, "market": "HR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "パッションフルーツを使ったすっぱいビール。暑い日に向き、よく冷やして飲むことをすすめている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ズマイスカ醸造所の公式サイト「Concoction」",
+        "url": "https://zmajskapivovara.hr/pivo/concoction/?lang=en",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-hr-zmajska-dark-dozen",
+    "nameJa": "ダーク・ダズン",
+    "nameOriginal": "Dark Dozen",
+    "aliases": [],
+    "breweryId": "brewery-hr-zmajska",
+    "styleId": "style-imperial-stout",
+    "abv": { "value": 10.4, "market": "HR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "12周年を祝って、木の樽で寝かせた黒いビール。黒いチョコレート、糖蜜、バニラ、砂糖漬けの果物のような風味があり、あと味は甘い。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ズマイスカ醸造所の公式サイト「Concoction」",
+        "url": "https://zmajskapivovara.hr/pivo/concoction/?lang=en",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-hr-zmajska-hog-haze",
+    "nameJa": "ホッグ・ヘイズ",
+    "nameOriginal": "Hog Haze",
+    "aliases": [],
+    "breweryId": "brewery-hr-zmajska",
+    "styleId": "style-new-england-ipa",
+    "abv": { "value": 6.1, "market": "HR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "「ザ・ピギー・ブリューイング」と一緒に造った、にごりのあるIPA。桃やパッションフルーツ、レモンのような香りで、苦味はおだやか。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ズマイスカ醸造所の公式サイト「Collab」",
+        "url": "https://zmajskapivovara.hr/pivo/collab/?lang=en",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

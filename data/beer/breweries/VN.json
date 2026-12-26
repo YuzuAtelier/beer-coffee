@@ -1,0 +1,25 @@
+[
+  {
+    "id": "brewery-vn-heart-of-darkness",
+    "nameJa": "ハート・オブ・ダークネス",
+    "nameOriginal": "Heart of Darkness",
+    "aliases": ["Heart of Darkness Craft Brewery"],
+    "country": "VN",
+    "regionJa": "南部の大都市ホーチミン市",
+    "type": "craft",
+    "foundedYear": 2016,
+    "officialUrl": "https://heartofdarknessbrewery.com/",
+    "descriptionJa": "2016年に始まったベトナムのクラフト醸造所。これまでに何百種類ものビールを出し、タイやシンガポール、香港、アメリカなどでも売っている。国際的なビールの大会で、いくつも賞を取っている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ハート・オブ・ダークネスの公式サイト「About Us」",
+        "url": "https://heartofdarknessbrewery.com/pages/about-us",
+        "fields": ["nameOriginal", "country", "regionJa", "type", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

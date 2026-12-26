@@ -1,0 +1,32 @@
+[
+  {
+    "id": "brewery-ee-a-le-coq",
+    "nameJa": "ア・レ・コック",
+    "nameOriginal": "A. Le Coq",
+    "aliases": ["ア・ル・コック"],
+    "country": "EE",
+    "regionJa": "大学の町タルトゥ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": "https://www.alecoq.ee/en/",
+    "descriptionJa": "エストニアのタルトゥにある、歴史の長い飲料会社。会社の歴史は1807年までさかのぼる。ソ連の時代には国のものになっていた。今はフィンランドのオルヴィの仲間で、ラトビアやリトアニアにも兄弟会社がある。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ア・レ・コックの公式サイト「About Us」",
+        "url": "https://www.alecoq.ee/en/about-us/",
+        "fields": ["nameOriginal", "country", "regionJa", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ア・レ・コックの公式サイト「Special」",
+        "url": "https://www.alecoq.ee/en/product/special/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

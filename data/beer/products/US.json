@@ -1,1 +1,278 @@
-[]
+[
+  {
+    "id": "beer-us-schlafly-pale-ale",
+    "nameJa": "シュラフリー ペールエール",
+    "nameOriginal": "Schlafly Pale Ale",
+    "aliases": [],
+    "breweryId": "brewery-us-schlafly",
+    "styleId": "style-pale-ale",
+    "abv": { "value": 4.4, "market": "US", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "この醸造所の看板。イギリスの型を手本に、イギリスのホップと麦芽で造る銅色のエールで、かすかに果物の香りがある。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "シュラフリーの公式サイト「Year-Round Beers」",
+        "url": "https://www.schlafly.com/year-round-beers",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-us-schlafly-kolsch",
+    "nameJa": "シュラフリー ケルシュ",
+    "nameOriginal": "Schlafly Kölsch",
+    "aliases": [],
+    "breweryId": "brewery-us-schlafly",
+    "styleId": "style-kolsch",
+    "abv": { "value": 4.8, "market": "US", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ケルンのガッフェル醸造所から分けてもらった酵母で造る。エールらしい繊細な香りと、ラガーのようなすっきりした後味を併せ持つ。「ワールド・ビア・カップ」で金賞を取ったことがある。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "シュラフリーの公式サイト「Year-Round Beers」",
+        "url": "https://www.schlafly.com/year-round-beers",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-us-schlafly-hazy-ipa",
+    "nameJa": "シュラフリー ジャスト・ア・ビット・ヘイジーIPA",
+    "nameOriginal": "Just A Bit Hazy IPA",
+    "aliases": [],
+    "breweryId": "brewery-us-schlafly",
+    "styleId": null,
+    "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "名前のとおり、少しだけにごったIPA。南国の果物と柑橘を思わせるホップを合わせ、軽めの味にしている。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "シュラフリーの公式サイト「Year-Round Beers」",
+        "url": "https://www.schlafly.com/year-round-beers",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-us-schlafly-oatmeal-stout",
+    "nameJa": "シュラフリー オートミールスタウト",
+    "nameOriginal": "Schlafly Oatmeal Stout",
+    "aliases": [],
+    "breweryId": "brewery-us-schlafly",
+    "styleId": "style-oatmeal-stout",
+    "abv": { "value": 5.7, "market": "US", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "イギリスの型の、なめらかで少し甘いスタウト。焙煎したコーヒー豆やカカオの香りに、干しぶどうのような風味が混じる。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "シュラフリーの公式サイト「Year-Round Beers」",
+        "url": "https://www.schlafly.com/year-round-beers",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-us-schlafly-coffee-stout",
+    "nameJa": "シュラフリー コーヒースタウト",
+    "nameOriginal": "Schlafly Coffee Stout",
+    "aliases": [],
+    "breweryId": "brewery-us-schlafly",
+    "styleId": "style-stout",
+    "abv": { "value": 5.7, "market": "US", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "冬のスタウト。地元の焙煎所「カルディズ」の豆を水出しにして加え、焙煎した大麦とチョコレートの香りに重ねる。",
+    "availability": "seasonal",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "シュラフリーの公式サイト「Seasonal Beers」",
+        "url": "https://www.schlafly.com/seasonal-beers",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-us-schlafly-white-lager",
+    "nameJa": "シュラフリー ホワイトラガー",
+    "nameOriginal": "Schlafly White Lager",
+    "aliases": [],
+    "breweryId": "brewery-us-schlafly",
+    "styleId": null,
+    "abv": { "value": 5.5, "market": "US", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "冬に出す、にごったラガー。ふつうは取り除く酵母を残し、オレンジの皮のような香りと、軽いすっぱさを出している。",
+    "availability": "seasonal",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "シュラフリーの公式サイト「Seasonal Beers」",
+        "url": "https://www.schlafly.com/seasonal-beers",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-us-schlafly-oktoberfest",
+    "nameJa": "シュラフリー オクトーバーフェスト",
+    "nameOriginal": "Schlafly Oktoberfest",
+    "aliases": [],
+    "breweryId": "brewery-us-schlafly",
+    "styleId": "style-marzen",
+    "abv": { "value": 5.5, "market": "US", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "バイエルンの秋祭りのビールにならった、秋のメルツェン。香ばしい麦芽の味で、琥珀色をしている。",
+    "availability": "seasonal",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "シュラフリーの公式サイト「Seasonal Beers」",
+        "url": "https://www.schlafly.com/seasonal-beers",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-us-schlafly-raspberry-hefeweizen",
+    "nameJa": "シュラフリー ラズベリー・ヘーフェヴァイツェン",
+    "nameOriginal": "Schlafly Raspberry Hefeweizen",
+    "aliases": [],
+    "breweryId": "brewery-us-schlafly",
+    "styleId": "style-fruit-beer",
+    "abv": { "value": 4.1, "market": "US", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "夏に出す、桃色のにごったビール。香料ではなく本物のラズベリーを、最初の発酵のときに入れる。甘さは控えめで、すっぱい。",
+    "availability": "seasonal",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "シュラフリーの公式サイト「Seasonal Beers」",
+        "url": "https://www.schlafly.com/seasonal-beers",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-us-schlafly-summer-lager",
+    "nameJa": "シュラフリー サマーラガー",
+    "nameOriginal": "Schlafly Summer Lager",
+    "aliases": [],
+    "breweryId": "brewery-us-schlafly",
+    "styleId": "style-helles",
+    "abv": { "value": 4.5, "market": "US", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "春から夏に出す、ヘレスの型の金色のラガー。ミッテルフリューというドイツのホップが、レモンのような風味をそえる。",
+    "availability": "seasonal",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "シュラフリーの公式サイト「Seasonal Beers」",
+        "url": "https://www.schlafly.com/seasonal-beers",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-us-schlafly-american-ipa",
+    "nameJa": "シュラフリー アメリカンIPA",
+    "nameOriginal": "Schlafly American IPA",
+    "aliases": [],
+    "breweryId": "brewery-us-schlafly",
+    "styleId": "style-american-ipa",
+    "abv": { "value": 7.2, "market": "US", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ホップがすべてアメリカ産の、冬のIPA。造り手が毎年農園へ出向いて、アマリロとシムコーを選んでくる。",
+    "availability": "seasonal",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "シュラフリーの公式サイト「Special Release Beers」",
+        "url": "https://www.schlafly.com/special-release-beers",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-us-schlafly-christmas-ale",
+    "nameJa": "シュラフリー クリスマスエール",
+    "nameOriginal": "Schlafly Christmas Ale",
+    "aliases": [],
+    "breweryId": "brewery-us-schlafly",
+    "styleId": "style-christmas-beer",
+    "abv": { "value": 8, "market": "US", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "香辛料を入れて温めたワインなど、冬の飲み物から思いついた、強めのエール。香辛料の香りと、カラメルのような麦芽の甘さがある。",
+    "availability": "seasonal",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "シュラフリーの公式サイト「Special Release Beers」",
+        "url": "https://www.schlafly.com/special-release-beers",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-us-schlafly-pumpkin-ale",
+    "nameJa": "シュラフリー パンプキンエール",
+    "nameOriginal": "Schlafly Pumpkin Ale",
+    "aliases": [],
+    "breweryId": "brewery-us-schlafly",
+    "styleId": null,
+    "abv": { "value": 8, "market": "US", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "かぼちゃのパイを思わせる、秋のエール。甘さと香辛料のつり合いを大切にしている。バニラを加えた種類もある。",
+    "availability": "seasonal",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "シュラフリーの公式サイト「Special Release Beers」",
+        "url": "https://www.schlafly.com/special-release-beers",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

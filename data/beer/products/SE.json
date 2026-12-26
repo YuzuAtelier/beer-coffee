@@ -1,0 +1,301 @@
+[
+  {
+    "id": "beer-se-narke-rom-kaggen",
+    "nameJa": "ネルケ ロム・カッゲン・アギタートル",
+    "nameOriginal": "Rom-Kaggen Agitator Stormaktsporter",
+    "aliases": [],
+    "breweryId": "brewery-se-narke",
+    "styleId": null,
+    "abv": { "value": 12, "market": "SE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "「ストールマクツポルテル(大国のポーター)」と名のる、度数12%の強いビール。ここに載せたのは2025年の分で、容量は250ミリリットルと小さい。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ネルケ・クルトゥールブリッゲリの公式サイト「Rom-Kaggen Agitator Stormaktsporter」",
+        "url": "https://www.kulturbryggeri.se/var-ol/romkaggenagitatorstormaktsporter2025/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-se-narke-art-curator",
+    "nameJa": "ネルケ アート・キュレーター",
+    "nameOriginal": "Art Curator",
+    "aliases": [],
+    "breweryId": "brewery-se-narke",
+    "styleId": "style-barrel-aged-beer",
+    "abv": { "value": 10.3, "market": "SE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "オークの樽で寝かせたボック。造り手は「文化のボック」と呼ぶ。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ネルケ・クルトゥールブリッゲリの公式サイト「Art Curator」",
+        "url": "https://www.kulturbryggeri.se/var-ol/art_curator-2/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-se-narke-slagskugga",
+    "nameJa": "ネルケ スラーグスクッガ",
+    "nameOriginal": "Slagskugga",
+    "aliases": [],
+    "breweryId": "brewery-se-narke",
+    "styleId": null,
+    "abv": { "value": 5.5, "market": "SE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "「ヴェーガ」と組んで造った、西イェートランド風の茶色いビール。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ネルケ・クルトゥールブリッゲリの公式サイト「Slagskugga」",
+        "url": "https://www.kulturbryggeri.se/var-ol/slagskugga-2/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-se-narke-old-ale",
+    "nameJa": "ネルケ オールドエール",
+    "nameOriginal": "Old Ale Barrel Aged",
+    "aliases": [],
+    "breweryId": "brewery-se-narke",
+    "styleId": "style-old-ale",
+    "abv": { "value": 10.9, "market": "SE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "木の樽で寝かせた、度数10.9%の強いエール。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ネルケ・クルトゥールブリッゲリの公式サイト「Old Ale Barrel Aged」",
+        "url": "https://www.kulturbryggeri.se/old-ale/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-se-narke-ravgangen",
+    "nameJa": "ネルケ レーヴゴンゲン",
+    "nameOriginal": "Rävgången Golden Ale",
+    "aliases": [],
+    "breweryId": "brewery-se-narke",
+    "styleId": null,
+    "abv": { "value": 5.5, "market": "SE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "「キツネの歩き方」という名前の、金色のエール。宣伝文句は、キツネは歩き方で見分けがつくという、スウェーデンの言い回し。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ネルケ・クルトゥールブリッゲリの公式サイト「Rävgången Golden Ale」",
+        "url": "https://www.kulturbryggeri.se/var-ol/ravgangen-2/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-se-narke-skomakarporter",
+    "nameJa": "ネルケ スコマーカルポルテル",
+    "nameOriginal": "Skomakarporter",
+    "aliases": [],
+    "breweryId": "brewery-se-narke",
+    "styleId": "style-porter",
+    "abv": { "value": 5.5, "market": "SE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "「靴職人のポーター」という名前のビール。そえられた言葉「自分の靴型から離れるな」は、本業に励めという意味のことわざ。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ネルケ・クルトゥールブリッゲリの公式サイト「Skomakarporter」",
+        "url": "https://www.kulturbryggeri.se/var-ol/skomakarporter/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-se-narke-black-country-mild",
+    "nameJa": "ネルケ ブラックカントリー・マイルド",
+    "nameOriginal": "Black Country Mild",
+    "aliases": [],
+    "breweryId": "brewery-se-narke",
+    "styleId": "style-mild-ale",
+    "abv": { "value": 4.1, "market": "SE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "1800年代の、工業の歴史につながるマイルド。度数は4.1%。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ネルケ・クルトゥールブリッゲリの公式サイト「Black Country Mild」",
+        "url": "https://www.kulturbryggeri.se/var-ol/black_country_mild/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-se-narke-nadipa",
+    "nameJa": "ネルケ ネーディパ",
+    "nameOriginal": "nä-DIPA",
+    "aliases": [],
+    "breweryId": "brewery-se-narke",
+    "styleId": "style-double-ipa",
+    "abv": { "value": 8.2, "market": "SE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "度数8.2%のダブルIPA。地元に根ざしたビールだと、造り手はうたっている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ネルケ・クルトゥールブリッゲリの公式サイト「nä-DIPA」",
+        "url": "https://www.kulturbryggeri.se/var-ol/nadipa/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-se-narke-paraskavedekatriaphobia",
+    "nameJa": "ネルケ パラスカヴェデカトリアフォビア",
+    "nameOriginal": "Paraskavedekatriaphobia",
+    "aliases": [],
+    "breweryId": "brewery-se-narke",
+    "styleId": "style-barley-wine",
+    "abv": { "value": 10.1, "market": "SE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "「13日の金曜日への恐怖」を表す長い言葉を名前にした、強いバーレーワイン。その名のとおり、13日の金曜日に仕込んだ。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ネルケ・クルトゥールブリッゲリの公式サイト「Paraskavedekatriaphobia」",
+        "url": "https://www.kulturbryggeri.se/var-ol/paraskavedekatriaphobia2/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-se-narke-rainbow-pale-ale",
+    "nameJa": "ネルケ レインボー・ペールエール",
+    "nameOriginal": "Rainbow Pale Ale",
+    "aliases": [],
+    "breweryId": "brewery-se-narke",
+    "styleId": "style-pale-ale",
+    "abv": { "value": 4.5, "market": "SE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "シトラというホップだけで造るペールエール。「すべての人に人権を」という願いを込めている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ネルケ・クルトゥールブリッゲリの公式サイト「Rainbow Pale Ale」",
+        "url": "https://www.kulturbryggeri.se/var-ol/rainbow_pale_ale/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-se-narke-oct",
+    "nameJa": "ネルケ OcT",
+    "nameOriginal": "OcT",
+    "aliases": [],
+    "breweryId": "brewery-se-narke",
+    "styleId": "style-smoked-beer",
+    "abv": { "value": 6, "market": "SE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "煙の香りを付けたラガー。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ネルケ・クルトゥールブリッゲリの公式サイト「OcT」",
+        "url": "https://www.kulturbryggeri.se/var-ol/oct_roklager/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-se-narke-alt",
+    "nameJa": "ネルケ アルト・エッレル・インゲット",
+    "nameOriginal": "Alt eller inget",
+    "aliases": [],
+    "breweryId": "brewery-se-narke",
+    "styleId": "style-altbier",
+    "abv": { "value": 5, "market": "SE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ドイツの「アルト」の型のビール。名前は「すべてか無か」という言い回しのもじり。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ネルケ・クルトゥールブリッゲリの公式サイト「Alt eller inget」",
+        "url": "https://www.kulturbryggeri.se/var-ol/alt/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-se-narke-hey-ho-idaho",
+    "nameJa": "ネルケ ヘイ・ホー!アイダホ",
+    "nameOriginal": "Hey Ho! Idaho",
+    "aliases": [],
+    "breweryId": "brewery-se-narke",
+    "styleId": null,
+    "abv": { "value": 8, "market": "SE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ロックンロールを合言葉にした、度数8%のビール。造り手は「IPAを断る勇気を」と書きそえている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ネルケ・クルトゥールブリッゲリの公式サイト「Hey Ho! Idaho」",
+        "url": "https://www.kulturbryggeri.se/var-ol/heyho_idaho/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

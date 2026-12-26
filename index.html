@@ -682,8 +682,8 @@ const DETAIL = {
     row('風味の図', taste(x.flavor, ['acidity', 'bitter', 'sweet', 'body', 'aroma'])), row('おすすめの焙煎度', (x.roast ?? []).map((r) => ROAST[r]).join('、')), row('説明と背景', text(x.descriptionJa)),
   ],
 };
-// リンクに決まりがあるサイト。UCCは先に連絡するよう求め、ワドワースは商標の許可が条件なので、名前だけを出す。ドトールはトップページにつなぐ
-const LINK_RULES = [[/(^|\.)ucc\.co\.jp$/, null], [/(^|\.)wadworth\.co\.uk$/, null], [/(^|\.)doutor\.co\.jp$/, 'https://www.doutor.co.jp/']];
+// リンクに決まりがあるサイト。UCCと共同通信PRワイヤーは先に連絡するよう求め、ワドワースは商標の許可が条件、プルゼニュスキー・プラズドロイは無断のリンクを断っているので、名前だけを出す。ドトールはトップページにつなぐ
+const LINK_RULES = [[/(^|\.)ucc\.co\.jp$/, null], [/(^|\.)wadworth\.co\.uk$/, null], [/(^|\.)prazdroj\.cz$/, null], [/(^|\.)kyodonewsprwire\.jp$/, null], [/(^|\.)doutor\.co\.jp$/, 'https://www.doutor.co.jp/']];
 const outside = (url, label) => {
   const rule = LINK_RULES.find(([host]) => host.test(new URL(url).hostname)), to = rule ? rule[1] : url;
   return to ? `<a href="${esc(to)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>` : esc(label);

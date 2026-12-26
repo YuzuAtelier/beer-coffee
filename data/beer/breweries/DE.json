@@ -240,5 +240,42 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-de-kuchlbauer",
+    "nameJa": "クフルバウアー醸造所",
+    "nameOriginal": "Brauerei zum Kuchlbauer",
+    "aliases": ["Kuchlbauer"],
+    "country": "DE",
+    "regionJa": "バイエルン州アーベンスベルク",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": "https://kuchlbauer.de/",
+    "descriptionJa": "小麦のビールだけを造る、バイエルンの家族の醸造所。1300年ごろに醸造の権利を得た家が始まりで、名前は、1751年の持ち主が司教に食料を納める「クフルパウアー」だったことから。今の家族は1903年に買い取った。敷地には、画家フンデルトヴァッサーの案をもとにした塔が立つ。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "クフルバウアーの公式サイト「Familienbrauerei」",
+        "url": "https://kuchlbauer.de/bier-und-kunst/familienbrauerei/",
+        "fields": ["nameOriginal", "country", "regionJa", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "クフルバウアーの公式サイト「Weissbiere」",
+        "url": "https://kuchlbauer.de/bier-und-kunst/weissbiere/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "クフルバウアーの公式サイト「Kuchlbauer Turm」",
+        "url": "https://kuchlbauer.de/bier-und-kunst/kuchlbauer-turm/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
   }
 ]

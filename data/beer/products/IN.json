@@ -1,0 +1,117 @@
+[
+  {
+    "id": "beer-in-arbor-bangalore-bliss",
+    "nameJa": "アーバー バンガロール・ブリス",
+    "nameOriginal": "Bangalore Bliss",
+    "aliases": [],
+    "breweryId": "brewery-in-arbor",
+    "styleId": "style-weissbier",
+    "abv": { "value": 5.5, "market": "IN", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "バイエルンから取り寄せた酵母で造る、小麦のビール。甘い南国の果物、柑橘、クローブのような香りがする。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "アーバー・ブルーイング・インディアの公式サイト「トップページ」",
+        "url": "https://www.arborbrewing.in/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-in-arbor-beach-shack",
+    "nameJa": "アーバー ビーチ・シャック",
+    "nameOriginal": "Beach Shack",
+    "aliases": [],
+    "breweryId": "brewery-in-arbor",
+    "styleId": "style-american-ipa",
+    "abv": { "value": 6, "market": "IN", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "仕上げの段階でホップをたっぷり加えた、アメリカの型のIPA。鮮やかな金色で、柑橘と南国の果物の味がする。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "アーバー・ブルーイング・インディアの公式サイト「トップページ」",
+        "url": "https://www.arborbrewing.in/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-in-arbor-idaho-7-lager",
+    "nameJa": "アーバー アイダホ7ラガー",
+    "nameOriginal": "Idaho 7 Lager",
+    "aliases": [],
+    "breweryId": "brewery-in-arbor",
+    "styleId": null,
+    "abv": { "value": 5.2, "market": "IN", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "「アイダホ7」というアメリカのホップだけを、たくさん使ったラガー。松、マンゴー、グレープフルーツのような香りがある。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "アーバー・ブルーイング・インディアの公式サイト「トップページ」",
+        "url": "https://www.arborbrewing.in/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-in-arbor-mango-maibock",
+    "nameJa": "アーバー マンゴー・マイボック",
+    "nameOriginal": "Mango Maibock",
+    "aliases": [],
+    "breweryId": "brewery-in-arbor",
+    "styleId": "style-fruit-beer",
+    "abv": { "value": 6, "market": "IN", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ドイツの春の強いラガー「マイボック」に、マンゴーを合わせたビール。甘い麦芽の味で始まり、後味は乾いている。この醸造所が考え出した。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "アーバー・ブルーイング・インディアの公式サイト「トップページ」",
+        "url": "https://www.arborbrewing.in/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-in-arbor-watermelon-dandy",
+    "nameJa": "アーバー ウォーターメロン・ダンディ",
+    "nameOriginal": "Watermelon Dandy",
+    "aliases": [],
+    "breweryId": "brewery-in-arbor",
+    "styleId": "style-fruit-beer",
+    "abv": { "value": 4.2, "market": "IN", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "すいかと、アラビア海の塩を使ったすっぱいエール。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "アーバー・ブルーイング・インディアの公式サイト「トップページ」",
+        "url": "https://www.arborbrewing.in/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

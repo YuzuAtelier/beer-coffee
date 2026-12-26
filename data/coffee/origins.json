@@ -7,9 +7,7 @@
     "kind": "country",
     "country": "BR",
     "altitudeM": null,
-    "harvest": [
-      { "from": 6, "to": 7, "noteJa": "ミナスジェライス州セラード・ミネイロの例" }
-    ],
+    "harvest": [{ "from": 6, "to": 7, "noteJa": "ミナスジェライス州セラード・ミネイロの例" }],
     "varietyIds": ["species-arabica", "species-canephora", "variety-mundo-novo", "variety-catuai"],
     "processIds": ["process-natural", "process-pulped-natural"],
     "gradingJa": "欠点豆の混ざり具合(No.2〜No.8)、豆の大きさ、味の3つを組み合わせて表す。味は、Strictly Softから、薬品のようなにおいのあるRioまで6段階。",
@@ -56,9 +54,7 @@
     "kind": "country",
     "country": "VN",
     "altitudeM": null,
-    "harvest": [
-      { "from": 11, "to": 3, "noteJa": null }
-    ],
+    "harvest": [{ "from": 11, "to": 3, "noteJa": null }],
     "varietyIds": ["species-canephora", "species-arabica", "variety-catimor"],
     "processIds": ["process-natural"],
     "gradingJa": "豆の大きさと、欠点豆の混ざり具合で、G1、G2、G3に分ける。",
@@ -173,12 +169,7 @@
     "kind": "country",
     "country": "CO",
     "altitudeM": { "min": 1200, "max": 2100 },
-    "harvest": [
-      { "from": 9, "to": 12, "noteJa": "中部の主な収穫" },
-      { "from": 4, "to": 6, "noteJa": "中部の少なめの収穫(ミタカ)" },
-      { "from": 9, "to": 11, "noteJa": "南西部の主な収穫" },
-      { "from": 3, "to": 5, "noteJa": "南西部の少なめの収穫(ミタカ)" }
-    ],
+    "harvest": [{ "from": 9, "to": 12, "noteJa": "中部の主な収穫" }, { "from": 4, "to": 6, "noteJa": "中部の少なめの収穫(ミタカ)" }, { "from": 9, "to": 11, "noteJa": "南西部の主な収穫" }, { "from": 3, "to": 5, "noteJa": "南西部の少なめの収穫(ミタカ)" }],
     "varietyIds": ["species-arabica", "variety-caturra", "variety-typica", "variety-bourbon"],
     "processIds": ["process-washed"],
     "gradingJa": "豆の大きさと、欠点豆の混ざり具合で分ける。スプレモ、エクセルソなどの等級がある。",
@@ -225,9 +216,7 @@
     "kind": "country",
     "country": "ET",
     "altitudeM": { "min": 550, "max": 2750 },
-    "harvest": [
-      { "from": 8, "to": 1, "noteJa": "国全体の幅。地域で違う(1999年のFAOの資料)" }
-    ],
+    "harvest": [{ "from": 8, "to": 1, "noteJa": "国全体の幅。地域で違う(1999年のFAOの資料)" }],
     "varietyIds": ["species-arabica"],
     "processIds": ["process-natural", "process-washed"],
     "gradingJa": "欠点豆の混ざり具合で、G1、G2と順に分ける。輸出できるのはG5まで。",
@@ -274,10 +263,7 @@
     "kind": "country",
     "country": "IN",
     "altitudeM": { "min": 400, "max": 2000 },
-    "harvest": [
-      { "from": 11, "to": 1, "noteJa": "アラビカ種" },
-      { "from": 12, "to": 2, "noteJa": "ロブスタ" }
-    ],
+    "harvest": [{ "from": 11, "to": 1, "noteJa": "アラビカ種" }, { "from": 12, "to": 2, "noteJa": "ロブスタ" }],
     "varietyIds": ["species-arabica", "species-canephora", "variety-catimor"],
     "processIds": ["process-washed", "process-natural", "process-monsooned"],
     "gradingJa": "種と精製方法で名前が変わる。水洗式のアラビカ種は「プランテーション」、非水洗式は「チェリー」と呼び、その中をPB、A、B、Cなどに分ける。モンスーンコーヒーの最上級は「モンスーンド・マラバールAA」。",
@@ -331,9 +317,7 @@
     "kind": "country",
     "country": "GT",
     "altitudeM": null,
-    "harvest": [
-      { "from": 11, "to": 4, "noteJa": "アンティグアの例" }
-    ],
+    "harvest": [{ "from": 11, "to": 4, "noteJa": "アンティグアの例" }],
     "varietyIds": ["species-arabica", "variety-typica", "variety-bourbon"],
     "processIds": ["process-washed"],
     "gradingJa": "畑の標高で分け、豆の大きさでは分けない。いちばん上のSHBは標高1,350m以上で育ったもの。その下にHB、EPWなどがある。",
@@ -387,9 +371,7 @@
     "kind": "country",
     "country": "CR",
     "altitudeM": { "min": 800, "max": 1600 },
-    "harvest": [
-      { "from": 10, "to": 2, "noteJa": null }
-    ],
+    "harvest": [{ "from": 10, "to": 2, "noteJa": null }],
     "varietyIds": ["species-arabica", "variety-caturra", "variety-catuai", "variety-villa-sarchi"],
     "processIds": ["process-washed", "process-demucilaged", "process-honey", "process-anaerobic"],
     "gradingJa": "畑の標高で分ける。取引されるのは、ほとんどがSHBかHB。",
@@ -436,10 +418,7 @@
     "kind": "country",
     "country": "TZ",
     "altitudeM": null,
-    "harvest": [
-      { "from": 6, "to": 11, "noteJa": "キリマンジャロ山のアラビカ種。多いのは8〜9月" },
-      { "from": 6, "to": 12, "noteJa": "ロブスタ(1999年のFAOの資料)" }
-    ],
+    "harvest": [{ "from": 6, "to": 11, "noteJa": "キリマンジャロ山のアラビカ種。多いのは8〜9月" }, { "from": 6, "to": 12, "noteJa": "ロブスタ(1999年のFAOの資料)" }],
     "varietyIds": ["species-arabica", "species-canephora", "variety-sl28", "variety-ruiru-11", "variety-batian"],
     "processIds": ["process-washed"],
     "gradingJa": "豆の大きさで分ける。いちばん上がAA、次がAB。",
@@ -500,9 +479,7 @@
     "kind": "country",
     "country": "JM",
     "altitudeM": null,
-    "harvest": [
-      { "from": 10, "to": 3, "noteJa": "ブルーマウンテン地区" }
-    ],
+    "harvest": [{ "from": 10, "to": 3, "noteJa": "ブルーマウンテン地区" }],
     "varietyIds": ["species-arabica", "variety-typica"],
     "processIds": ["process-washed"],
     "gradingJa": "「ブルーマウンテン」を名乗れるのは、決められた地区の豆だけ。欠点豆が一定の割合より少ないものを、豆の大きさでNo.1、No.2、No.3に分ける。ほかの地区の豆には「ハイマウンテン」という格付けがある。",
@@ -542,10 +519,7 @@
     "kind": "country",
     "country": "KE",
     "altitudeM": null,
-    "harvest": [
-      { "from": 10, "to": 12, "noteJa": "主な収穫(1999年のFAOの資料)" },
-      { "from": 6, "to": 8, "noteJa": "少なめの収穫(1999年のFAOの資料では6月と8月)" }
-    ],
+    "harvest": [{ "from": 10, "to": 12, "noteJa": "主な収穫(1999年のFAOの資料)" }, { "from": 6, "to": 8, "noteJa": "少なめの収穫(1999年のFAOの資料では6月と8月)" }],
     "varietyIds": ["species-arabica", "variety-sl28", "variety-sl34", "variety-ruiru-11", "variety-batian"],
     "processIds": ["process-washed"],
     "gradingJa": "「AA」などの等級がある。加工場でも、皮を取った豆を重さと大きさで3つに分ける。",
@@ -620,10 +594,7 @@
     "kind": "country",
     "country": "UG",
     "altitudeM": null,
-    "harvest": [
-      { "from": 9, "to": 12, "noteJa": "アラビカ種(1999年のFAOの資料)" },
-      { "from": 11, "to": 2, "noteJa": "ロブスタの多い時期。1年を通してとれる(1999年のFAOの資料)" }
-    ],
+    "harvest": [{ "from": 9, "to": 12, "noteJa": "アラビカ種(1999年のFAOの資料)" }, { "from": 11, "to": 2, "noteJa": "ロブスタの多い時期。1年を通してとれる(1999年のFAOの資料)" }],
     "varietyIds": ["species-canephora", "species-arabica", "variety-sl28"],
     "processIds": ["process-natural", "process-washed"],
     "gradingJa": null,
@@ -691,9 +662,7 @@
     "kind": "country",
     "country": "RW",
     "altitudeM": null,
-    "harvest": [
-      { "from": 3, "to": 6, "noteJa": "1999年のFAOの資料" }
-    ],
+    "harvest": [{ "from": 3, "to": 6, "noteJa": "1999年のFAOの資料" }],
     "varietyIds": ["species-arabica", "variety-bourbon", "species-canephora"],
     "processIds": ["process-washed", "process-natural"],
     "gradingJa": "上から、スーパースペシャルティ、スペシャルティ、G1、G2、G3の5つに分ける。",
@@ -808,9 +777,7 @@
     "kind": "country",
     "country": "HN",
     "altitudeM": null,
-    "harvest": [
-      { "from": 11, "to": 3, "noteJa": null }
-    ],
+    "harvest": [{ "from": 11, "to": 3, "noteJa": null }],
     "varietyIds": ["species-arabica", "variety-bourbon", "variety-caturra", "variety-catuai", "variety-catimor", "variety-sarchimor"],
     "processIds": ["process-washed"],
     "gradingJa": "畑の標高で分ける。SHGが上で、HGがその下。",
@@ -864,9 +831,7 @@
     "kind": "country",
     "country": "NI",
     "altitudeM": null,
-    "harvest": [
-      { "from": 10, "to": 2, "noteJa": null }
-    ],
+    "harvest": [{ "from": 10, "to": 2, "noteJa": null }],
     "varietyIds": ["species-arabica", "variety-caturra", "variety-bourbon", "variety-catuai", "variety-catimor", "variety-maragogipe", "variety-pacas", "variety-pacamara"],
     "processIds": [],
     "gradingJa": "畑の標高で4つに分ける。高い順にSHG、HG、MG、LG。",
@@ -920,9 +885,7 @@
     "kind": "country",
     "country": "SV",
     "altitudeM": { "min": 500, "max": 2000 },
-    "harvest": [
-      { "from": 10, "to": 2, "noteJa": "遅い所では4月まで" }
-    ],
+    "harvest": [{ "from": 10, "to": 2, "noteJa": "遅い所では4月まで" }],
     "varietyIds": ["species-arabica", "variety-bourbon", "variety-caturra", "variety-pacas", "variety-pacamara"],
     "processIds": ["process-washed"],
     "gradingJa": "畑の標高で3つに分ける。SHGは1,200m以上、HGは900〜1,200m、CSは500〜900m。",
@@ -983,9 +946,7 @@
     "kind": "country",
     "country": "MX",
     "altitudeM": null,
-    "harvest": [
-      { "from": 11, "to": 3, "noteJa": "国全体の約9割がこの時期" }
-    ],
+    "harvest": [{ "from": 11, "to": 3, "noteJa": "国全体の約9割がこの時期" }],
     "varietyIds": ["species-arabica", "variety-typica", "variety-bourbon", "variety-caturra", "variety-mundo-novo", "variety-catuai", "variety-catimor", "species-canephora", "variety-maragogipe", "variety-sarchimor"],
     "processIds": [],
     "gradingJa": "「AL(アルツーラ)」などの等級がある。",
@@ -1114,9 +1075,7 @@
     "kind": "country",
     "country": "PA",
     "altitudeM": null,
-    "harvest": [
-      { "from": 12, "to": 2, "noteJa": "レナシミエント地区の農園のゲイシャの例(2021〜22年)" }
-    ],
+    "harvest": [{ "from": 12, "to": 2, "noteJa": "レナシミエント地区の農園のゲイシャの例(2021〜22年)" }],
     "varietyIds": ["species-arabica", "variety-geisha", "variety-caturra", "variety-catuai", "variety-bourbon", "species-canephora", "variety-pacamara"],
     "processIds": ["process-washed", "process-natural"],
     "gradingJa": null,
@@ -1184,9 +1143,7 @@
     "kind": "region",
     "country": "BR",
     "altitudeM": { "min": 800, "max": 1300 },
-    "harvest": [
-      { "from": 6, "to": 7, "noteJa": null }
-    ],
+    "harvest": [{ "from": 6, "to": 7, "noteJa": null }],
     "varietyIds": ["species-arabica"],
     "processIds": ["process-natural"],
     "gradingJa": null,
@@ -1240,9 +1197,7 @@
     "kind": "region",
     "country": "VN",
     "altitudeM": { "min": 500, "max": 600 },
-    "harvest": [
-      { "from": 10, "to": 1, "noteJa": "中部高原全体" }
-    ],
+    "harvest": [{ "from": 10, "to": 1, "noteJa": "中部高原全体" }],
     "varietyIds": ["species-canephora"],
     "processIds": [],
     "gradingJa": null,
@@ -1282,9 +1237,7 @@
     "kind": "region",
     "country": "ID",
     "altitudeM": { "min": 1000, "max": 1800 },
-    "harvest": [
-      { "from": 7, "to": 8, "noteJa": "キーコーヒーの直営農園。7月ごろから約2か月" }
-    ],
+    "harvest": [{ "from": 7, "to": 8, "noteJa": "キーコーヒーの直営農園。7月ごろから約2か月" }],
     "varietyIds": ["species-arabica"],
     "processIds": [],
     "gradingJa": null,
@@ -1324,9 +1277,7 @@
     "kind": "region",
     "country": "CO",
     "altitudeM": { "min": 1000, "max": 2200 },
-    "harvest": [
-      { "from": 5, "to": 7, "noteJa": "北部、中部、西部の22の市。2025年前半の見込みで、7月は途中まで" }
-    ],
+    "harvest": [{ "from": 5, "to": 7, "noteJa": "北部、中部、西部の22の市。2025年前半の見込みで、7月は途中まで" }],
     "varietyIds": ["species-arabica"],
     "processIds": ["process-washed"],
     "gradingJa": null,
@@ -1380,9 +1331,7 @@
     "kind": "region",
     "country": "ET",
     "altitudeM": { "min": 1500, "max": 2300 },
-    "harvest": [
-      { "from": 9, "to": 1, "noteJa": null }
-    ],
+    "harvest": [{ "from": 9, "to": 1, "noteJa": null }],
     "varietyIds": ["species-arabica"],
     "processIds": ["process-washed"],
     "gradingJa": null,
@@ -1462,9 +1411,7 @@
     "kind": "region",
     "country": "GT",
     "altitudeM": { "min": 1520, "max": 1710 },
-    "harvest": [
-      { "from": 11, "to": 4, "noteJa": null }
-    ],
+    "harvest": [{ "from": 11, "to": 4, "noteJa": null }],
     "varietyIds": ["species-arabica"],
     "processIds": ["process-washed", "process-honey", "process-natural"],
     "gradingJa": null,
@@ -1504,9 +1451,7 @@
     "kind": "region",
     "country": "CR",
     "altitudeM": { "min": 1200, "max": 1900 },
-    "harvest": [
-      { "from": 11, "to": 3, "noteJa": null }
-    ],
+    "harvest": [{ "from": 11, "to": 3, "noteJa": null }],
     "varietyIds": ["species-arabica", "variety-caturra", "variety-catuai"],
     "processIds": [],
     "gradingJa": "約95%が、標高の高い土地でとれる硬い豆の等級「SHB」にあたる。",
@@ -1539,9 +1484,7 @@
     "kind": "region",
     "country": "TZ",
     "altitudeM": { "min": 1000, "max": 1800 },
-    "harvest": [
-      { "from": 6, "to": 11, "noteJa": "山の南側。最も多いのは8〜9月" }
-    ],
+    "harvest": [{ "from": 6, "to": 11, "noteJa": "山の南側。最も多いのは8〜9月" }],
     "varietyIds": ["species-arabica"],
     "processIds": ["process-washed"],
     "gradingJa": null,
@@ -1602,9 +1545,7 @@
     "kind": "region",
     "country": "JM",
     "altitudeM": null,
-    "harvest": [
-      { "from": 10, "to": 3, "noteJa": null }
-    ],
+    "harvest": [{ "from": 10, "to": 3, "noteJa": null }],
     "varietyIds": ["species-arabica", "variety-typica"],
     "processIds": ["process-washed"],
     "gradingJa": "決められた地区の外でとれた豆は、この名を使えない。欠点豆の割合と豆の大きさで、No.1、No.2、No.3に分ける。",
@@ -1933,9 +1874,7 @@
     "kind": "region",
     "country": "MX",
     "altitudeM": null,
-    "harvest": [
-      { "from": 9, "to": 1, "noteJa": "南部ソコヌスコ地方の大きな農園の例" }
-    ],
+    "harvest": [{ "from": 9, "to": 1, "noteJa": "南部ソコヌスコ地方の大きな農園の例" }],
     "varietyIds": ["species-arabica", "variety-typica", "variety-bourbon", "variety-maragogipe", "variety-catimor", "variety-sarchimor"],
     "processIds": [],
     "gradingJa": null,
@@ -1975,9 +1914,7 @@
     "kind": "region",
     "country": "PA",
     "altitudeM": { "min": 1200, "max": 2000 },
-    "harvest": [
-      { "from": 12, "to": 1, "noteJa": "標高1,575mの農園のカトゥアイの例" }
-    ],
+    "harvest": [{ "from": 12, "to": 1, "noteJa": "標高1,575mの農園のカトゥアイの例" }],
     "varietyIds": ["species-arabica", "variety-geisha", "variety-catuai", "variety-pacamara", "variety-typica"],
     "processIds": [],
     "gradingJa": null,
@@ -2071,9 +2008,7 @@
     "kind": "region",
     "country": "PE",
     "altitudeM": { "min": 900, "max": 1800 },
-    "harvest": [
-      { "from": 5, "to": 6, "noteJa": "チャンチャマヨ郡で収穫がいちばん多い時期" }
-    ],
+    "harvest": [{ "from": 5, "to": 6, "noteJa": "チャンチャマヨ郡で収穫がいちばん多い時期" }],
     "varietyIds": ["species-arabica", "variety-caturra", "variety-catimor"],
     "processIds": [],
     "gradingJa": null,
@@ -2106,9 +2041,7 @@
     "kind": "country",
     "country": "AO",
     "altitudeM": null,
-    "harvest": [
-      { "from": 6, "to": 10, "noteJa": "1999年のFAOの資料" }
-    ],
+    "harvest": [{ "from": 6, "to": 10, "noteJa": "1999年のFAOの資料" }],
     "varietyIds": ["species-canephora"],
     "processIds": ["process-natural"],
     "gradingJa": null,
@@ -2207,9 +2140,7 @@
     "kind": "country",
     "country": "BI",
     "altitudeM": null,
-    "harvest": [
-      { "from": 4, "to": 7, "noteJa": "1999年のFAOの資料" }
-    ],
+    "harvest": [{ "from": 4, "to": 7, "noteJa": "1999年のFAOの資料" }],
     "varietyIds": ["species-arabica", "species-canephora"],
     "processIds": ["process-washed", "process-natural"],
     "gradingJa": null,
@@ -2255,10 +2186,7 @@
     "kind": "country",
     "country": "CM",
     "altitudeM": null,
-    "harvest": [
-      { "from": 11, "to": 2, "noteJa": "ロブスタ。1999年のFAOの資料" },
-      { "from": 9, "to": 2, "noteJa": "アラビカ種。1999年のFAOの資料" }
-    ],
+    "harvest": [{ "from": 11, "to": 2, "noteJa": "ロブスタ。1999年のFAOの資料" }, { "from": 9, "to": 2, "noteJa": "アラビカ種。1999年のFAOの資料" }],
     "varietyIds": ["species-canephora", "species-arabica"],
     "processIds": ["process-natural", "process-washed"],
     "gradingJa": null,
@@ -2311,9 +2239,7 @@
     "kind": "country",
     "country": "CF",
     "altitudeM": null,
-    "harvest": [
-      { "from": 11, "to": 2, "noteJa": "1999年のFAOの資料" }
-    ],
+    "harvest": [{ "from": 11, "to": 2, "noteJa": "1999年のFAOの資料" }],
     "varietyIds": ["species-canephora"],
     "processIds": ["process-natural"],
     "gradingJa": null,
@@ -2398,11 +2324,7 @@
     "kind": "country",
     "country": "CD",
     "altitudeM": null,
-    "harvest": [
-      { "from": 5, "to": 7, "noteJa": "ロブスタ。1999年のFAOの資料" },
-      { "from": 11, "to": 1, "noteJa": "アラビカ種。1999年のFAOの資料" },
-      { "from": 5, "to": 9, "noteJa": "アラビカ種。1999年のFAOの資料" }
-    ],
+    "harvest": [{ "from": 5, "to": 7, "noteJa": "ロブスタ。1999年のFAOの資料" }, { "from": 11, "to": 1, "noteJa": "アラビカ種。1999年のFAOの資料" }, { "from": 5, "to": 9, "noteJa": "アラビカ種。1999年のFAOの資料" }],
     "varietyIds": ["species-canephora", "species-arabica", "variety-bourbon"],
     "processIds": ["process-natural", "process-washed"],
     "gradingJa": null,
@@ -2508,9 +2430,7 @@
     "kind": "country",
     "country": "GH",
     "altitudeM": null,
-    "harvest": [
-      { "from": 11, "to": 3, "noteJa": "1999年のFAOの資料" }
-    ],
+    "harvest": [{ "from": 11, "to": 3, "noteJa": "1999年のFAOの資料" }],
     "varietyIds": ["species-canephora"],
     "processIds": ["process-natural"],
     "gradingJa": null,
@@ -2563,9 +2483,7 @@
     "kind": "country",
     "country": "GN",
     "altitudeM": null,
-    "harvest": [
-      { "from": 12, "to": 3, "noteJa": "1999年のFAOの資料" }
-    ],
+    "harvest": [{ "from": 12, "to": 3, "noteJa": "1999年のFAOの資料" }],
     "varietyIds": ["species-canephora"],
     "processIds": ["process-natural"],
     "gradingJa": null,
@@ -2657,9 +2575,7 @@
     "kind": "country",
     "country": "CI",
     "altitudeM": null,
-    "harvest": [
-      { "from": 10, "to": 3, "noteJa": "1999年のFAOの資料" }
-    ],
+    "harvest": [{ "from": 10, "to": 3, "noteJa": "1999年のFAOの資料" }],
     "varietyIds": ["species-canephora"],
     "processIds": ["process-natural"],
     "gradingJa": "豆の大きさで分ける(2000年のFAOの資料)。",
@@ -2758,9 +2674,7 @@
     "kind": "country",
     "country": "MG",
     "altitudeM": null,
-    "harvest": [
-      { "from": 5, "to": 10, "noteJa": "1999年のFAOの資料" }
-    ],
+    "harvest": [{ "from": 5, "to": 10, "noteJa": "1999年のFAOの資料" }],
     "varietyIds": ["species-canephora", "species-arabica"],
     "processIds": ["process-natural"],
     "gradingJa": null,
@@ -2813,9 +2727,7 @@
     "kind": "country",
     "country": "MW",
     "altitudeM": null,
-    "harvest": [
-      { "from": 12, "to": 2, "noteJa": "1999年のFAOの資料" }
-    ],
+    "harvest": [{ "from": 12, "to": 2, "noteJa": "1999年のFAOの資料" }],
     "varietyIds": ["species-arabica", "variety-sl28"],
     "processIds": ["process-washed"],
     "gradingJa": null,
@@ -2967,9 +2879,7 @@
     "kind": "country",
     "country": "TG",
     "altitudeM": null,
-    "harvest": [
-      { "from": 12, "to": 2, "noteJa": "1999年のFAOの資料" }
-    ],
+    "harvest": [{ "from": 12, "to": 2, "noteJa": "1999年のFAOの資料" }],
     "varietyIds": ["species-canephora"],
     "processIds": ["process-natural"],
     "gradingJa": null,
@@ -3022,9 +2932,7 @@
     "kind": "country",
     "country": "ZM",
     "altitudeM": null,
-    "harvest": [
-      { "from": 10, "to": 3, "noteJa": "1999年のFAOの資料" }
-    ],
+    "harvest": [{ "from": 10, "to": 3, "noteJa": "1999年のFAOの資料" }],
     "varietyIds": ["species-arabica"],
     "processIds": ["process-washed"],
     "gradingJa": null,
@@ -3063,9 +2971,7 @@
     "kind": "country",
     "country": "ZW",
     "altitudeM": null,
-    "harvest": [
-      { "from": 7, "to": 10, "noteJa": "1999年のFAOの資料" }
-    ],
+    "harvest": [{ "from": 7, "to": 10, "noteJa": "1999年のFAOの資料" }],
     "varietyIds": ["species-arabica", "variety-sl28"],
     "processIds": ["process-washed"],
     "gradingJa": null,
@@ -4371,9 +4277,7 @@
     "kind": "region",
     "country": "CR",
     "altitudeM": { "min": 600, "max": 1300 },
-    "harvest": [
-      { "from": 6, "to": 2, "noteJa": null }
-    ],
+    "harvest": [{ "from": 6, "to": 2, "noteJa": null }],
     "varietyIds": ["species-arabica", "variety-caturra", "variety-catuai"],
     "processIds": [],
     "gradingJa": null,
@@ -4399,9 +4303,7 @@
     "kind": "region",
     "country": "CR",
     "altitudeM": null,
-    "harvest": [
-      { "from": 9, "to": 2, "noteJa": null }
-    ],
+    "harvest": [{ "from": 9, "to": 2, "noteJa": null }],
     "varietyIds": ["species-arabica", "variety-caturra", "variety-catuai"],
     "processIds": [],
     "gradingJa": null,
@@ -4427,9 +4329,7 @@
     "kind": "region",
     "country": "CR",
     "altitudeM": { "min": 800, "max": 1400 },
-    "harvest": [
-      { "from": 9, "to": 2, "noteJa": null }
-    ],
+    "harvest": [{ "from": 9, "to": 2, "noteJa": null }],
     "varietyIds": [],
     "processIds": [],
     "gradingJa": "豆の硬さでは「MHB(ミディアム・ハード・ビーン)」にあたるものが多い。",
@@ -4729,9 +4629,7 @@
     "kind": "region",
     "country": "ET",
     "altitudeM": { "min": 1400, "max": 2200 },
-    "harvest": [
-      { "from": 9, "to": 1, "noteJa": null }
-    ],
+    "harvest": [{ "from": 9, "to": 1, "noteJa": null }],
     "varietyIds": ["species-arabica"],
     "processIds": ["process-washed"],
     "gradingJa": "同じ地域の豆は、「シダマ」の名前で商標として登録されている。",
@@ -4764,9 +4662,7 @@
     "kind": "region",
     "country": "ET",
     "altitudeM": { "min": 1600, "max": 1750 },
-    "harvest": [
-      { "from": 10, "to": 1, "noteJa": null }
-    ],
+    "harvest": [{ "from": 10, "to": 1, "noteJa": null }],
     "varietyIds": ["species-arabica"],
     "processIds": ["process-washed"],
     "gradingJa": null,
@@ -5021,9 +4917,7 @@
     "kind": "region",
     "country": "VN",
     "altitudeM": { "min": 800, "max": 1500 },
-    "harvest": [
-      { "from": 10, "to": 1, "noteJa": "ロブスタ" }
-    ],
+    "harvest": [{ "from": 10, "to": 1, "noteJa": "ロブスタ" }],
     "varietyIds": ["species-arabica", "species-canephora"],
     "processIds": [],
     "gradingJa": null,
@@ -5262,5 +5156,4884 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "origin-mx-puebla",
+    "nameJa": "プエブラ",
+    "nameOriginal": "Puebla",
+    "aliases": [],
+    "kind": "region",
+    "country": "MX",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "チアパス、ベラクルス、オアハカに次ぐ、メキシコで4番目に広い産地。2024年の畑は、国全体の約1割にあたる。この4つの州で、国の収穫のほとんどをまかなう。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「オアハカ州の木陰のコーヒー畑と肥料」の論文(Plants、2026年)",
+        "url": "https://doi.org/10.3390/plants15081210",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「メキシコの4つの産地と焙煎の度合い」の論文(International Journal of Molecular Sciences、2025年)",
+        "url": "https://doi.org/10.3390/ijms262010067",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-mx-hidalgo",
+    "nameJa": "イダルゴ",
+    "nameOriginal": "Hidalgo",
+    "aliases": [],
+    "kind": "region",
+    "country": "MX",
+    "altitudeM": { "min": 1000, "max": 1400 },
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "東シエラマドレ山脈の高地で作る。季節の変化がはっきりした、おだやかな気候で、生産量は国内で6番目。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「メキシコの4つの産地と焙煎の度合い」の論文(International Journal of Molecular Sciences、2025年)",
+        "url": "https://doi.org/10.3390/ijms262010067",
+        "fields": ["nameOriginal", "country", "historyJa", "altitudeM"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「オアハカ州の木陰のコーヒー畑と肥料」の論文(Plants、2026年)",
+        "url": "https://doi.org/10.3390/plants15081210",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-mx-colima",
+    "nameJa": "コリマ",
+    "nameOriginal": "Colima",
+    "aliases": [],
+    "kind": "region",
+    "country": "MX",
+    "altitudeM": { "min": 800, "max": 1200 },
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "太平洋側の斜面にある州。海辺から山へ向かう途中の、肥えた土の畑で育てる。コクと甘さの釣り合いがとれた豆になるという。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「メキシコの4つの産地と焙煎の度合い」の論文(International Journal of Molecular Sciences、2025年)",
+        "url": "https://doi.org/10.3390/ijms262010067",
+        "fields": ["nameOriginal", "country", "historyJa", "altitudeM"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「オアハカ州の木陰のコーヒー畑と肥料」の論文(Plants、2026年)",
+        "url": "https://doi.org/10.3390/plants15081210",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-mx-guerrero",
+    "nameJa": "ゲレロ",
+    "nameOriginal": "Guerrero",
+    "aliases": [],
+    "kind": "region",
+    "country": "MX",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "2024年の統計で、コーヒーを作っている州のひとつ。先住民の小さな組合が作り、加工する前の原料として売ることが多い。上位の4州の畑が国全体の8割を超えるため、ここの量はわずか。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「オアハカ州の木陰のコーヒー畑と肥料」の論文(Plants、2026年)",
+        "url": "https://doi.org/10.3390/plants15081210",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「ゲレロ州のコーヒーの実の皮の成分」の論文(Molecules、2023年)の要旨",
+        "url": "https://doi.org/10.3390/molecules28124685",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-mx-nayarit",
+    "nameJa": "ナヤリット",
+    "nameOriginal": "Nayarit",
+    "aliases": [],
+    "kind": "region",
+    "country": "MX",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "2024年の統計で、コーヒーを作っている州のひとつ。上位の4州の畑が国全体の8割を超えるため、ここの量はわずか。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「オアハカ州の木陰のコーヒー畑と肥料」の論文(Plants、2026年)",
+        "url": "https://doi.org/10.3390/plants15081210",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-mx-san-luis-potosi",
+    "nameJa": "サン・ルイス・ポトシ",
+    "nameOriginal": "San Luis Potosí",
+    "aliases": [],
+    "kind": "region",
+    "country": "MX",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "2024年の統計で、コーヒーを作っている州のひとつ。上位の4州の畑が国全体の8割を超えるため、ここの量はわずか。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「オアハカ州の木陰のコーヒー畑と肥料」の論文(Plants、2026年)",
+        "url": "https://doi.org/10.3390/plants15081210",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-mx-jalisco",
+    "nameJa": "ハリスコ",
+    "nameOriginal": "Jalisco",
+    "aliases": [],
+    "kind": "region",
+    "country": "MX",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "2024年の統計で、コーヒーを作っている州のひとつ。上位の4州の畑が国全体の8割を超えるため、ここの量はわずか。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「オアハカ州の木陰のコーヒー畑と肥料」の論文(Plants、2026年)",
+        "url": "https://doi.org/10.3390/plants15081210",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-mx-estado-de-mexico",
+    "nameJa": "メキシコ州",
+    "nameOriginal": "Estado de México",
+    "aliases": [],
+    "kind": "region",
+    "country": "MX",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "2024年の統計で、コーヒーを作っている州のひとつ。上位の4州の畑が国全体の8割を超えるため、ここの量はわずか。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「オアハカ州の木陰のコーヒー畑と肥料」の論文(Plants、2026年)",
+        "url": "https://doi.org/10.3390/plants15081210",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-mx-tabasco",
+    "nameJa": "タバスコ",
+    "nameOriginal": "Tabasco",
+    "aliases": [],
+    "kind": "region",
+    "country": "MX",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "2024年の統計で、コーヒーを作っている州のひとつ。上位の4州の畑が国全体の8割を超えるため、ここの量はわずか。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「オアハカ州の木陰のコーヒー畑と肥料」の論文(Plants、2026年)",
+        "url": "https://doi.org/10.3390/plants15081210",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「メキシコの4州の焙煎豆のかびの毒」の論文(Heliyon、2023年)の要旨",
+        "url": "https://doi.org/10.1016/j.heliyon.2023.e18675",
+        "fields": ["nameOriginal", "country"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-mx-queretaro",
+    "nameJa": "ケレタロ",
+    "nameOriginal": "Querétaro",
+    "aliases": [],
+    "kind": "region",
+    "country": "MX",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "2024年の統計で、コーヒーを作っている州のひとつ。上位の4州の畑が国全体の8割を超えるため、ここの量はわずか。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「オアハカ州の木陰のコーヒー畑と肥料」の論文(Plants、2026年)",
+        "url": "https://doi.org/10.3390/plants15081210",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-mx-morelos",
+    "nameJa": "モレロス",
+    "nameOriginal": "Morelos",
+    "aliases": [],
+    "kind": "region",
+    "country": "MX",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "2024年の統計で、コーヒーを作っている州のひとつ。上位の4州の畑が国全体の8割を超えるため、ここの量はわずか。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「オアハカ州の木陰のコーヒー畑と肥料」の論文(Plants、2026年)",
+        "url": "https://doi.org/10.3390/plants15081210",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-us-kauai",
+    "nameJa": "カウアイ島",
+    "nameOriginal": "Kauai",
+    "aliases": ["Kauaʻi"],
+    "kind": "region",
+    "country": "US",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica", "variety-typica", "variety-catuai"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "アメリカでいちばん大きなコーヒー農園がある島。農園は乾いた南の海辺に1,250ヘクタールほど広がり、さとうきび畑の跡を使っている。機械で収穫し、カトゥアイという品種が多い。雨の多い北東の海辺には、手で摘む小さな農園もある。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「カウアイ島のコーヒー農園の甲虫」の論文(Insects、2018年)",
+        "url": "https://doi.org/10.3390/insects9040123",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「ハワイに入ったコーヒーさび病」の論文(Journal of Fungi、2022年)",
+        "url": "https://doi.org/10.3390/jof8020189",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-us-maui",
+    "nameJa": "マウイ島",
+    "nameOriginal": "Maui",
+    "aliases": [],
+    "kind": "region",
+    "country": "US",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "ハワイの豆の多くを出す4つの産地のひとつ。2020年に、ハワイで初めて、葉を枯らす「さび病」がこの島で見つかり、翌年には、ほかの島々にも広がった。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ハワイに入ったコーヒーさび病」の論文(Journal of Fungi、2022年)",
+        "url": "https://doi.org/10.3390/jof8020189",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「ハワイの産地を元素で見分ける」研究(Journal of Agricultural and Food Chemistry、2011年)の要旨",
+        "url": "https://doi.org/10.1021/jf200788p",
+        "fields": ["nameOriginal", "country"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-us-molokai",
+    "nameJa": "モロカイ島",
+    "nameOriginal": "Molokai",
+    "aliases": ["Molokaʻi"],
+    "kind": "region",
+    "country": "US",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "カウアイ、コナ、マウイと並んで、ハワイの豆の多くを出す島。2021年の夏までに、さび病が確かめられた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ハワイに入ったコーヒーさび病」の論文(Journal of Fungi、2022年)",
+        "url": "https://doi.org/10.3390/jof8020189",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「ハワイの産地を元素で見分ける」研究(Journal of Agricultural and Food Chemistry、2011年)の要旨",
+        "url": "https://doi.org/10.1021/jf200788p",
+        "fields": ["nameOriginal", "country"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-us-oahu",
+    "nameJa": "オアフ島",
+    "nameOriginal": "Oahu",
+    "aliases": ["Oʻahu"],
+    "kind": "region",
+    "country": "US",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "島の北側のワイアルアに農園がある。2014年に、ハワイ島の外では初めて、実に穴をあける害虫がこの島で見つかった。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「カウアイ島のコーヒー農園の甲虫」の論文(Insects、2018年)",
+        "url": "https://doi.org/10.3390/insects9040123",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「ハワイとプエルトリコの害虫対策」の論文(Insects、2017年)",
+        "url": "https://doi.org/10.3390/insects8040123",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「ハワイの産地を元素で見分ける」研究(Journal of Agricultural and Food Chemistry、2011年)の要旨",
+        "url": "https://doi.org/10.1021/jf200788p",
+        "fields": ["nameOriginal", "country"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-us-hawaii-island",
+    "nameJa": "ハワイ島",
+    "nameOriginal": "Hawaii Island",
+    "aliases": [],
+    "kind": "region",
+    "country": "US",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "コナやカウなどの産地を抱える、ハワイでいちばん農園の多い島。およそ800の農園があり、2010年に見つかった害虫が、そのほとんどに広がった。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ハワイとプエルトリコの害虫対策」の論文(Insects、2017年)",
+        "url": "https://doi.org/10.3390/insects8040123",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「ハワイの産地を元素で見分ける」研究(Journal of Agricultural and Food Chemistry、2011年)の要旨",
+        "url": "https://doi.org/10.1021/jf200788p",
+        "fields": ["nameOriginal", "country"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-bo-caranavi",
+    "nameJa": "カラナビ",
+    "nameOriginal": "Caranavi",
+    "aliases": [],
+    "kind": "region",
+    "country": "BO",
+    "altitudeM": { "min": 500, "max": 1680 },
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "ラパス県のユンガス地方にある、ボリビアのコーヒー作りの中心。アンデスの高地とアマゾンの低地の間にあたる、急な山の土地で、小さな農家が農薬や化学肥料を使わずに育てている。湿気が多く、近ごろは葉や枝の病気に悩まされている。標高は、調べた村のもの。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ボリビアのコーヒー畑の土にいるかび」の論文(FEMS Microbiology Letters、2025年)",
+        "url": "https://doi.org/10.1093/femsle/fnaf142",
+        "fields": ["nameOriginal", "country", "altitudeM", "varietyIds", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-ec-loja",
+    "nameJa": "ロハ",
+    "nameOriginal": "Loja",
+    "aliases": [],
+    "kind": "region",
+    "country": "EC",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "アンデスの南部にある県。標高の高い土地で、値段の高い特別な豆を作る農園が増えている。ある農園で「シドラ」「ゲシャ」として買った種を調べると、ケニアの混ざった品種など、別のものが入っていた。種の証明の仕組みが足りないことが、課題になっている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「エクアドルで売られる種と、本当の品種のずれ」の論文(Frontiers in Plant Science、2026年)",
+        "url": "https://doi.org/10.3389/fpls.2026.1868034",
+        "fields": ["nameOriginal", "country", "varietyIds", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-br-sul-de-minas",
+    "nameJa": "スル・デ・ミナス",
+    "nameOriginal": "Sul de Minas",
+    "aliases": [],
+    "kind": "region",
+    "country": "BR",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "ミナスジェライス州の南部。アラビカ種の収穫が年に10万トンを超える、ブラジルで特に量の多い産地のひとつ。畑は標高1,000mを超える所にある。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ブラジルのスペシャルティコーヒーの生産と取引」の論文(Scientific Reports、2025年)",
+        "url": "https://doi.org/10.1038/s41598-025-26620-x",
+        "fields": ["nameOriginal", "country", "varietyIds", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-br-matas-de-minas",
+    "nameJa": "マタス・デ・ミナス",
+    "nameOriginal": "Matas de Minas",
+    "aliases": ["Zona da Mata"],
+    "kind": "region",
+    "country": "BR",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "ミナスジェライス州の東部で、エスピリトサント州との境にある産地。「ゾナ・ダ・マタ」とも呼ぶ。アラビカ種の収穫は、年に10万トンを超える。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ブラジルのスペシャルティコーヒーの生産と取引」の論文(Scientific Reports、2025年)",
+        "url": "https://doi.org/10.1038/s41598-025-26620-x",
+        "fields": ["nameOriginal", "country", "varietyIds", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-br-alta-mogiana",
+    "nameJa": "アルタ・モジアナ",
+    "nameOriginal": "Alta Mogiana",
+    "aliases": ["Mogiana"],
+    "kind": "region",
+    "country": "BR",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "サンパウロ州の北部から北東部にあり、州の中で、質の高い豆の作り手がいちばん集まる。隣のミナスジェライス州に近く、組合や技術の支えを受けやすい。産地の名前を守る認証もある。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ブラジルのスペシャルティコーヒーの生産と取引」の論文(Scientific Reports、2025年)",
+        "url": "https://doi.org/10.1038/s41598-025-26620-x",
+        "fields": ["nameOriginal", "country", "varietyIds", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-br-norte-pioneiro-do-parana",
+    "nameJa": "ノルテ・ピオネイロ・ド・パラナ",
+    "nameOriginal": "Norte Pioneiro do Paraná",
+    "aliases": [],
+    "kind": "region",
+    "country": "BR",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "パラナ州の北東部にあり、州の中でいちばん収穫が多い。標高は平均700mほどとあまり高くないが、ほかの産地より南にあるため、気温が低め。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ブラジルのスペシャルティコーヒーの生産と取引」の論文(Scientific Reports、2025年)",
+        "url": "https://doi.org/10.1038/s41598-025-26620-x",
+        "fields": ["nameOriginal", "country", "varietyIds", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-br-oeste-da-bahia",
+    "nameJa": "オエステ・ダ・バイーア",
+    "nameOriginal": "Oeste da Bahia",
+    "aliases": [],
+    "kind": "region",
+    "country": "BR",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "バイーア州の西部。セラード・ミネイロなどと並んで、産地の名前を守る認証の対象になっている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ブラジルのスペシャルティコーヒーの生産と取引」の論文(Scientific Reports、2025年)",
+        "url": "https://doi.org/10.1038/s41598-025-26620-x",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-br-espirito-santo",
+    "nameJa": "エスピリトサント",
+    "nameOriginal": "Espírito Santo",
+    "aliases": [],
+    "kind": "region",
+    "country": "BR",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica", "species-canephora"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "州の北部では、暑さに強い「コニロン」というカネフォラ種を、南部のミナスジェライス州に近い所ではアラビカ種を、たくさん作っている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ブラジルのスペシャルティコーヒーの生産と取引」の論文(Scientific Reports、2025年)",
+        "url": "https://doi.org/10.1038/s41598-025-26620-x",
+        "fields": ["nameOriginal", "country", "varietyIds", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-br-mantiqueira-de-minas",
+    "nameJa": "マンチケイラ・デ・ミナス",
+    "nameOriginal": "Mantiqueira de Minas",
+    "aliases": [],
+    "kind": "region",
+    "country": "BR",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "ミナスジェライス州の南部にあり、ブラジルのスペシャルティコーヒーの産地の中でも、とくに大切な場所とされる。2011年に、産地の名を守る「地理的表示」を受けた。ブラジルのコーヒーの産地では2番目だった。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「マンチケイラ・デ・ミナスの畑の環境」の論文(ISPRS Archives、2016年)の要旨",
+        "url": "https://doi.org/10.5194/isprs-archives-XLI-B8-797-2016",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-br-caparao",
+    "nameJa": "カパラオ",
+    "nameOriginal": "Caparaó",
+    "aliases": [],
+    "kind": "region",
+    "country": "BR",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "ミナスジェライス州とエスピリトサント州にまたがって畑がある。質の高い豆がとれることで知られる。標高800mから1,400mまでの豆を比べた研究では、同じ品種でも、高さによって発酵で働く微生物や香りの成分が変わった。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「カパラオの標高と発酵」の論文(Frontiers in Microbiology、2021年)の要旨",
+        "url": "https://doi.org/10.3389/fmicb.2021.671395",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「カパラオの木陰の畑の土」の論文(Revista Brasileira de Ciência do Solo、2014年)の要旨",
+        "url": "https://doi.org/10.1590/S0100-06832014000100028",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-br-matas-de-rondonia",
+    "nameJa": "マタス・デ・ロンドニア",
+    "nameOriginal": "Matas de Rondônia",
+    "aliases": [],
+    "kind": "region",
+    "country": "BR",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-canephora"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "アマゾンの自然の中で、カネフォラ種(ロブスタの仲間)を育てる産地。環境に配慮した「持続可能な原産地呼称」として、カネフォラ種では世界で初めて認められた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「マタス・デ・ロンドニアの産地の伝え方」の論文(Social Sciences and Humanities Open、2026年)の要旨",
+        "url": "https://doi.org/10.1016/j.ssaho.2026.104083",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-br-chapada-de-minas",
+    "nameJa": "シャパーダ・デ・ミナス",
+    "nameOriginal": "Chapada de Minas",
+    "aliases": [],
+    "kind": "region",
+    "country": "BR",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "ミナスジェライス州の産地。アルト・ジェキチニョーニャの一帯では、アラビカ種で口当たりのやわらかい良い味を作れることが、2005年と2006年の調査で確かめられた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「シャパーダ・デ・ミナスの豆の成分と味」の論文(Ciência e Agrotecnologia、2009年)の要旨",
+        "url": "https://doi.org/10.1590/S1413-70542009000700014",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「アルト・ジェキチニョーニャのコーヒーの質と木の栄養」の論文(Ciência e Agrotecnologia、2010年)の要旨",
+        "url": "https://doi.org/10.1590/S1413-70542010000500016",
+        "fields": ["historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-br-mandaguari",
+    "nameJa": "マンダグアリ",
+    "nameOriginal": "Mandaguari",
+    "aliases": [],
+    "kind": "region",
+    "country": "BR",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "作り手の会が中心になり、産地の名を守る「原産地呼称」を目指してきた。2025年の研究は、土地の条件と人の技の両方で、認められるだけの根拠がそろっているとした。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「マンダグアリの原産地呼称への歩み」の論文(Estudo & Debate、2025年)の要旨",
+        "url": "https://doi.org/10.22410/issn.1983-036X.v32i3a2025.4043",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-br-serra-de-baturite",
+    "nameJa": "バトゥリテ山地",
+    "nameOriginal": "Serra de Baturité",
+    "aliases": ["Maciço de Baturité"],
+    "kind": "region",
+    "country": "BR",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "セアラ州の山地。バトゥリテ、ムルング、グアラミランガの町で、家族経営の農家がアラビカ種を育てる。森の中でほかの作物と一緒に育て、農薬を使わない昔ながらのやり方が受け継がれている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「バトゥリテ山地の森のコーヒー」の論文(Revista Verde、2018年)の要旨",
+        "url": "https://doi.org/10.18378/rvads.v13i4.5779",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-br-campo-das-vertentes",
+    "nameJa": "カンポ・ダス・ヴェルテンテス",
+    "nameOriginal": "Campo das Vertentes",
+    "aliases": [],
+    "kind": "region",
+    "country": "BR",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "ミナスジェライス州の地域。ここにあるネポムセノは農業が中心の町で、なかでもコーヒーが暮らしを支えている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ネポムセノの土地と仕事」の論文(Revista Pegada、2018年)の要旨",
+        "url": "https://doi.org/10.33026/peg.v18i3.5328",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-br-regiao-de-pinhal",
+    "nameJa": "ピニャール",
+    "nameOriginal": "Região de Pinhal",
+    "aliases": ["Espírito Santo do Pinhal"],
+    "kind": "region",
+    "country": "BR",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "サンパウロ州のエスピリト・サント・ド・ピニャールを中心とする産地。町には、19世紀の終わりから20世紀の初めにかけて、コーヒーで得た富で建てられた屋敷が残る。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ピニャールの有機栽培への切り替え」の論文(Revista de Economia e Sociologia Rural、2013年)の要旨",
+        "url": "https://doi.org/10.1590/S0103-20032013000300007",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「ピニャールに残るコーヒー農園主の屋敷」の論文(Pós FAUUSP、2013年)の要旨",
+        "url": "https://www.revistas.usp.br/posfau/article/view/80927",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-br-regiao-de-garca",
+    "nameJa": "ガルサ",
+    "nameOriginal": "Região de Garça",
+    "aliases": [],
+    "kind": "region",
+    "country": "BR",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "サンパウロ州の西部にあり、アラビカ種を作る。となりのマリリアやガリアなどを含む畑の調査では、花の芽がつく時期の気温や、前の年のとれ高が、その年の収穫を左右していた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「サンパウロ州西部の気候・土と収穫」の論文(Revista Brasileira de Ciência do Solo、1999年)の要旨",
+        "url": "https://doi.org/10.1590/S0100-06831999000400016",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-br-sudoeste-de-minas",
+    "nameJa": "ミナス南西部",
+    "nameOriginal": "Sudoeste de Minas",
+    "aliases": ["Sudoeste mineiro"],
+    "kind": "region",
+    "country": "BR",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "もとは国内向けの食べ物や家畜を育てる土地だった。19世紀の終わりに畑が大きく広がり、短い間にコーヒーの中心地へ変わった。グアシュペ、グアラネジア、ムザンビーニョなどの町がある。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ミナス南西部のコーヒー作りの働き手」の論文(Revista de História、2025年)の要旨",
+        "url": "https://revistas.usp.br/revhistoria/article/view/235173",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-vn-son-la",
+    "nameJa": "ソンラ",
+    "nameOriginal": "Son La",
+    "aliases": ["Sơn La"],
+    "kind": "region",
+    "country": "VN",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "ベトナムの北西部にある山がちの省。コーヒーが広まったことで、森や草地を焼いて場所を移しながら作る農業が減り、自分たちの食べ物を作る暮らしから、売るための農業へと変わっていった。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ベトナム北部の山地でのコーヒーの広まり」の論文(Land、2020年)の要旨",
+        "url": "https://doi.org/10.3390/land9020056",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「柑橘とコーヒーの根のまわりの微生物」の論文(PLOS ONE、2026年)の要旨",
+        "url": "https://doi.org/10.1371/journal.pone.0364224",
+        "fields": ["nameOriginal", "country", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-id-flores-bajawa",
+    "nameJa": "フローレス・バジャワ",
+    "nameOriginal": "Flores Bajawa",
+    "aliases": [],
+    "kind": "region",
+    "country": "ID",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "フローレス島のアラビカ種の産地。インドネシアのスペシャルティコーヒーの産地のひとつに数えられる。近ごろは、畑や村をたずねる「コーヒー観光」にも力を入れている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「バジャワのコーヒー観光の働き手」の論文(Tourism and Hospitality、2026年)の要旨",
+        "url": "https://doi.org/10.3390/tourhosp7050139",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「質の向上と直接取引の効果」の論文(Coffee and Cocoa Research Journal、2016年)の要旨",
+        "url": "https://doi.org/10.22302/iccri.jur.pelitaperkebunan.v32i1.175",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「インドネシアの単一産地のアラビカ種の成分と味」の論文(Brazilian Journal of Food Technology、2026年)の要旨",
+        "url": "https://doi.org/10.1590/1981-6723.1062025",
+        "fields": ["nameOriginal", "country", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-id-pegunungan-dieng-banjarnegara",
+    "nameJa": "ディエン山地",
+    "nameOriginal": "Pegunungan Dieng Banjarnegara",
+    "aliases": [],
+    "kind": "region",
+    "country": "ID",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "ジャワ島のバンジャルヌガラ県で、アラビカ種を作る。山崩れや土の流出に悩まされてきた土地で、ほかの木と一緒に育て、有機栽培にする作り方が、土を守る方法として広まっている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「さび病と天候の関係」の論文(The Iraqi Journal of Agricultural Science、2025年)の要旨",
+        "url": "https://doi.org/10.36103/axm9h536",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「ムラウ川上流の木陰の有機栽培」の論文(BIO Web of Conferences、2025年)の要旨",
+        "url": "https://doi.org/10.1051/bioconf/202519205002",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-id-sumatera-simalungun",
+    "nameJa": "シマルングン",
+    "nameOriginal": "Sumatera Simalungun",
+    "aliases": ["Simalungun"],
+    "kind": "region",
+    "country": "ID",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "北スマトラ州の県。作り手のほとんどは小さな農家で、柑橘、じゃがいも、トマト、キャベツなども一緒に育てて暮らしを立てている。アラビカ種の畑は日なたのものが多く、木陰で育てる畑は調べた地域の3割ほどだった。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「シマルングンの小さな農家の暮らし」の論文(E3S Web of Conferences、2021年)の要旨",
+        "url": "https://doi.org/10.1051/e3sconf/202130602051",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「北スマトラの高地のアラビカ種と環境」の論文(Jurnal Wilayah dan Lingkungan、2018年)の要旨",
+        "url": "https://doi.org/10.14710/jwl.6.2.74-87",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-id-sumatera-minang-solok",
+    "nameJa": "ミナン・ソロック",
+    "nameOriginal": "Sumatera Minang Solok",
+    "aliases": ["Solok"],
+    "kind": "region",
+    "country": "ID",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": ["process-natural", "process-honey", "process-washed"],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "西スマトラ州のソロック県は、質の高いアラビカ種の産地として知られる。地元の作り手の会社「ソロック・ラジョ」では、非水洗式、ハニー、半水洗式、水洗式の4つのやり方で仕上げている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ソロック・ラジョの在庫の仕組み」の論文(GreenTech、2024年)の要旨",
+        "url": "https://doi.org/10.25077/greentech.v1i1.11",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds", "processIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「コーヒーの森で草地をよみがえらせる」の論文(Jurnal Tanah dan Sumberdaya Lahan、2025年)の要旨",
+        "url": "https://doi.org/10.21776/ub.jtsl.2025.012.2.15",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-id-java-preanger",
+    "nameJa": "ジャワ・プレアンゲル",
+    "nameOriginal": "Java Preanger",
+    "aliases": ["Arabica Java Preanger"],
+    "kind": "region",
+    "country": "ID",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "ジャワ島のアラビカ種の産地。バンドン県のパンガレンガンには作り手の組合があり、農家から実や殻つきの豆を集めて生豆に仕上げている。スペシャルティコーヒーとして売り出す会社もある。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「パンガレンガンの組合の流通」の論文(Jurnal Agrisep、2017年)の要旨",
+        "url": "https://doi.org/10.31186/jagrisep.16.2.165-176",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「スペシャルティコーヒーの事業の進め方」の論文(Indonesian Journal of Business and Entrepreneurship、2015年)の要旨",
+        "url": "https://doi.org/10.17358/ijbe.1.1.12",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-id-java-sindoro-sumbing",
+    "nameJa": "ジャワ・シンドロ・スンビン",
+    "nameOriginal": "Java Sindoro-Sumbing",
+    "aliases": [],
+    "kind": "region",
+    "country": "ID",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "ジャワ島のテマングン県にある、シンドロ山とスンビン山のあたりの産地。アラビカ種で、産地の名を守る「地理的表示」を受けている。2つの山にはさまれた高地では、ロブスタも広く作る。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「地理的表示についての農家の考え」の論文(E3S Web of Conferences、2023年)の要旨",
+        "url": "https://doi.org/10.1051/e3sconf/202344402022",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「テマングンの山地のロブスタの流通」の論文(BIO Web of Conferences、2025年)の要旨",
+        "url": "https://doi.org/10.1051/bioconf/202515506008",
+        "fields": ["historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-id-sembalun-lombok",
+    "nameJa": "スンバルン・ロンボク",
+    "nameOriginal": "Sembalun Lombok",
+    "aliases": ["Sembalun"],
+    "kind": "region",
+    "country": "ID",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "ロンボク島のリンジャニ山のまわりにある、大地の公園(ジオパーク)の中の産地。スンバルンや、となりのサジャン、サピットではアラビカ種を作り、別の村ではロブスタを作る。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「リンジャニのジオパークの生豆の成分」の論文(Biotropia、2023年)の要旨",
+        "url": "https://doi.org/10.11598/btb.2023.30.3.1940",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「サジャン村のコーヒー石けん作り」の論文(ASEAN Journal of Community Engagement、2023年)の要旨",
+        "url": "https://doi.org/10.7454/ajce.v7i1.1201",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-id-bantaeng",
+    "nameJa": "バンタエン",
+    "nameOriginal": "Bantaeng",
+    "aliases": [],
+    "kind": "region",
+    "country": "ID",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "国がコーヒー作りを後押しする「国のコーヒー開発地区」に選ばれた県。ただ、木の実りが落ちたため、もうけの大きい丁子(クローブ)に植え替える農家が増えている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「バンタエン県の土地の使われ方の変化」の論文(BIO Web of Conferences、2024年)の要旨",
+        "url": "https://doi.org/10.1051/bioconf/20249606004",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-id-robusta-pagaralam",
+    "nameJa": "パガララムのロブスタ",
+    "nameOriginal": "Robusta Pagaralam",
+    "aliases": ["Pagar Alam"],
+    "kind": "region",
+    "country": "ID",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-canephora"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "南スマトラ州の町パガル・アラムのロブスタ。力強い味で知られる。良い豆を選ぶ仕事は、今も昔ながらの手作業が多い。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「画像で豆の質を見分ける仕組み」の論文(Edumatic、2024年)の要旨",
+        "url": "https://doi.org/10.29408/edumatic.v8i2.28008",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「南スマトラのロブスタの流通」の論文(Jurnal Agribest、2023年)の要旨",
+        "url": "https://doi.org/10.32528/agribest.v7i2.17695",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-id-kintamani-bali",
+    "nameJa": "キンタマーニ・バリ",
+    "nameOriginal": "Kintamani Bali",
+    "aliases": [],
+    "kind": "region",
+    "country": "ID",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "バリ島のアラビカ種の産地。産地の名を守る「地理的表示」を受けている。チャトゥール村の作り手の会は、人の行いと自然の釣り合いを大切にするバリの考え方「トリ・ヒタ・カラナ」をもとに、有機栽培で育てている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「キンタマーニのアラビカ種の売り出し方」の論文(Soca、2020年)の要旨",
+        "url": "https://doi.org/10.24843/SOCA.2020.v14.i01.p15",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「キンタマーニの果肉をガスの原料にする研究」の論文(MATEC Web of Conferences、2018年)の要旨",
+        "url": "https://doi.org/10.1051/matecconf/201816401039",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-id-robusta-java-banyuwangi",
+    "nameJa": "バニュワンギのロブスタ",
+    "nameOriginal": "Robusta Java Banyuwangi",
+    "aliases": ["Banyuwangi"],
+    "kind": "region",
+    "country": "ID",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-canephora"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "ジャワ島のバニュワンギ県。県内にロブスタの産地がいくつかあり、カリプロ郡はそのひとつ。小さな農家の畑が中心で、値動きの大きさや、かすの始末が課題になっている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「カリプロ郡の小さな農家の畑」の論文(AGROMIX、2022年)の要旨",
+        "url": "https://doi.org/10.35891/agx.v13i1.3186",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-cn-puer",
+    "nameJa": "普洱",
+    "nameOriginal": "普洱",
+    "aliases": ["Pu'er", "プーアル"],
+    "kind": "region",
+    "country": "CN",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "雲南省の南西部にある市。中国でいちばん早くコーヒーを作り始めた地域のひとつで、今も畑の広さ、とれる量ともに国内でいちばん多い。季節風の影響を受ける暖かい土地で、年平均気温は19.5度。雲南省は、中国のコーヒーのほとんどを作っている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「雲南のアラビカ種の育ち方の模型」の論文(BMC Plant Biology、2026年)",
+        "url": "https://doi.org/10.1186/s12870-025-08041-0",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「雲南のコーヒーの発酵」の論文(Frontiers in Microbiology、2025年)の要旨",
+        "url": "https://doi.org/10.3389/fmicb.2025.1568029",
+        "fields": ["historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-cn-dehong",
+    "nameJa": "徳宏",
+    "nameOriginal": "德宏",
+    "aliases": ["Dehong"],
+    "kind": "region",
+    "country": "CN",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "雲南省の5つの大きな産地のひとつ。怒江(サルウィン川)や瀾滄江(メコン川の上流)などの川沿いに広がる、暖かい土地の一角にある。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「雲南のアラビカ種の育ち方の模型」の論文(BMC Plant Biology、2026年)",
+        "url": "https://doi.org/10.1186/s12870-025-08041-0",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-cn-lincang",
+    "nameJa": "臨滄",
+    "nameOriginal": "临沧",
+    "aliases": ["Lincang"],
+    "kind": "region",
+    "country": "CN",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "雲南省の5つの大きな産地のひとつ。雲南のコーヒーは、大きな川の流れる谷沿いの、標高500〜1,800mの暖かい土地で作られる。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「雲南のアラビカ種の育ち方の模型」の論文(BMC Plant Biology、2026年)",
+        "url": "https://doi.org/10.1186/s12870-025-08041-0",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-np-gulmi",
+    "nameJa": "グルミ",
+    "nameOriginal": "Gulmi",
+    "aliases": [],
+    "kind": "region",
+    "country": "NP",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "ネパールのコーヒー作りが始まった郡。1938年にミャンマーから伝わり、この郡に植えられた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ネパールのコーヒーの品種と成分」の論文(The Scientific World Journal、2023年)",
+        "url": "https://doi.org/10.1155/2023/7744647",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-th-doi-chang",
+    "nameJa": "ドイチャン",
+    "nameOriginal": "Doi Chang",
+    "aliases": [],
+    "kind": "region",
+    "country": "TH",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": ["process-natural", "process-washed", "process-honey"],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "タイのアラビカ種の産地。非水洗式、水洗式、ハニーの3つのやり方で仕上げた豆が、焙煎した後の香りや日もちの研究に使われている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「タイのアラビカ種の焙煎と日もち」の論文(Journal of Agriculture and Food Research、2025年)の要旨",
+        "url": "https://doi.org/10.1016/j.jafr.2025.102060",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds", "processIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-tl-liquica",
+    "nameJa": "リキサ",
+    "nameOriginal": "Liquiçá",
+    "aliases": [],
+    "kind": "region",
+    "country": "TL",
+    "altitudeM": { "min": 700, "max": 900 },
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "東ティモールの産地の中では低い土地にあたり、アラビカ種を作る。エルメラやアイナロと並んで、国の産地を比べる研究の舞台になっている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「東ティモールのアラビカ種と環境」の論文(Caspian Journal of Environmental Sciences、2023年)の要旨",
+        "url": "https://doi.org/10.22124/cjes.2023.6946",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds", "altitudeM"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-tl-ermera",
+    "nameJa": "エルメラ",
+    "nameOriginal": "Ermera",
+    "aliases": [],
+    "kind": "region",
+    "country": "TL",
+    "altitudeM": { "min": 1000, "max": 1400 },
+    "harvest": [],
+    "varietyIds": ["species-arabica", "species-canephora", "variety-hibrido-de-timor"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "東ティモールでコーヒーの畑がいちばん広い県で、とくにレテフォホでは暮らしの多くをコーヒーに頼る。おもにアラビカ種とロブスタを育てる。東ティモールの豆は有機栽培として、また両方の種が自然に交わった「ティモール・ハイブリッド」の故郷として知られる。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「東ティモールのアラビカ種と環境」の論文(Caspian Journal of Environmental Sciences、2023年)の要旨",
+        "url": "https://doi.org/10.22124/cjes.2023.6946",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds", "altitudeM"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「東ティモールの豆の質と取引」の論文(Aptisi Transactions on Technopreneurship、2025年)の要旨",
+        "url": "https://doi.org/10.34306/att.v7i3.543",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「ポエテテ村のアラビカ種の採算」の論文(Coffee and Cocoa Research Journal、2017年)の要旨",
+        "url": "https://doi.org/10.22302/iccri.jur.pelitaperkebunan.v33i2.267",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-tl-ainaro",
+    "nameJa": "アイナロ",
+    "nameOriginal": "Ainaro",
+    "aliases": [],
+    "kind": "region",
+    "country": "TL",
+    "altitudeM": { "min": 1500, "max": 1750 },
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "東ティモールの産地の中でも、とくに高い土地にあたる。アラビカ種を作る。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「東ティモールのアラビカ種と環境」の論文(Caspian Journal of Environmental Sciences、2023年)の要旨",
+        "url": "https://doi.org/10.22124/cjes.2023.6946",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds", "altitudeM"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-ye-ibb",
+    "nameJa": "イッブ",
+    "nameOriginal": "Ibb",
+    "aliases": [],
+    "kind": "region",
+    "country": "YE",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": ["process-natural"],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "イエメンの小さな農家がアラビカ種を作る地域のひとつ。2020年の収穫を調べた研究の豆は、すべて非水洗式だった。アル・ウダイン郡の農家は、国や団体の指導を受ける機会が少なく、代々受け継いだ経験を頼りに育てている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「イエメンのコーヒーを光で見分ける」の論文(Scientific Reports、2024年)",
+        "url": "https://doi.org/10.1038/s41598-024-64074-9",
+        "fields": ["nameOriginal", "country", "historyJa", "processIds", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「アル・ウダイン郡の農家への技術指導」の論文(New Valley Journal of Agricultural Science、2022年)の要旨",
+        "url": "https://doi.org/10.21608/nvjas.2022.141754.1061",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-ye-saada",
+    "nameJa": "サアダ",
+    "nameOriginal": "Saada",
+    "aliases": ["Sa'dah"],
+    "kind": "region",
+    "country": "YE",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": ["process-natural"],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "イエメンの小さな農家がアラビカ種を作る地域のひとつ。2020年の収穫を調べた研究の豆は、すべて非水洗式だった。目に見えない光(近赤外線)を当てて調べると、国内の産地ごとの違いも見分けられた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「イエメンのコーヒーを光で見分ける」の論文(Scientific Reports、2024年)",
+        "url": "https://doi.org/10.1038/s41598-024-64074-9",
+        "fields": ["nameOriginal", "country", "historyJa", "processIds", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-et-kaffa",
+    "nameJa": "カファ",
+    "nameOriginal": "Kaffa",
+    "aliases": ["Kafa"],
+    "kind": "region",
+    "country": "ET",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "エチオピア南西部の地域。森を守る「カファ生物圏保存地域」の中で、森のコーヒーがとれる。この地域から集めた木を調べると、豆のカフェインは0.46%から2.82%まで大きくばらつき、カフェインの少ない品種を育てる手がかりとして注目された。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「カファの森のコーヒーの質」の論文(Heliyon、2021年)",
+        "url": "https://doi.org/10.1016/j.heliyon.2021.e07790",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「エチオピアのアラビカ種のカフェインの量」の論文(Genetics and Molecular Biology、2000年)の要旨",
+        "url": "https://doi.org/10.1590/S1415-47572000000100036",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-ug-central",
+    "nameJa": "中央",
+    "nameOriginal": "Central",
+    "aliases": [],
+    "kind": "region",
+    "country": "UG",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-canephora"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "ロブスタのおもな産地で、小さな農家がバナナやキャッサバなどと一緒に育てることが多い。ルウェーロ県では、気候の変化に備えた育て方を少しずつ取り入れる試みが行われた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ウガンダのロブスタ畑を衛星で見分ける」の論文(PLOS ONE、2026年)",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0338803",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「ウガンダの小さな農家と気候への備え」の論文(International Journal of Agricultural Sustainability、2025年)の要旨",
+        "url": "https://doi.org/10.1080/14735903.2025.2513790",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-ug-western",
+    "nameJa": "西部",
+    "nameOriginal": "Western",
+    "aliases": [],
+    "kind": "region",
+    "country": "UG",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-canephora"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "ロブスタのおもな産地で、小さな農家がバナナやキャッサバなどと一緒に育てることが多い。ウガンダのロブスタの産地には雨季が年に2回あり、気温は18〜22度ほどで落ち着いている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ウガンダのロブスタ畑を衛星で見分ける」の論文(PLOS ONE、2026年)",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0338803",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-ug-south-western",
+    "nameJa": "南西部",
+    "nameOriginal": "South Western",
+    "aliases": [],
+    "kind": "region",
+    "country": "UG",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-canephora"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "ロブスタのおもな産地で、小さな農家がバナナやキャッサバなどと一緒に育てることが多い。気候の変化と、虫や病気が、産地に共通する悩みになっている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ウガンダのロブスタ畑を衛星で見分ける」の論文(PLOS ONE、2026年)",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0338803",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-ug-eastern",
+    "nameJa": "東部",
+    "nameOriginal": "Eastern",
+    "aliases": [],
+    "kind": "region",
+    "country": "UG",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-canephora", "species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "低い土地ではロブスタ、エルゴン山のまわりではアラビカ種を作る。エルゴン山の小さな農家の多くにとって、アラビカ種はいちばんの収入源だ。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ウガンダのロブスタ畑を衛星で見分ける」の論文(PLOS ONE、2026年)",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0338803",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「エルゴン山のコーヒー農家の暮らし向き」の論文(Bio-based and Applied Economics、2020年)の要旨",
+        "url": "https://doi.org/10.13128/bae-8928",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-ug-greater-masaka",
+    "nameJa": "大マサカ",
+    "nameOriginal": "Greater Masaka",
+    "aliases": ["Masaka"],
+    "kind": "region",
+    "country": "UG",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-canephora"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "ウガンダの中央部の南にある地域。小さな農家にとって、コーヒーとバナナが暮らしを支える2つの柱になっている。まわりの一帯では、おもにロブスタを育てる。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「マサカ県の小さな農家の型」の論文(Agriculture & Food Security、2025年)の要旨",
+        "url": "https://doi.org/10.1186/s40066-025-00534-3",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「ウガンダ中南部のロブスタ畑の土」の論文(Land、2026年)の要旨",
+        "url": "https://doi.org/10.3390/land15091606",
+        "fields": ["historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-ug-kigezi",
+    "nameJa": "キゲジ",
+    "nameOriginal": "Kigezi",
+    "aliases": ["Kigezi Highlands"],
+    "kind": "region",
+    "country": "UG",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "高地の小さな農家がコーヒーを育てる。気温の上がり方や雨の変わり方に合わせて、改良した種や肥料を使い、土が流れるのを防ぐなどの工夫を重ねている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「アフリカの3つの山地の農家の工夫」の論文(Ecology and Society、2022年)の要旨",
+        "url": "https://doi.org/10.5751/ES-13622-270432",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-tz-mbeya",
+    "nameJa": "ムベヤ",
+    "nameOriginal": "Mbeya",
+    "aliases": [],
+    "kind": "region",
+    "country": "TZ",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "タンザニアの南部高地にある産地。小さな農家が作る。これまで目立たなかったアザミウマやコナカイガラムシ、カタツムリの害が増え、新しい悩みになっている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「南部高地のコーヒーの新しい害虫」の論文(Blue Nile Journal of Agricultural Research、2026年)の要旨",
+        "url": "https://doi.org/10.5281/zenodo.20781111",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-tz-kagera",
+    "nameJa": "カゲラ",
+    "nameOriginal": "Kagera",
+    "aliases": [],
+    "kind": "region",
+    "country": "TZ",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-canephora"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "タンザニアの北西部、ビクトリア湖の西側にある。カラグウェやキェルワの小さな農家は、バナナの畑の中でコーヒーを育てる。干したロブスタの実を豆に仕上げる工場もある。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「バナナとコーヒーの畑の農家の調査」の論文(Data in Brief、2021年)の要旨",
+        "url": "https://doi.org/10.1016/j.dib.2021.106833",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「カゲラのコーヒー工場のほこりと働く人の体」の論文(2012年)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3567811/",
+        "fields": ["nameOriginal", "country", "varietyIds", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-ke-machakos",
+    "nameJa": "マチャコス",
+    "nameOriginal": "Machakos",
+    "aliases": [],
+    "kind": "region",
+    "country": "KE",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "ケニアの県。カティアニ地区では、コーヒーの木とキャッサバを同じ畑で育てる農家もある。農薬や肥料の使いすぎで土に金属がたまらないか、調べた研究がある。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「マチャコス県の土とキャッサバの金属」の論文(Applied and Environmental Soil Science、2024年)の要旨",
+        "url": "https://doi.org/10.1155/2024/9063314",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-cm-west",
+    "nameJa": "西部",
+    "nameOriginal": "West",
+    "aliases": ["Ouest"],
+    "kind": "region",
+    "country": "CM",
+    "altitudeM": null,
+    "harvest": [{ "from": 9, "to": 2, "noteJa": "アラビカ種。1999年のFAOの資料" }, { "from": 11, "to": 2, "noteJa": "ロブスタ。1999年のFAOの資料" }],
+    "varietyIds": ["species-arabica", "species-canephora"],
+    "processIds": ["process-washed", "process-natural"],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "バフサムやチャンなどの町がある。標高の高い所ではアラビカ種を作り、その9割ほどを水洗式で仕上げていた(1999年)。ロブスタも作る。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「カメルーンの3つの産地の豆のかび」の論文(Journal of Food Quality、2020年)の要旨",
+        "url": "https://doi.org/10.1155/2020/8884514",
+        "fields": ["nameOriginal", "country", "historyJa", "processIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "FAO(国連食糧農業機関)「アフリカのコーヒー生産国の概要」(1999年の数値)",
+        "url": "https://www.fao.org/4/x6939e/X6939e10.htm",
+        "fields": ["nameOriginal", "country", "harvest", "varietyIds", "processIds", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-cm-northwest",
+    "nameJa": "北西部",
+    "nameOriginal": "Northwest",
+    "aliases": ["North West", "Nord-Ouest"],
+    "kind": "region",
+    "country": "CM",
+    "altitudeM": null,
+    "harvest": [{ "from": 9, "to": 2, "noteJa": "アラビカ種。1999年のFAOの資料" }],
+    "varietyIds": ["species-arabica"],
+    "processIds": ["process-washed"],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "標高の高い土地でアラビカ種を作る。メザムやブイでは、農家、加工する人、輸出する人、店が、それぞれどれだけの利益を得ているかが調べられた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「カメルーン北西部のコーヒーの流通」の論文(UEIP、2020年)の要旨",
+        "url": "https://doi.org/10.29216/ueip.703761",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "FAO(国連食糧農業機関)「アフリカのコーヒー生産国の概要」(1999年の数値)",
+        "url": "https://www.fao.org/4/x6939e/X6939e10.htm",
+        "fields": ["nameOriginal", "country", "harvest", "varietyIds", "processIds", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-cm-east",
+    "nameJa": "東部",
+    "nameOriginal": "East",
+    "aliases": ["Est"],
+    "kind": "region",
+    "country": "CM",
+    "altitudeM": null,
+    "harvest": [{ "from": 9, "to": 2, "noteJa": "アラビカ種。1999年のFAOの資料" }, { "from": 11, "to": 2, "noteJa": "ロブスタ。1999年のFAOの資料" }],
+    "varietyIds": ["species-arabica", "species-canephora"],
+    "processIds": ["process-natural", "process-washed"],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "バトゥリなどの町がある。FAOの1999年の資料は、アラビカ種を作る高地のひとつに東部を挙げている。ロブスタも作る。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「カメルーンの3つの産地の豆のかび」の論文(Journal of Food Quality、2020年)の要旨",
+        "url": "https://doi.org/10.1155/2020/8884514",
+        "fields": ["nameOriginal", "country", "historyJa", "processIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "FAO(国連食糧農業機関)「アフリカのコーヒー生産国の概要」(1999年の数値)",
+        "url": "https://www.fao.org/4/x6939e/X6939e10.htm",
+        "fields": ["nameOriginal", "country", "harvest", "varietyIds", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-cm-central",
+    "nameJa": "中央部",
+    "nameOriginal": "Central",
+    "aliases": ["Centre"],
+    "kind": "region",
+    "country": "CM",
+    "altitudeM": null,
+    "harvest": [{ "from": 11, "to": 2, "noteJa": "ロブスタ。1999年のFAOの資料" }],
+    "varietyIds": ["species-canephora"],
+    "processIds": ["process-natural", "process-washed"],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "バフィアなどの町がある。ヌコルビソンには国の農業研究所の試験場があり、ほかの国から取り寄せたロブスタの木の、豆の大きさや重さが調べられた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「カメルーンの3つの産地の豆のかび」の論文(Journal of Food Quality、2020年)の要旨",
+        "url": "https://doi.org/10.1155/2020/8884514",
+        "fields": ["nameOriginal", "country", "historyJa", "processIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「カメルーンの低地のロブスタの豆の大きさ」の論文(Tropicultura、2005年)の要旨",
+        "url": "http://www.tropicultura.org/text/v23n4/226.pdf",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "FAO(国連食糧農業機関)「アフリカのコーヒー生産国の概要」(1999年の数値)",
+        "url": "https://www.fao.org/4/x6939e/X6939e10.htm",
+        "fields": ["harvest", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-cm-southwest",
+    "nameJa": "南西部",
+    "nameOriginal": "Southwest",
+    "aliases": ["South West", "Sud-Ouest"],
+    "kind": "region",
+    "country": "CM",
+    "altitudeM": null,
+    "harvest": [{ "from": 11, "to": 2, "noteJa": "ロブスタ。1999年のFAOの資料" }],
+    "varietyIds": ["species-canephora"],
+    "processIds": ["process-natural"],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "バロンビ・カンに国の農業研究所の試験場があり、中央アフリカ、コートジボワール、ジャワ、マダガスカルから来たロブスタの木が比べられた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「カメルーンの低地のロブスタの豆の大きさ」の論文(Tropicultura、2005年)の要旨",
+        "url": "http://www.tropicultura.org/text/v23n4/226.pdf",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "FAO(国連食糧農業機関)「アフリカのコーヒー生産国の概要」(1999年の数値)",
+        "url": "https://www.fao.org/4/x6939e/X6939e10.htm",
+        "fields": ["harvest", "varietyIds", "processIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-zm-northern",
+    "nameJa": "北部",
+    "nameOriginal": "Northern",
+    "aliases": ["Northern Province"],
+    "kind": "region",
+    "country": "ZM",
+    "altitudeM": null,
+    "harvest": [{ "from": 10, "to": 3, "noteJa": "1999年のFAOの資料" }],
+    "varietyIds": ["species-arabica"],
+    "processIds": ["process-washed"],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "ムチンガ山地で、アラビカ種を水洗式で仕上げる。1999年の資料では、ザンビアのコーヒーの産地として、この州だけが挙げられている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "FAO(国連食糧農業機関)「アフリカのコーヒー生産国の概要」(1999年の数値)",
+        "url": "https://www.fao.org/4/x6939e/X6939e10.htm",
+        "fields": ["nameOriginal", "country", "harvest", "varietyIds", "processIds", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-hn-copan",
+    "nameJa": "コパン",
+    "nameOriginal": "Copán",
+    "aliases": [],
+    "kind": "region",
+    "country": "HN",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "ホンジュラスの西部にある県。値段の上がり下がり、虫や病気、お金の借りにくさが、農家の悩みになっている。もうけの多くが、間に入る業者や輸出する会社に渡ることも指摘された。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ホンジュラスのコーヒー農家の課題」の論文(Universidad y Sociedad、2022年)の要旨",
+        "url": "https://rus.ucf.edu.cu/index.php/rus/article/view/3420",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-pe-pasco",
+    "nameJa": "パスコ",
+    "nameOriginal": "Pasco",
+    "aliases": [],
+    "kind": "region",
+    "country": "PE",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["variety-catimor", "variety-caturra"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "ペルー中部の県。ビジャ・リカとオクサパンパでコーヒーを作る。2008年から2013年にかけて国じゅうで流行したさび病の調査では、カティモールやカトゥーラの葉からも病気が見つかった。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ペルー中部の森のさび病」の論文(Acta Agronómica、2022年)の要旨",
+        "url": "https://doi.org/10.15446/acag.v70n2.88945",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-pe-villa-rica",
+    "nameJa": "ビジャ・リカ",
+    "nameOriginal": "Villa Rica",
+    "aliases": [],
+    "kind": "region",
+    "country": "PE",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["variety-catimor", "variety-caturra"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "パスコ県の産地。カティモール、カトゥーラ、グラン・コロンビアという品種が育てられている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ペルー中部の森のさび病」の論文(Acta Agronómica、2022年)の要旨",
+        "url": "https://doi.org/10.15446/acag.v70n2.88945",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-pe-piura",
+    "nameJa": "ピウラ",
+    "nameOriginal": "Piura",
+    "aliases": [],
+    "kind": "region",
+    "country": "PE",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["variety-catimor"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "ペルー北部の県。アヤバカ、ワンカバンバ、モロポンでコーヒーを作る。3つの地域は近くにありながら気候が違い、同じカティモールでも、木の姿や豆の成分に差が出た。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ペルー北部のカティモールの育ち方」の論文(Agronomy、2025年)の要旨",
+        "url": "https://doi.org/10.3390/agronomy15112465",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-ni-jinotega",
+    "nameJa": "ヒノテガ",
+    "nameOriginal": "Jinotega",
+    "aliases": [],
+    "kind": "region",
+    "country": "NI",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "ニカラグア北部の県。アパナス湖のまわりの高地は、気候が変わっていっても、質の良いコーヒーを作り続けられる場所と予測されている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「中米の農家の気候への備え」の論文(PLOS ONE、2014年)",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0088463",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「ヒノテガのコーヒー農園のカタツムリ」の論文(Cuadernos de Investigación UNED、2013年)の要旨",
+        "url": "https://doi.org/10.22458/urj.v5i1.215",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-ni-matagalpa",
+    "nameJa": "マタガルパ",
+    "nameOriginal": "Matagalpa",
+    "aliases": [],
+    "kind": "region",
+    "country": "NI",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "ニカラグアの県。エル・トゥマ・ラ・ダリアでは、年によって収穫が大きく変わる。とれない年には、ほかの土地へ働きに出る家族も多い。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「中米の農家の気候への備え」の論文(PLOS ONE、2014年)",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0088463",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-ni-nueva-segovia",
+    "nameJa": "ヌエバ・セゴビア",
+    "nameOriginal": "Nueva Segovia",
+    "aliases": [],
+    "kind": "region",
+    "country": "NI",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "ニカラグアの県。ここの農園でとれたアラビカ種の7つの品種を比べた研究では、同じ地域の豆でも、成分から農園を見分けられる可能性が示された。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ニカラグアの品種と仕上げ方の違い」の論文(Applied Sciences、2021年)の要旨",
+        "url": "https://doi.org/10.3390/app112411779",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-cr-valle-central",
+    "nameJa": "セントラル・バレー",
+    "nameOriginal": "Valle Central",
+    "aliases": ["Central Valley"],
+    "kind": "region",
+    "country": "CR",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "コスタリカの産地。森の木と一緒に育てる畑が多く、有機栽培の畑の草を調べた研究では、15の農園から38種の草が見つかった。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「有機栽培のコーヒー畑の草の多様さ」の論文(Ecological Solutions and Evidence、2022年)の要旨",
+        "url": "https://doi.org/10.1002/2688-8319.12166",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「コスタリカの森と畑の木と炭素」の論文(Frontiers in Sustainable Food Systems、2026年)の要旨",
+        "url": "https://doi.org/10.3389/fsufs.2026.1770039",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-ve-lara",
+    "nameJa": "ララ",
+    "nameOriginal": "Lara",
+    "aliases": [],
+    "kind": "region",
+    "country": "VE",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "ベネズエラの州。モランとアンドレス・エロイ・ブランコの2つの地域では、農家の多くが、作り手の団体を通して豆を売っていた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ララ州の農家のつながり」の論文(Bioagro、2009年)の要旨",
+        "url": "https://doaj.org/article/38cbe534012f499390e9a446a976236d",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-ve-tachira",
+    "nameJa": "タチラ",
+    "nameOriginal": "Táchira",
+    "aliases": [],
+    "kind": "region",
+    "country": "VE",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "ベネズエラのコーヒー作りの先がけとなった州。木の古さや、虫や病気への備えの遅れ、費用の高さなどが重なり、1990年からは国内の首位を譲った。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「タチラ州のコーヒー農家のこれから」の論文(Cuadernos de Geografía、2001年)の要旨",
+        "url": "https://revistas.unal.edu.co/index.php/rcg/article/view/71763",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-ve-merida",
+    "nameJa": "メリダ",
+    "nameOriginal": "Mérida",
+    "aliases": [],
+    "kind": "region",
+    "country": "VE",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "アンデスの山地にある州。昔ながらの木陰の畑のほか、日なたで育てる畑、有機栽培の畑がある。アントニオ・ピント・サリナスの農家は、銀行などに頼らず、自分のお金で畑を営む人がほとんどだった。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ベネズエラのアンデスのコーヒー畑の土」の論文(Terra Latinoamericana、2018年)の要旨",
+        "url": "https://doi.org/10.28940/terra.v36i1.257",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「メリダ州の農家のお金のやりくり」の論文(Visión Gerencial、2016年)の要旨",
+        "url": "http://www.redalyc.org/articulo.oa?id=465549558013",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-ve-trujillo",
+    "nameJa": "トルヒージョ",
+    "nameOriginal": "Trujillo",
+    "aliases": [],
+    "kind": "region",
+    "country": "VE",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "アンデスの山地にある州。標高1,100mのラ・ビトゥでは、背が低くてよくとれる木を探すために、カティモールとサルチモールの18の系統が比べられた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ベネズエラのアンデスのコーヒー畑の土」の論文(Terra Latinoamericana、2018年)の要旨",
+        "url": "https://doi.org/10.28940/terra.v36i1.257",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「トルヒージョ州の18系統の試験」の論文(Bioagro、2007年)の要旨",
+        "url": "https://doaj.org/article/e03f58438b73456d9f7874fd0e158f4e",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-ve-monagas",
+    "nameJa": "モナガス",
+    "nameOriginal": "Monagas",
+    "aliases": [],
+    "kind": "region",
+    "country": "VE",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": ["process-washed"],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "ベネズエラの州。カリペ川の水を使う地域に、水洗式の加工場がいくつか残っている。加工に使う水がきれいかどうかを調べた研究では、菌の数が基準を超えた加工場が多かった。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「カリペの加工場の水」の論文(Ciencia UNEMI、2017年)の要旨",
+        "url": "http://ojs.unemi.edu.ec/index.php/cienciaunemi/article/view/563/430",
+        "fields": ["nameOriginal", "country", "historyJa", "processIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-cu-sierra-maestra",
+    "nameJa": "シエラ・マエストラ",
+    "nameOriginal": "Sierra Maestra",
+    "aliases": [],
+    "kind": "region",
+    "country": "CU",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-canephora"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "キューバ東部の山地。カネフォラ種(ロブスタの仲間)の畑で、雨の降り方と収穫の関係が調べられている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「キューバ東部のカネフォラ種と雨」の論文(Cultivos Tropicales、2015年)の要旨",
+        "url": "http://www.redalyc.org/articulo.oa?id=193243175003",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-cu-nipe-sagua-baracoa",
+    "nameJa": "ニペ・サグア・バラコア",
+    "nameOriginal": "Nipe-Sagua-Baracoa",
+    "aliases": [],
+    "kind": "region",
+    "country": "CU",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-canephora"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "キューバ東部の、シエラ・マエストラとは別の山地。こちらでもカネフォラ種(ロブスタの仲間)を育てている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「キューバ東部のカネフォラ種と雨」の論文(Cultivos Tropicales、2015年)の要旨",
+        "url": "http://www.redalyc.org/articulo.oa?id=193243175003",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-jm-high-mountain",
+    "nameJa": "ハイマウンテン",
+    "nameOriginal": "High Mountain",
+    "aliases": [],
+    "kind": "region",
+    "country": "JM",
+    "altitudeM": { "min": 300, "max": null },
+    "harvest": [],
+    "varietyIds": ["species-arabica", "variety-typica", "variety-catimor"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "ジャマイカで、ブルーマウンテン山脈の外側の、標高300mより上でとれた豆の呼び名。クラレンドン教区のバロン・ホール農園は標高567mほどにあり、木の95%がティピカで、残りはカティモール。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ジャマイカの2つの産地の害虫」の論文(Insects、2023年)",
+        "url": "https://doi.org/10.3390/insects14080694",
+        "fields": ["nameOriginal", "country", "historyJa", "altitudeM", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-ht-dondon",
+    "nameJa": "ドンドン",
+    "nameOriginal": "Dondon",
+    "aliases": [],
+    "kind": "region",
+    "country": "HT",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["variety-typica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "ハイチの北県にある産地。ハイチには1735年にティピカが植えられ、18世紀の終わりには世界の半分をまかなう大産地になった。今の畑には、昔からのティピカに、あとから入った品種が混ざっている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ハイチのコーヒー畑の品種」の論文(PLOS ONE、2024年)",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0299493",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-ht-beaumont",
+    "nameJa": "ボーモン",
+    "nameOriginal": "Beaumont",
+    "aliases": [],
+    "kind": "region",
+    "country": "HT",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["variety-typica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "ハイチ南西部のグランダンス県にある産地。ほかの作物や木と一緒に育てる「庭」のような畑が多い。ティピカのほか、あとから入った品種も混ざって植えられている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ハイチのコーヒー畑の品種」の論文(PLOS ONE、2024年)",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0299493",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-ec-galapagos",
+    "nameJa": "ガラパゴス",
+    "nameOriginal": "Galápagos",
+    "aliases": ["Galapagos"],
+    "kind": "region",
+    "country": "EC",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "エクアドルの沖にある島々。サン・クリストバル島などに畑がある。島に昔からある木「スカレシア」をコーヒーと一緒に育て、減ってしまった森を取り戻す案が研究されている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ガラパゴスの畑に木を戻す試み」の論文(PLOS ONE、2024年)の要旨",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0302680",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「サン・クリストバル島のカタツムリ」の論文(ACI Avances en Ciencias e Ingenierías、2014年)の要旨",
+        "url": "https://doi.org/10.18272/aci.v6i2.177",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-bo-sud-yungas",
+    "nameJa": "スド・ユンガス",
+    "nameOriginal": "Sud Yungas",
+    "aliases": ["Yungas"],
+    "kind": "region",
+    "country": "BO",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["variety-typica"],
+    "processIds": ["process-washed"],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "ラパス県の地域。ヤナカチのアグロタケシ農園は、ティピカからスペシャルティコーヒーを作る。摘んだ実の重さのうち、生豆になるのは17%ほどだった。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「アグロタケシ農園の豆の目減り」の論文(RIIARn、2021年)の要旨",
+        "url": "https://doi.org/10.53287/akpb7547uc31d",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds", "processIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-br-chapada-diamantina",
+    "nameJa": "シャパーダ・ジアマンチーナ",
+    "nameOriginal": "Chapada Diamantina",
+    "aliases": [],
+    "kind": "region",
+    "country": "BR",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "バイーア州の高地。木陰を作る木(グレビレア)と一緒にアラビカ種を育てる畑がある。ピアタンの畑では、害虫の天敵になる小さなハチが29の科に分かれるほど多く見つかった。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「木陰のコーヒー畑の木の重さ」の論文(Revista Brasileira de Ciências Ambientais、2019年)の要旨",
+        "url": "https://doi.org/10.5327/Z2176-947820190488",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「ピアタンの畑のハチの仲間」の論文(Revista Ceres、2010年)の要旨",
+        "url": "https://doi.org/10.1590/S0034-737X2010000200009",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-th-tham-singh",
+    "nameJa": "タムシン",
+    "nameOriginal": "Tham Singh",
+    "aliases": ["Ban Tham Singh"],
+    "kind": "region",
+    "country": "TH",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "タイ南部のチュムポーン県にある。村の作り手の会が、袋の印を読み取ると産地や作り方がわかる仕組みを取り入れた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「バーン・タムシンのコーヒーの追跡の仕組み」の論文(Information Technology Journal、2026年)の要旨",
+        "url": "https://doi.org/10.14416/j.it.2026.v1.010",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-ve",
+    "nameJa": "ベネズエラ",
+    "nameOriginal": "Venezuela",
+    "aliases": [],
+    "kind": "country",
+    "country": "VE",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "およそ20万ヘクタールの畑があり、おもにアンデスの山地に集まっている。昔ながらの畑では、マメ科の木の陰で、肥料などをあまり使わずに育てる。近ごろは、背が低くてよくとれる木を、日なたで育てる畑も増えた。",
+    "sources": [
+      {
+        "sourceId": "faostat",
+        "name": "FAOSTAT(コーヒー生豆の生産国の一覧)",
+        "url": "https://www.fao.org/faostat/en/#data/QCL",
+        "fields": ["country"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q717",
+        "fields": ["nameJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「ベネズエラのアンデスのコーヒー畑の土」の論文(Terra Latinoamericana、2018年)の要旨",
+        "url": "https://doi.org/10.28940/terra.v36i1.257",
+        "fields": ["nameOriginal", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-bo",
+    "nameJa": "ボリビア",
+    "nameOriginal": "Bolivia",
+    "aliases": [],
+    "kind": "country",
+    "country": "BO",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "おもな産地は、ラパス県のユンガス地方にあるカラナビ。アンデスの高地とアマゾンの低地の間にある山がちの土地で、小さな農家が、化学肥料に頼らずに育てることが多い。近年は、かびによる病気が大きな悩みになっている。",
+    "sources": [
+      {
+        "sourceId": "faostat",
+        "name": "FAOSTAT(コーヒー生豆の生産国の一覧)",
+        "url": "https://www.fao.org/faostat/en/#data/QCL",
+        "fields": ["country"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q750",
+        "fields": ["nameJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「カラナビの畑の土のかびの仲間」の論文(FEMS Microbiology Letters、2025年)",
+        "url": "https://doi.org/10.1093/femsle/fnaf142",
+        "fields": ["nameOriginal", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-do",
+    "nameJa": "ドミニカ共和国",
+    "nameOriginal": "Dominican Republic",
+    "aliases": ["República Dominicana"],
+    "kind": "country",
+    "country": "DO",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "中央山脈のハラバコア(ラ・ベガ県)がよく知られ、標高800〜1,500mの山に畑がある。山の上の「雲霧林」を切り開いて日なたの畑にする動きがあり、土がやせてしまうと心配されている。",
+    "sources": [
+      {
+        "sourceId": "faostat",
+        "name": "FAOSTAT(コーヒー生豆の生産国の一覧)",
+        "url": "https://www.fao.org/faostat/en/#data/QCL",
+        "fields": ["country"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q786",
+        "fields": ["nameJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「ハラバコアのコーヒー農園で働く人の体」の論文(International Journal of Environmental Research and Public Health、2018年)",
+        "url": "https://doi.org/10.3390/ijerph15081641",
+        "fields": ["nameOriginal", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「ドミニカ共和国とハイチの雲霧林とコーヒー」の論文(Agriculture、2025年)の要旨",
+        "url": "https://doi.org/10.3390/agriculture15131402",
+        "fields": ["nameOriginal", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-cu",
+    "nameJa": "キューバ",
+    "nameOriginal": "Cuba",
+    "aliases": [],
+    "kind": "country",
+    "country": "CU",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica", "species-canephora"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "ハイチの革命のあと、19世紀の初めにコーヒー作りが盛んになり、暮らしに欠かせない飲み物になった。作る量は昔より減ったが、アラビカ種の質の高さで知られる。東部の山地ではカネフォラ種も育てる。",
+    "sources": [
+      {
+        "sourceId": "faostat",
+        "name": "FAOSTAT(コーヒー生豆の生産国の一覧)",
+        "url": "https://www.fao.org/faostat/en/#data/QCL",
+        "fields": ["country"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q241",
+        "fields": ["nameJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「キューバのコーヒーのかすの使い道」の論文(Foods、2024年)",
+        "url": "https://doi.org/10.3390/foods13213348",
+        "fields": ["nameOriginal", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「キューバ東部のカネフォラ種と雨」の論文(Cultivos Tropicales、2015年)の要旨",
+        "url": "http://www.redalyc.org/articulo.oa?id=193243175003",
+        "fields": ["varietyIds", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-mz",
+    "nameJa": "モザンビーク",
+    "nameOriginal": "Mozambique",
+    "aliases": ["Moçambique"],
+    "kind": "country",
+    "country": "MZ",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-zanguebariae", "species-racemosa", "species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "アラビカ種やロブスタを作る伝統はなく、この土地に昔からある別の種のコーヒーが、島や海辺で細々と育てられてきた。北部のイボ島とキリンバ島にあるのはザンゲバリエ種、南部のイニャンバネ州にあるのはラセモサ種だ。近ごろは、ゴロンゴーザやシマニマニの山で、森を守りながらアラビカ種を作る取り組みが始まり、新しい産地として期待されている。",
+    "sources": [
+      {
+        "sourceId": "faostat",
+        "name": "FAOSTAT(コーヒー生豆の生産国の一覧)",
+        "url": "https://www.fao.org/faostat/en/#data/QCL",
+        "fields": ["country"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q1029",
+        "fields": ["nameJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「イボ島とキリンバ島のコーヒーの種」の論文(AoB Plants、2024年)",
+        "url": "https://doi.org/10.1093/aobpla/plae004",
+        "fields": ["nameOriginal", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「シマニマニのコーヒーの発酵と香り」の論文(Food Chemistry: Molecular Sciences、2025年)",
+        "url": "https://doi.org/10.1016/j.fochms.2025.100344",
+        "fields": ["nameOriginal", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-sa",
+    "nameJa": "サウジアラビア",
+    "nameOriginal": "Saudi Arabia",
+    "aliases": [],
+    "kind": "country",
+    "country": "SA",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "南西部のジャザン、アシール、アル・バーハの山地で、400年以上にわたって、段々畑でアラビカ種を育ててきた。樹齢100年を超える木も残る。この地方の豆は「ハウラーニ」の名で知られる。世界の中では作る量は少ないが、国をあげて畑を増やそうとしている。",
+    "sources": [
+      {
+        "sourceId": "faostat",
+        "name": "FAOSTAT(コーヒー生豆の生産国の一覧)",
+        "url": "https://www.fao.org/faostat/en/#data/QCL",
+        "fields": ["country"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q851",
+        "fields": ["nameJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「アル・バーハのコーヒーの木の多様さ」の論文(Current Issues in Molecular Biology、2025年)",
+        "url": "https://doi.org/10.3390/cimb47030136",
+        "fields": ["nameOriginal", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「サウジアラビアのアラビカ種の遺伝子」の論文(Frontiers in Plant Science、2026年)",
+        "url": "https://doi.org/10.3389/fpls.2026.1942202",
+        "fields": ["nameOriginal", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-km",
+    "nameJa": "コモロ",
+    "nameOriginal": "Comoros",
+    "aliases": [],
+    "kind": "country",
+    "country": "KM",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-canephora", "species-liberica-var-dewevrei"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "インド洋の火山の島々。カネフォラ種(ロブスタの仲間)と、エクセルサと呼ばれるリベリカ種の変種を育てる。成分のくわしい調査は、2026年に初めて発表された。",
+    "sources": [
+      {
+        "sourceId": "faostat",
+        "name": "FAOSTAT(コーヒー生豆の生産国の一覧)",
+        "url": "https://www.fao.org/faostat/en/#data/QCL",
+        "fields": ["country"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q970",
+        "fields": ["nameJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「コモロのコーヒーの成分」の論文(Metabolites、2026年)の要旨",
+        "url": "https://doi.org/10.3390/metabo16050303",
+        "fields": ["nameOriginal", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-st",
+    "nameJa": "サントメ・プリンシペ",
+    "nameOriginal": "São Tomé & Príncipe",
+    "aliases": ["São Tomé e Príncipe"],
+    "kind": "country",
+    "country": "ST",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "イギリスが1807年に奴隷の取引を禁じたあと、それに代わる収入として、コーヒー作りに期待が集まった。はじめは作るのをいやがる人もいたが、質の良さと求める声の多さから、少しずつ広まっていった。",
+    "sources": [
+      {
+        "sourceId": "faostat",
+        "name": "FAOSTAT(コーヒー生豆の生産国の一覧)",
+        "url": "https://www.fao.org/faostat/en/#data/QCL",
+        "fields": ["country"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q1039",
+        "fields": ["nameJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「サントメ・プリンシペとコーヒー」の論文(Afro-Ásia、2021年)の要旨",
+        "url": "https://doi.org/10.9771/aa.v0i63.38370",
+        "fields": ["nameOriginal", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-cv",
+    "nameJa": "カーボベルデ",
+    "nameOriginal": "Cape Verde",
+    "aliases": ["カーボ・ヴェルデ", "Cabo Verde"],
+    "kind": "country",
+    "country": "CV",
+    "altitudeM": { "min": 1000, "max": 1600 },
+    "harvest": [{ "from": 2, "to": 3, "noteJa": "フォゴ島" }],
+    "varietyIds": ["species-arabica"],
+    "processIds": ["process-natural"],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "大西洋に浮かぶ島の国。フォゴ島の北側にあるモステイロスのあたりで、200年以上前から育てられてきた。伝えたのはポルトガル人とされるが、ブラジルから運んだのか、アフリカから直に運んだのかは分かっていない。火山の土は豊かでも雨が少なく、収穫が減り続けている。",
+    "sources": [
+      {
+        "sourceId": "faostat",
+        "name": "FAOSTAT(コーヒー生豆の生産国の一覧)",
+        "url": "https://www.fao.org/faostat/en/#data/QCL",
+        "fields": ["country"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q1011",
+        "fields": ["nameJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "スローフード協会「Fogo Coffee」",
+        "url": "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/fogo-coffee/",
+        "fields": ["nameOriginal", "country", "historyJa", "altitudeM", "harvest", "varietyIds", "processIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-br-montanhas-do-espirito-santo",
+    "nameJa": "エスピリトサント山地",
+    "nameOriginal": "Montanhas do Espírito Santo",
+    "aliases": [],
+    "kind": "region",
+    "country": "BR",
+    "altitudeM": { "min": 500, "max": 1400 },
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": ["process-washed", "process-natural"],
+    "gradingJa": null,
+    "flavorJa": "水洗式は、糖蜜、赤い果実、キャラメルの風味でやわらかい。自然乾燥は、ワイン、黄色い果実、チョコレートの風味で、余韻が長い。",
+    "historyJa": "エスピリトサント州の16の市町村にまたがる山の産地。2021年に、国の原産地の呼び名として認められた。小さな家族の農家が多く、作業の大半は手仕事。ポルトガル、ドイツ、イタリアから来た人々の子孫が、それぞれの知恵を持ち寄ってきた。涼しい気候で実がゆっくり熟す。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ブラジル産業財産庁(INPI)の発表",
+        "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-concede-ig-para-cafe-das-montanhas-do-espirito-santo",
+        "fields": ["nameOriginal", "country", "historyJa", "altitudeM", "processIds", "flavorJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "エスピリトサント州の農業研究所(Incaper)の発表",
+        "url": "https://incaper.es.gov.br/Not%C3%ADcia/selo-de-indicacao-geografica-e-concedido-ao-cafe-montanhas-do-espirito-santo",
+        "fields": ["nameOriginal", "country", "historyJa", "altitudeM"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-br-canastra",
+    "nameJa": "カナストラ",
+    "nameOriginal": "Canastra",
+    "aliases": [],
+    "kind": "region",
+    "country": "BR",
+    "altitudeM": { "min": 602, "max": 1052 },
+    "harvest": [{ "from": 5, "to": 9, "noteJa": null }],
+    "varietyIds": ["species-arabica"],
+    "processIds": ["process-natural"],
+    "gradingJa": null,
+    "flavorJa": "蜂蜜、黄色い果実、熱帯の果物、ミルクチョコレートの香り。甘みが強く、柑橘のような酸味が高い。口当たりは濃くなめらか。",
+    "historyJa": "ミナスジェライス州の、岩の壁のような山「カナストラ」のまわりに広がる産地。2023年に、国の原産地の呼び名として認められた。畑に水を引くことは認められず、雨だけで育てる。名乗れるのは、専門家の採点で84点以上のアラビカ種だけ。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ブラジル産業財産庁(INPI)の発表",
+        "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-reconhece-primeira-denominacao-de-origem-de-2023-cafe-da-canastra-mg",
+        "fields": ["nameOriginal", "country", "historyJa", "altitudeM", "harvest", "varietyIds", "processIds", "flavorJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-br-serra-de-apucarana",
+    "nameJa": "アプカラナ山地",
+    "nameOriginal": "Serra de Apucarana",
+    "aliases": [],
+    "kind": "region",
+    "country": "BR",
+    "altitudeM": { "min": 800, "max": null },
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": "黄色い果実や赤い果実に、糖蜜の風味が加わる。酸味はほどよい。",
+    "historyJa": "ブラジル南部のパラナ州にある、標高800mより高い産地。2026年1月に、国の原産地の呼び名として認められた。赤い土と絶えず吹く風が特徴で、涼しいため実がゆっくり熟し、甘みがたまる。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "アプカラナ市の発表",
+        "url": "http://www.apucarana.pr.gov.br/site/produtores-de-apucarana-iniciam-colheita-historica-da-primeira-safra-de-cafe-com-selo-de-origem/",
+        "fields": ["nameOriginal", "country", "historyJa", "altitudeM", "flavorJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-br-nova-alta-paulista",
+    "nameJa": "ノヴァ・アルタ・パウリスタ",
+    "nameOriginal": "Nova Alta Paulista",
+    "aliases": [],
+    "kind": "region",
+    "country": "BR",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "サンパウロ州の西の端にある産地。古い産地から西へ畑を広げた人々が切り開いた。1960年代には約9万5千トンを作り、地域の発展を支えた。呼び名は、鉄道が州のものになった1969年ごろから使われている。2025年に、国が認める産地の名前になった。対象の30市町村のうち、今も育てているのは23。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ブラジル産業財産庁(INPI)の発表",
+        "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-concede-ig-para-regiao-de-nova-alta-paulista-sp-como-produtora-de-cafe",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ブラジル農業省の発表",
+        "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2025/cafe-arabica-da-nova-alta-paulista-recebe-selo-de-indicacao-geografica",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-id-rumbia-jeneponto",
+    "nameJa": "ルンビア・ジェネポント",
+    "nameOriginal": "Rumbia Jeneponto",
+    "aliases": [],
+    "kind": "region",
+    "country": "ID",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": "酸味は少しだけで、蜂蜜のような味が強い。",
+    "historyJa": "スラウェシ島の南部、ロンポバタン山とバワカラエン山の高地にあるジェネポント県の、標高1,300mほどの村で作られる。アラブ、中国、ジャワの商人が南の海岸に来たころから、何百年も続くと伝えられる。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "インドネシア南スラウェシ州 開発企画局のページ",
+        "url": "https://bappelitbangda.sulselprov.go.id/detailpost/hak-indikasi-geografis-kopi-rumbia-jeneponto",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds", "flavorJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-pe-machu-picchu-huadquina",
+    "nameJa": "マチュピチュ・ワドキーニャ",
+    "nameOriginal": "Machu Picchu-Huadquiña",
+    "aliases": [],
+    "kind": "region",
+    "country": "PE",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": "口当たりが濃い。",
+    "historyJa": "クスコ州のサンタ・テレサ地区にある、昔の大農園の名を残す集落の豆。マチュピチュの遺跡と、サルカンタイなどの雪山に近い。雪山が作る気候のおかげで、実がゆっくり熟す。2011年に、国の原産地の呼び名として認められた。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ペルー公正競争・知的財産庁(Indecopi)の発表",
+        "url": "https://www.gob.pe/institucion/indecopi/noticias/824297-dia-del-cafe-peruano-cafe-villa-rica-y-cafe-machu-picchu-huadquina-son-denominaciones-de-origen-reconocidas-por-sus-cualidades-unicas",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds", "flavorJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-cr-valle-occidental",
+    "nameJa": "ウエスト・バレー",
+    "nameOriginal": "Valle Occidental",
+    "aliases": ["西部渓谷"],
+    "kind": "region",
+    "country": "CR",
+    "altitudeM": { "min": 700, "max": 1700 },
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": "豆の硬さによる等級(SHB、GHB、HB)の豆がとれる。",
+    "flavorJa": "酸味、コク、香りがしっかりしていて、酸味とコクの釣り合いがよい。",
+    "historyJa": "サン・ラモン、パルマレス、ナランホ、グレシアなどの町がある産地。19世紀に、中央の盆地から西へ移り住んだ人々がコーヒーを伝えた。火山の土で、雨の季節と乾いた季節がはっきり分かれているため、実を摘む時期と乾かす時期に恵まれる。農家の約85%は小さな規模で作っている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "コスタリカコーヒー協会(ICAFE)「Valle Occidental」",
+        "url": "http://www.icafe.cr/nuestro-cafe/regiones-cafetaleras/valle-occidental/index.php",
+        "fields": ["nameOriginal", "country", "historyJa", "altitudeM", "flavorJa", "gradingJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-th-doi-suan-ya-luang",
+    "nameJa": "ドイスアンヤールアン",
+    "nameOriginal": "Doi Suan Ya Luang",
+    "aliases": ["ドイスアンヤールアン・ナーン"],
+    "kind": "region",
+    "country": "TH",
+    "altitudeM": { "min": 1000, "max": 1500 },
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": "チョコレート、ナッツ、果物の香りに、ハーブのようなぴりっとした味が重なる。",
+    "historyJa": "北部ナーン県ターワンパー郡の山で作られる。川の水源になる山で、一年じゅう涼しい。国が、産地の名前を守る「地理的表示」として認めている。2025年の売り上げは、地理的表示を持つタイのコーヒーの中で一番だった。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "タイ商務省 チャイナート県事務所のページ(地理的表示のコーヒー)",
+        "url": "https://chainat.moc.go.th/th/content/category/detail/id/112/iid/142873",
+        "fields": ["nameOriginal", "country", "historyJa", "altitudeM", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "タイ知的財産局の発表(ThaiPR.net、2026年)",
+        "url": "https://www.ryt9.com/s/prg/12843689",
+        "fields": ["nameOriginal", "country", "historyJa", "flavorJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-th-ranong",
+    "nameJa": "ラノーン",
+    "nameOriginal": "Ranong",
+    "aliases": [],
+    "kind": "region",
+    "country": "TH",
+    "altitudeM": { "min": 200, "max": 800 },
+    "harvest": [],
+    "varietyIds": ["species-canephora"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": "濃くて、まろやか。",
+    "historyJa": "南部のアンダマン海側にある県。100年以上前に、ペナンから苗を持ち込んだのが始まり。ロブスタの産地としては国で2番目に大きい。両側の海から季節風が吹き、雨が多い。国が、産地の名前を守る「地理的表示」として認めている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "タイ商務省 チャイナート県事務所のページ(地理的表示のコーヒー)",
+        "url": "https://chainat.moc.go.th/th/content/category/detail/id/112/iid/142873",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "タイ商務省 サムットプラーカーン県事務所のページ(ラノーンとドイムソー)",
+        "url": "https://samutprakan.moc.go.th/th/content/category/detail/id/161/iid/71471",
+        "fields": ["nameOriginal", "country", "historyJa", "altitudeM", "varietyIds", "flavorJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-th-khao-thalu",
+    "nameJa": "カオタル",
+    "nameOriginal": "Khao Thalu",
+    "aliases": [],
+    "kind": "region",
+    "country": "TH",
+    "altitudeM": { "min": 200, "max": 300 },
+    "harvest": [],
+    "varietyIds": ["species-canephora"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "南部チュムポーン県サウィー郡にある産地。山のふもとの土は養分が多く、コウモリのふんも天然の肥料になっている。国が、産地の名前を守る「地理的表示」として認めている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "タイ商務省 チャイナート県事務所のページ(地理的表示のコーヒー)",
+        "url": "https://chainat.moc.go.th/th/content/category/detail/id/112/iid/142873",
+        "fields": ["nameOriginal", "country", "historyJa", "altitudeM", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-th-doi-mu-so",
+    "nameJa": "ドイムソー",
+    "nameOriginal": "Doi Mu So",
+    "aliases": ["ドイムーサー", "Doi Musoe"],
+    "kind": "region",
+    "country": "TH",
+    "altitudeM": { "min": 800, "max": null },
+    "harvest": [],
+    "varietyIds": ["species-arabica", "species-canephora"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": "果物とナッツの香りで、口当たりは軽い。",
+    "historyJa": "西部ターク県ムアンターク郡の山で作られる。アラビカ種とロブスタの両方を育てる。国が、産地の名前を守る「地理的表示」として認めている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "タイ商務省 サムットプラーカーン県事務所のページ(ラノーンとドイムソー)",
+        "url": "https://samutprakan.moc.go.th/th/content/category/detail/id/161/iid/71471",
+        "fields": ["nameOriginal", "country", "historyJa", "altitudeM", "varietyIds", "flavorJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-th-dong-ma-fai",
+    "nameJa": "ドンマファイ",
+    "nameOriginal": "Dong Ma Fai",
+    "aliases": [],
+    "kind": "region",
+    "country": "TH",
+    "altitudeM": { "min": 400, "max": 700 },
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": "まろやかで、香りがよい。カフェインは1%ほどと少なめ。",
+    "historyJa": "東北部ナコンラーチャシーマー県スーンヌーン郡の村の名前。2002年に村の人々が育て始め、共同の事業として続けてきた。水源の森に囲まれている。2016年に、国の地理的表示(産地の名前を守る制度)に登録された。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "タイ農業・協同組合省の発表(ドンマファイのコーヒー)",
+        "url": "https://www.moac.go.th/news-preview-411891791246",
+        "fields": ["nameOriginal", "country", "historyJa", "altitudeM", "varietyIds", "flavorJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-th-wang-nam-khiao",
+    "nameJa": "ワンナムキアオ",
+    "nameOriginal": "Wang Nam Khiao",
+    "aliases": [],
+    "kind": "region",
+    "country": "TH",
+    "altitudeM": { "min": 400, "max": 700 },
+    "harvest": [],
+    "varietyIds": ["species-arabica", "species-canephora"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": "まろやかで、やわらかく飲みやすい。",
+    "historyJa": "東北部ナコンラーチャシーマー県の郡。小さな農家が集まるドンマファイと違い、会社が営む大きな畑が中心。アラビカ種とロブスタを合わせたコーヒーとして知られる。国が、産地の名前を守る「地理的表示」として認めている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "タイ農業・協同組合省の発表(ドンマファイのコーヒー)",
+        "url": "https://www.moac.go.th/news-preview-411891791246",
+        "fields": ["nameOriginal", "country", "historyJa", "altitudeM"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "タイ知的財産局の発表(ThaiPR.net、2026年)",
+        "url": "https://www.ryt9.com/s/prg/12843689",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds", "flavorJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-th-doi-tung",
+    "nameJa": "ドイトゥン",
+    "nameOriginal": "Doi Tung",
+    "aliases": [],
+    "kind": "region",
+    "country": "TH",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": "味の釣り合いがよく、香りはやわらかい。",
+    "historyJa": "北部チェンラーイ県の、ナーンノーン山地にある産地。王室ゆかりの財団が、森を取り戻す取り組みと合わせて、村の人の仕事としてコーヒーとマカダミアナッツを広めた。村の人は自分の木の権利を持ち、よく世話をすれば自分の収入になる。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "タイ知的財産局の発表(ThaiPR.net、2026年)",
+        "url": "https://www.ryt9.com/s/prg/12843689",
+        "fields": ["nameOriginal", "country", "historyJa", "flavorJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "メーファールアン財団「Doi Tung Development Project」",
+        "url": "https://www.maefahluang.org/?p=1321",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-th-thepsadet",
+    "nameJa": "テープサデット",
+    "nameOriginal": "Thepsadet",
+    "aliases": [],
+    "kind": "region",
+    "country": "TH",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": "野の花の香りがあり、まろやかでやわらかい。",
+    "historyJa": "北部チェンマイ県の高い山で作られるアラビカ種。国が、産地の名前を守る「地理的表示」として認めている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "タイ知的財産局の発表(ThaiPR.net、2026年)",
+        "url": "https://www.ryt9.com/s/prg/12843689",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds", "flavorJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "タイ商務省 チャイナート県事務所のページ(地理的表示のコーヒー)",
+        "url": "https://chainat.moc.go.th/th/content/category/detail/id/112/iid/142873",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-th-krabi",
+    "nameJa": "クラビ",
+    "nameOriginal": "Krabi",
+    "aliases": [],
+    "kind": "region",
+    "country": "TH",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-canephora"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": "苦味がきいた濃い味で、口当たりが重い。",
+    "historyJa": "南部の県。この土地に根づいたロブスタを育てる。国が、産地の名前を守る「地理的表示」として認めている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "タイ知的財産局の発表(ThaiPR.net、2026年)",
+        "url": "https://www.ryt9.com/s/prg/12843689",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds", "flavorJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "タイ商務省 チャイナート県事務所のページ(地理的表示のコーヒー)",
+        "url": "https://chainat.moc.go.th/th/content/category/detail/id/112/iid/142873",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-tw-dongshan",
+    "nameJa": "東山",
+    "nameOriginal": "東山",
+    "aliases": ["Dongshan", "台南東山"],
+    "kind": "region",
+    "country": "TW",
+    "altitudeM": { "min": 500, "max": 800 },
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": "酸味はほどよく、甘みが強い。柑橘、龍眼、ナッツ、花の香り。",
+    "historyJa": "台南市の東山区、崁頭山のまわりの産地。日本が治めていた時代に、苗が持ち込まれた。戦後は売り先を失って多くの木が切られたが、1980年代ごろから育てる人が再び増えた。龍眼やオレンジの木と一緒に植え、半分ほど日陰にする。近くの大きな貯水池から霧が立ちのぼる。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "台南市東山区役所「東山咖啡」",
+        "url": "https://dongshan.tainan.gov.tw/News_Content.aspx?n=6629&s=72776",
+        "fields": ["nameOriginal", "country", "historyJa", "altitudeM", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "台湾 農業部「農業易遊網」の記事",
+        "url": "https://ezgo.ardswc.gov.tw/zh-tw/column/5088/",
+        "fields": ["nameOriginal", "country", "historyJa", "altitudeM", "varietyIds", "flavorJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-tw-nantou",
+    "nameJa": "南投",
+    "nameOriginal": "南投",
+    "aliases": ["Nantou", "国姓"],
+    "kind": "region",
+    "country": "TW",
+    "altitudeM": { "min": 300, "max": 1000 },
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": "生薬のような香りと、黒いチョコレートの風味。酸味はおだやかで、キャラメルのような甘みが残る。",
+    "historyJa": "国姓郷の糯米橋のまわりが中心で、とれる量は台湾で一番多いとされる。大きな地震で檳榔(ビンロウ)の畑が崩れたあと、生き残っていたコーヒーの木が見つかり、植え替えが進んだ。2013年に、台湾で初めて、コーヒーの産地を証明する印を作った。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "台湾 農業部「農業易遊網」の記事",
+        "url": "https://ezgo.ardswc.gov.tw/zh-tw/column/5088/",
+        "fields": ["nameOriginal", "country", "historyJa", "altitudeM", "flavorJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-tw-pingtung",
+    "nameJa": "屏東",
+    "nameOriginal": "屏東",
+    "aliases": ["Pingtung", "徳文", "泰武"],
+    "kind": "region",
+    "country": "TW",
+    "altitudeM": { "min": 800, "max": 1200 },
+    "harvest": [{ "from": 9, "to": 11, "noteJa": "徳文集落" }],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": "泰武の豆は、酸味や渋みが少なく、自然な甘みが残る。",
+    "historyJa": "台湾の南の端にある県。先住民のパイワン族とルカイ族が暮らす三地門郷の徳文集落と、泰武郷の集落が知られる。徳文では日本が治めていた時代から育てられ、皇室に納められたこともあった。大きな機械を入れず、農薬を使わずに少しずつ作る。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "茂林国家風景区管理処「徳文部落」",
+        "url": "https://www.maolin-nsa.gov.tw/zh-tw/attraction/81/",
+        "fields": ["nameOriginal", "country", "historyJa", "harvest"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "台湾 農業部「農業知識入口網」の記事(徳文部落)",
+        "url": "https://kmweb.moa.gov.tw/theme_data.php?theme=news&sub_theme=attention&id=49089",
+        "fields": ["nameOriginal", "country", "historyJa", "altitudeM", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "台湾 農業部「農業易遊網」(吾拉魯茲)",
+        "url": "https://ezgo.ardswc.gov.tw/zh-tw/spot/1602/",
+        "fields": ["nameOriginal", "country", "historyJa", "flavorJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-tw-taitung",
+    "nameJa": "台東",
+    "nameOriginal": "台東",
+    "aliases": ["Taitung", "知本"],
+    "kind": "region",
+    "country": "TW",
+    "altitudeM": { "min": 430, "max": 550 },
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": "渋みがなくすっきりしていて、あとから甘みがくる。",
+    "historyJa": "台湾の南東にある県。知本温泉の裏にある楽山で、しょうがや檳榔(ビンロウ)の畑をコーヒーに変えた農家が、有機栽培で始めた。太平洋に面した斜面で、午後には霧がかかる。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "台湾 農業部「農業知識入口網」の記事(知本楽山)",
+        "url": "https://kmweb.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri_life&id=53503",
+        "fields": ["nameOriginal", "country", "historyJa", "altitudeM", "flavorJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-tw-hualien",
+    "nameJa": "花蓮",
+    "nameOriginal": "花蓮",
+    "aliases": ["Hualien", "舞鶴"],
+    "kind": "region",
+    "country": "TW",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "台湾の東側にある県。1920年代に、小笠原の島々からジャワ系の苗が持ち込まれた。瑞穂郷の舞鶴の台地では、日本の会社が400甲(1甲は約1ヘクタール)を超える農園を開き、当時の台湾で一番大きいとされた。戦争と戦後の混乱で衰えたが、近ごろ再び育てる人が増えている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "花蓮県の文化誌のページ",
+        "url": "https://lam.hl.gov.tw/News_Content.aspx?n=11855&s=90180",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "台湾 農業部の記事(舞鶴村)",
+        "url": "https://www.moa.gov.tw/ws.php?id=12813",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-jp-ogasawara",
+    "nameJa": "小笠原諸島",
+    "nameOriginal": "小笠原諸島",
+    "aliases": ["Ogasawara"],
+    "kind": "region",
+    "country": "JP",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["variety-typica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "東京都の南にある島々。1878年に父島へ植えたのが始まり。戦争で島の人が離れ、畑は放っておかれた。1968年に日本へ返されたあと、戻った農家がジャングルの中から昔の木の子孫を見つけ、栽培がよみがえった。農園はわずか数軒で、手作業で育てる。いちばんの敵は台風。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "観光庁「地域観光資源の多言語解説文データベース」(小笠原コーヒー)",
+        "url": "https://www.mlit.go.jp/tagengo-db/R1-02262.html",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-jp-kumejima",
+    "nameJa": "久米島",
+    "nameOriginal": "久米島",
+    "aliases": ["Kumejima"],
+    "kind": "region",
+    "country": "JP",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "沖縄本島の西にある島。久米島のコーヒーの名を広めるため、2021年に生産者の組合ができた。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "久米島町のお知らせ",
+        "url": "https://www.town.kumejima.okinawa.jp/docs/2026102300037/",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-jp-amami",
+    "nameJa": "奄美群島",
+    "nameOriginal": "奄美群島",
+    "aliases": ["Amami", "徳之島"],
+    "kind": "region",
+    "country": "JP",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "鹿児島県の南にある島々。徳之島では、2017年から、生産者の会、伊仙町、味の素AGF、丸紅の4者で、栽培を広げる取り組みを続けている。台風の害、土の改良、豆を仕上げる機械の不足が課題で、強いハウスを建てたり、背の低い木を選んだりしてきた。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "味の素AGFの発表(2017年11月)",
+        "url": "https://kyodonewsprwire.jp/release/201711168047",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "味の素AGFの発表(2023年12月)",
+        "url": "https://kyodonewsprwire.jp/release/202312124206",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-jp-okinawa-honto",
+    "nameJa": "沖縄本島",
+    "nameOriginal": "沖縄本島",
+    "aliases": ["Okinawa"],
+    "kind": "region",
+    "country": "JP",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "2019年から、沖縄のサッカークラブとネスレ日本などが、使われなくなった畑でコーヒーを大きく育てる取り組みを進めている。名護市に続いて、うるま市も加わった。農家の高齢化などの悩みを和らげ、島の新しい特産品にすることを目指す。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ネスレ日本の発表(2022年5月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000000071.000027712.html",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-jp-miyakojima",
+    "nameJa": "宮古島",
+    "nameOriginal": "宮古島",
+    "aliases": ["Miyakojima"],
+    "kind": "region",
+    "country": "JP",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "沖縄県の島。新しい特産品として関心が高まっている。コーヒーは弱い酸性の土を好むが、宮古の島々は畑の92%がアルカリ性の土で、鉄が足りなくなりやすい。これを補う育て方が研究されている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "「宮古島のアルカリ土壌におけるコーヒー栽培に関する研究」の抄録(J-GLOBAL)",
+        "url": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202202270223018626",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-au-tropical-north-queensland",
+    "nameJa": "クイーンズランド州北部",
+    "nameOriginal": "tropical north Queensland",
+    "aliases": ["マリーバ", "アサートン高原"],
+    "kind": "region",
+    "country": "AU",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "オーストラリアで初めて商売としてのコーヒー農園ができた土地。1970年代の終わりに、アフリカから移り住んだ夫婦がマリーバの近くで始めた。アサートン高原は雨が多く、砂まじりの土で標高もある。6年ごとに切り株まで切り戻す育て方が、ほかの農園にも広まった。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "AgriFutures Australia(農業研究の公的機関)の記事(2025年)",
+        "url": "https://agrifutures.com.au/news/brewing-an-australian-future-the-rise-of-locally-grown-coffee/",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-au-northern-new-south-wales-south-east-queensland",
+    "nameJa": "ニューサウスウェールズ州北部とクイーンズランド州南東部",
+    "nameOriginal": "northern New South Wales / south-east Queensland",
+    "aliases": ["バイロンベイ"],
+    "kind": "region",
+    "country": "AU",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["variety-k7"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "実の摘み取りに機械を使う。よく植えられてきたK7は、味はよいが背が高くなりすぎ、機械に合わないのが悩みだった。2020年から新しい品種の試験が行われ、K7より実りも味もよいものが3つ見つかった。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "AgriFutures Australia(農業研究の公的機関)の記事(2025年)",
+        "url": "https://agrifutures.com.au/news/brewing-an-australian-future-the-rise-of-locally-grown-coffee/",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-pg-eastern-highlands",
+    "nameJa": "東ハイランド",
+    "nameOriginal": "Eastern Highlands",
+    "aliases": [],
+    "kind": "region",
+    "country": "PG",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "州都はゴロカ。小さな農家が集まる山の州で、コーヒーは村の暮らしを支える、いちばん大事な現金収入になっている。学費や医療費も、これでまかなう。輸出する会社が農家に育て方を教え、質を上げる取り組みもある。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "世界銀行のブログ(パプアニューギニアのコーヒー農家)",
+        "url": "https://blogs.worldbank.org/eastasiapacific/papua-new-guinea-coffee-farmers-face-challenges-as-demand-for-crop-continues",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-gn-ziama-macenta",
+    "nameJa": "ジアマ・マセンタ",
+    "nameOriginal": "Ziama-Macenta",
+    "aliases": [],
+    "kind": "region",
+    "country": "GN",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "2013年に、アフリカ知的財産機関(OAPI)が、産地の名前を守る制度で認めた。この機関が最初に認めた3つのうちの1つ。1,000人を超える農家が力を合わせた取り組みで、名前を守る会も作られた。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "oriGIn(地理的表示の国際団体)の記事",
+        "url": "https://origin-gi.com/?p=36535",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "アフリカ知的財産機関(OAPI)の発表(2025年)",
+        "url": "https://oapi.int/en/2025/10/24/guinea-celebrates-two-new-protected-geographical-indications-the-baronne-de-friguiagbe-pineapple-and-guinea-leppi/",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-ph-bukidnon",
+    "nameJa": "ブキドノン",
+    "nameOriginal": "Bukidnon",
+    "aliases": [],
+    "kind": "region",
+    "country": "PH",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-canephora"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "ミンダナオ島の州。キタングラッド山のコーヒーが知られる。ロブスタを広げる国の取り組みで、スルタン・クダラット州と合わせて、参加する集落が2倍の3,000に増えた。食品会社のコーヒーの施設も置かれている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "フィリピン農務省の発表",
+        "url": "https://www.da.gov.ph/da-chief-calls-for-broader-collaboration-to-boost-philippine-coffee-industry-buy-local-from-farmers/",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "フィリピンコーヒー委員会(PCBI)「Mindanao, coffee country」",
+        "url": "https://philcoffeeboard.com/mindanao-coffee-country/",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-ph-sultan-kudarat",
+    "nameJa": "スルタン・クダラット",
+    "nameOriginal": "Sultan Kudarat",
+    "aliases": [],
+    "kind": "region",
+    "country": "PH",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-canephora"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "ミンダナオ島の州。島全体で、国のコーヒーの多くを作っている。ロブスタを広げる国の取り組みで、ブキドノン州と合わせて、参加する集落が2倍の3,000に増えた。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "フィリピン農務省の発表",
+        "url": "https://www.da.gov.ph/da-chief-calls-for-broader-collaboration-to-boost-philippine-coffee-industry-buy-local-from-farmers/",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "フィリピンコーヒー委員会(PCBI)「Mindanao, coffee country」",
+        "url": "https://philcoffeeboard.com/mindanao-coffee-country/",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-ug-mid-north",
+    "nameJa": "中北部",
+    "nameOriginal": "Mid-North",
+    "aliases": [],
+    "kind": "region",
+    "country": "UG",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "ウガンダが定めた、10のコーヒー産地の区分のひとつ。コーヒーを新しく広げる土地として、国が力を入れている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ウガンダ農業省 コーヒー開発局のページ",
+        "url": "https://ugandacoffee.go.ug/node/30",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-vu",
+    "nameJa": "バヌアツ",
+    "nameOriginal": "Vanuatu",
+    "aliases": [],
+    "kind": "country",
+    "country": "VU",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica", "variety-catimor"],
+    "processIds": ["process-washed"],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "南のタンナ島の、火山の土で育てるアラビカ種が知られる。独立まもない1982年に、栽培を助ける会社ができた。1990年代の半ばに、荒れた天気と、葉を枯らす「さび病」で行きづまり、病気に強いカティモールに植え替えて立て直した。島の小さな農家が実を手で摘み、豆は国の中で焙煎する。",
+    "sources": [
+      {
+        "sourceId": "faostat",
+        "name": "FAOSTAT(コーヒー生豆の生産国の一覧)",
+        "url": "https://www.fao.org/faostat/en/#data/QCL",
+        "fields": ["country"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q686",
+        "fields": ["nameJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "バヌアツ郵便「Tanna Coffee」(記念切手の解説)",
+        "url": "https://vanuatupost.vu/index.php/philately/past-issues/tanna-coffee-detail",
+        "fields": ["nameOriginal", "historyJa", "varietyIds", "processIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "タンナ・コーヒーの公式サイト",
+        "url": "https://tannacoffee.com/",
+        "fields": ["nameOriginal", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-fj",
+    "nameJa": "フィジー",
+    "nameOriginal": "Fiji",
+    "aliases": [],
+    "kind": "country",
+    "country": "FJ",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": "熱帯の果物や木を思わせる風味で、すっきりしている。",
+    "historyJa": "大きな農園ではなく、森のあちこちに自然に生えた木から、実を摘み集める。そうした実を農家から買い取る会社が、日本、ニュージーランド、オーストラリアへ送り出している。タベウニ島では、昔、コーヒーを大きく育てようとした会社があったが、うまくいかなかった。",
+    "sources": [
+      {
+        "sourceId": "faostat",
+        "name": "FAOSTAT(コーヒー生豆の生産国の一覧)",
+        "url": "https://www.fao.org/faostat/en/#data/QCL",
+        "fields": ["country"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q712",
+        "fields": ["nameJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "フィジー投資庁「Bula Coffee Expands Globally」",
+        "url": "https://www.investmentfiji.org.fj/article/bula-coffee-expands-globally-with-new-roastery-and-processing-facilities",
+        "fields": ["nameOriginal", "historyJa", "flavorJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "オーストラリア国立大学出版会の本「Fiji: A Place Called Home」",
+        "url": "https://press-files.anu.edu.au/downloads/press/p301541/html/ch09.xhtml?page=17",
+        "fields": ["nameOriginal", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-ws",
+    "nameJa": "サモア",
+    "nameOriginal": "Samoa",
+    "aliases": [],
+    "kind": "country",
+    "country": "WS",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-canephora", "species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "ヨーロッパの人々が来てから、ほとんどロブスタを育ててきた。2011年に、300を超える家族がアラビカ種を植える大がかりな取り組みが始まり、ニュージーランドのクライストチャーチの喫茶店へ送る豆を作った。アレイサという土地には、およそ50エーカー(20ヘクタール)の家族の農園がある。",
+    "sources": [
+      {
+        "sourceId": "faostat",
+        "name": "FAOSTAT(コーヒー生豆の生産国の一覧)",
+        "url": "https://www.fao.org/faostat/en/#data/QCL",
+        "fields": ["country"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q683",
+        "fields": ["nameJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "サモアの団体 Women in Business Development の紹介",
+        "url": "https://www.womeninbusiness.ws/coffee.html",
+        "fields": ["nameOriginal", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "支援団体パラディアムの記事(2023年)",
+        "url": "https://thepalladiumgroup.com/news/How-One-Family%E2%80%99s-Passion-for-Coffee-is-Brewing-Success-in-Samoa",
+        "fields": ["nameOriginal", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-ck",
+    "nameJa": "クック諸島",
+    "nameOriginal": "Cook Islands",
+    "aliases": [],
+    "kind": "country",
+    "country": "CK",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": ["process-washed"],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "昔の宣教師が、島々にコーヒーを伝えた。今はアティウ島のアラビカ種が知られる。1950年代に小さな産業として始まり、1970年代の終わりにはラロトンガ島へ売るようになった。1998年に島の女性が、手作業で豆を仕上げ、たき火で焙煎して売り始めた。2015年からは、その人がひとつの銘柄として受け継いでいる。",
+    "sources": [
+      {
+        "sourceId": "faostat",
+        "name": "FAOSTAT(コーヒー生豆の生産国の一覧)",
+        "url": "https://www.fao.org/faostat/en/#data/QCL",
+        "fields": ["country"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q26988",
+        "fields": ["nameJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "アティウ島の案内「Coffee」",
+        "url": "https://www.atiu.info/attractions/coffee/",
+        "fields": ["nameOriginal", "historyJa", "varietyIds", "processIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-bz",
+    "nameJa": "ベリーズ",
+    "nameOriginal": "Belize",
+    "aliases": [],
+    "kind": "country",
+    "country": "BZ",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica", "species-canephora"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "コーヒーの多くは輸入で、作る農園はわずか。北西部のジャングルにある「ギャロン・ジャグ」農園が、国内での栽培に最初に挑んだ。実は地元の人が手で摘み、乾燥から焙煎まで自分たちで行う。",
+    "sources": [
+      {
+        "sourceId": "faostat",
+        "name": "FAOSTAT(コーヒー生豆の生産国の一覧)",
+        "url": "https://www.fao.org/faostat/en/#data/QCL",
+        "fields": ["country"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q242",
+        "fields": ["nameJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ベリーズ政府観光局「Claiming our Coffee Culture」",
+        "url": "https://www.belizetourismboard.org/works/claiming-our-coffee-culture/",
+        "fields": ["nameOriginal", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-dm",
+    "nameJa": "ドミニカ国",
+    "nameOriginal": "Dominica",
+    "aliases": ["ドミニカ"],
+    "kind": "country",
+    "country": "DM",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica", "species-canephora"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "カリブ海の、山の多い小さな島国。18世紀から19世紀の初めに、コーヒーの農園が栄えた。働かされたのは、奴隷にされた人々だった。19世紀の半ばまでに、砂糖、ついでライムに押されて衰えた。今も昔の農園の跡で育てる人がいるが、多くはロブスタに替わり、アラビカ種の古い木は少しだけ残る。",
+    "sources": [
+      {
+        "sourceId": "faostat",
+        "name": "FAOSTAT(コーヒー生豆の生産国の一覧)",
+        "url": "https://www.fao.org/faostat/en/#data/QCL",
+        "fields": ["country"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q784",
+        "fields": ["nameJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "歴史の専門誌 Commonplace「The World in a Grain of Sand」",
+        "url": "https://commonplace.online/article/the-world-in-a-grain-of-sand/",
+        "fields": ["nameOriginal", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-gy",
+    "nameJa": "ガイアナ",
+    "nameOriginal": "Guyana",
+    "aliases": [],
+    "kind": "country",
+    "country": "GY",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "北西部を流れるポメルーン川のあたりで、かつて多くのコーヒーが作られた。いったん衰えたが、2022年に政府が、農家へ苗を配って栽培を立て直す計画を発表した。2024年には、コスタリカから植えるための材料を取り寄せるとしている。",
+    "sources": [
+      {
+        "sourceId": "faostat",
+        "name": "FAOSTAT(コーヒー生豆の生産国の一覧)",
+        "url": "https://www.fao.org/faostat/en/#data/QCL",
+        "fields": ["country"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q734",
+        "fields": ["nameJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ガイアナ農業省の発表(2022年)",
+        "url": "https://agriculture.gov.gy/2022/11/12/clearing-of-drains-farm-upgrades-agri-seminars-among-interventions-planned-for-lower-pomeroon/",
+        "fields": ["nameOriginal", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ガイアナ農業省の発表(2024年)",
+        "url": "https://agriculture.gov.gy/2024/02/08/pomeroon-coconut-farmers-to-soon-benefit-from-high-yielding-variety-to-boost-production-min-mustapha/",
+        "fields": ["nameOriginal", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-do-valdesia",
+    "nameJa": "バルデシア",
+    "nameOriginal": "Valdesia",
+    "aliases": [],
+    "kind": "region",
+    "country": "DO",
+    "altitudeM": { "min": 600, "max": 1300 },
+    "harvest": [],
+    "varietyIds": ["variety-typica", "variety-caturra"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": "こくは中くらいで酸味はやわらかい。甘みがあり、ナッツとチョコレートの香りが立つ。",
+    "historyJa": "中央山脈のオコア、ペラビア、サンクリストバルの3県にまたがる産地。昔からの品種を、木の陰で育てる。14年がかりの取り組みが実り、欧州連合の「原産地呼称保護」に登録された。5,800を超える家族が、この産地で育てている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EU対外行動庁(駐ドミニカ共和国代表部)の発表",
+        "url": "https://www.eeas.europa.eu/node/30746_en",
+        "fields": ["nameOriginal", "country", "historyJa", "altitudeM", "varietyIds", "flavorJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-us-hamakua",
+    "nameJa": "ハマクア",
+    "nameOriginal": "Hamakua",
+    "aliases": ["ハーマークア", "Hāmākua"],
+    "kind": "region",
+    "country": "US",
+    "altitudeM": { "min": 107, "max": 762 },
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": "柑橘、甘いココア、ナッツのような風味。しっかりした口当たり。",
+    "historyJa": "ハワイ島にある、涼しくて雨の多い、赤い土の産地。15〜20の農園があり、畑は合わせて45エーカー(18ヘクタール)ほど。1軒の広さは5〜7エーカーと小さい。標高は350〜2,500フィートを、メートルに直した。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ハワイの農業団体(SHAC)の案内「Hawaii Coffee Growing Regions」",
+        "url": "https://hawaiigrown.coffee/hawaii-coffee/hawaii-coffee-growing-regions/",
+        "fields": ["nameOriginal", "country", "historyJa", "altitudeM", "flavorJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-cu-escambray",
+    "nameJa": "エスカンブライ",
+    "nameOriginal": "Escambray",
+    "aliases": ["グアムアヤ", "Guamuhaya"],
+    "kind": "region",
+    "country": "CU",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "キューバ中部の山地。山の集落では、コーヒー作りが昔からの暮らしの文化になってきた。実を水で処理したあとに出る果肉が川や土を汚すため、畑の土に戻して生かす方法が調べられている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「エスカンブライの集落の暮らしと文化」の論文(Universidad y Sociedad、2011年)の要旨",
+        "url": "https://rus.ucf.edu.cu/index.php/rus/article/view/50",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「コーヒーの果肉がグアムアヤ山地の土に与える影響」の論文(Revista Ciencias Técnicas Agropecuarias、2014年)の要旨",
+        "url": "http://www.redalyc.org/articulo.oa?id=93231384003",
+        "fields": ["historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-tz-ruvuma",
+    "nameJa": "ルヴマ",
+    "nameOriginal": "Ruvuma",
+    "aliases": [],
+    "kind": "region",
+    "country": "TZ",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "南部の高地にある産地。バナナと混ぜて植える畑と、コーヒーだけの畑がある。ムビンガ県はアラビカ種の大きな産地に育ったが、これからの気温の上昇が心配されている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "タンザニア政府の貿易案内",
+        "url": "https://trade.tanzania.go.tz/menu/2?l=en",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「ムビンガ県の気温の上昇とアラビカ種」の論文(Environmental Challenges、2024年)の要旨",
+        "url": "https://doi.org/10.1016/j.envc.2024.100974",
+        "fields": ["historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-tz-mara",
+    "nameJa": "マラ",
+    "nameOriginal": "Mara",
+    "aliases": [],
+    "kind": "region",
+    "country": "TZ",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "タリメ県の農家が、国の研究所が作った新しいアラビカ種の苗に植え替えたところ、昔からの木より多く収穫できたという。ブティアマ県も、苗を育てる場所づくりを助けた。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "駐テルアビブ・タンザニア大使館の案内(コーヒー研究所の苗の配布)",
+        "url": "https://il.tzembassy.go.tz/resources/view/tacri-to-distribute-31-million-seedlings-to-coffee-farmers",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-tz-tanga",
+    "nameJa": "タンガ",
+    "nameOriginal": "Tanga",
+    "aliases": [],
+    "kind": "region",
+    "country": "TZ",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "北東部の州。ルショト県では、畑の土がやせる問題を農家がどう受け止めているかが調べられた。ブンブリでは、県がお金を出して、コーヒーの苗を育てる場所を作った。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "駐テルアビブ・タンザニア大使館の案内(コーヒー研究所の苗の配布)",
+        "url": "https://il.tzembassy.go.tz/resources/view/tacri-to-distribute-31-million-seedlings-to-coffee-farmers",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「タンザニア北部の農家と土のやせ」の論文(Tropical and Subtropical Agroecosystems、2014年)の要旨",
+        "url": "http://www.revista.ccba.uady.mx/ojs/index.php/TSA/article/view/1485",
+        "fields": ["historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-tz-morogoro",
+    "nameJa": "モロゴロ",
+    "nameOriginal": "Morogoro",
+    "aliases": [],
+    "kind": "region",
+    "country": "TZ",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "ムヴォメロ県が、コーヒーの新しい品種を広めるため、苗を育てる場所づくりを助けた。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "駐テルアビブ・タンザニア大使館の案内(コーヒー研究所の苗の配布)",
+        "url": "https://il.tzembassy.go.tz/resources/view/tacri-to-distribute-31-million-seedlings-to-coffee-farmers",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-tz-kigoma",
+    "nameJa": "キゴマ",
+    "nameOriginal": "Kigoma",
+    "aliases": [],
+    "kind": "region",
+    "country": "TZ",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "農村部の県が、コーヒーの新しい品種を広めるため、苗を育てる場所づくりを助けた。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "駐テルアビブ・タンザニア大使館の案内(コーヒー研究所の苗の配布)",
+        "url": "https://il.tzembassy.go.tz/resources/view/tacri-to-distribute-31-million-seedlings-to-coffee-farmers",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-mw-viphya",
+    "nameJa": "ヴィピャ",
+    "nameOriginal": "Viphya",
+    "aliases": [],
+    "kind": "region",
+    "country": "MW",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "マラウイ北部の産地。小さな農家の組合が、「ムズズ」の名で豆を売る連合に加わっている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "アフリカ・ファインコーヒー協会「Mzuzu Coffee Planters Cooperative Union」",
+        "url": "https://afca.coffee/mom/mzuzu-coffee-planters-cooperative-union/",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-mw-nkhata-bay",
+    "nameJa": "ンカタベイ",
+    "nameOriginal": "Nkhata Bay",
+    "aliases": ["Nkhata-bay"],
+    "kind": "region",
+    "country": "MW",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "マラウイ北部の産地。この地の組合は、15,000を超える世帯の暮らしを支える「ムズズ」の連合の一員。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "アフリカ・ファインコーヒー協会「Mzuzu Coffee Planters Cooperative Union」",
+        "url": "https://afca.coffee/mom/mzuzu-coffee-planters-cooperative-union/",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-mw-mzimba",
+    "nameJa": "ムジンバ",
+    "nameOriginal": "Mzimba",
+    "aliases": [],
+    "kind": "region",
+    "country": "MW",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": [],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "マラウイ北部の産地。南東ムジンバの農家が組合を作り、「ムズズ」の連合に加わっている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "アフリカ・ファインコーヒー協会「Mzuzu Coffee Planters Cooperative Union」",
+        "url": "https://afca.coffee/mom/mzuzu-coffee-planters-cooperative-union/",
+        "fields": ["nameOriginal", "country", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-tl-aileu",
+    "nameJa": "アイレウ",
+    "nameOriginal": "Aileu",
+    "aliases": [],
+    "kind": "region",
+    "country": "TL",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "山がちな自治体で、家族が小さな畑を代々受け継いできた。国のコーヒーの97%を作る、7つの自治体のひとつ。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ハインリヒ・ベル財団「Hope in a Cup」(2026年)",
+        "url": "https://th.boell.org/en/2026/02/09/hope-in-a-cup-timor-leste",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-tl-manufahi",
+    "nameJa": "マヌファヒ",
+    "nameOriginal": "Manufahi",
+    "aliases": [],
+    "kind": "region",
+    "country": "TL",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "東ティモールのコーヒー作りの中心となる、7つの自治体のひとつ。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ハインリヒ・ベル財団「Hope in a Cup」(2026年)",
+        "url": "https://th.boell.org/en/2026/02/09/hope-in-a-cup-timor-leste",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-tl-bobonaro",
+    "nameJa": "ボボナロ",
+    "nameOriginal": "Bobonaro",
+    "aliases": [],
+    "kind": "region",
+    "country": "TL",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "山がちな自治体。エルメラやアイレウなどとともに、東ティモールのコーヒーのほとんどを作る。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ハインリヒ・ベル財団「Hope in a Cup」(2026年)",
+        "url": "https://th.boell.org/en/2026/02/09/hope-in-a-cup-timor-leste",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-ni-esteli",
+    "nameJa": "エステリ",
+    "nameOriginal": "Estelí",
+    "aliases": [],
+    "kind": "region",
+    "country": "NI",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "北部の県。ミラフロール自然保護区の中でアラビカ種を育てる。調べた農園の57%は、化学肥料などに頼らない方法をとっていた。さび病などのかびの病気と、虫の害が悩み。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「エステリ県ミラフロールの病気と虫の対策」の論文(Wani、2026年)の要旨",
+        "url": "https://revistas.bicu.edu.ni/index.php/wani/article/view/1088",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-ni-madriz",
+    "nameJa": "マドリス",
+    "nameOriginal": "Madriz",
+    "aliases": [],
+    "kind": "region",
+    "country": "NI",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["variety-caturra"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "サン・ルカスのカトゥーラの畑で、さび病を、薬ではなく別のかびや細菌で抑える方法が試された。薬がいちばんよく効いたが、かびの一種も病気を大きく減らした。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「マドリス県のさび病と微生物」の論文(La Calera、2024年)の要旨",
+        "url": "https://lacalera.una.edu.ni/index.php/CALERA/article/view/570",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "origin-pe-puno",
+    "nameJa": "プーノ",
+    "nameOriginal": "Puno",
+    "aliases": [],
+    "kind": "region",
+    "country": "PE",
+    "altitudeM": null,
+    "harvest": [],
+    "varietyIds": ["species-arabica"],
+    "processIds": [],
+    "gradingJa": null,
+    "flavorJa": null,
+    "historyJa": "ペルー南部の州。国のおもなコーヒー産地5か所の衛生を調べた研究で、作業場の清潔さの点数がいちばん高かった(ただし、差ははっきりしたものではない)。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ペルーのおもな産地の衛生とかび毒」の論文(Scientia Agropecuaria、2018年)の要旨",
+        "url": "https://revistas.unitru.edu.pe/index.php/scientiaagrop/article/view/1929",
+        "fields": ["nameOriginal", "country", "historyJa", "varietyIds"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
   }
 ]

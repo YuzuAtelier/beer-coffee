@@ -1,0 +1,278 @@
+[
+  {
+    "id": "beer-mx-baja-cabotella",
+    "nameJa": "バハ カボテラ",
+    "nameOriginal": "Cabotella",
+    "aliases": ["Blonde Ale"],
+    "breweryId": "brewery-mx-baja",
+    "styleId": "style-blonde-ale",
+    "abv": { "value": 5.5, "market": "MX", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "醸造所の看板。金色で、軽めの口当たりのブロンドエール。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "バハ・ブルーイングの公式サイト「Cabotella」",
+        "url": "https://www.bajabrewingcompany.com/beers/blonde-ale",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-mx-baja-pelirroja",
+    "nameJa": "バハ ペリローハ",
+    "nameOriginal": "Pelirroja",
+    "aliases": ["Pelirroja Amber Ale"],
+    "breweryId": "brewery-mx-baja",
+    "styleId": null,
+    "abv": { "value": 5.6, "market": "MX", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "「赤毛」という名のアンバーエール。麦芽とホップのつり合いがよく、いろいろな場面に合わせやすい。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "バハ・ブルーイングの公式サイト「Pelirroja」",
+        "url": "https://www.bajabrewingcompany.com/beers/pelirroja",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-mx-baja-razz",
+    "nameJa": "バハ ラズ",
+    "nameOriginal": "Baja Razz",
+    "aliases": [],
+    "breweryId": "brewery-mx-baja",
+    "styleId": "style-fruit-beer",
+    "abv": { "value": 5.5, "market": "MX", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ラズベリーの香りと味がする、果物のビール。ロゼワインの代わりにもなるという。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "バハ・ブルーイングの公式サイト「Baja Razz」",
+        "url": "https://www.bajabrewingcompany.com/beers/baja-razz",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-mx-baja-black",
+    "nameJa": "バハ エスコルピオン・ネグロ",
+    "nameOriginal": "Escorpión Negro",
+    "aliases": ["Baja Black", "Black Ale"],
+    "breweryId": "brewery-mx-baja",
+    "styleId": "style-black-beer",
+    "abv": { "value": 5.5, "market": "MX", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "「黒いサソリ」という名の黒いエール。色は焙煎した麦芽から出る。見た目と違って軽く、苦味はほとんどない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "バハ・ブルーイングの公式サイト「Escorpión Negro」",
+        "url": "https://www.bajabrewingcompany.com/beers/black-ale",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-mx-baja-stout",
+    "nameJa": "バハ スタウト",
+    "nameOriginal": "Baja Stout",
+    "aliases": [],
+    "breweryId": "brewery-mx-baja",
+    "styleId": "style-oatmeal-stout",
+    "abv": { "value": 6, "market": "MX", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "オーツ麦を30%使うスタウト。コーヒーとチョコレートの風味があり、クリームのような泡が立つ。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "バハ・ブルーイングの公式サイト「Baja Stout」",
+        "url": "https://www.bajabrewingcompany.com/beers/baja-stout",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-mx-baja-mexican-ipa",
+    "nameJa": "バハ メキシカンIPA",
+    "nameOriginal": "Mexican IPA",
+    "aliases": ["Por Favor"],
+    "breweryId": "brewery-mx-baja",
+    "styleId": "style-india-pale-ale",
+    "abv": { "value": 7, "market": "MX", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "5種類のホップを合わせた、この醸造所でいちばん苦いビール。濃い麦芽の味と高めの度数が、苦味とつり合う。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "バハ・ブルーイングの公式サイト「Mexican IPA」",
+        "url": "https://www.bajabrewingcompany.com/beers/mexican-ipa",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-mx-baja-ay-ay-ay",
+    "nameJa": "バハ アイ・アイ・アイIPA",
+    "nameOriginal": "Ay Ay Ay IPA",
+    "aliases": [],
+    "breweryId": "brewery-mx-baja",
+    "styleId": "style-session-ipa",
+    "abv": { "value": 4.5, "market": "MX", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "度数を抑えたIPA。柑橘の香りがあり、軽い口当たりで、後味は乾いている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "バハ・ブルーイングの公式サイト「Ay Ay Ay IPA」",
+        "url": "https://www.bajabrewingcompany.com/beers/ayay-ipa",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-mx-baja-surfa",
+    "nameJa": "バハ ラ・スルファ",
+    "nameOriginal": "La Surfa",
+    "aliases": ["Baja Surfa Lager"],
+    "breweryId": "brewery-mx-baja",
+    "styleId": "style-pale-lager",
+    "abv": { "value": 4.5, "market": "MX", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "カボの浜辺で飲むために造った、金色の軽いラガー。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "バハ・ブルーイングの公式サイト「La Surfa」",
+        "url": "https://www.bajabrewingcompany.com/beers/surfa",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-mx-baja-suculenta",
+    "nameJa": "バハ スクレンタ",
+    "nameOriginal": "Suculenta",
+    "aliases": [],
+    "breweryId": "brewery-mx-baja",
+    "styleId": "style-saison",
+    "abv": { "value": 6.3, "market": "MX", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "春のセゾン。後味が乾いていて、かすかにオレンジの風味がする。黄色い色は、砂漠の太陽に見立てたもの。",
+    "availability": "seasonal",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "バハ・ブルーイングの公式サイト「Our beers」",
+        "url": "https://www.bajabrewingcompany.com/beers",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-mx-baja-mango-wheat",
+    "nameJa": "バハ マンゴーウィート",
+    "nameOriginal": "Mango Wheat",
+    "aliases": [],
+    "breweryId": "brewery-mx-baja",
+    "styleId": "style-fruit-beer",
+    "abv": { "value": 5, "market": "MX", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "夏に出す、マンゴーの甘さのあるビール。泡はきめ細かい。",
+    "availability": "seasonal",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "バハ・ブルーイングの公式サイト「Our beers」",
+        "url": "https://www.bajabrewingcompany.com/beers",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-mx-baja-lolobrije",
+    "nameJa": "バハ ロロブリヘ",
+    "nameOriginal": "Lolobrije",
+    "aliases": [],
+    "breweryId": "brewery-mx-baja",
+    "styleId": "style-brown-ale",
+    "abv": { "value": 4.8, "market": "MX", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "秋のブラウンエール。カラメルの風味に、シナモンと八角の香りを少しだけ付けている。",
+    "availability": "seasonal",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "バハ・ブルーイングの公式サイト「Our beers」",
+        "url": "https://www.bajabrewingcompany.com/beers",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-mx-baja-burro-winter",
+    "nameJa": "バハ ブロ・ウィンター",
+    "nameOriginal": "Burro Winter",
+    "aliases": [],
+    "breweryId": "brewery-mx-baja",
+    "styleId": "style-imperial-stout",
+    "abv": { "value": 9, "market": "MX", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "浜辺の冬から思いついた、コーヒー入りの濃いスタウト。チョコレートの風味もある。",
+    "availability": "seasonal",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "バハ・ブルーイングの公式サイト「Our beers」",
+        "url": "https://www.bajabrewingcompany.com/beers",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

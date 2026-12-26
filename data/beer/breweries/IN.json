@@ -1,0 +1,32 @@
+[
+  {
+    "id": "brewery-in-arbor",
+    "nameJa": "アーバー・ブルーイング・インディア",
+    "nameOriginal": "Arbor Brewing Company India",
+    "aliases": ["ABC"],
+    "country": "IN",
+    "regionJa": "南部の大都市ベンガルール",
+    "type": "craft",
+    "foundedYear": 2012,
+    "officialUrl": "https://www.arborbrewing.in/",
+    "descriptionJa": "アメリカのミシガン州の醸造所アーバーと、ミシガン大学で学んだインド人ガウラヴ・シッカが組んで、2012年にベンガルールで始めた。インドで最初の、アメリカ流のクラフト醸造所だという。2018年にはゴアにも工場を開いた。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "アーバー・ブルーイング・インディアの公式サイト「About」",
+        "url": "https://www.arborbrewing.in/about",
+        "fields": ["nameOriginal", "country", "regionJa", "type", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "アーバー・ブルーイング・インディアの公式サイト「トップページ」",
+        "url": "https://www.arborbrewing.in/",
+        "fields": ["foundedYear", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

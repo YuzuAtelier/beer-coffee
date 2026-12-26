@@ -1,0 +1,485 @@
+[
+  {
+    "id": "beer-ch-turbinenbraeu-goldsprint",
+    "nameJa": "トゥルビネンブロイ ゴールドシュプリント",
+    "nameOriginal": "Goldsprint",
+    "aliases": [],
+    "breweryId": "brewery-ch-turbinenbraeu",
+    "styleId": "style-pale-lager",
+    "abv": { "value": 4.8, "market": "CH", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "昔ながらの造りを守る、淡い色のラガー。すっきりしていて飲みやすい。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "トゥルビネンブロイの公式サイト「Standardsortiment」",
+        "url": "https://www.turbinenbraeu.ch/bier",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-ch-turbinenbraeu-start",
+    "nameJa": "トゥルビネンブロイ シュタルト",
+    "nameOriginal": "Start",
+    "aliases": [],
+    "breweryId": "brewery-ch-turbinenbraeu",
+    "styleId": "style-witbier",
+    "abv": { "value": 5, "market": "CH", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ベルギーの酵母で造る白ビール。オレンジの皮とコリアンダーの種で、はっきりした風味を付けている。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "トゥルビネンブロイの公式サイト「Standardsortiment」",
+        "url": "https://www.turbinenbraeu.ch/bier",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-ch-turbinenbraeu-rekord",
+    "nameJa": "トゥルビネンブロイ レコルト",
+    "nameOriginal": "Rekord",
+    "aliases": [],
+    "breweryId": "brewery-ch-turbinenbraeu",
+    "styleId": null,
+    "abv": { "value": 5, "market": "CH", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ミュンヘン風の濃い麦芽を使った、琥珀色のにごったエール。麦芽の味が強い。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "トゥルビネンブロイの公式サイト「Standardsortiment」",
+        "url": "https://www.turbinenbraeu.ch/bier",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-ch-turbinenbraeu-orion",
+    "nameJa": "トゥルビネンブロイ オリオン",
+    "nameOriginal": "Orion",
+    "aliases": [],
+    "breweryId": "brewery-ch-turbinenbraeu",
+    "styleId": "style-india-pale-ale",
+    "abv": { "value": 5.5, "market": "CH", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "麦芽の組み合わせで赤みを出したIPA。ドイツの「マンダリナ・バヴァリア」と、アメリカの「カスケード」のホップを使う。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "トゥルビネンブロイの公式サイト「Standardsortiment」",
+        "url": "https://www.turbinenbraeu.ch/bier",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-ch-turbinenbraeu-taifun",
+    "nameJa": "トゥルビネンブロイ タイフーン",
+    "nameOriginal": "Taifun",
+    "aliases": [],
+    "breweryId": "brewery-ch-turbinenbraeu",
+    "styleId": null,
+    "abv": { "value": 4.4, "market": "CH", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "毎年夏に出すエール。米を使って造り、生のしょうがで風味を付ける。暑い日に合う。",
+    "availability": "seasonal",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "トゥルビネンブロイの公式サイト「Saisonbiere」",
+        "url": "https://www.turbinenbraeu.ch/saisonbiere",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-ch-turbinenbraeu-rodler",
+    "nameJa": "トゥルビネンブロイ ロードラー",
+    "nameOriginal": "Rodler",
+    "aliases": [],
+    "breweryId": "brewery-ch-turbinenbraeu",
+    "styleId": null,
+    "abv": { "value": 5.8, "market": "CH", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "名前は「そり乗り」のこと。オーツ麦とイギリスのホップを使った、毎年冬に出す濃い色のエール。",
+    "availability": "seasonal",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "トゥルビネンブロイの公式サイト「Saisonbiere」",
+        "url": "https://www.turbinenbraeu.ch/saisonbiere",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-ch-burgdorfer-helle",
+    "nameJa": "ブルクドルファー ダス・ヘレ",
+    "nameOriginal": "Das Helle",
+    "aliases": [],
+    "breweryId": "brewery-ch-burgdorfer",
+    "styleId": "style-pale-lager",
+    "abv": { "value": 4.9, "market": "CH", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "4種類の麦芽を合わせた、醸造所の定番。苦味はおだやかで、後に残らない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ブルクドルファー醸造所の公式サイト「Das Helle」",
+        "url": "https://burgdorferbier.ch/beer-type/das-helle-2/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-ch-burgdorfer-aemme",
+    "nameJa": "ブルクドルファー ダス・エメ",
+    "nameOriginal": "Das Aemme",
+    "aliases": [],
+    "breweryId": "brewery-ch-burgdorfer",
+    "styleId": null,
+    "abv": { "value": 5.4, "market": "CH", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "町を流れるエメ川の名を付けた、濃い琥珀色のビール。素朴で力強いが、苦味は控えめで、口当たりはやわらかい。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ブルクドルファー醸造所の公式サイト「Das Aemme」",
+        "url": "https://burgdorferbier.ch/beer-type/das-aemme/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-ch-burgdorfer-weizen",
+    "nameJa": "ブルクドルファー ダス・ヴァイツェン",
+    "nameOriginal": "Das Weizen",
+    "aliases": [],
+    "breweryId": "brewery-ch-burgdorfer",
+    "styleId": "style-weissbier",
+    "abv": { "value": 5.4, "market": "CH", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "金色の小麦のビール。炭酸はやや強めで、果物のような香りがあり、暑い日によく合う。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ブルクドルファー醸造所の公式サイト「Das Weizen」",
+        "url": "https://burgdorferbier.ch/beer-type/weizen/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-ch-burgdorfer-weizen-ipa",
+    "nameJa": "ブルクドルファー ダス・ヴァイツェンIPA",
+    "nameOriginal": "Das Weizen IPA",
+    "aliases": [],
+    "breweryId": "brewery-ch-burgdorfer",
+    "styleId": null,
+    "abv": { "value": 7.2, "market": "CH", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "小麦のビールのなめらかさと、IPAの強い苦味を合わせた、度数の高いビール。バナナとホップの香りがする。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ブルクドルファー醸造所の公式サイト「Das Weizen IPA」",
+        "url": "https://burgdorferbier.ch/beer-type/das-weizen-ipa/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-ch-burgdorfer-festbier",
+    "nameJa": "ブルクドルファー ダス・フェストビア",
+    "nameOriginal": "Das Festbier",
+    "aliases": [],
+    "breweryId": "brewery-ch-burgdorfer",
+    "styleId": "style-festbier",
+    "abv": { "value": 5.8, "market": "CH", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "秋と冬に出す、銅色のビール。焼きたてのパンやカラメルのような香りがし、煮込みなど寒い季節の料理に合う。",
+    "availability": "seasonal",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ブルクドルファー醸造所の公式サイト「Das Festbier」",
+        "url": "https://burgdorferbier.ch/beer-type/das-festbier/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-ch-burgdorfer-duschbier",
+    "nameJa": "ブルクドルファー ダス・ドゥッシュビア",
+    "nameOriginal": "Das Duschbier",
+    "aliases": [],
+    "breweryId": "brewery-ch-burgdorfer",
+    "styleId": "style-pilsner",
+    "abv": { "value": 4.8, "market": "CH", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "名前は「シャワーのビール」。試合や練習のあと、シャワーを浴びながら飲む1本を思い描いて造ったピルスナー。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ブルクドルファー醸造所の公式サイト「Das Duschbier」",
+        "url": "https://burgdorferbier.ch/beer-type/das-duschbier/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-ch-docteur-gabs-houleuse",
+    "nameJa": "ドクトゥール・ガブス ウルーズ",
+    "nameOriginal": "Houleuse",
+    "aliases": [],
+    "breweryId": "brewery-ch-docteur-gabs",
+    "styleId": "style-witbier",
+    "abv": { "value": 5, "market": "CH", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "フランス語で「荒波の」という名の白ビール。定番の品ぞろえのひとつ。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ドクトゥール・ガブスの公式サイト「Classiques」",
+        "url": "https://www.docteurgabs.ch/fr/shop/classiques-c69/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-ch-docteur-gabs-tempete",
+    "nameJa": "ドクトゥール・ガブス タンペート",
+    "nameOriginal": "Tempête",
+    "aliases": [],
+    "breweryId": "brewery-ch-docteur-gabs",
+    "styleId": "style-tripel",
+    "abv": { "value": 8, "market": "CH", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "フランス語で「嵐」という名の、度数8%の金色のトリペル。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ドクトゥール・ガブスの公式サイト「Classiques」",
+        "url": "https://www.docteurgabs.ch/fr/shop/classiques-c69/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-ch-docteur-gabs-ipanema",
+    "nameJa": "ドクトゥール・ガブス イパネマ",
+    "nameOriginal": "Ipanema",
+    "aliases": [],
+    "breweryId": "brewery-ch-docteur-gabs",
+    "styleId": "style-india-pale-ale",
+    "abv": { "value": 6, "market": "CH", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "度数6%のIPA。330ミリリットル入りと、500ミリリットル入りがある。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ドクトゥール・ガブスの公式サイト「Classiques」",
+        "url": "https://www.docteurgabs.ch/fr/shop/classiques-c69/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-ch-docteur-gabs-chameau",
+    "nameJa": "ドクトゥール・ガブス シャモー",
+    "nameOriginal": "Chameau",
+    "aliases": [],
+    "breweryId": "brewery-ch-docteur-gabs",
+    "styleId": null,
+    "abv": { "value": 7, "market": "CH", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "フランス語で「らくだ」という名の、琥珀色のビール。度数は7%と高め。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ドクトゥール・ガブスの公式サイト「Classiques」",
+        "url": "https://www.docteurgabs.ch/fr/shop/classiques-c69/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-ch-docteur-gabs-pepite",
+    "nameJa": "ドクトゥール・ガブス ペピット",
+    "nameOriginal": "Pépite",
+    "aliases": [],
+    "breweryId": "brewery-ch-docteur-gabs",
+    "styleId": "style-gluten-free-beer",
+    "abv": { "value": 4.8, "market": "CH", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "フランス語で「金の粒」という名の、グルテンを含まないペールエール。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ドクトゥール・ガブスの公式サイト「Classiques」",
+        "url": "https://www.docteurgabs.ch/fr/shop/classiques-c69/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-ch-docteur-gabs-delorean",
+    "nameJa": "ドクトゥール・ガブス デロリアン",
+    "nameOriginal": "Delorean",
+    "aliases": [],
+    "breweryId": "brewery-ch-docteur-gabs",
+    "styleId": "style-new-england-ipa",
+    "abv": { "value": 4, "market": "CH", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "度数を4%に抑えた、にごったIPA。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ドクトゥール・ガブスの公式サイト「Classiques」",
+        "url": "https://www.docteurgabs.ch/fr/shop/classiques-c69/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-ch-unser-bier-stout",
+    "nameJa": "ウンザー・ビア スタウト",
+    "nameOriginal": "Unser Bier Stout",
+    "aliases": [],
+    "breweryId": "brewery-ch-unser-bier",
+    "styleId": "style-stout",
+    "abv": { "value": 5.4, "market": "CH", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "リースタールの小さな醸造所で、一度だけ仕込んだ黒いビール。コーヒーや黒いチョコレートのような香ばしさがあり、口当たりはクリームのようにやわらかい。イギリスのホップを使う。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ウンザー・ビアの公式サイト「Unser Bier Stout」",
+        "url": "https://www.unserbier.ch/product-page/unser-bier-stout-schweizer-craft-bier-i-33-cl",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-ch-unser-bier-ipa",
+    "nameJa": "ウンザー・ビア インディア・ペールエール",
+    "nameOriginal": "Unser Bier India Pale Ale",
+    "aliases": [],
+    "breweryId": "brewery-ch-unser-bier",
+    "styleId": "style-india-pale-ale",
+    "abv": { "value": 6.2, "market": "CH", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "アメリカのホップを4種類使い、熱帯の果物や柑橘の香りと、きりっとした苦味を出したIPA。あと味は辛口。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ウンザー・ビアの公式サイト「Unser Bier India Pale Ale」",
+        "url": "https://www.unserbier.ch/product-page/unser-bier-india-pale-ale-schweizer-craft-bier-i-33-cl",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-ch-unser-bier-pale-ale",
+    "nameJa": "ウンザー・ペールエール",
+    "nameOriginal": "Unser Pale Ale",
+    "aliases": [],
+    "breweryId": "brewery-ch-unser-bier",
+    "styleId": "style-american-pale-ale",
+    "abv": { "value": 5.5, "market": "CH", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "アメリカの型のペールエールを、バーゼル流に造ったもの。一度だけの仕込み。果物のような香りがあり、苦味はほどよい。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ウンザー・ビアの公式サイト「Unser Pale Ale」",
+        "url": "https://www.unserbier.ch/product-page/unser-pale-ale-schweizer-craft-bier-i-33-cl",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

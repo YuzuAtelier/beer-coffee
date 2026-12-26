@@ -334,5 +334,1098 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-batemans-yella-belly-gold",
+    "nameJa": "ベイトマンズ イエラ・ベリー・ゴールド",
+    "nameOriginal": "Yella Belly Gold",
+    "aliases": [],
+    "breweryId": "brewery-gb-batemans",
+    "styleId": null,
+    "abv": { "value": 4.5, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "金色のペールエール。マリスオッターなどの麦芽に、アメリカとニュージーランドのホップを合わせる。花や果物の香りがし、最後は柑橘のようにすっきり終わる。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ベイトマンズの公式サイト「Yella Belly Gold」",
+        "url": "https://www.batemansbrewery.co.uk/our-beers/yella-belly-gold-500ml-bottled-beer/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-batemans-5g",
+    "nameJa": "ベイトマンズ 5G",
+    "nameOriginal": "5G (Five Generations)",
+    "aliases": ["Five Generations", "ファイブ・ジェネレーションズ"],
+    "breweryId": "brewery-gb-batemans",
+    "styleId": "style-session-ipa",
+    "abv": { "value": 4.2, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "創業から150年と、5代にわたる家族の歩みを祝って造ったセッションIPA。色は明るい琥珀。イングランドのハーレクイン、ファグル、オリカーナというホップが、桃やパイナップルのような香りを出す。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ベイトマンズの公式サイト「5G (Five Generations)」",
+        "url": "https://www.batemansbrewery.co.uk/our-beers/5g-five-generations-500ml-bottled-beer/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-batemans-triple-xb",
+    "nameJa": "ベイトマンズ トリプルXB",
+    "nameOriginal": "Triple XB (XXXB)",
+    "aliases": ["XXXB"],
+    "breweryId": "brewery-gb-batemans",
+    "styleId": null,
+    "abv": { "value": 4.8, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "3種類の麦芽と3種類のホップを使う、褐色のエール。ビスケットと果物の香りのあとに、胡椒のようなホップの風味が続く。イギリスのビール愛好家の団体CAMRAのコンテストで、プレミアム部門の最優秀に選ばれたことがある。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ベイトマンズの公式サイト「Triple XB (XXXB)」",
+        "url": "https://www.batemansbrewery.co.uk/our-beers/triple-xb-xxxb-bottled-beer/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-batemans-victory-ale",
+    "nameJa": "ベイトマンズ ヴィクトリーエール",
+    "nameOriginal": "Victory Ale",
+    "aliases": ["Victory Strong Ale"],
+    "breweryId": "brewery-gb-batemans",
+    "styleId": null,
+    "abv": { "value": 5.6, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "イングランド産のゴールディングスとチャレンジャーのホップで香りを付けた、強めのエール。苦いオレンジを思わせる香りがあり、ホップの苦味が長く残る。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ベイトマンズの公式サイト「Victory Ale」",
+        "url": "https://www.batemansbrewery.co.uk/our-beers/victory-ale-bottled-beer/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-batemans-triple-hop",
+    "nameJa": "ベイトマンズ トリプルホップ",
+    "nameOriginal": "Triple Hop",
+    "aliases": [],
+    "breweryId": "brewery-gb-batemans",
+    "styleId": "style-india-pale-ale",
+    "abv": { "value": 5.3, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "世界のホップの産地をめぐる企画から生まれたIPA。ホップはすべてアメリカ産。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ベイトマンズの公式サイト「Triple Hop」",
+        "url": "https://www.batemansbrewery.co.uk/our-beers/triple-hop-bottled-beer/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-batemans-skull-hammers",
+    "nameJa": "ベイトマンズ スカル&ハンマーズ",
+    "nameOriginal": "Skull & Hammers",
+    "aliases": [],
+    "breweryId": "brewery-gb-batemans",
+    "styleId": "style-american-ipa",
+    "abv": { "value": 5.5, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "小さな仕込みで造る、色の淡いアメリカンIPA。チヌーク、カスケード、シトラのホップを使い、柑橘の味と、松のような後味がある。2023年に、世界のビールの大会で銀賞を取った。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ベイトマンズの公式サイト「Skull & Hammers」",
+        "url": "https://www.batemansbrewery.co.uk/our-beers/skull-hammers-bottled-beer/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-batemans-mocha",
+    "nameJa": "ベイトマンズ モカ",
+    "nameOriginal": "Mocha",
+    "aliases": [],
+    "breweryId": "brewery-gb-batemans",
+    "styleId": "style-stout",
+    "abv": { "value": 6, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "アラビカ種のコーヒーとベルギーのチョコレートを加えたスタウト。地元で育った大麦を焙煎して使い、色も味も濃い。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ベイトマンズの公式サイト「Mocha」",
+        "url": "https://www.batemansbrewery.co.uk/our-beers/mocha-coffee-chocolate-beer/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-batemans-combined-harvest",
+    "nameJa": "ベイトマンズ コンバインド・ハーヴェスト",
+    "nameOriginal": "Combined Harvest",
+    "aliases": [],
+    "breweryId": "brewery-gb-batemans",
+    "styleId": null,
+    "abv": { "value": 4.7, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "大麦のほかに、小麦、オーツ麦、ライ麦も使うビール。ホップと柑橘、ビスケットのような麦芽の味がそろう。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ベイトマンズの公式サイト「Combined Harvest」",
+        "url": "https://www.batemansbrewery.co.uk/our-beers/combined-harvest-bottled-beer/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-batemans-dark-m",
+    "nameJa": "ベイトマンズ ダークM",
+    "nameOriginal": "Dark M",
+    "aliases": [],
+    "breweryId": "brewery-gb-batemans",
+    "styleId": null,
+    "abv": { "value": 3.4, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "濃い赤紫がかった黒い色のエール。見た目は濃いが、度数は3.4%で味は軽い。焦がした砂糖菓子や、黒っぽい果物のような風味がある。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ベイトマンズの公式サイト「Dark M」",
+        "url": "https://www.batemansbrewery.co.uk/our-beers/dark-m/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-batemans-salem-porter",
+    "nameJa": "ベイトマンズ セイラムポーター",
+    "nameOriginal": "Salem Porter",
+    "aliases": [],
+    "breweryId": "brewery-gb-batemans",
+    "styleId": "style-porter",
+    "abv": { "value": 4.7, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ヘーゼルナッツ、アーモンド、甘草のような風味に、焙煎した穀物の香ばしさが混じるポーター。口当たりはクリームのよう。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ベイトマンズの公式サイト「Salem Porter」",
+        "url": "https://www.batemansbrewery.co.uk/our-beers/salem-porter/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-batemans-rosey-nosey",
+    "nameJa": "ベイトマンズ ロージー・ノージー",
+    "nameOriginal": "Rosey Nosey",
+    "aliases": [],
+    "breweryId": "brewery-gb-batemans",
+    "styleId": "style-christmas-beer",
+    "abv": { "value": 4.7, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "毎年のクリスマスのビール。濃い琥珀色で、干しぶどうのような風味と、香辛料のような香りがある。瓶の度数は4.7%で、樽で出すものは4.9%。",
+    "availability": "seasonal",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ベイトマンズの公式サイト「Rosey Nosey(瓶)」",
+        "url": "https://www.batemansbrewery.co.uk/our-beers/rosey-nosey-bottle/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ベイトマンズの公式サイト「Rosey Nosey(樽)」",
+        "url": "https://www.batemansbrewery.co.uk/our-beers/rosey-nosey/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-batemans-tradition-with-ambition",
+    "nameJa": "ベイトマンズ トラディション・ウィズ・アンビション",
+    "nameOriginal": "Tradition with Ambition",
+    "aliases": [],
+    "breweryId": "brewery-gb-batemans",
+    "styleId": null,
+    "abv": { "value": 7.8, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "40年前のバーレーワインをもとにした限定品。2024年の創業150周年に向けて、10年以上前に仕込んでおいたもので、510本だけ瓶に詰めた。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ベイトマンズの公式サイト「Tradition with Ambition」",
+        "url": "https://www.batemansbrewery.co.uk/our-beers/tradition-with-ambition-500ml-bottled-beer/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-st-peters-organic-best-bitter",
+    "nameJa": "セント・ピーターズ オーガニック・ベストビター",
+    "nameOriginal": "Organic Best Bitter",
+    "aliases": [],
+    "breweryId": "brewery-gb-st-peters",
+    "styleId": "style-bitter",
+    "abv": { "value": 4.1, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "有機栽培の原料で造り、認証団体「ソイル・アソシエーション」の認定を受けたベストビター。飲みごたえがあり、後味はさわやか。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "セント・ピーターズ醸造所の公式サイト「Cask Beer」",
+        "url": "https://www.stpetersbrewery.co.uk/cask-beer",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "セント・ピーターズ醸造所の公式サイト「Keg Beer」",
+        "url": "https://www.stpetersbrewery.co.uk/keg-beer",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-st-peters-gold-dust",
+    "nameJa": "セント・ピーターズ ゴールドダスト",
+    "nameOriginal": "Gold Dust",
+    "aliases": [],
+    "breweryId": "brewery-gb-st-peters",
+    "styleId": null,
+    "abv": { "value": 4.5, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "樽で出している銘柄の1つ。造り手は「伝統的なビール」のなかまに入れている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "セント・ピーターズ醸造所の公式サイト「Cask Beer」",
+        "url": "https://www.stpetersbrewery.co.uk/cask-beer",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-st-peters-plum-porter",
+    "nameJa": "セント・ピーターズ プラムポーター",
+    "nameOriginal": "Plum Porter",
+    "aliases": [],
+    "breweryId": "brewery-gb-st-peters",
+    "styleId": "style-porter",
+    "abv": { "value": 4.6, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "すももを使ったポーター。すももの果物らしさの奥に、プラムの一種ダムソンやカシスのような風味がある。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "セント・ピーターズ醸造所の公式サイト「Cask Beer」",
+        "url": "https://www.stpetersbrewery.co.uk/cask-beer",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "セント・ピーターズ醸造所の公式サイト「Keg Beer」",
+        "url": "https://www.stpetersbrewery.co.uk/keg-beer",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-st-peters-cream-stout",
+    "nameJa": "セント・ピーターズ クリームスタウト",
+    "nameOriginal": "Cream Stout",
+    "aliases": [],
+    "breweryId": "brewery-gb-st-peters",
+    "styleId": "style-stout",
+    "abv": { "value": 6.5, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "なめらかなチョコレートの風味と、ほろ苦い後味のスタウト。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "セント・ピーターズ醸造所の公式サイト「Cask Beer」",
+        "url": "https://www.stpetersbrewery.co.uk/cask-beer",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "セント・ピーターズ醸造所の公式サイト「Keg Beer」",
+        "url": "https://www.stpetersbrewery.co.uk/keg-beer",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-cairngorm-gold",
+    "nameJa": "ケアンゴーム ゴールド",
+    "nameOriginal": "Cairngorm Gold",
+    "aliases": [],
+    "breweryId": "brewery-gb-cairngorm",
+    "styleId": null,
+    "abv": { "value": 4.5, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ラガーのように軽い、金色のエール。ザーツのホップがさわやかな味を、スティリアン・ボベックがあとから来る香りを受け持つ。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ケアンゴーム醸造所の公式サイト「Cairngorm Gold」",
+        "url": "https://cairngormbrewery.com/products/cairngorm-gold",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-cairngorm-wildcat",
+    "nameJa": "ケアンゴーム ワイルドキャット",
+    "nameOriginal": "Wildcat",
+    "aliases": ["Cairngorm Wildcat"],
+    "breweryId": "brewery-gb-cairngorm",
+    "styleId": null,
+    "abv": { "value": 5.1, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "スコットランドにすむヤマネコから名前をもらった、濃い琥珀色のエール。麦芽、果物、ホップの味が重なる。2025年に、CAMRAのスコットランドの大会でプレミアムビター部門の1位に選ばれた。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ケアンゴーム醸造所の公式サイト「Wildcat」",
+        "url": "https://cairngormbrewery.com/products/wildcat",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-cairngorm-trade-winds",
+    "nameJa": "ケアンゴーム トレード・ウィンズ",
+    "nameOriginal": "Trade Winds",
+    "aliases": [],
+    "breweryId": "brewery-gb-cairngorm",
+    "styleId": null,
+    "abv": { "value": 4.3, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "小麦を多めに使った、明るい金色のエール。ペルレというホップとエルダーフラワー(西洋ニワトコの花)が、果物と柑橘のような香りを作る。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ケアンゴーム醸造所の公式サイト「Trade Winds」",
+        "url": "https://cairngormbrewery.com/products/trade-winds",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-cairngorm-lochan",
+    "nameJa": "ケアンゴーム ロッハン",
+    "nameOriginal": "Lochan",
+    "aliases": [],
+    "breweryId": "brewery-gb-cairngorm",
+    "styleId": null,
+    "abv": { "value": 3.4, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "2025年に加わった、度数の低いペールエール。柑橘と松のような香りがかすかにする。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ケアンゴーム醸造所の公式サイト「Lochan」",
+        "url": "https://cairngormbrewery.com/products/lochan",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-cairngorm-black-gold",
+    "nameJa": "ケアンゴーム ブラックゴールド",
+    "nameOriginal": "Black Gold",
+    "aliases": [],
+    "breweryId": "brewery-gb-cairngorm",
+    "styleId": "style-stout",
+    "abv": { "value": 4.4, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "スコットランドの昔ながらのスタウト。苦すぎず、ほどよい甘さがある。CAMRAの冬のビールの大会で、2026年に銀賞を取った。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ケアンゴーム醸造所の公式サイト「Black Gold」",
+        "url": "https://cairngormbrewery.com/products/black-gold",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-jw-lees-bitter",
+    "nameJa": "JWリーズ ビター",
+    "nameOriginal": "JW Lees Bitter",
+    "aliases": [],
+    "breweryId": "brewery-gb-jw-lees",
+    "styleId": "style-bitter",
+    "abv": { "value": 4, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "麦芽だけで造る琥珀色のビター。ゴールディングスのホップが花のような香りを出し、後味はきりっと乾いている。度数は樽の中で熟成させるものが4.0%、ガスで注ぐものが3.9%。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "JWリーズの公式サイト「Bitter」",
+        "url": "https://www.jwlees.co.uk/beers/core-range/bitter",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-jw-lees-mpa",
+    "nameJa": "JWリーズ マンチェスターペールエール",
+    "nameOriginal": "Manchester Pale Ale",
+    "aliases": ["MPA"],
+    "breweryId": "brewery-gb-jw-lees",
+    "styleId": "style-pale-ale",
+    "abv": { "value": 3.7, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "イギリス産の麦芽に、リバティとマウントフッドというホップを合わせた金色のエール。きめの細かい泡が立つ。度数は樽で3.7%、瓶では4.1%。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "JWリーズの公式サイト「MPA」",
+        "url": "https://www.jwlees.co.uk/beers/core-range/mpa",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-jw-lees-founders",
+    "nameJa": "JWリーズ ファウンダーズ",
+    "nameOriginal": "Founder's",
+    "aliases": [],
+    "breweryId": "brewery-gb-jw-lees",
+    "styleId": "style-bitter",
+    "abv": { "value": 4.5, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "創業者のジョン・リーズにちなんだ、栗色のプレミアムビター。焼いた栗やカラメルのような風味がある。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "JWリーズの公式サイト「Founder's」",
+        "url": "https://www.jwlees.co.uk/beers/core-range/founders",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-jw-lees-greengate",
+    "nameJa": "JWリーズ グリーンゲート",
+    "nameOriginal": "Greengate",
+    "aliases": [],
+    "breweryId": "brewery-gb-jw-lees",
+    "styleId": null,
+    "abv": { "value": 3.2, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "度数3.2%の、明るい琥珀色のエール。名前は、醸造所の入口にある緑色のアーチに書かれた「グリーンゲート醸造所」から。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "JWリーズの公式サイト「Greengate」",
+        "url": "https://www.jwlees.co.uk/beers/core-range/greengate",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-jw-lees-dark",
+    "nameJa": "JWリーズ ダーク",
+    "nameOriginal": "JW Lees Dark",
+    "aliases": ["Dark Ale"],
+    "breweryId": "brewery-gb-jw-lees",
+    "styleId": null,
+    "abv": { "value": 3.5, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "かつて工場などで働く人が仕事のあとに好んで飲んだ、度数の低い黒っぽいエール。やわらかなチョコレートの風味がある。CAMRAの大会で金賞を取った。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "JWリーズの公式サイト「Dark」",
+        "url": "https://www.jwlees.co.uk/beers/core-range/dark",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-jw-lees-stout",
+    "nameJa": "JWリーズ スタウト",
+    "nameOriginal": "JW Lees Stout",
+    "aliases": ["Manchester's Best Stout"],
+    "breweryId": "brewery-gb-jw-lees",
+    "styleId": "style-stout",
+    "abv": { "value": 4.2, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "チョコレート色の麦芽、麦芽にしたオーツ麦、焙煎した大麦を使うスタウト。クリームのようになめらかで、ほろ苦く甘い後味。度数は樽で4.2%、ガスで注ぐものは4.1%。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "JWリーズの公式サイト「Stout」",
+        "url": "https://www.jwlees.co.uk/beers/core-range/stout",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-jw-lees-moonraker",
+    "nameJa": "JWリーズ ムーンレイカー",
+    "nameOriginal": "Moonraker",
+    "aliases": [],
+    "breweryId": "brewery-gb-jw-lees",
+    "styleId": "style-strong-ale",
+    "abv": { "value": 6.5, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "1950年に生まれた、黒檀のような色の強いエール。果物と甘草の風味がある。池に映った月をチーズと間違えて熊手でかき寄せようとした、という地元の言い伝えが名前のもと。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "JWリーズの公式サイト「Moonraker」",
+        "url": "https://www.jwlees.co.uk/beers/core-range/moonraker",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-jw-lees-citrus-bloom",
+    "nameJa": "JWリーズ シトラス・ブルーム",
+    "nameOriginal": "Citrus Bloom",
+    "aliases": [],
+    "breweryId": "brewery-gb-jw-lees",
+    "styleId": "style-blonde-ale",
+    "abv": { "value": 3.6, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "春に出す、明るい黄色のブロンドエール。マンダリナ・ババリアとツェレヤのホップが、柑橘の香りを出す。",
+    "availability": "seasonal",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "JWリーズの公式サイト「Citrus Bloom」",
+        "url": "https://www.jwlees.co.uk/beers/seasonal-ales/citrus-bloom",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-jw-lees-tropic-crush",
+    "nameJa": "JWリーズ トロピック・クラッシュ",
+    "nameOriginal": "Tropic Crush",
+    "aliases": [],
+    "breweryId": "brewery-gb-jw-lees",
+    "styleId": "style-session-ipa",
+    "abv": { "value": 3.9, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "6月から売る夏のセッションIPA。松と柑橘の香りに、南国の果物のような味が重なる。",
+    "availability": "seasonal",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "JWリーズの公式サイト「Tropic Crush」",
+        "url": "https://www.jwlees.co.uk/beers/seasonal-ales/tropic-crush",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-coniston-bluebird-bitter",
+    "nameJa": "コニストン ブルーバード・ビター",
+    "nameOriginal": "Bluebird Bitter",
+    "aliases": [],
+    "breweryId": "brewery-gb-coniston",
+    "styleId": "style-bitter",
+    "abv": { "value": 3.4, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "マリスオッターの麦芽とチャレンジャーのホップで造るビター。1998年に、イギリスのビールの大会で最優秀に選ばれた。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "コニストン醸造所の公式サイト「Bluebird Bitter」",
+        "url": "https://www.conistonbrewery.com/blue-bird-bitter.html",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "コニストン醸造所の公式サイト「トップページ」",
+        "url": "https://www.conistonbrewery.com/index.html",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-coniston-thurstein-pilsner",
+    "nameJa": "コニストン サースタイン・ピルスナー",
+    "nameOriginal": "Thurstein Pilsner",
+    "aliases": [],
+    "breweryId": "brewery-gb-coniston",
+    "styleId": "style-pilsner",
+    "abv": { "value": 4.8, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "南ドイツのハラタウ・ヘルスブルッカーというホップだけを使うピルスナー。名前は、村の前に広がるコニストン湖の古い呼び名から。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "コニストン醸造所の公式サイト「Thurstein Pilsner」",
+        "url": "https://www.conistonbrewery.com/thurstein-pilsner.html",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-coniston-old-man-ale",
+    "nameJa": "コニストン オールドマン・エール",
+    "nameOriginal": "Old Man Ale",
+    "aliases": [],
+    "breweryId": "brewery-gb-coniston",
+    "styleId": null,
+    "abv": { "value": 4.2, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "焙煎した大麦を加えたエール。ホップはチャレンジャーとマウントフッド。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "コニストン醸造所の公式サイト「Old Man Ale」",
+        "url": "https://www.conistonbrewery.com/old-man-ale.html",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-coniston-oatmeal-stout",
+    "nameJa": "コニストン スペシャル・オートミールスタウト",
+    "nameOriginal": "Special Oatmeal Stout",
+    "aliases": [],
+    "breweryId": "brewery-gb-coniston",
+    "styleId": "style-oatmeal-stout",
+    "abv": { "value": 4.5, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "オーツ麦でなめらかさを出したスタウト。黒いチョコレートやコーヒーを思わせる味がある。2009年に、地元カンブリアの小さな醸造所の大会で金賞を取った。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "コニストン醸造所の公式サイト「Special Oatmeal Stout」",
+        "url": "https://www.conistonbrewery.com/special-oatmeal-stout.html",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-coniston-infinity-ipa",
+    "nameJa": "コニストン インフィニティIPA",
+    "nameOriginal": "Infinity IPA",
+    "aliases": [],
+    "breweryId": "brewery-gb-coniston",
+    "styleId": "style-india-pale-ale",
+    "abv": { "value": 6, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "新しい世代のIPAを、この醸造所なりに造ったもの。4種類のホップをたっぷり使い、苦い後味が長く続く。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "コニストン醸造所の公式サイト「Infinity IPA」",
+        "url": "https://www.conistonbrewery.com/infinity-ipa.html",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-coniston-original-ipa",
+    "nameJa": "コニストン オリジナルIPA",
+    "nameOriginal": "Coniston Original India Pale Ale",
+    "aliases": [],
+    "breweryId": "brewery-gb-coniston",
+    "styleId": "style-india-pale-ale",
+    "abv": { "value": 6, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ホップはすべてイングランド産という、昔ながらのIPA。琥珀色で、味は濃く深い。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "コニストン醸造所の公式サイト「India Pale Ale」",
+        "url": "https://www.conistonbrewery.com/india-pale-ale.html",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-coniston-olivers-light-ale",
+    "nameJa": "コニストン オリヴァーズ・ライトエール",
+    "nameOriginal": "Oliver's Light Ale",
+    "aliases": [],
+    "breweryId": "brewery-gb-coniston",
+    "styleId": "style-mild-ale",
+    "abv": { "value": 3.4, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "麦わらのような淡い色のマイルド。ゴールディングのホップを控えめに使い、デメララ糖(茶色い砂糖)を加える。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "コニストン醸造所の公式サイト「Oliver's Light Ale」",
+        "url": "https://www.conistonbrewery.com/Olivers-light-ale.html",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-coniston-blacksmiths-ale",
+    "nameJa": "コニストン ブラックスミスズ・エール",
+    "nameOriginal": "Blacksmiths Ale",
+    "aliases": ["Winter Warmer Blacksmiths Ale"],
+    "breweryId": "brewery-gb-coniston",
+    "styleId": null,
+    "abv": { "value": 5, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "冬の強いエール。醸造家の祖父で、コニストンの鍛冶屋の親方だったハリー・ベルトンをしのんで造る。クリスマスの蒸し菓子のような風味がある。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "コニストン醸造所の公式サイト「Blacksmiths Ale」",
+        "url": "https://www.conistonbrewery.com/lacksmiths-ale.html",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-coniston-asrai",
+    "nameJa": "コニストン アスライ",
+    "nameOriginal": "Asrai",
+    "aliases": [],
+    "breweryId": "brewery-gb-coniston",
+    "styleId": null,
+    "abv": { "value": 4, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "湖にすむという伝説の妖精から名前をもらった、淡い金色のエール。コリアンダーとセビリアオレンジの風味がある。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "コニストン醸造所の公式サイト「Asrai」",
+        "url": "https://www.conistonbrewery.com/asrai.html",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-westerham-it-means-nothing",
+    "nameJa": "ウェスタハム イット・ミーンズ・ナッシング・トゥ・ミー",
+    "nameOriginal": "It Means Nothing to Me",
+    "aliases": [],
+    "breweryId": "brewery-gb-westerham",
+    "styleId": "style-vienna-lager",
+    "abv": { "value": 4.7, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "1841年に生まれたウィーンのラガーをたたえるビール。ウィーン麦芽だけを使い、生みの親アントン・ドレーアが選んだのと同じジャテツのホップを合わせる。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ウェスタハム醸造所の公式サイト「It Means Nothing to Me」",
+        "url": "https://westerhambrewery.co.uk/products/it-means-nothing-to-me",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-westerham-death-by-chocolate",
+    "nameJa": "ウェスタハム ウォリー・ウィンカーズ・デス・バイ・チョコレート",
+    "nameOriginal": "Wally Winker's Death by Chocolate",
+    "aliases": [],
+    "breweryId": "brewery-gb-westerham",
+    "styleId": "style-stout",
+    "abv": { "value": 4.5, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "チョコレート色の麦芽に、焙煎したカカオと黒いチョコレートを加えたスタウト。名前は、チョコレート工場を舞台にした推理小説から。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ウェスタハム醸造所の公式サイト「Wally Winker's Death by Chocolate」",
+        "url": "https://westerhambrewery.co.uk/products/wally-winkers-death-by-chocolate",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-westerham-spirit-of-kent",
+    "nameJa": "ウェスタハム スピリット・オブ・ケント",
+    "nameOriginal": "Spirit of Kent",
+    "aliases": [],
+    "breweryId": "brewery-gb-westerham",
+    "styleId": null,
+    "abv": { "value": 4, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ケントで育った9種類のホップを、9回に分けて加えるエール。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ウェスタハム醸造所の公式サイト「Spirit of Kent」",
+        "url": "https://westerhambrewery.co.uk/products/spirit-of-kent",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-westerham-british-bulldog",
+    "nameJa": "ウェスタハム ブリティッシュ・ブルドッグ",
+    "nameOriginal": "British Bulldog",
+    "aliases": [],
+    "breweryId": "brewery-gb-westerham",
+    "styleId": null,
+    "abv": { "value": 4.1, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ブラック・イーグル醸造所の酵母と地元のホップで、かつて町で飲まれていたエールを再現したもの。産地の名を守る制度に登録された「ケンティッシュエール」にあたる。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ウェスタハム醸造所の公式サイト「British Bulldog」",
+        "url": "https://westerhambrewery.co.uk/products/british-bulldog",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-westerham-viceroy",
+    "nameJa": "ウェスタハム ヴァイスロイ",
+    "nameOriginal": "Viceroy",
+    "aliases": ["Viceroy India Pale Ale"],
+    "breweryId": "brewery-gb-westerham",
+    "styleId": "style-india-pale-ale",
+    "abv": { "value": 5, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ケント産のホップと、醸造所に伝わる酵母で造るIPA。果物のような香りとホップの風味がある。名前は「総督」という意味で、インド総督だったカーゾン卿の話にちなむ。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ウェスタハム醸造所の公式サイト「Viceroy」",
+        "url": "https://westerhambrewery.co.uk/products/viceroy",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-westerham-1965",
+    "nameJa": "ウェスタハム 1965",
+    "nameOriginal": "1965",
+    "aliases": [],
+    "breweryId": "brewery-gb-westerham",
+    "styleId": null,
+    "abv": { "value": 4.8, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ブラック・イーグル醸造所が1965年に閉じるときに最後に造ったビールを、同じ度数、同じ作り方、同じ酵母で造り直したもの。麦芽とホップの味がどちらも濃い。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ウェスタハム醸造所の公式サイト「1965」",
+        "url": "https://westerhambrewery.co.uk/products/1965",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-westerham-audit-ale",
+    "nameJa": "ウェスタハム オーディットエール",
+    "nameOriginal": "Audit Ale",
+    "aliases": [],
+    "breweryId": "brewery-gb-westerham",
+    "styleId": null,
+    "abv": { "value": 6.2, "market": "GB", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ケント産のホップと、ブラック・イーグル醸造所から受け継いだ酵母で造る強いエール。「ケンティッシュ・ストロングエール」として、産地の名を守る制度に登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ウェスタハム醸造所の公式サイト「Audit Ale」",
+        "url": "https://westerhambrewery.co.uk/products/audit-ale",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
   }
 ]

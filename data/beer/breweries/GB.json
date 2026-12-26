@@ -120,5 +120,164 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-gb-batemans",
+    "nameJa": "ベイトマンズ醸造所",
+    "nameOriginal": "Batemans Brewery",
+    "aliases": ["ベイトマン", "Bateman's", "Salem Bridge Brewery"],
+    "country": "GB",
+    "regionJa": "イングランド東部リンカンシャーのウェインフリート",
+    "type": "craft",
+    "foundedYear": 1874,
+    "officialUrl": "https://www.batemansbrewery.co.uk/",
+    "descriptionJa": "1874年から続く、ベイトマン家のビール会社。今の当主たちは5代目にあたり、どこの大きな会社にも属していない。敷地には古い風車が残っている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ベイトマンズの公式サイト「トップページ」",
+        "url": "https://www.batemansbrewery.co.uk/",
+        "fields": ["nameOriginal", "country", "regionJa", "type", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ベイトマンズの公式サイト「Our Beers」",
+        "url": "https://www.batemansbrewery.co.uk/our-beers/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-gb-st-peters",
+    "nameJa": "セント・ピーターズ醸造所",
+    "nameOriginal": "St Peter's Brewery",
+    "aliases": ["セントピーターズ"],
+    "country": "GB",
+    "regionJa": "イングランド東部サフォークのセント・ピーター・サウス・エルマム",
+    "type": "craft",
+    "foundedYear": 1996,
+    "officialUrl": "https://www.stpetersbrewery.co.uk/",
+    "descriptionJa": "堀に囲まれた古い館「セント・ピーターズ・ホール」の隣で、農家の建物を使って1996年に始まった醸造所。仕込み水は、敷地の深い井戸からくむ、白亜の地層でこされた水。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "セント・ピーターズ醸造所の公式サイト「About Us」",
+        "url": "https://www.stpetersbrewery.co.uk/about-us",
+        "fields": ["nameOriginal", "country", "regionJa", "type", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-gb-cairngorm",
+    "nameJa": "ケアンゴーム醸造所",
+    "nameOriginal": "Cairngorm Brewery",
+    "aliases": [],
+    "country": "GB",
+    "regionJa": "スコットランドのアヴィモア(ケアンゴームズ国立公園の中)",
+    "type": "craft",
+    "foundedYear": 2001,
+    "officialUrl": "https://cairngormbrewery.com/",
+    "descriptionJa": "スコットランド北部の高地にある国立公園の中の村で、2001年に始まったクラフトの醸造所。1日に6500リットルを造れる設備を持ち、季節の銘柄も出している。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ケアンゴーム醸造所の公式サイト「About Us」",
+        "url": "https://cairngormbrewery.com/pages/about-us",
+        "fields": ["nameOriginal", "country", "regionJa", "type", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-gb-jw-lees",
+    "nameJa": "JWリーズ醸造所",
+    "nameOriginal": "JW Lees",
+    "aliases": ["J.W. Lees"],
+    "country": "GB",
+    "regionJa": "イングランド北西部のマンチェスター",
+    "type": null,
+    "foundedYear": 1828,
+    "officialUrl": "https://www.jwlees.co.uk/",
+    "descriptionJa": "綿の工場主を引退したジョン・リーズが、1828年にマンチェスターで始めた会社。今も家族で営み、当主は7代目。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "JWリーズの公式サイト「Our Story」",
+        "url": "https://www.jwlees.co.uk/our-story",
+        "fields": ["nameOriginal", "country", "regionJa", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-gb-coniston",
+    "nameJa": "コニストン醸造所",
+    "nameOriginal": "The Coniston Brewing Co.",
+    "aliases": ["Coniston Brewery"],
+    "country": "GB",
+    "regionJa": "イングランド北西部、湖水地方のコニストン",
+    "type": null,
+    "foundedYear": 1995,
+    "officialUrl": "https://www.conistonbrewery.com/",
+    "descriptionJa": "湖水地方の村コニストンにある、約400年前からの宿「ブラック・ブル」の家の息子が、1995年に建てた醸造所。瓶のビールはアメリカやスウェーデン、香港にも送っている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "コニストン醸造所の公式サイト「About Us」",
+        "url": "https://www.conistonbrewery.com/about-us.html",
+        "fields": ["nameOriginal", "country", "regionJa", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "コニストン醸造所の公式サイト「Black Bull Inn」",
+        "url": "https://www.conistonbrewery.com/black-bull.html",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-gb-westerham",
+    "nameJa": "ウェスタハム醸造所",
+    "nameOriginal": "Westerham Brewery",
+    "aliases": [],
+    "country": "GB",
+    "regionJa": "イングランド南東部ケントのウェスタハム",
+    "type": "craft",
+    "foundedYear": 2004,
+    "officialUrl": "https://westerhambrewery.co.uk/",
+    "descriptionJa": "2004年に、町のビール造りをよみがえらせようと始まった醸造所。1965年に閉じた地元のブラック・イーグル醸造所の酵母を培養し直して、今も使っている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ウェスタハム醸造所の公式サイト「About Us」",
+        "url": "https://westerhambrewery.co.uk/pages/about-us",
+        "fields": ["nameOriginal", "country", "regionJa", "type", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ウェスタハム醸造所の公式サイト「Our History」",
+        "url": "https://westerhambrewery.co.uk/pages/our-history",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
   }
 ]

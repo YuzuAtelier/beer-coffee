@@ -1,0 +1,71 @@
+[
+  {
+    "id": "beer-au-nail-lpa",
+    "nameJa": "ネイル LPA",
+    "nameOriginal": "Nail LPA",
+    "aliases": [],
+    "breweryId": "brewery-au-nail",
+    "styleId": "style-pale-ale",
+    "abv": { "value": 2.9, "market": "AU", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "アメリカの型のペールエールを、度数2.9%に抑えたもの。赤みのある色で、軽く飲める。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ネイル・ブルーイングの公式サイト「Nail LPA」",
+        "url": "https://nailbrewing.com.au/products/nail-lpa-1",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-au-nail-hammerhead",
+    "nameJa": "ネイル ハンマーヘッド・ジューシー・ヘイズ",
+    "nameOriginal": "Hammerhead Juicy Haze",
+    "aliases": [],
+    "breweryId": "brewery-au-nail",
+    "styleId": null,
+    "abv": { "value": 5.4, "market": "AU", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "定番に加わった、にごりのあるビール。口当たりはふんわりとやわらかく、マンゴーや柑橘、桃のような味がする。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ネイル・ブルーイングの公式サイト「Hammerhead Juicy Haze」",
+        "url": "https://nailbrewing.com.au/products/nail-hammerhead-juicy-haze",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-au-nail-clayden-brew",
+    "nameJa": "ネイル クレイデン・ブリュー",
+    "nameOriginal": "Clayden Brew",
+    "aliases": [],
+    "breweryId": "brewery-au-nail",
+    "styleId": "style-imperial-stout",
+    "abv": { "value": 10.5, "market": "AU", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "エスプレッソや黒い果物を思わせる、とても濃いロシアン・インペリアル・スタウト。長く寝かせて楽しむこともできる。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ネイル・ブルーイングの公式サイト「Clayden Brew」",
+        "url": "https://nailbrewing.com.au/products/clayden-brew",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

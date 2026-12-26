@@ -1,0 +1,32 @@
+[
+  {
+    "id": "brewery-pl-kazimierz",
+    "nameJa": "カジミェシュ醸造所",
+    "nameOriginal": "Browar Kazimierz",
+    "aliases": [],
+    "country": "PL",
+    "regionJa": "クラクフから数キロのポドウェンジェ",
+    "type": "craft",
+    "foundedYear": null,
+    "officialUrl": "https://browarkazimierz.pl/",
+    "descriptionJa": "クラクフの近くの村にあるクラフトの醸造所。いつも造る銘柄のほかに、ほかの造り手と組んだものや、ときどき復活する昔の銘柄も並ぶ。ポーランドの歴史を題材にした名前が多い。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "カジミェシュ醸造所の公式サイト「O nas」",
+        "url": "https://browarkazimierz.pl/o-nas",
+        "fields": ["nameOriginal", "country", "regionJa", "type", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "カジミェシュ醸造所の公式サイト「Piwa w stałej ofercie」",
+        "url": "https://browarkazimierz.pl/katalog-piw/piwa-w-stalej-ofercie",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

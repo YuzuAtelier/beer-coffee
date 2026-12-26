@@ -1,0 +1,278 @@
+[
+  {
+    "id": "beer-ee-a-le-coq-premium",
+    "nameJa": "ア・レ・コック プレミアム",
+    "nameOriginal": "Premium",
+    "aliases": [],
+    "breweryId": "brewery-ee-a-le-coq",
+    "styleId": null,
+    "abv": { "value": 4.7, "market": "EE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "明るい黄色のビール。ほのかな甘さと、ホップのさわやかな苦味がつり合っている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ア・レ・コックの公式サイト「Premium」",
+        "url": "https://www.alecoq.ee/en/product/premium/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-ee-a-le-coq-premium-export",
+    "nameJa": "ア・レ・コック プレミアム・エクスポート",
+    "nameOriginal": "Premium Export",
+    "aliases": [],
+    "breweryId": "brewery-ee-a-le-coq",
+    "styleId": null,
+    "abv": { "value": 5.2, "market": "EE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "「プレミアム」のやわらかい風味を受け継ぎ、味を濃く、度数を高くしたもの。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ア・レ・コックの公式サイト「Premium Export」",
+        "url": "https://www.alecoq.ee/en/product/premium-export/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-ee-a-le-coq-porter",
+    "nameJa": "ア・レ・コック ポーター",
+    "nameOriginal": "A. Le Coq Porter",
+    "aliases": [],
+    "breweryId": "brewery-ee-a-le-coq",
+    "styleId": "style-baltic-porter",
+    "abv": { "value": 6.5, "market": "EE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "バルト海のまわりの国に多い、強いポーター。焙煎した麦芽の味が中心で、黒パン、カラメル、干した果物のような風味が重なる。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ア・レ・コックの公式サイト「A. Le Coq Porter」",
+        "url": "https://www.alecoq.ee/en/product/porter/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-ee-a-le-coq-pilsner",
+    "nameJa": "ア・レ・コック ピルスナー",
+    "nameOriginal": "Pilsner",
+    "aliases": [],
+    "breweryId": "brewery-ee-a-le-coq",
+    "styleId": "style-pilsner",
+    "abv": { "value": 4.2, "market": "EE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "泡の細かい、淡い色のビール。パンのような風味があり、ホップはやや強め。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ア・レ・コックの公式サイト「Pilsner」",
+        "url": "https://www.alecoq.ee/en/product/pilsner/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-ee-a-le-coq-special",
+    "nameJa": "ア・レ・コック スペシャル",
+    "nameOriginal": "Special",
+    "aliases": [],
+    "breweryId": "brewery-ee-a-le-coq",
+    "styleId": null,
+    "abv": { "value": 5.2, "market": "EE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "造り手が「いちばんの宝」と呼ぶ、濃い黄色のラガー。カラメルのようなこくに、特別に選んだホップの香りがつり合う。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ア・レ・コックの公式サイト「Special」",
+        "url": "https://www.alecoq.ee/en/product/special/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-ee-a-le-coq-i",
+    "nameJa": "ア・レ・コック I",
+    "nameOriginal": "A. Le Coq I",
+    "aliases": [],
+    "breweryId": "brewery-ee-a-le-coq",
+    "styleId": null,
+    "abv": { "value": 2.9, "market": "EE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "度数2.9%の軽いビール。これほど度数の低いビールは、エストニアの市場では初めてだったという。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ア・レ・コックの公式サイト「A. Le Coq I」",
+        "url": "https://www.alecoq.ee/en/product/a-le-coq-i/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-ee-a-le-coq-premium-select",
+    "nameJa": "ア・レ・コック プレミアム・セレクト",
+    "nameOriginal": "Premium Select",
+    "aliases": [],
+    "breweryId": "brewery-ee-a-le-coq",
+    "styleId": "style-gluten-free-beer",
+    "abv": { "value": 4.3, "market": "EE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "グルテンフリーで、カロリーも抑えた軽いビール。チェコの香りのよいホップを使う。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ア・レ・コックの公式サイト「Premium Select」",
+        "url": "https://www.alecoq.ee/en/product/premium-select/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-ee-a-le-coq-vaike-sass",
+    "nameJa": "ア・レ・コック ヴァイケ・サス",
+    "nameOriginal": "Väike Sass",
+    "aliases": [],
+    "breweryId": "brewery-ee-a-le-coq",
+    "styleId": null,
+    "abv": { "value": 4.8, "market": "EE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "伝説の「アレクサンデル」から着想を得た、小ぶりな容器のビール。若い世代に向けて、軽くなめらかな味にしている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ア・レ・コックの公式サイト「Väike Sass」",
+        "url": "https://www.alecoq.ee/en/product/vaike-sass/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-ee-a-le-coq-jouluporter",
+    "nameJa": "ア・レ・コック ヨウルポルテル",
+    "nameOriginal": "Jõuluporter",
+    "aliases": [],
+    "breweryId": "brewery-ee-a-le-coq",
+    "styleId": "style-christmas-beer",
+    "abv": { "value": 6.5, "market": "EE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "クリスマスの食卓に向けた、黒いポーター。焙煎した麦芽とカラメル色の麦芽から、ほろ苦く甘い味が出る。重い料理やチョコレートの菓子に合うという。",
+    "availability": "seasonal",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ア・レ・コックの公式サイト「Jõuluporter」",
+        "url": "https://www.alecoq.ee/en/product/jouluporter/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-ee-a-le-coq-serriporter",
+    "nameJa": "ア・レ・コック シェリポルテル",
+    "nameOriginal": "Šerriporter",
+    "aliases": [],
+    "breweryId": "brewery-ee-a-le-coq",
+    "styleId": null,
+    "abv": { "value": 6.5, "market": "EE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "シェリーの樽を思わせる、木の香りのするポーター。バニラ、干しぶどう、黒いチョコレートのような風味がある。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ア・レ・コックの公式サイト「Šerriporter」",
+        "url": "https://www.alecoq.ee/en/product/serriporter/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-ee-a-le-coq-chocolate-pastry-porter",
+    "nameJa": "ア・レ・コック チョコレート・ペストリー・ポーター",
+    "nameOriginal": "Chocolate Pastry Porter",
+    "aliases": [],
+    "breweryId": "brewery-ee-a-le-coq",
+    "styleId": null,
+    "abv": { "value": 6.5, "market": "EE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "カカオとトンカ豆を使った、濃い色のビール。チョコレートの味に、バニラのような香りがかすかに混じる。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ア・レ・コックの公式サイト「Chocolate Pastry Porter」",
+        "url": "https://www.alecoq.ee/en/product/chocolate-pastry-porter/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-ee-a-le-coq-colorado-ipa",
+    "nameJa": "ア・レ・コック コロラドIPA",
+    "nameOriginal": "Colorado IPA",
+    "aliases": [],
+    "breweryId": "brewery-ee-a-le-coq",
+    "styleId": "style-american-ipa",
+    "abv": { "value": 5.3, "market": "EE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "アメリカのIPAで名高いコロラド州を手本にしたビール。ホップにも、その地方のものを使っている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ア・レ・コックの公式サイト「Colorado IPA」",
+        "url": "https://www.alecoq.ee/en/product/colorado-ipa/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

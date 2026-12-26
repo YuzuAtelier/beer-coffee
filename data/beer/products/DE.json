@@ -362,5 +362,97 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-de-kuchlbauer-weisse",
+    "nameJa": "クフルバウアー・ヴァイセ",
+    "nameOriginal": "Kuchlbauer Weisse",
+    "aliases": [],
+    "breweryId": "brewery-de-kuchlbauer",
+    "styleId": "style-weissbier",
+    "abv": { "value": 5.2, "market": "DE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "濃い金色で、きめの細かい泡が立つ小麦のビール。バナナや熟したあんずのような香りがし、苦味はおだやか。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "クフルバウアーの公式サイト「Kuchlbauer Weisse」",
+        "url": "https://kuchlbauer.de/bier-und-kunst/weissbiere/kuchlbauer-weisse/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-de-kuchlbauer-turmweisse",
+    "nameJa": "クフルバウアー トゥルムヴァイセ",
+    "nameOriginal": "Turmweisse",
+    "aliases": [],
+    "breweryId": "brewery-de-kuchlbauer",
+    "styleId": "style-weissbier",
+    "abv": { "value": 5.9, "market": "DE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "赤みのある青銅色の、にごった小麦のビール。名前の「トゥルム」は「塔」のこと。あんずやマンダリンのような香りがし、炭酸は強め。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "クフルバウアーの公式サイト「Turmweisse」",
+        "url": "https://kuchlbauer.de/bier-und-kunst/weissbiere/turmweisse/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-de-kuchlbauer-alte-liebe",
+    "nameJa": "クフルバウアー アルテ・リーベ",
+    "nameOriginal": "Alte Liebe",
+    "aliases": [],
+    "breweryId": "brewery-de-kuchlbauer",
+    "styleId": "style-weissbier",
+    "abv": { "value": 5.2, "market": "DE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "「昔の恋」という名の、黒みがかった赤い色の小麦のビール。おだやかに焙煎した麦芽から、カカオとカラメルの香りが出る。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "クフルバウアーの公式サイト「Alte Liebe」",
+        "url": "https://kuchlbauer.de/bier-und-kunst/weissbiere/alte-liebe/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-de-kuchlbauer-aloysius",
+    "nameJa": "クフルバウアー アロイジウス",
+    "nameOriginal": "Aloysius",
+    "aliases": [],
+    "breweryId": "brewery-de-kuchlbauer",
+    "styleId": "style-weizenbock",
+    "abv": { "value": 7.2, "market": "DE", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "この醸造所でいちばん味の濃い、小麦のボック。深い赤茶色で、熟したバナナ、いちじく、すもものような香りがする。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "クフルバウアーの公式サイト「Aloysius」",
+        "url": "https://kuchlbauer.de/bier-und-kunst/weissbiere/aloysius/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
   }
 ]

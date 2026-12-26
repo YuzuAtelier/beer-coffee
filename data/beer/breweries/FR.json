@@ -1,0 +1,32 @@
+[
+  {
+    "id": "brewery-fr-page-24",
+    "nameJa": "サン・ジェルマン醸造所(パージュ24)",
+    "nameOriginal": "Brasserie Saint-Germain – Page 24",
+    "aliases": ["Page 24", "パージュ24"],
+    "country": "FR",
+    "regionJa": "北部パ・ド・カレー県の村エクス・ヌレット",
+    "type": "craft",
+    "foundedYear": 2003,
+    "officialUrl": "https://www.page24.fr/",
+    "descriptionJa": "ボガール兄弟と友人の3人が、2003年に始めた醸造所。村を代表した古い醸造所が1986年に消えたあと、ビール造りをよみがえらせた。2022年からは、グループ「ニューベアーズ」に入っている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "パージュ24の公式サイト「À propos de nous」",
+        "url": "https://www.page24.fr/a-propos-de-nous-page-24/",
+        "fields": ["nameOriginal", "country", "regionJa", "type", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "パージュ24の公式サイト「トップページ」",
+        "url": "https://www.page24.fr/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

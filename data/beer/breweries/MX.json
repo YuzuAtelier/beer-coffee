@@ -1,0 +1,25 @@
+[
+  {
+    "id": "brewery-mx-baja",
+    "nameJa": "バハ・ブルーイング",
+    "nameOriginal": "Baja Brewing Company",
+    "aliases": ["Baja Brewing Co."],
+    "country": "MX",
+    "regionJa": "南バハ・カリフォルニア州サン・ホセ・デル・カボ",
+    "type": "craft",
+    "foundedYear": 2007,
+    "officialUrl": "https://www.bajabrewingcompany.com/",
+    "descriptionJa": "アメリカのコロラドから来た親子と友人が、2007年に開いた醸造所。南バハ・カリフォルニア州では初めてのビール会社だった。今は、半島の反対の端にあるティフアナでも造っている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "バハ・ブルーイングの公式サイト「トップページ」",
+        "url": "https://www.bajabrewingcompany.com/",
+        "fields": ["nameOriginal", "country", "regionJa", "type", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

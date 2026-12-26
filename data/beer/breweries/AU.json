@@ -1,0 +1,25 @@
+[
+  {
+    "id": "brewery-au-nail",
+    "nameJa": "ネイル・ブルーイング",
+    "nameOriginal": "Nail Brewing",
+    "aliases": [],
+    "country": "AU",
+    "regionJa": "西オーストラリア州パース",
+    "type": "craft",
+    "foundedYear": 2000,
+    "officialUrl": "https://nailbrewing.com.au/",
+    "descriptionJa": "1994年に自宅で醸造を始めたジョン・ストールウッドが、大学に頼んで途絶えていた醸造の授業を開いてもらい、2000年にパースで起こした。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ネイル・ブルーイングの公式サイト「Our Story」",
+        "url": "https://nailbrewing.com.au/pages/our-story",
+        "fields": ["nameOriginal", "country", "regionJa", "type", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

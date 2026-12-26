@@ -1,0 +1,55 @@
+[
+  {
+    "id": "brewery-hr-medvedgrad",
+    "nameJa": "メドヴェドグラード醸造所",
+    "nameOriginal": "Pivovara Medvedgrad",
+    "aliases": [],
+    "country": "HR",
+    "regionJa": "首都ザグレブ",
+    "type": "craft",
+    "foundedYear": 1994,
+    "officialUrl": "https://pivovara-medvedgrad.hr/",
+    "descriptionJa": "1994年に始まった、家族で営むクラフト醸造所。近くの中世の砦の名を付けるというバイエルンの習わしにならい、ザグレブの山にある砦から名を取った。チェコやバイエルンの流れをくむラガーを得意とし、2019年に新しい工場を建てた。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "メドヴェドグラード醸造所の公式サイト「O nama」",
+        "url": "https://pivovara-medvedgrad.hr/o-nama/",
+        "fields": ["nameOriginal", "country", "regionJa", "type", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-hr-zmajska",
+    "nameJa": "ズマイスカ醸造所",
+    "nameOriginal": "Zmajska pivovara",
+    "aliases": [],
+    "country": "HR",
+    "regionJa": "首都ザグレブ",
+    "type": "craft",
+    "foundedYear": null,
+    "officialUrl": "https://zmajskapivovara.hr/",
+    "descriptionJa": "自家醸造から出発し、クロアチアのクラフトビールを切り開いた醸造所のひとつ。名前は「竜の醸造所」という意味で、ビールの紹介にもよく竜が出てくる。ウイスキーも造っている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ズマイスカ醸造所の公式サイト「O nama」",
+        "url": "https://zmajskapivovara.hr/o-nama/",
+        "fields": ["nameOriginal", "country", "regionJa", "type", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ズマイスカ醸造所の公式サイト「Core range」",
+        "url": "https://zmajskapivovara.hr/pivo/stalna-ponuda/?lang=en",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

@@ -1,0 +1,255 @@
+[
+  {
+    "id": "beer-nl-vandestreek-hazy-weekend",
+    "nameJa": "ファンデストレーク ヘイジー・ウィークエンド",
+    "nameOriginal": "Hazy Weekend",
+    "aliases": [],
+    "breweryId": "brewery-nl-vandestreek",
+    "styleId": "style-new-england-ipa",
+    "abv": { "value": 6.6, "market": "NL", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "週末の余韻が残る月曜日にだけ仕込む、というIPA。ホップの半分はいつもアマリロで、残りの半分は仕込みのたびに変える。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ファンデストレークの公式サイト「Hazy Weekend」",
+        "url": "https://vandestreekbier.nl/products/hazy-weekend-neipa",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-nl-vandestreek-frisky",
+    "nameJa": "ファンデストレーク フリスキー",
+    "nameOriginal": "Frisky",
+    "aliases": [],
+    "breweryId": "brewery-nl-vandestreek",
+    "styleId": "style-new-england-ipa",
+    "abv": { "value": 4.4, "market": "NL", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "毎日でも飲めるように度数を4.4%にした、ニューイングランドの型のIPA。サブロ、タラス、シトラの3つのホップを使う。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ファンデストレークの公式サイト「Frisky」",
+        "url": "https://vandestreekbier.nl/collections/alle-bieren/products/frisky",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-nl-vandestreek-hop-art",
+    "nameJa": "ファンデストレーク ホップアート",
+    "nameOriginal": "Hop Art",
+    "aliases": [],
+    "breweryId": "brewery-nl-vandestreek",
+    "styleId": "style-west-coast-ipa",
+    "abv": { "value": 5, "market": "NL", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "コロンバス、カスケード、シトラという、頭文字が「C」の昔からのホップで造る、アメリカ西海岸の型のIPA。オランダのセリアック病の団体から、グルテンフリーの印を受けている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ファンデストレークの公式サイト「Hop Art」",
+        "url": "https://vandestreekbier.nl/collections/alle-bieren/products/hop-art-west-coast-ipa",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-nl-vandestreek-turf-n-surf",
+    "nameJa": "ファンデストレーク ターフ・アンド・サーフ",
+    "nameOriginal": "Turf 'n Surf",
+    "aliases": [],
+    "breweryId": "brewery-nl-vandestreek",
+    "styleId": "style-tripel",
+    "abv": { "value": 7.5, "market": "NL", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "泥炭でいぶした麦芽を1%だけ使い、海の塩を加えたトリペル。冷たいうちは少し塩気があり、温まるとかすかな煙の香りが出てくる。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ファンデストレークの公式サイト「Turf 'n Surf」",
+        "url": "https://vandestreekbier.nl/products/turf-n-surf-tripel",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-nl-vandestreek-broeders",
+    "nameJa": "ファンデストレーク ブルーデルス",
+    "nameOriginal": "Broeders",
+    "aliases": [],
+    "breweryId": "brewery-nl-vandestreek",
+    "styleId": "style-blonde-ale",
+    "abv": { "value": 6, "market": "NL", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "名前は「兄弟」という意味。ホビー醸造の集まりの福引きで当たった材料から、偶然生まれたビールがもとになった。ドイツのホップと多めの小麦、アメリカの酵母を使う。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ファンデストレークの公式サイト「Broeders」",
+        "url": "https://vandestreekbier.nl/collections/alle-bieren/products/broeders-tarweblond",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-nl-vandestreek-witzige-weizen",
+    "nameJa": "ファンデストレーク ヴィッツィゲ・ヴァイツェン",
+    "nameOriginal": "Witzige Weizen",
+    "aliases": [],
+    "breweryId": "brewery-nl-vandestreek",
+    "styleId": "style-weissbier",
+    "abv": { "value": 5.5, "market": "NL", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "有機の原料で造る、こくのある小麦のビール。コリアンダーの種を加えて、昔ながらの型に少しひねりを入れている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ファンデストレークの公式サイト「Witzige Weizen」",
+        "url": "https://vandestreekbier.nl/collections/alle-bieren/products/witzige-weizen",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-nl-vandestreek-pilsener",
+    "nameJa": "ファンデストレーク ピルスナー",
+    "nameOriginal": "Pilsener",
+    "aliases": [],
+    "breweryId": "brewery-nl-vandestreek",
+    "styleId": "style-pilsner",
+    "abv": { "value": 4.8, "market": "NL", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ドイツのホップで造る、さわやかな苦味のピルスナー。グルテンフリーの印を受けている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ファンデストレークの公式サイト「Pilsener」",
+        "url": "https://vandestreekbier.nl/collections/alle-bieren/products/pilsener",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-nl-vandestreek-tranentrekker",
+    "nameJa": "ファンデストレーク トラーネントレッカー",
+    "nameOriginal": "Tranentrekker",
+    "aliases": [],
+    "breweryId": "brewery-nl-vandestreek",
+    "styleId": "style-gose",
+    "abv": { "value": 4, "market": "NL", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "名前は「お涙ちょうだい」という意味。軽いすっぱさと塩気のあるゴーゼに、パイナップルを加えて一緒に発酵させる。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ファンデストレークの公式サイト「Tranentrekker」",
+        "url": "https://vandestreekbier.nl/collections/alle-bieren/products/tranentrekker",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-nl-vandestreek-man-man-mango",
+    "nameJa": "ファンデストレーク マン・マン・マンゴー",
+    "nameOriginal": "Man Man Mango",
+    "aliases": [],
+    "breweryId": "brewery-nl-vandestreek",
+    "styleId": "style-blonde-ale",
+    "abv": { "value": 6, "market": "NL", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "オランダ語のポッドキャスト番組の出演者たちと造った、マンゴーの香りのするブロンド。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ファンデストレークの公式サイト「Man Man Mango」",
+        "url": "https://vandestreekbier.nl/collections/alle-bieren/products/man-man-mango",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-nl-vandestreek-loveship",
+    "nameJa": "ファンデストレーク ラブシップ",
+    "nameOriginal": "Loveship",
+    "aliases": [],
+    "breweryId": "brewery-nl-vandestreek",
+    "styleId": null,
+    "abv": { "value": 9, "market": "NL", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "「戦争ではなく愛とホップを」という思いを込めて、毎年造るビール。何種類ものホップをぜいたくに使い、オーツ麦と小麦も加える。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ファンデストレークの公式サイト「Loveship」",
+        "url": "https://vandestreekbier.nl/products/loveship-2",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-nl-vandestreek-barefoot-bigfoot",
+    "nameJa": "ファンデストレーク ベアフット・ビッグフット",
+    "nameOriginal": "Barefoot Bigfoot",
+    "aliases": [],
+    "breweryId": "brewery-nl-vandestreek",
+    "styleId": null,
+    "abv": { "value": 11, "market": "NL", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "森の怪物「ビッグフット」を題材にした、度数11%の濃いビール。カラメルと濃い色の麦芽の味が、長く残る。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ファンデストレークの公式サイト「Barefoot Bigfoot」",
+        "url": "https://vandestreekbier.nl/collections/alle-bieren/products/bigfoot",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

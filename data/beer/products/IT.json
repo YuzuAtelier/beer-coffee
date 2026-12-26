@@ -1,0 +1,117 @@
+[
+  {
+    "id": "beer-it-mastino-1291",
+    "nameJa": "マスティーノ 1291",
+    "nameOriginal": "Pils 1291",
+    "aliases": [],
+    "breweryId": "brewery-it-mastino",
+    "styleId": "style-czech-pale-lager",
+    "abv": { "value": 4.9, "market": "IT", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "この醸造所が最初に造った、ボヘミアの型のピルス。煮出しを3回くり返す昔ながらの仕込みで、麦芽の味を引き出す。名前は、ヴェローナの領主カングランデが生まれた年。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ビッラ・マスティーノの公式サイト「Pils 1291」",
+        "url": "https://www.birramastino.it/birre/pils-1291/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-it-mastino-cangrande",
+    "nameJa": "マスティーノ カングランデ",
+    "nameOriginal": "Helles Cangrande",
+    "aliases": [],
+    "breweryId": "brewery-it-mastino",
+    "styleId": "style-helles",
+    "abv": { "value": 4.8, "market": "IT", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "詩人ダンテの友人だったヴェローナの領主、カングランデの名を付けたヘレス。草とアカシアの蜂蜜のような香りがあり、後味は乾いている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ビッラ・マスティーノの公式サイト「Helles Cangrande」",
+        "url": "https://www.birramastino.it/birre/helles-cangrande/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-it-mastino-monaco",
+    "nameJa": "マスティーノ モナコ",
+    "nameOriginal": "Amber Lager Monaco",
+    "aliases": [],
+    "breweryId": "brewery-it-mastino",
+    "styleId": null,
+    "abv": { "value": 5.6, "market": "IT", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "「モナコ」は、イタリア語でミュンヘンのこと。赤みのある琥珀色のラガーで、ミュンヘン麦芽とカラメルの味がはっきりしている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ビッラ・マスティーノの公式サイト「Amber Lager Monaco」",
+        "url": "https://www.birramastino.it/birre/amber-lager-monaco/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-it-mastino-teodorico",
+    "nameJa": "マスティーノ テオドリーコ",
+    "nameOriginal": "Baltic Porter Teodorico",
+    "aliases": [],
+    "breweryId": "brewery-it-mastino",
+    "styleId": "style-baltic-porter",
+    "abv": { "value": 9, "market": "IT", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ヴェローナを愛して暮らしたゴート族の王、テオドリックにささげた黒いビール。地元の森の蜂蜜(甘露蜜)を加え、トフィーやカカオ、コーヒーのような香りがする。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ビッラ・マスティーノの公式サイト「Baltic Porter Teodorico」",
+        "url": "https://www.birramastino.it/birre/baltic-porter-teodorico/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-it-mastino-bern",
+    "nameJa": "マスティーノ ベルン",
+    "nameOriginal": "Imperial Lager Bern",
+    "aliases": [],
+    "breweryId": "brewery-it-mastino",
+    "styleId": null,
+    "abv": { "value": 7.5, "market": "IT", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "「ベルン」は、ヴェローナを指す古いドイツの呼び名。麦芽だけで造るバイエルン風の強いラガーで、蜂蜜やパンの皮のような香りがする。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ビッラ・マスティーノの公式サイト「Imperial Lager Bern」",
+        "url": "https://www.birramastino.it/birre/imperial-lager-bern/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

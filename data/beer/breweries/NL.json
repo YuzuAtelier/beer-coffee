@@ -1,0 +1,25 @@
+[
+  {
+    "id": "brewery-nl-vandestreek",
+    "nameJa": "ファンデストレーク",
+    "nameOriginal": "vandeStreek Bier",
+    "aliases": ["ファン・デ・ストレーク"],
+    "country": "NL",
+    "regionJa": "中部の町ユトレヒト",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": "https://vandestreekbier.nl/",
+    "descriptionJa": "サンデルとロナルドのファン・デ・ストレーク兄弟が、2010年に団地の部屋で始めた趣味のビール造りから育った会社。今はオランダの独立した醸造所の中でも大きなほうで、22を超える国に輸出している。度数のほとんどないビールで世界に知られる。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ファンデストレークの公式サイト「Brouwerij」",
+        "url": "https://vandestreekbier.nl/pages/brouwerij",
+        "fields": ["nameOriginal", "country", "regionJa", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

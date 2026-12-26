@@ -1,1 +1,25 @@
-[]
+[
+  {
+    "id": "brewery-us-schlafly",
+    "nameJa": "シュラフリー",
+    "nameOriginal": "Schlafly Beer",
+    "aliases": ["シュラフリー・ビール"],
+    "country": "US",
+    "regionJa": "ミズーリ州セントルイス",
+    "type": "craft",
+    "foundedYear": 1991,
+    "officialUrl": "https://www.schlafly.com/",
+    "descriptionJa": "イギリスのエールに魅せられた弁護士トム・シュラフリーが、1991年の暮れに開いた醸造所。州の法律が変わったあと、ミズーリ州で初めて小さな醸造所の免許を受けた。2003年には、使われなくなった食料品店を直して2つ目の醸造所を開いた。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "シュラフリーの公式サイト「History」",
+        "url": "https://www.schlafly.com/history",
+        "fields": ["nameOriginal", "country", "regionJa", "type", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

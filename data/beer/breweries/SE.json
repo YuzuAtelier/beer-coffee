@@ -1,0 +1,25 @@
+[
+  {
+    "id": "brewery-se-narke",
+    "nameJa": "ネルケ・クルトゥールブリッゲリ",
+    "nameOriginal": "Närke Kulturbryggeri",
+    "aliases": ["ネルケ"],
+    "country": "SE",
+    "regionJa": "中部の町エーレブルー",
+    "type": "craft",
+    "foundedYear": 2003,
+    "officialUrl": "https://www.kulturbryggeri.se/",
+    "descriptionJa": "2003年にエーレブルーで始まった、手仕事の小さな醸造所。始めたころ国内に30ほどだった醸造所は、今は500ほどに増えたという。古い時代のビールを振り返りながら、新しい考えや原料も取り入れている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ネルケ・クルトゥールブリッゲリの公式サイト「Om oss」",
+        "url": "https://www.kulturbryggeri.se/om-oss/",
+        "fields": ["nameOriginal", "country", "regionJa", "type", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

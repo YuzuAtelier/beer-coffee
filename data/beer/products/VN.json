@@ -1,0 +1,163 @@
+[
+  {
+    "id": "beer-vn-heart-of-darkness-dream-sensations",
+    "nameJa": "ハート・オブ・ダークネス ドリーム・センセーションズ",
+    "nameOriginal": "Dream Sensations Hazy IPA",
+    "aliases": [],
+    "breweryId": "brewery-vn-heart-of-darkness",
+    "styleId": "style-new-england-ipa",
+    "abv": { "value": 5.7, "market": "VN", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "モザイクというアメリカのホップを前に出した、にごりの強いIPA。マンゴーや桃のような香りがし、苦味は弱い。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ハート・オブ・ダークネスの公式サイト「Dream Sensations Hazy IPA」",
+        "url": "https://heartofdarknessbrewery.com/products/dream-sensations-hazy-ipa",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-vn-heart-of-darkness-the-river",
+    "nameJa": "ハート・オブ・ダークネス ザ・リバーIPA",
+    "nameOriginal": "The River IPA",
+    "aliases": [],
+    "breweryId": "brewery-vn-heart-of-darkness",
+    "styleId": "style-india-pale-ale",
+    "abv": { "value": 5.7, "market": "VN", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "軽くて飲みやすい金色のIPA。甘い柑橘と南国の果物の香りがあり、余韻が長い。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ハート・オブ・ダークネスの公式サイト「The River IPA」",
+        "url": "https://heartofdarknessbrewery.com/products/the-river-india-pale-ale",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-vn-heart-of-darkness-dream-alone",
+    "nameJa": "ハート・オブ・ダークネス ドリーム・アローン",
+    "nameOriginal": "Dream Alone Pale Ale",
+    "aliases": [],
+    "breweryId": "brewery-vn-heart-of-darkness",
+    "styleId": "style-pale-ale",
+    "abv": { "value": 5.7, "market": "VN", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "みかんとマンゴーのような香りがする、淡い金色のペールエール。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ハート・オブ・ダークネスの公式サイト「Dream Alone Pale Ale」",
+        "url": "https://heartofdarknessbrewery.com/products/dream-alone-case",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-vn-heart-of-darkness-quietest-creature",
+    "nameJa": "ハート・オブ・ダークネス クワイエテスト・クリーチャー",
+    "nameOriginal": "Quietest Creature Lemongrass Wit",
+    "aliases": [],
+    "breweryId": "brewery-vn-heart-of-darkness",
+    "styleId": "style-witbier",
+    "abv": { "value": 4.8, "market": "VN", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ベルギーの白ビールに、生のレモングラスを加えたもの。コリアンダーの香りと合わさって、柑橘のようにさわやか。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ハート・オブ・ダークネスの公式サイト「Quietest Creature Lemongrass Wit」",
+        "url": "https://heartofdarknessbrewery.com/products/quietest-creature-lemongrass-wit",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-vn-heart-of-darkness-eloquent-phantom",
+    "nameJa": "ハート・オブ・ダークネス エロクエント・ファントム",
+    "nameOriginal": "Eloquent Phantom Imperial Stout",
+    "aliases": [],
+    "breweryId": "brewery-vn-heart-of-darkness",
+    "styleId": "style-imperial-stout",
+    "abv": { "value": 11, "market": "VN", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ホップ4種、麦芽3種、砂糖2種に、アメリカの蒸留酒とマダガスカルの香辛料を使い、オークで寝かせる。とても濃く、少しずつ味わうビール。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ハート・オブ・ダークネスの公式サイト「Eloquent Phantom Imperial Stout」",
+        "url": "https://heartofdarknessbrewery.com/products/eloquent-phantom-imperial-stout",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-vn-heart-of-darkness-bia",
+    "nameJa": "ハート・オブ・ダークネス ビア",
+    "nameOriginal": "BiA",
+    "aliases": ["BiA - All Malt Craft Lager"],
+    "breweryId": "brewery-vn-heart-of-darkness",
+    "styleId": "style-pale-lager",
+    "abv": { "value": 5, "market": "VN", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "麦芽だけで造る、軽くさわやかなラガー。「ビア」は、ベトナム語でビールのこと。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ハート・オブ・ダークネスの公式サイト「BiA」",
+        "url": "https://heartofdarknessbrewery.com/products/bia",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-vn-heart-of-darkness-tropical-bia",
+    "nameJa": "ハート・オブ・ダークネス トロピカル・ビア",
+    "nameOriginal": "Tropical BiA",
+    "aliases": [],
+    "breweryId": "brewery-vn-heart-of-darkness",
+    "styleId": "style-fruit-beer",
+    "abv": { "value": 5, "market": "VN", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "マンゴーとパッションフルーツを加えたラガー。果物のパンチのような味がする。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ハート・オブ・ダークネスの公式サイト「Tropical BiA」",
+        "url": "https://heartofdarknessbrewery.com/products/tropical-bia-mango-passionfruit",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

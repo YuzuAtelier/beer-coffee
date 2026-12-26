@@ -212,5 +212,97 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-no-mack-isbjorn",
+    "nameJa": "マック イスビョルン・オリジナル",
+    "nameOriginal": "Isbjørn Original",
+    "aliases": [],
+    "breweryId": "brewery-no-mack",
+    "styleId": "style-pilsner",
+    "abv": { "value": 4.7, "market": "NO", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "「シロクマ」という名の、明るい色のピルスナー。北極圏の冷たい水で造る。北欧の多くのピルスナーより、ホップの香りを強くしている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "マックの公式サイト「Isbjørn Original」",
+        "url": "https://mack.no/product/isbjorn/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-no-mack-pilsner",
+    "nameJa": "マック ピルスナー",
+    "nameOriginal": "Mack Pilsner",
+    "aliases": [],
+    "breweryId": "brewery-no-mack",
+    "styleId": "style-pilsner",
+    "abv": { "value": 4.5, "market": "NO", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "麦芽の味がはっきりした、飲みごたえのあるピルスナー。ホップは控えめで、苦味はおだやか。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "マックの公式サイト「Mack Pilsner」",
+        "url": "https://mack.no/product/mack-pilsner/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-no-mack-gullmack",
+    "nameJa": "マック グルマック",
+    "nameOriginal": "GullMack",
+    "aliases": [],
+    "breweryId": "brewery-no-mack",
+    "styleId": null,
+    "abv": { "value": 6.5, "market": "NO", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "低い温度で発酵させる、度数6.5%のビール。甘みのある麦芽の味と、ほどよい苦味を持つ。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "マックの公式サイト「GullMack」",
+        "url": "https://mack.no/product/gullmack/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-no-mack-isbjorn-sommerol",
+    "nameJa": "マック イスビョルン夏ビール",
+    "nameOriginal": "Isbjørn Sommerøl",
+    "aliases": [],
+    "breweryId": "brewery-no-mack",
+    "styleId": "style-pilsner",
+    "abv": { "value": 4.5, "market": "NO", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "夏に向けた、軽くて飲みやすい明るい色のピルスナー。",
+    "availability": "seasonal",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "マックの公式サイト「Isbjørn Sommerøl」",
+        "url": "https://mack.no/product/isbjorn-sommerol/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
   }
 ]

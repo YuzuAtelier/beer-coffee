@@ -108,13 +108,6 @@
       },
       {
         "sourceId": "official-site",
-        "name": "サッポロビールの公式サイト「ヱビスの歴史」",
-        "url": "https://www.sapporobeer.jp/yebisu/brand/history/",
-        "fields": ["descriptionJa"],
-        "checkedAt": "2026-12-26"
-      },
-      {
-        "sourceId": "official-site",
         "name": "サッポロビールの公式サイト",
         "url": "https://www.sapporobeer.jp/",
         "fields": ["officialUrl"],
@@ -804,6 +797,629 @@
         "name": "ブルーマスターの公式サイト「ストーリー オブ ブルーマスター」",
         "url": "https://www.brewmaster2002.com/story-of-brewmaster/",
         "fields": ["foundedYear", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-fukushimaji",
+    "nameJa": "福島路ビール",
+    "nameOriginal": "福島路ビール",
+    "aliases": ["みちのく福島路ビール"],
+    "country": "JP",
+    "regionJa": "福島県福島市",
+    "type": "craft",
+    "foundedYear": 2003,
+    "officialUrl": "https://f-beer.com/",
+    "descriptionJa": "福島市の荒井にある、2003年に設立された会社。「一杯に徹底してこだわる」ことを掲げ、少ない人数で造っている。低い温度で発酵させるビールと、高めの温度で発酵させるビールの両方があり、福島の米や桃を使ったものもある。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "福島路ビールの公式サイト「会社概要」",
+        "url": "https://f-beer.com/page04.php",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "type", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "福島路ビールの公式サイト「商品ラインナップ」",
+        "url": "https://f-beer.com/page01.php",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-hokkaido-bakushu",
+    "nameJa": "北海道麦酒醸造",
+    "nameOriginal": "北海道麦酒醸造",
+    "aliases": ["小樽麦酒", "OTARU BAKUSHU"],
+    "country": "JP",
+    "regionJa": "北海道小樽市",
+    "type": "craft",
+    "foundedYear": 2002,
+    "officialUrl": "https://hokkaidobeer.com/",
+    "descriptionJa": "小樽市の高島にある、2002年に設立された会社。「小樽麦酒」の名でビールを造る。有機栽培の麦芽とホップを使ったビールもある。小樽のある後志(しりべし)地方は果物の産地で、地元の果物を使った酒にも力を入れている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "北海道麦酒醸造の公式サイト「コンセプト」",
+        "url": "https://hokkaidobeer.com/concept/",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "type", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "北海道麦酒醸造の公式サイト「小樽麦酒」",
+        "url": "https://hokkaidobeer.com/otarubakushu/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-kotobuki",
+    "nameJa": "壽酒造",
+    "nameOriginal": "壽酒造",
+    "aliases": ["國乃長ビール", "国乃長", "Kotobuki Brewing"],
+    "country": "JP",
+    "regionJa": "大阪府高槻市",
+    "type": "craft",
+    "foundedYear": 1822,
+    "officialUrl": "https://kuninocho.jp/",
+    "descriptionJa": "日本酒「國乃長(くにのちょう)」の蔵元。1822年に高槻の富田で酒造りを始めた。ビールは、小さな蔵でも造れるように決まりがゆるめられたすぐあとの1995年から造っていて、大阪で最初のクラフトビールだという。清酒の酵母や純米酒を使う、酒蔵ならではのビールもある。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "壽酒造の公式サイト「会社概要」",
+        "url": "https://kuninocho.jp/company",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "type", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "壽酒造の公式サイト「蔵の歴史」",
+        "url": "https://kuninocho.jp/history",
+        "fields": ["foundedYear", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "壽酒造の公式サイト「ビール」",
+        "url": "https://kuninocho.jp/beer",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-ymarket",
+    "nameJa": "Y.MARKET BREWING",
+    "nameOriginal": "Y.MARKET BREWING",
+    "aliases": ["ワイマーケットブルーイング", "ワイマーケット", "ワイマ"],
+    "country": "JP",
+    "regionJa": "愛知県名古屋市",
+    "type": "craft",
+    "foundedYear": 2014,
+    "officialUrl": "https://craftbeer.nagoya/",
+    "descriptionJa": "名古屋で最初のクラフトビールの醸造所。2014年に、名古屋駅に近い柳橋の市場の、すし店だった建物で始まった。母体は酒屋で、2007年からクラフトビールを売っていた。2018年には、名古屋市の西区に新しい工場を開き、缶ビールも売り始めた。2020年からは、豊田市でホップも育てている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "Y.MARKET BREWINGの公式サイト「ワイマについて」",
+        "url": "https://craftbeer.nagoya/about/",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "type", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-brimmer",
+    "nameJa": "ブリマー・ブルーイング",
+    "nameOriginal": "ブリマー・ブルーイング",
+    "aliases": ["Brimmer Brewing", "ブリマーブルーイング"],
+    "country": "JP",
+    "regionJa": null,
+    "type": "craft",
+    "foundedYear": 2011,
+    "officialUrl": "https://brimmerbrewing.com/",
+    "descriptionJa": "スコット・ブリマーが2011年の夏に始めた、家族で営む小さな醸造所。質と、いつも同じ味であることを大切にしている。アメリカとイギリスの型のエールを中心に、ドイツ風のラガーも造る。定番は3種類で、ほかに時期によって変わるビールがある。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ブリマー・ブルーイングの公式サイト「About」",
+        "url": "https://brimmerbrewing.com/en/about/",
+        "fields": ["nameJa", "nameOriginal", "country", "type", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ブリマー・ブルーイングの公式サイト「Beers」",
+        "url": "https://brimmerbrewing.com/en/beers/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-yamaguchi-jibeer",
+    "nameJa": "山口地ビール",
+    "nameOriginal": "山口地ビール",
+    "aliases": ["サン・レミ・ド・プロヴァンス"],
+    "country": "JP",
+    "regionJa": "山口県山口市",
+    "type": "craft",
+    "foundedYear": 1997,
+    "officialUrl": "https://www.yamaguchi-jibeer.com/",
+    "descriptionJa": "1997年に設立された、山口市の醸造所。レストランのとなりの工房で、10種類のビールを造っている。仕込みの水は、地下100mからくみ上げる鳴滝の天然水。麦芽は、山口県産のビール用の大麦を主に使う。県内でとれる果物のビールもある。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "山口地ビールの公式サイト「会社情報」",
+        "url": "https://www.yamaguchi-jibeer.com/company/",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "type", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "山口地ビールの公式サイト「クラフトビール」",
+        "url": "https://www.yamaguchi-jibeer.com/craftbeer/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-derailleur",
+    "nameJa": "ディレイラ・ブリュー・ワークス",
+    "nameOriginal": "ディレイラ・ブリュー・ワークス",
+    "aliases": ["Derailleur Brew Works", "ディレイラ ブリュー ワークス"],
+    "country": "JP",
+    "regionJa": "大阪府大阪市",
+    "type": "craft",
+    "foundedYear": null,
+    "officialUrl": "https://derailleurbrewworks.com/",
+    "descriptionJa": "大阪市西成区の醸造所。1990年の西成を舞台に、ビールを造る3人の若者の作り話を考え、銘柄ごとに物語を付けている。定番のほか、果物や香辛料を使った変わったビールや、ほかの醸造所と一緒に造るビールも多い。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ディレイラ・ブリュー・ワークスの公式サイト「BREWERY」",
+        "url": "https://derailleurbrewworks.com/brewery/",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "type", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ディレイラ・ブリュー・ワークスの公式サイト「PRODUCT」",
+        "url": "https://derailleurbrewworks.com/product/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-hopkotan",
+    "nameJa": "忽布古丹醸造",
+    "nameOriginal": "忽布古丹醸造",
+    "aliases": ["ホップコタン", "HOP KOTAN BREWING"],
+    "country": "JP",
+    "regionJa": "北海道上富良野町",
+    "type": "craft",
+    "foundedYear": 2018,
+    "officialUrl": "https://hopkotan.com/",
+    "descriptionJa": "北海道の上富良野(かみふらの)で、2018年に造り始めた。上富良野は、道内でただ1つ、ホップを商売として育てている町で、そのホップを使うためにここを選んだ。「コタン」は、アイヌの言葉で村や集落のこと。いずれは、大麦や小麦も地元のものにしたいという。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "忽布古丹醸造の公式サイト「ABOUT」",
+        "url": "https://hopkotan.com/about/",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "type", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-vertere",
+    "nameJa": "VERTERE",
+    "nameOriginal": "VERTERE",
+    "aliases": ["バテレ"],
+    "country": "JP",
+    "regionJa": "東京都奥多摩町",
+    "type": "craft",
+    "foundedYear": null,
+    "officialUrl": "https://verterebrew.com/",
+    "descriptionJa": "東京の西の端、奥多摩の醸造所。緑と水に恵まれた場所で、自分たちの速さでビールを造るために、ここを選んだ。「誰と、どこで、どうやって飲むか」をテーマにしている。造る種類は多く、入れ替わりも早い。奥多摩のほか、杉並区や立川市にも店がある。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "VERTEREの公式サイト「VERTERE STORY」",
+        "url": "https://verterebrew.com/story/",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "type", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "VERTEREの公式サイト「BREWERY & PRODUCT」",
+        "url": "https://verterebrew.com/brewery-beer/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-repubrew",
+    "nameJa": "リパブリュー",
+    "nameOriginal": "リパブリュー",
+    "aliases": ["Repubrew", "RePuBrew"],
+    "country": "JP",
+    "regionJa": "静岡県沼津市",
+    "type": "craft",
+    "foundedYear": 2016,
+    "officialUrl": "https://www.repubrew.com/",
+    "descriptionJa": "静岡県の沼津駅の近くにある、2016年に設立された醸造所。ビールを造るだけでなく、沼津や三島で自分たちの店も開いている。イラストレーターや、ほかの店と一緒に造るビールもある。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "リパブリューの公式サイト「会社概要」",
+        "url": "https://www.repubrew.com/f/company",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "type", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "リパブリューの公式サイト「69IPA 6本セット」",
+        "url": "https://www.repubrew.com/c/beer/repubrew/69ipa",
+        "fields": ["nameOriginal"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-bighand",
+    "nameJa": "ビッグハンド・ブラザーズ",
+    "nameOriginal": "ビッグハンド・ブラザーズ",
+    "aliases": ["Bighand Bros. Beer", "ビッグハンドブロス"],
+    "country": "JP",
+    "regionJa": "京都府京都市",
+    "type": "craft",
+    "foundedYear": null,
+    "officialUrl": "https://www.bighandbros.com/",
+    "descriptionJa": "京都の西陣にある醸造所。喫茶店や雑貨店の入った古い4階建てのビルの、地下で造っている。醸造長は、イギリスで自家醸造からビール造りを学んだ。型を決めず、造りたいものを造る。缶や壁の絵にも力を入れている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ビッグハンド・ブラザーズの公式サイト「BREWERY」",
+        "url": "https://www.bighandbros.com/pages/brewery",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "type", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-yokohama",
+    "nameJa": "横浜ビール",
+    "nameOriginal": "横浜ビール",
+    "aliases": ["横浜ビール醸造所", "YOKOHAMA BEER"],
+    "country": "JP",
+    "regionJa": "神奈川県横浜市",
+    "type": "craft",
+    "foundedYear": 1999,
+    "officialUrl": "https://yokohamabeer.com/",
+    "descriptionJa": "横浜市中区の住吉町にある会社。ビール造りを始めたのは1999年6月で、市内のビール会社ではいちばん歴史が長いという。地元の農家の果物や小麦を使うビールを、毎年造り続けている。レストランの「UMAYA」も開いている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "横浜ビールの公式サイト「会社概要」",
+        "url": "https://yokohamabeer.com/company/",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "type", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "横浜ビールの公式サイト「横浜ビールとは」",
+        "url": "https://yokohamabeer.com/about/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "横浜ビールの公式サイト「商品紹介」",
+        "url": "https://yokohamabeer.com/products/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-ohlaho",
+    "nameJa": "オラホビール",
+    "nameOriginal": "オラホビール",
+    "aliases": ["OH!LA!HO BEER", "信州東御市振興公社"],
+    "country": "JP",
+    "regionJa": "長野県東御市",
+    "type": "craft",
+    "foundedYear": 1996,
+    "officialUrl": "https://ohlahobeer.com/",
+    "descriptionJa": "長野県東御市で1996年に生まれたビール。「オラホ」は、県の東のほうの方言で「わたしたち」「わたしたちの地域」という意味。造っているのは信州東御市振興公社で、2020年にはレストランだった場所にも設備を入れた。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "オラホビールの公式サイト「ABOUT」",
+        "url": "https://ohlahobeer.com/about/",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "type", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "オラホビールの公式サイト「会社概要」",
+        "url": "https://ohlahobeer.com/company/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "オラホビールの公式サイト「トップページ」",
+        "url": "https://ohlahobeer.com/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-matsumoto",
+    "nameJa": "松本ブルワリー",
+    "nameOriginal": "松本ブルワリー",
+    "aliases": ["Matsu-Brew", "MATSUMOTO BREWERY"],
+    "country": "JP",
+    "regionJa": "長野県松本市",
+    "type": "craft",
+    "foundedYear": 2016,
+    "officialUrl": "https://matsu-brew.com/",
+    "descriptionJa": "長野県松本市で2016年に生まれた醸造所。きっかけは、市内の音楽祭に設けた、クラフトビールを出すバーだった。その後に松本城の公園で開いたビールの催しは大勢を集めたが、松本で造ったビールがないことに気づき、自分たちで造り始めた。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "松本ブルワリーの公式サイト「Story of Us」",
+        "url": "https://matsu-brew.com/storyofus",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "type", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-hopjapan",
+    "nameJa": "ホップジャパン",
+    "nameOriginal": "ホップジャパン",
+    "aliases": ["HOPJAPAN", "ホップガーデンブルワリー"],
+    "country": "JP",
+    "regionJa": "福島県田村市",
+    "type": "craft",
+    "foundedYear": 2020,
+    "officialUrl": "https://hopjapan.com/",
+    "descriptionJa": "福島県田村市の都路にある醸造所。原発事故の影響でほとんど使われなくなっていた公共施設「グリーンパーク都路」を直し、2020年11月に開いた。ホップを育てるところから手がける。定番の7種類は、陰陽と五行(木・火・土・金・水)をテーマにしている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ホップジャパンの公式サイト「ホップジャパンについて」",
+        "url": "https://hopjapan.com/about/",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "type", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ホップジャパンの公式サイト「商品のご案内」",
+        "url": "https://hopjapan.com/product/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-kinshachi",
+    "nameJa": "盛田金しゃちビール",
+    "nameOriginal": "盛田金しゃちビール",
+    "aliases": ["金しゃちビール", "KINSHACHI BEER"],
+    "country": "JP",
+    "regionJa": "愛知県犬山市",
+    "type": "craft",
+    "foundedYear": 1996,
+    "officialUrl": "https://www.kinshachibeer.co.jp/",
+    "descriptionJa": "規制がゆるめられた1996年に始まった、愛知県の会社。造り手によると、明治10年代の後半に「三ツ星ビール」という名でビールを試しに造っていたのが、会社のビールのおおもとだという。工場は犬山市にあり、木曽川の水系の地下水を使う。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "盛田金しゃちビールの公式サイト「ABOUT US」",
+        "url": "https://www.kinshachibeer.co.jp/about-us/",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "type", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "盛田金しゃちビールの公式サイト「金しゃちビールシリーズ」",
+        "url": "https://www.kinshachibeer.co.jp/beers-others/kinshachi/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-kizakura",
+    "nameJa": "黄桜",
+    "nameOriginal": "黄桜",
+    "aliases": ["京都麦酒", "Kizakura"],
+    "country": "JP",
+    "regionJa": "京都府京都市",
+    "type": "craft",
+    "foundedYear": null,
+    "officialUrl": "https://kizakurabeer.com/",
+    "descriptionJa": "京都の伏見の日本酒メーカー。1995年に、京都で最初、全国では7番目の地ビールを造り始めた。こす工程をゆるやかにして酵母を残し、わずかなにごりをうまみとして生かす。仕込みには、日本酒と同じ「伏水(ふしみず)」を使う。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "黄桜のクラフトビールの公式サイト「黄桜ビールとは」",
+        "url": "https://kizakurabeer.com/beer.html",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "type", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "黄桜のクラフトビールの公式サイト「Devil's Beer」",
+        "url": "https://kizakurabeer.com/akuma.html",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-west-coast-brewing",
+    "nameJa": "West Coast Brewing",
+    "nameOriginal": "West Coast Brewing",
+    "aliases": ["WCB", "ウエストコーストブルーイング"],
+    "country": "JP",
+    "regionJa": "静岡県静岡市",
+    "type": "craft",
+    "foundedYear": 2019,
+    "officialUrl": "https://www.westcoastbrewing.jp/",
+    "descriptionJa": "静岡市の用宗(もちむね)の港で、2019年に始まった醸造所。建物は、使われなくなったマグロの加工場だった。設計事務所を営むデレックさんが、ウイスキーの蒸溜所を設計したことをきっかけに思いついた。アメリカ西海岸のようなホップの強いビールを得意とし、木の樽で寝かせる「GMT+9」という系列もある。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "West Coast Brewingの公式サイト「ストーリー」",
+        "url": "https://www.westcoastbrewing.jp/about/story/",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "type", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "West Coast Brewingの公式サイト「GMT+9」",
+        "url": "https://www.westcoastbrewing.jp/ourbeers/gmtplus9/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-alpenblick",
+    "nameJa": "妙高高原アルペンブリックビール",
+    "nameOriginal": "妙高高原アルペンブリックビール",
+    "aliases": ["アルペンブリック", "ALPEN BLICK Beer"],
+    "country": "JP",
+    "regionJa": "新潟県妙高市",
+    "type": "craft",
+    "foundedYear": 1997,
+    "officialUrl": "https://alpenblick-resort.com/beer/",
+    "descriptionJa": "新潟県の妙高山のふもとの、池の平温泉にある醸造所。1997年に、チェコの古い醸造所「ウ・フレクー」の醸造責任者の指導を受けて始まった。仕込みには、雪どけの水が長い年月をかけて地中にしみた、妙高の天然水を使う。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "アルペンブリックリゾートの公式サイト「妙高高原アルペンブリックビール」",
+        "url": "https://alpenblick-resort.com/beer/",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "type", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-harvestmoon",
+    "nameJa": "ハーヴェスト・ムーン",
+    "nameOriginal": "ハーヴェスト・ムーン",
+    "aliases": ["舞浜地ビール工房", "Harvestmoon"],
+    "country": "JP",
+    "regionJa": "千葉県浦安市",
+    "type": "craft",
+    "foundedYear": 2000,
+    "officialUrl": "https://www.ikspiari.com/harvestmoon/",
+    "descriptionJa": "千葉県の舞浜の商業施設「イクスピアリ」の4階にある醸造所。施設と同じ2000年に始まった。名前は「収穫の月」という意味。造り手は社内の公募に手をあげた園田智子さんで、ビールの審査員の最高位の資格を持つ。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ハーヴェスト・ムーンの公式サイト「トップページ」",
+        "url": "https://www.ikspiari.com/harvestmoon/",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "type", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ハーヴェスト・ムーンの公式サイト「こだわり」",
+        "url": "https://www.ikspiari.com/harvestmoon/feature/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-umenishiki",
+    "nameJa": "梅錦山川",
+    "nameOriginal": "梅錦山川",
+    "aliases": ["梅錦ビール", "UMENISHIKI"],
+    "country": "JP",
+    "regionJa": "愛媛県四国中央市",
+    "type": "craft",
+    "foundedYear": 1872,
+    "officialUrl": "https://www.umenishiki.com/",
+    "descriptionJa": "日本酒「梅錦」の蔵元で、1872年(明治5年)に創業した。1995年に地ビールを造る免許を取り、「梅錦ビール」を売り始めた。愛媛県産の小麦や裸麦、いよかんの皮を使ったビールがある。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "梅錦山川の公式サイト「会社概要」",
+        "url": "https://www.umenishiki.com/company",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "type", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "梅錦山川の公式サイト「ビール・発泡酒」",
+        "url": "https://www.umenishiki.com/lineup_tax/beer/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "梅錦山川の公式サイト「ブロンシュ」",
+        "url": "https://www.umenishiki.com/lineup/272/",
+        "fields": ["descriptionJa"],
         "checkedAt": "2026-12-26"
       }
     ],

@@ -3732,7 +3732,7 @@
     "id": "style-craft-beer-in-japan",
     "nameJa": "日本の地ビール",
     "nameOriginal": "地ビール",
-    "aliases": ["クラフトビール", "craft beer in Japan"],
+    "aliases": ["日本のクラフトビール", "craft beer in Japan"],
     "kind": "term",
     "family": null,
     "originCountries": ["JP"],
@@ -4005,5 +4005,2643 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "style-catharina-sour",
+    "nameJa": "カタリーナ・サワー",
+    "nameOriginal": "Catharina sour",
+    "aliases": ["カタリーナサワー"],
+    "kind": "style",
+    "family": null,
+    "originCountries": ["BR"],
+    "originJa": null,
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": "酸味があり、熱帯の果物の風味が加わる。",
+    "mouthfeelJa": null,
+    "historyJa": "ブラジルで初めて生まれた、独自のビールのスタイルとされる。国の豊かな果物を使うのが特徴で、パッションフルーツや桃などで造られる。造る上での難しさもあるが、発酵の技術で乗り越えられると見られている。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「カタリーナ・サワーの成り立ちと熱帯の果物」の論文(Food Chemistry Advances、2026年)の要旨",
+        "url": "https://doi.org/10.1016/j.focha.2025.101201",
+        "fields": ["nameOriginal", "historyJa", "originCountries", "tasteJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「カタリーナ・サワーの発酵と香り」の論文(International Journal of Microbiology、2026年)の要旨",
+        "url": "https://doi.org/10.1155/ijm/3448995",
+        "fields": ["nameOriginal", "historyJa", "tasteJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-chuvash-beer",
+    "nameJa": "チュヴァシのビール",
+    "nameOriginal": "Chuvash beer",
+    "aliases": [],
+    "kind": "style",
+    "family": "other",
+    "originCountries": ["RU"],
+    "originJa": "ボルガ川の中流にある、チュヴァシ共和国の人々が造ってきた。",
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "粉、麦芽、ホップで造り、穀物は大麦がいちばん良いとされた。理由もなく飲むものではなく、神々や先祖の霊に捧げる神聖な飲み物だった。収穫のあとには、新しい穀物で造ったビールを親族が集まって飲む。大切な客を迎えるときと、見送るときにも出した。たくさん造るときは木の桶を、少しだけのときは壺を使った。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「チュヴァシの人々とビール」の論文(Etnoantropološki Problemi、2020年)の要旨",
+        "url": "https://doi.org/10.21301/eap.v15i2.8",
+        "fields": ["nameOriginal", "historyJa", "family", "originCountries", "originJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-kwete",
+    "nameJa": "クウェテ",
+    "nameOriginal": "kwete",
+    "aliases": [],
+    "kind": "style",
+    "family": "other",
+    "originCountries": ["UG"],
+    "originJa": null,
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "とうもろこしを使って発酵させる、アフリカの昔ながらの飲み物。ウガンダ北部では、アチョリやランゴの人々が造る。モロコシの麦芽を加えることもある。材料や発酵の進み具合によって、働く乳酸菌の種類が変わる。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ウガンダ北部のクウェテの乳酸菌」の論文(Discover Food、2026年)の要旨",
+        "url": "https://doi.org/10.1007/s44187-026-00833-z",
+        "fields": ["nameOriginal", "historyJa", "family", "originCountries"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-whey-beer",
+    "nameJa": "ホエイビール(乳清)",
+    "nameOriginal": "whey beer",
+    "aliases": ["ホエイビール"],
+    "kind": "style",
+    "family": null,
+    "originCountries": [],
+    "originJa": null,
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "チーズ作りで残る水分(乳清、ホエイ)を、水や糖の一部の代わりに使うビール。イタリアのシチリア島では、リコッタ作りの残りで、塩気と酸味のあるゴーゼと、甘いミルクスタウトを造る研究が行われた。味は、売られている同じスタイルのビールに近かったという。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「リコッタの乳清で造るビール」の論文(Fermentation、2023年)の要旨",
+        "url": "https://doi.org/10.3390/fermentation10010019",
+        "fields": ["nameOriginal", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-english-barley-wine",
+    "nameJa": "イングリッシュ・バーレーワイン",
+    "nameOriginal": "English barley wine",
+    "aliases": [],
+    "kind": "style",
+    "family": null,
+    "originCountries": [],
+    "originJa": null,
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "バーレーワインを2つに分けたときの、イギリス式の呼び名。アメリカ式と比べると、果実のような香りのもとになる成分(エステル)と、糖の組み合わせに違いがある。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「バーレーワインの成分」の論文(Beverages、2025年)の要旨",
+        "url": "https://doi.org/10.3390/beverages11060169",
+        "fields": ["nameOriginal", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-american-barley-wine",
+    "nameJa": "アメリカン・バーレーワイン",
+    "nameOriginal": "American barley wine",
+    "aliases": [],
+    "kind": "style",
+    "family": null,
+    "originCountries": [],
+    "originJa": null,
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "バーレーワインを2つに分けたときの、アメリカ式の呼び名。イギリス式と比べると、果実のような香りのもとになる成分(エステル)と、糖の組み合わせに違いがある。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「バーレーワインの成分」の論文(Beverages、2025年)の要旨",
+        "url": "https://doi.org/10.3390/beverages11060169",
+        "fields": ["nameOriginal", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-wheat-wine",
+    "nameJa": "ウィートワイン",
+    "nameOriginal": "wheat wine",
+    "aliases": ["ウィート・ワイン"],
+    "kind": "style",
+    "family": null,
+    "originCountries": [],
+    "originJa": null,
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "バーレーワインに近い仲間で、小麦を使うもの。ほかに、オーツ麦やライ麦を使う仲間もある。成分を調べると、使った穀物によってはっきり違いが出る。樽で寝かせるものもあり、樽の種類によって成分が変わる。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「バーレーワインの成分」の論文(Beverages、2025年)の要旨",
+        "url": "https://doi.org/10.3390/beverages11060169",
+        "fields": ["nameOriginal", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-english-pale-ale",
+    "nameJa": "イングリッシュ・ペールエール",
+    "nameOriginal": "English pale ale",
+    "aliases": [],
+    "kind": "style",
+    "family": "ale",
+    "originCountries": ["GB"],
+    "originJa": null,
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": "イギリス産のホップは、土や香辛料を思わせる。",
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "「ペールエール」という言葉は、1704年のイギリスの新聞に出てくるのが最も古いとされる。ペールエール用の麦芽だけで仕込み、イギリス産のホップを生かすのが昔からの形。19世紀には4.5〜6%ほど、今は4〜5%ほどのものが多い。1960年ごろにはほとんど見かけなくなったが、アメリカのIPAの人気に続く形で復活した。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「English session ales」",
+        "url": "https://beer-styles.ebcu.org/british-session-ales-english/",
+        "fields": ["nameOriginal", "historyJa", "family", "originCountries"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "CAMRA(イギリスのビール愛好者団体)「Pale Ale, Session」",
+        "url": "https://learn.camra.org.uk/beer-styles/pale-ale-session",
+        "fields": ["aromaJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-irish-red-ale",
+    "nameJa": "アイリッシュ・レッドエール",
+    "nameOriginal": "Irish red ale",
+    "aliases": ["アイリッシュ・レッド"],
+    "kind": "style",
+    "family": "ale",
+    "originCountries": ["IE"],
+    "originJa": null,
+    "abv": { "min": 4, "max": 4.8 },
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "もともとアイルランドの淡い色のエールは、イギリスのものとほとんど変わらなかった。1961年に3つの醸造所がひとつにまとまったあと、味が甘くなっていった。1976年に、ビールの書き手マイケル・ジャクソンが「アイリッシュ・レッド」と名づけた。今は大手のほか、ホップを増やしたり樽で寝かせたりした、小さな醸造所のものもある。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Irish session ales」",
+        "url": "https://beer-styles.ebcu.org/irish-session-ales/",
+        "fields": ["nameOriginal", "historyJa", "family", "originCountries", "abv"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-scottish-ale",
+    "nameJa": "スコティッシュエール",
+    "nameOriginal": "Scottish ale",
+    "aliases": ["スコティッシュ・エール", "シリング・エール"],
+    "kind": "style",
+    "family": "ale",
+    "originCountries": ["GB"],
+    "originJa": "スコットランド",
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": "麦芽が主役で、カラメルやトフィーを思わせる。ホップは脇役。",
+    "mouthfeelJa": null,
+    "historyJa": "19世紀に、樽の卸値(シリング)でビールを呼び分けた習わしが、名前に残っている。弱いものから順に「ライト」「ヘビー」「エクスポート」と呼ぶ。60シリングがライト、70がヘビー、80がエクスポートとされるが、70と80の使い分けは時代によって揺れてきた。スコットランドだけでなく、北米などの醸造所も受け継ぎ、広めてきた。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Scottish session ales」",
+        "url": "https://beer-styles.ebcu.org/british-session-ales-scottish/",
+        "fields": ["nameOriginal", "historyJa", "family", "originCountries", "originJa", "tasteJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "CAMRA(イギリスのビール愛好者団体)「Mild, 60/-」",
+        "url": "https://learn.camra.org.uk/beer-styles/mild-60",
+        "fields": ["tasteJa", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-scotch-ale",
+    "nameJa": "スコッチエール",
+    "nameOriginal": "Scotch ale",
+    "aliases": ["ウィー・ヘビー", "Wee heavy"],
+    "kind": "style",
+    "family": "ale",
+    "originCountries": ["GB"],
+    "originJa": "スコットランド(エディンバラ)",
+    "abv": { "min": 8, "max": 10 },
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": "麦芽の甘みがたっぷりで、焦がしたトフィーのような、ほろ苦さもある。ホップの苦みは控えめ。",
+    "mouthfeelJa": null,
+    "historyJa": "強くて色の濃いエール。銅の釜で長く煮るので、淡い麦芽の成分もカラメルのようになり、色と風味が濃くなる。スコットランドでは1700年代の終わりから強いエールが売られ、ベルギーやフランスへの輸出に支えられて20世紀まで残った。ベルギーでは今も売られている。煙や泥炭のような香りは、本来の特徴ではないとされる。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「British sipping ales」",
+        "url": "https://beer-styles.ebcu.org/british-sipping-ales/",
+        "fields": ["nameOriginal", "historyJa", "family", "originCountries", "abv", "tasteJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "CAMRA キースリー・クレイブン支部「Scarce beers」",
+        "url": "https://keighleyandcraven.camra.org.uk/campaigning/Scarce-Beer.shtml",
+        "fields": ["nameOriginal", "historyJa", "originJa", "tasteJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-burton-ale",
+    "nameJa": "バートンエール",
+    "nameOriginal": "Burton ale",
+    "aliases": [],
+    "kind": "style",
+    "family": "ale",
+    "originCountries": ["GB"],
+    "originJa": "バートン・アポン・トレント",
+    "abv": { "min": 5.5, "max": 7 },
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": "果実のような風味があり、ほどよく甘い。",
+    "mouthfeelJa": null,
+    "historyJa": "ビールの町として名高い、バートン・アポン・トレントの名がついた、濃い色のエール。IPAより古くからある。冬によく飲まれ、1950年代までは、とくにロンドンで、樽のビールの人気の上位3つに入っていた。その後はほとんど姿を消した。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「British sampling ales」",
+        "url": "https://beer-styles.ebcu.org/british-sampling-ales/",
+        "fields": ["nameOriginal", "historyJa", "family", "originCountries", "originJa", "abv", "tasteJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "CAMRA キースリー・クレイブン支部「Scarce beers」",
+        "url": "https://keighleyandcraven.camra.org.uk/campaigning/Scarce-Beer.shtml",
+        "fields": ["nameOriginal", "historyJa", "tasteJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-winter-warmer",
+    "nameJa": "ウィンターウォーマー",
+    "nameOriginal": "winter warmer",
+    "aliases": [],
+    "kind": "style",
+    "family": "ale",
+    "originCountries": ["GB"],
+    "originJa": null,
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "もとは、ロンドンのヤングス醸造所が、自社のバートンエールにつけた新しい名前。その後も季節限定のビールとして出ている。今は、色が濃く、麦芽の効いた強いエール(オールドエール)の別の呼び名としても使われる。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "CAMRA キースリー・クレイブン支部「Scarce beers」",
+        "url": "https://keighleyandcraven.camra.org.uk/campaigning/Scarce-Beer.shtml",
+        "fields": ["nameOriginal", "historyJa", "originCountries"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「British sipping ales」",
+        "url": "https://beer-styles.ebcu.org/british-sipping-ales/",
+        "fields": ["nameOriginal", "historyJa", "family"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-irish-stout",
+    "nameJa": "アイリッシュ・スタウト(ドライ・スタウト)",
+    "nameOriginal": "Irish stout",
+    "aliases": ["アイリッシュ・スタウト", "ドライ・スタウト", "Dry stout"],
+    "kind": "style",
+    "family": "ale",
+    "originCountries": ["IE"],
+    "originJa": null,
+    "abv": { "min": 4, "max": 4.5 },
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": "後味は苦く、甘みを残さず乾いた印象。",
+    "mouthfeelJa": "軽め。",
+    "historyJa": "アイルランドのスタウトは、1820年ごろからイギリスのものと違う道を歩み始めた。褐色の麦芽の代わりに、淡い麦芽へ、新しい焙煎機で作る黒い麦芽を足すようになったため。1880年に、麦芽にしない大麦を焙煎して使うことが認められ、さらに乾いた味になった。度数は、1914年の7%を超える強さから、1980年代の初めには4%あまりまで下がった。代表はギネス。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Dry stouts」",
+        "url": "https://beer-styles.ebcu.org/dry-stouts/",
+        "fields": ["nameOriginal", "historyJa", "family", "originCountries", "abv", "tasteJa", "mouthfeelJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "CAMRA(イギリスのビール愛好者団体)「Strong Dry Stout」",
+        "url": "https://learn.camra.org.uk/beer-styles/strong-dry-stout",
+        "fields": ["tasteJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-foreign-extra-stout",
+    "nameJa": "フォーリン・エクストラ・スタウト",
+    "nameOriginal": "foreign extra stout",
+    "aliases": ["エクスポート・スタウト", "Export stout", "Foreign export stout"],
+    "kind": "style",
+    "family": "ale",
+    "originCountries": ["IE"],
+    "originJa": null,
+    "abv": { "min": 5.6, "max": 7.2 },
+    "ibu": null,
+    "color": null,
+    "aromaJa": "糖蜜のように甘い香り。",
+    "tasteJa": "焙煎の風味が強いが、焦げた味ではない。後味は乾いている。",
+    "mouthfeelJa": "油のように感じるほど、コクがある。",
+    "historyJa": "アイルランドの流れをくむ、強めのスタウト。輸出向けのスタウトという意味の名で呼ばれる。ロンドンの醸造所は18世紀の半ばから、強いポーターやスタウトを船で外国へ送っていた。炭酸が強めになるので、瓶や缶に向く。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Stronger stouts」",
+        "url": "https://beer-styles.ebcu.org/stronger-stouts/",
+        "fields": ["nameOriginal", "historyJa", "family", "originCountries", "abv", "aromaJa", "tasteJa", "mouthfeelJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-tropical-stout",
+    "nameJa": "トロピカル・スタウト",
+    "nameOriginal": "tropical stout",
+    "aliases": ["ストロング・エクスポート・スタウト"],
+    "kind": "style",
+    "family": null,
+    "originCountries": [],
+    "originJa": null,
+    "abv": { "min": 7, "max": 8.5 },
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": "甘く、焙煎とカラメルの風味がある。果実のような味がすることもある。ホップは控えめ。",
+    "mouthfeelJa": null,
+    "historyJa": "強いスタウトがヨーロッパから船で各地へ運ばれた時代の名残。今もカリブ海の国々、西アフリカ、スリランカ、シンガポール、東南アジアなどで造られている。ラガーの酵母で発酵させるものもある。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Stronger stouts」",
+        "url": "https://beer-styles.ebcu.org/stronger-stouts/",
+        "fields": ["nameOriginal", "historyJa", "abv", "tasteJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-american-pale-ale",
+    "nameJa": "アメリカン・ペールエール",
+    "nameOriginal": "American pale ale",
+    "aliases": ["APA"],
+    "kind": "style",
+    "family": "ale",
+    "originCountries": ["US"],
+    "originJa": null,
+    "abv": { "min": 4.5, "max": 6.2 },
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": "ホップが効いていて、さわやか。麦芽の味もはっきり感じられる。",
+    "mouthfeelJa": null,
+    "historyJa": "ホップを、苦みよりも香りと風味のために使う。アメリカのIPAほどホップが強くなく、麦芽の味で釣り合いをとるので、飲みやすい。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「North American session ales」",
+        "url": "https://beer-styles.ebcu.org/north-american-session-ales/",
+        "fields": ["nameOriginal", "historyJa", "family", "originCountries", "abv", "tasteJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-amber-ale",
+    "nameJa": "アンバーエール",
+    "nameOriginal": "amber ale",
+    "aliases": ["アンバー・エール", "American amber ale"],
+    "kind": "style",
+    "family": "ale",
+    "originCountries": [],
+    "originJa": null,
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": "軽いカラメルを思わせる麦芽の味に、松や樹脂、花のようなホップが重なる。",
+    "mouthfeelJa": null,
+    "historyJa": "アメリカでは、ペールエールより色が濃いものを指し、レッドエールとも呼ぶ。度数は4.5〜6.2%ほどで、ホップの強さは造り手によってかなり違う。イギリスでは、昔からのビターを今風に言いかえた名前として使われることが多い。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「North American session ales」",
+        "url": "https://beer-styles.ebcu.org/north-american-session-ales/",
+        "fields": ["nameOriginal", "historyJa", "family", "tasteJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「English session ales」",
+        "url": "https://beer-styles.ebcu.org/british-session-ales-english/",
+        "fields": ["nameOriginal", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-cream-ale",
+    "nameJa": "クリームエール",
+    "nameOriginal": "cream ale",
+    "aliases": [],
+    "kind": "style",
+    "family": "ale",
+    "originCountries": ["US"],
+    "originJa": null,
+    "abv": { "min": 4.2, "max": 5.6 },
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": "軽い。",
+    "historyJa": "大麦麦芽の最大4割ほどを、とうもろこしや糖に置きかえて造る、軽いエール。ホップも控えめ。クラフトビールが広まるより前からあり、禁酒法の時代を生き残ったアメリカのエールとされる。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「North American session ales」",
+        "url": "https://beer-styles.ebcu.org/north-american-session-ales/",
+        "fields": ["nameOriginal", "historyJa", "family", "originCountries", "abv", "mouthfeelJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-american-brown-ale",
+    "nameJa": "アメリカン・ブラウンエール",
+    "nameOriginal": "American brown ale",
+    "aliases": [],
+    "kind": "style",
+    "family": "ale",
+    "originCountries": ["US"],
+    "originJa": null,
+    "abv": { "min": 4.3, "max": 6.2 },
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": "チョコレートやカラメル、ナッツを思わせる麦芽の味に、柑橘や南国の果実のようなホップが重なる。",
+    "mouthfeelJa": null,
+    "historyJa": "ほかのブラウンエールとの違いは、ホップをはっきり感じること。ただし、攻めるほどの強さではなく、麦芽の味も残す。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「North American session ales」",
+        "url": "https://beer-styles.ebcu.org/north-american-session-ales/",
+        "fields": ["nameOriginal", "historyJa", "family", "originCountries", "abv", "tasteJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "CAMRA(イギリスのビール愛好者団体)「American Brown Ale」",
+        "url": "https://learn.camra.org.uk/beer-styles/american-brown-ale",
+        "fields": ["tasteJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-american-porter",
+    "nameJa": "アメリカン・ポーター",
+    "nameOriginal": "American porter",
+    "aliases": [],
+    "kind": "style",
+    "family": "ale",
+    "originCountries": ["US"],
+    "originJa": null,
+    "abv": { "min": 4.8, "max": 6.5 },
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "アメリカの東海岸では、禁酒法より前からポーターが造られていた。1972年に、サンフランシスコのアンカー醸造所が復活させた。今のものは、穀物を多めに使い、黒い麦芽より褐色の麦芽を多くして、香りのホップも増やす。ほかのポーターより、やや強い。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Porters」",
+        "url": "https://beer-styles.ebcu.org/porters/",
+        "fields": ["nameOriginal", "historyJa", "family", "originCountries", "abv"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-smoked-porter",
+    "nameJa": "スモークポーター",
+    "nameOriginal": "smoked porter",
+    "aliases": ["スモークド・ポーター"],
+    "kind": "style",
+    "family": "ale",
+    "originCountries": ["US"],
+    "originJa": null,
+    "abv": { "min": 5.5, "max": 6.5 },
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "1988年に、アメリカのアラスカン醸造所が、自社のポーターに煙でいぶした麦芽を加えて造り、すぐに評判になった。18世紀にコークスの炉ができる前は、麦芽を乾かす火の煙がつくので、どのビールにも煙の香りがあったと考えられている。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Porters」",
+        "url": "https://beer-styles.ebcu.org/porters/",
+        "fields": ["nameOriginal", "historyJa", "family", "originCountries", "abv"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-american-stout",
+    "nameJa": "アメリカン・スタウト",
+    "nameOriginal": "American stout",
+    "aliases": [],
+    "kind": "style",
+    "family": "ale",
+    "originCountries": ["US"],
+    "originJa": null,
+    "abv": { "min": 5.5, "max": 7.5 },
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": "焙煎が強く、ホップもはっきり効く。後味に、ビターチョコレートやコーヒーの粉を思わせる風味が残る。",
+    "mouthfeelJa": "味の濃さのわりに軽いことがある。",
+    "historyJa": "アメリカのクラフトビールで造られる、ホップの効いたスタウト。色は濃い茶色。アメリカン・ポーターとの境目は、あいまいになってきている。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Stronger stouts」",
+        "url": "https://beer-styles.ebcu.org/stronger-stouts/",
+        "fields": ["nameOriginal", "historyJa", "family", "originCountries", "abv", "tasteJa", "mouthfeelJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-american-pale-wheat",
+    "nameJa": "アメリカン・ウィートビール",
+    "nameOriginal": "American pale wheat",
+    "aliases": ["アメリカン・ウィート", "American wheat beer"],
+    "kind": "style",
+    "family": null,
+    "originCountries": ["US"],
+    "originJa": null,
+    "abv": { "min": 4, "max": 5.5 },
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": "あっさりしていて、ほのかにホップを感じる。バナナや丁子のような風味は出さない。",
+    "mouthfeelJa": null,
+    "historyJa": "アメリカの小麦のビール。ドイツの小麦ビールは酵母の香りが、ベルギーのものは香辛料が持ち味だが、こちらは素直で飲みやすい味を目指す。にごりも、わずかなものが多い。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Lighter wheat beers」",
+        "url": "https://beer-styles.ebcu.org/session-strength-wheat-beers/",
+        "fields": ["nameOriginal", "historyJa", "originCountries", "abv", "tasteJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-steam-beer",
+    "nameJa": "スチームビール",
+    "nameOriginal": "steam beer",
+    "aliases": ["カリフォルニア・コモン", "California common"],
+    "kind": "style",
+    "family": "lager",
+    "originCountries": ["US"],
+    "originJa": "カリフォルニア州",
+    "abv": { "min": 4.5, "max": 5.5 },
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": "穀物の風味に、焙煎やカラメルの味が少し入る。",
+    "mouthfeelJa": "中くらいのコク。",
+    "historyJa": "ラガーの酵母を、ふつうより高い温度で働かせて造る。もともとは、広くて浅い発酵槽を使った。ゴールドラッシュの時代に「スチームビール」の名で知られた。今風のホップよりも、ノーザンブルワーなど昔からの品種が好まれる。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Rest of the world」",
+        "url": "https://beer-styles.ebcu.org/rest-of-the-world/",
+        "fields": ["nameOriginal", "historyJa", "family", "originCountries", "originJa", "abv", "tasteJa", "mouthfeelJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-american-lager",
+    "nameJa": "アメリカン・ラガー",
+    "nameOriginal": "American lager",
+    "aliases": ["アメリカン・ラガービール"],
+    "kind": "style",
+    "family": "lager",
+    "originCountries": ["US"],
+    "originJa": null,
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": "穀物の風味もホップも控えめ。",
+    "mouthfeelJa": null,
+    "historyJa": "大量生産のラガーのうち、アメリカ式のもの。麦芽の一部を米に置きかえることが多く、4割ほどになることもある。濃く仕込んで発酵させ、あとから水で薄めて、炭酸を加えて仕上げる。米を使うビールは、禁酒法(1920〜1933年)より前からあった。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Industrial lagers」",
+        "url": "https://beer-styles.ebcu.org/industrial-lagers/",
+        "fields": ["nameOriginal", "historyJa", "family", "originCountries", "tasteJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-ice-beer",
+    "nameJa": "アイスビール",
+    "nameOriginal": "ice beer",
+    "aliases": [],
+    "kind": "style",
+    "family": null,
+    "originCountries": [],
+    "originJa": null,
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "アメリカの決まりでは、造る途中で、氷の結晶ができる温度まで冷やしたビールを指す。低い温度で、たんぱく質が取り除かれる。軽いラガーをもとにした、くせのない味のものが多い。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "コーネル大学ロースクール「27 CFR § 7.143(米国の連邦規則)」",
+        "url": "https://www.law.cornell.edu/cfr/text/27/7.143",
+        "fields": ["nameOriginal", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Industrial lagers」",
+        "url": "https://beer-styles.ebcu.org/industrial-lagers/",
+        "fields": ["nameOriginal", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-pumpkin-ale",
+    "nameJa": "パンプキンエール",
+    "nameOriginal": "pumpkin ale",
+    "aliases": ["パンプキンビール", "Pumpkin beer"],
+    "kind": "style",
+    "family": null,
+    "originCountries": ["US"],
+    "originJa": null,
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "アメリカでは、植民地の時代からかぼちゃでビールを造っていた。当時のかぼちゃは、発酵のもとになる糖をとるための材料だった。1771年の作り方では、かぼちゃをたたいて汁をしぼり、煮てからホップを入れて発酵させる。今のものは麦芽で造り、かぼちゃやシナモン、丁子などは風味づけに使う。秋に出回る。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "米国議会図書館のブログ「Early American Beer」",
+        "url": "https://blogs.loc.gov/inside_adams/2014/09/early-american-beer/",
+        "fields": ["nameOriginal", "historyJa", "originCountries"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "アメリカ哲学協会「Pompion Ale as Useful Knowledge」",
+        "url": "https://www.amphilsoc.org/blog/pompion-ale-useful-knowledge",
+        "fields": ["nameOriginal", "historyJa", "originCountries"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-triple-ipa",
+    "nameJa": "トリプルIPA",
+    "nameOriginal": "triple IPA",
+    "aliases": ["TIPA", "Triple India Pale Ale"],
+    "kind": "style",
+    "family": "ale",
+    "originCountries": [],
+    "originJa": null,
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "ダブルIPAより、さらに強いもの。どこからをダブル、トリプルと呼ぶかは、まだ議論がある。CAMRAは、できあがった型ではなく、育っている途中のものと見ている。名前だけが勇ましいという批判もあるが、アメリカでは近年また人気が出ている。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "CAMRA(イギリスのビール愛好者団体)「Imperial IPA」",
+        "url": "https://learn.camra.org.uk/beer-styles/imperial-ipas",
+        "fields": ["nameOriginal", "historyJa", "family"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Other sipping ales」",
+        "url": "https://beer-styles.ebcu.org/north-american-sipping-ales/",
+        "fields": ["nameOriginal", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-red-ipa",
+    "nameJa": "レッドIPA",
+    "nameOriginal": "red IPA",
+    "aliases": [],
+    "kind": "style",
+    "family": "ale",
+    "originCountries": [],
+    "originJa": null,
+    "abv": { "min": 5.5, "max": 7.5 },
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": "トフィーやカラメル、果実を思わせる。",
+    "mouthfeelJa": null,
+    "historyJa": "アイリッシュ・レッドエールを、アメリカのホップで造り、度数も高くしたもの。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「North American sampling ales」",
+        "url": "https://beer-styles.ebcu.org/north-american-sampling-ales/",
+        "fields": ["nameOriginal", "historyJa", "family", "abv", "tasteJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-rye-ipa",
+    "nameJa": "ライIPA",
+    "nameOriginal": "rye IPA",
+    "aliases": ["RIPA"],
+    "kind": "style",
+    "family": "ale",
+    "originCountries": [],
+    "originJa": null,
+    "abv": { "min": 4.5, "max": 7 },
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "大麦麦芽の15〜20%ほどを、ライ麦の麦芽に替えたIPA。穀物の味わいが変わるだけでなく、香りのホップが引き立ち、強い苦みもなじみやすくなる。少しずつ広まっている。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「North American sampling ales」",
+        "url": "https://beer-styles.ebcu.org/north-american-sampling-ales/",
+        "fields": ["nameOriginal", "historyJa", "family", "abv"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-white-ipa",
+    "nameJa": "ホワイトIPA",
+    "nameOriginal": "white IPA",
+    "aliases": [],
+    "kind": "style",
+    "family": "ale",
+    "originCountries": [],
+    "originJa": null,
+    "abv": { "min": 5.5, "max": 7 },
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "IPAと、ベルギー風の白ビールを合わせたもの。強めの小麦のビールに、香辛料のような風味を出すベルギーの酵母と、干した柑橘の皮、柑橘のような香りのホップを使う。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「North American sampling ales」",
+        "url": "https://beer-styles.ebcu.org/north-american-sampling-ales/",
+        "fields": ["nameOriginal", "historyJa", "family", "abv"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-brut-ipa",
+    "nameJa": "ブリュットIPA",
+    "nameOriginal": "brut IPA",
+    "aliases": [],
+    "kind": "style",
+    "family": "ale",
+    "originCountries": [],
+    "originJa": null,
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": "ホップが強く効き、後味は乾いている。",
+    "mouthfeelJa": null,
+    "historyJa": "シャンパンの酵母などで発酵させて、甘みを残さず仕上げるIPAとして始まった。すぐに広まったが、酵母ではなく酵素の力で糖を減らす造り方が増え、人気は長く続かなかった。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「North American sampling ales」",
+        "url": "https://beer-styles.ebcu.org/north-american-sampling-ales/",
+        "fields": ["nameOriginal", "historyJa", "family", "tasteJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-brown-ipa",
+    "nameJa": "ブラウンIPA",
+    "nameOriginal": "brown IPA",
+    "aliases": [],
+    "kind": "style",
+    "family": "ale",
+    "originCountries": [],
+    "originJa": null,
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "茶色いIPA。アメリカン・ブラウンエールとの違いは、ホップの使い方だけともいわれる。型として続くかどうかは、まだはっきりしない。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「North American sampling ales」",
+        "url": "https://beer-styles.ebcu.org/north-american-sampling-ales/",
+        "fields": ["nameOriginal", "historyJa", "family"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-belgian-ipa",
+    "nameJa": "ベルジャンIPA",
+    "nameOriginal": "Belgian IPA",
+    "aliases": [],
+    "kind": "style",
+    "family": "ale",
+    "originCountries": ["BE", "US"],
+    "originJa": null,
+    "abv": { "min": 5.5, "max": 9 },
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "IPAの麦汁を、香辛料のような風味を出す酵母で発酵させたもの。ベルギーとアメリカの小さな醸造所が、ほぼ同じころに試し始めた。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「North American sampling ales」",
+        "url": "https://beer-styles.ebcu.org/north-american-sampling-ales/",
+        "fields": ["nameOriginal", "historyJa", "family", "originCountries", "abv"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-milkshake-ipa",
+    "nameJa": "ミルクシェイクIPA",
+    "nameOriginal": "milkshake IPA",
+    "aliases": [],
+    "kind": "style",
+    "family": "ale",
+    "originCountries": [],
+    "originJa": null,
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": "乳糖の甘みがある。",
+    "mouthfeelJa": null,
+    "historyJa": "にごったニューイングランドIPAに、乳糖(牛乳に含まれる糖)を加えたもの。見た目もミルクセーキのように、にごっているものがある。果物を加えると、フルーツビールに数えられることもある。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "CAMRA(イギリスのビール愛好者団体)「East Coast IPA」",
+        "url": "https://learn.camra.org.uk/beer-styles/east-coast-ipa",
+        "fields": ["nameOriginal", "historyJa", "family"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「North American sampling ales」",
+        "url": "https://beer-styles.ebcu.org/north-american-sampling-ales/",
+        "fields": ["nameOriginal", "historyJa", "tasteJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-india-pale-lager",
+    "nameJa": "インディア・ペールラガー",
+    "nameOriginal": "India pale lager",
+    "aliases": ["IPL"],
+    "kind": "style",
+    "family": "lager",
+    "originCountries": [],
+    "originJa": null,
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "IPAの考え方を、ラガーの酵母で形にしたもの。明るい琥珀色のものが多い。どのホップが合うのか、醸造所が試している途中にある。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Amber lagers」",
+        "url": "https://beer-styles.ebcu.org/amber-lagers/",
+        "fields": ["nameOriginal", "historyJa", "family"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-blond",
+    "nameJa": "ベルジャン・ブロンド",
+    "nameOriginal": "blond",
+    "aliases": ["ブロンド", "Belgian blond"],
+    "kind": "style",
+    "family": "ale",
+    "originCountries": ["BE"],
+    "originJa": null,
+    "abv": { "min": 5.5, "max": 7 },
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": "香辛料を強く感じるものから、おだやかで釣り合いのよいものまである。",
+    "mouthfeelJa": null,
+    "historyJa": "ベルギーのビールの中では新しく、1990年代の初めごろから出てきた。多くは、瓶の中でもう一度発酵させる。オランダでは、淡い色から濃い金色までのビールをまとめて「ブロンド」と呼び、苦みの幅も広い。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Belgian sampling ales」",
+        "url": "https://beer-styles.ebcu.org/belgian-sampling-ales/",
+        "fields": ["nameOriginal", "historyJa", "family", "originCountries", "abv", "tasteJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "オランダ醸造者協会「Biersoorten」",
+        "url": "https://www.nederlandsebrouwers.nl/over-bier/biersoorten/",
+        "fields": ["historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-belgian-golden-strong-ale",
+    "nameJa": "ベルジャン・ゴールデン・ストロングエール",
+    "nameOriginal": "Belgian golden strong ale",
+    "aliases": ["ストロング・ゴールデンエール", "ストロング・ブロンド", "Strong golden ale"],
+    "kind": "style",
+    "family": "ale",
+    "originCountries": ["BE"],
+    "originJa": null,
+    "abv": { "min": 7.5, "max": 10.5 },
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "淡い金色で、泡立ちが豊か。見た目は軽そうだが、度数は高い。トリペルとよく似ていて、名前のつけ方に違いがある。こちらは「デュベル」のように悪魔やユダにちなむ名前、トリペルは聖人や修道院にちなむ名前が多い。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Belgian sipping ales」",
+        "url": "https://beer-styles.ebcu.org/belgian-sipping-ales/",
+        "fields": ["nameOriginal", "historyJa", "family", "originCountries", "abv"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-dark-strong-ale",
+    "nameJa": "ベルジャン・ダーク・ストロングエール",
+    "nameOriginal": "dark strong ale",
+    "aliases": ["Belgian strong dark ale"],
+    "kind": "style",
+    "family": "ale",
+    "originCountries": ["BE"],
+    "originJa": null,
+    "abv": { "min": 8, "max": 12 },
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": "豊かな麦芽の味に、濃い色の果実と香辛料のような風味が重なる。ホップは目立たない。",
+    "mouthfeelJa": null,
+    "historyJa": "ベルギーでは、濃い色の強いエールが何百年も前から造られてきた。1980年ごろには、シメイ、ロシュフォール、ウェストフレテレンといった、トラピスト会の修道院のものがとくに知られていた。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Belgian sipping ales」",
+        "url": "https://beer-styles.ebcu.org/belgian-sipping-ales/",
+        "fields": ["nameOriginal", "historyJa", "family", "originCountries", "abv", "tasteJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-quadrupel",
+    "nameJa": "クアドルペル",
+    "nameOriginal": "quadrupel",
+    "aliases": ["クワドルペル"],
+    "kind": "style",
+    "family": "ale",
+    "originCountries": ["NL"],
+    "originJa": null,
+    "abv": { "min": 8, "max": 12 },
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "オランダのコニングスフーヴェン修道院が、1991年に初めて造ったビールの商品名から広まった呼び名。このビールは、今は「ラ・トラップ・クアドルペル」という。ベルギーの濃い色の強いエールと、同じ仲間として扱われる。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Belgian sipping ales」",
+        "url": "https://beer-styles.ebcu.org/belgian-sipping-ales/",
+        "fields": ["nameOriginal", "historyJa", "family", "originCountries", "abv"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-speciale-belge",
+    "nameJa": "スペシアル・ベルジュ",
+    "nameOriginal": "spéciale belge",
+    "aliases": ["スペシアール", "ベルジャン・ペールエール", "Belgian pale ale"],
+    "kind": "style",
+    "family": "ale",
+    "originCountries": ["BE"],
+    "originJa": null,
+    "abv": { "min": 4.8, "max": 5.5 },
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": "やわらかくおだやか。ホップは控えめで、香辛料は使わない。",
+    "mouthfeelJa": null,
+    "historyJa": "ペールエールの仲間の中でも、おとなしい型。詳しい成り立ちははっきりしないが、1900年代の初めに勢いがついた。「1900」という年を名前に入れた銘柄もある。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Belgian session ales」",
+        "url": "https://beer-styles.ebcu.org/belgian-session-ales/",
+        "fields": ["nameOriginal", "historyJa", "family", "originCountries", "abv", "tasteJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-grisette",
+    "nameJa": "グリゼット",
+    "nameOriginal": "grisette",
+    "aliases": [],
+    "kind": "style",
+    "family": null,
+    "originCountries": ["BE"],
+    "originJa": null,
+    "abv": { "min": 2.5, "max": 4 },
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "小麦を使った、夏向きの軽いビール。ベルギー南部とフランス北東部で、19世紀から20世紀の初めに飲まれたといわれる。軽いセゾンと同じく農村が起源とされるが、文字の記録は少ない。軽くて味のあるビールを求める流れの中で、見直されている。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Lighter wheat beers」",
+        "url": "https://beer-styles.ebcu.org/session-strength-wheat-beers/",
+        "fields": ["nameOriginal", "historyJa", "originCountries", "abv"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-brett-beer",
+    "nameJa": "ブレットビール",
+    "nameOriginal": "Brett beer",
+    "aliases": ["ブレット", "Bretted beer"],
+    "kind": "style",
+    "family": null,
+    "originCountries": [],
+    "originJa": null,
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": "農家の庭を思わせる、独特の香り。",
+    "tasteJa": "鋭さや酸味がある。",
+    "mouthfeelJa": null,
+    "historyJa": "ふつうのビール酵母とは違う、「ブレタノマイセス」という酵母で発酵させるビール。昔からの例は、ベルギーのランビックやグーズに見られる。近年は、培養したブレタノマイセスを主に使うものも、ひとつの仲間として扱われている。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "CAMRA(イギリスのビール愛好者団体)「Wild / Sour」",
+        "url": "https://learn.camra.org.uk/beer-styles/wild-sour",
+        "fields": ["nameOriginal", "historyJa", "aromaJa", "tasteJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Other sour, wild & fruit beers」",
+        "url": "https://beer-styles.ebcu.org/other-sour-wild-beers/",
+        "fields": ["nameOriginal", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-amber-lager",
+    "nameJa": "アンバーラガー",
+    "nameOriginal": "amber lager",
+    "aliases": [],
+    "kind": "style",
+    "family": "lager",
+    "originCountries": [],
+    "originJa": null,
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "琥珀色のラガーをまとめた呼び名。1840年ごろに工場で造られ始めた最初のラガーは、ピルスナーより少し早く生まれ、色も濃かった。その後は淡い色のものが世界に広まったが、琥珀色のラガーも、オーストリアのウィンナーラガーやチェコのポロトマヴィーなど、多くの国に残っている。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Amber lagers」",
+        "url": "https://beer-styles.ebcu.org/amber-lagers/",
+        "fields": ["nameOriginal", "historyJa", "family"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-czech-amber-lager",
+    "nameJa": "チェコの琥珀色ラガー",
+    "nameOriginal": "Czech amber lager",
+    "aliases": ["ポロトマヴィー", "polotmavý"],
+    "kind": "style",
+    "family": "lager",
+    "originCountries": ["CZ"],
+    "originJa": "ボヘミア",
+    "abv": { "min": 4.8, "max": 5.7 },
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": "ウィンナーラガーより力強いものが多い。",
+    "historyJa": "チェコ語の「ポロトマヴィー」は、「半分濃い色」という意味。麦汁の濃さによって、「レジャーク」と、それより強い「スペシャール」の2つに分かれる。ホップの強さは、ほとんど感じないものから、はっきりわかるものまである。琥珀を意味する「ヤンタル」の名で売るものもある。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Amber lagers」",
+        "url": "https://beer-styles.ebcu.org/amber-lagers/",
+        "fields": ["nameOriginal", "historyJa", "family", "originCountries", "originJa", "abv", "mouthfeelJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-italian-pilsner",
+    "nameJa": "イタリアン・ピルスナー",
+    "nameOriginal": "Italian pilsner",
+    "aliases": ["イタリアン・ピルス", "Italian Pils"],
+    "kind": "style",
+    "family": "lager",
+    "originCountries": ["IT"],
+    "originJa": null,
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "1996年に、コモのビッリフィーチョ・イタリアーノが、発酵のあとにホップを漬けこむ(ドライホップ)淡い色のラガーを造り始めた。続くイタリアの醸造所が、摘みたてのホップや、土地ごとに育てたホップで、さまざまな形を生み出している。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Blond lagers」",
+        "url": "https://beer-styles.ebcu.org/authentic-blond-lagers/",
+        "fields": ["nameOriginal", "historyJa", "family", "originCountries"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-maibock",
+    "nameJa": "マイボック",
+    "nameOriginal": "Maibock",
+    "aliases": ["ヘラーボック", "Heller Bock"],
+    "kind": "style",
+    "family": "lager",
+    "originCountries": ["DE"],
+    "originJa": null,
+    "abv": { "min": 6.3, "max": 7.5 },
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": "麦芽の味がしっかりしている。濃い色のボックより、ホップがやや効く。",
+    "mouthfeelJa": null,
+    "historyJa": "「5月のボック」という意味の、色の明るいボック。春に出る季節のビールで、バイエルンでは4月の半ばから売り出される。琥珀色から金茶色のものが多い。一年を通して造るものは「ヘラーボック」と呼ぶことがある。オランダでも、春に「メイボック」が造られる。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Stronger lagers」",
+        "url": "https://beer-styles.ebcu.org/stronger-lagers/",
+        "fields": ["nameOriginal", "historyJa", "family", "originCountries", "abv", "tasteJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "バイエルン州の食の案内「Bayerisches Bier」",
+        "url": "https://www.genusserbe.bayern.de/350736/index.php",
+        "fields": ["nameOriginal", "historyJa", "originCountries"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ドイツ醸造者連盟「Bockbier」",
+        "url": "https://brauer-bund.de/bier/bock/",
+        "fields": ["historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "オランダ醸造者協会「Biersoorten」",
+        "url": "https://www.nederlandsebrouwers.nl/over-bier/biersoorten/",
+        "fields": ["historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-herfstbok",
+    "nameJa": "ヘルフストボック(秋のボック)",
+    "nameOriginal": "herfstbok",
+    "aliases": ["ボックビール(オランダ)", "Bokbier"],
+    "kind": "style",
+    "family": null,
+    "originCountries": ["NL"],
+    "originJa": null,
+    "abv": { "min": 6.5, "max": null },
+    "ibu": null,
+    "color": null,
+    "aromaJa": "カラメルの香りが目立つ。",
+    "tasteJa": "甘めのものもある。",
+    "mouthfeelJa": null,
+    "historyJa": "オランダの秋と冬のビール。焙煎した麦芽を使い、ルビーのような赤い色になる。ドイツの濃い色のボックに似ているが、オランダでは上面発酵で造るものもある。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "オランダ醸造者協会「Biersoorten」",
+        "url": "https://www.nederlandsebrouwers.nl/over-bier/biersoorten/",
+        "fields": ["historyJa", "originCountries", "abv", "aromaJa", "tasteJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Stronger lagers」",
+        "url": "https://beer-styles.ebcu.org/stronger-lagers/",
+        "fields": ["nameOriginal", "historyJa", "originCountries"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-rotbier",
+    "nameJa": "ロートビア",
+    "nameOriginal": "Rotbier",
+    "aliases": ["ニュルンベルクの赤ビール", "Nürnberger Rotbier"],
+    "kind": "style",
+    "family": "lager",
+    "originCountries": ["DE"],
+    "originJa": "ニュルンベルク",
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "赤い色をした、ニュルンベルクの昔からのビール。14世紀から1900年ごろまで、この町でいちばん飲まれていた。その後は、淡い色のビールに取って代わられた。今も、旧市街などの醸造所が造っている。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ニュルンベルク市「Regionales Bier steht hoch im Kurs」",
+        "url": "https://www.nuernberg.de/internet/stadtportal/nh_98_bier.html",
+        "fields": ["nameOriginal", "historyJa", "family", "originCountries", "originJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ニュルンベルク観光局「Beer」",
+        "url": "https://tourismus.nuernberg.de/en/food-drink/nurembergs-specialties/beer/",
+        "fields": ["nameOriginal", "historyJa", "originCountries", "originJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-dinkelbier",
+    "nameJa": "ディンケルビア(スペルト小麦)",
+    "nameOriginal": "Dinkelbier",
+    "aliases": ["ディンケルビア", "スペルト小麦のビール"],
+    "kind": "style",
+    "family": "ale",
+    "originCountries": ["DE"],
+    "originJa": null,
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "スペルト小麦(ドイツ語でディンケル)の麦芽を使う、上面発酵のビール。ドイツの決まりでは、下面発酵のビールに使える麦芽は大麦だけだが、上面発酵なら、スペルト小麦などほかの麦の麦芽も使える。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "バイエルン州保健・食品安全局(LGL)「Bier」",
+        "url": "https://www.lgl.bayern.de/lebensmittel/warengruppen/wc_36_biere/index.htm",
+        "fields": ["nameOriginal", "family", "originCountries"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ドイツ醸造者連盟「Fragen und Antworten」",
+        "url": "https://brauer-bund.de/reinheitsgebot/fragen-und-antworten/",
+        "fields": ["historyJa", "originCountries"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-adambier",
+    "nameJa": "アダムビア",
+    "nameOriginal": "Adambier",
+    "aliases": [],
+    "kind": "style",
+    "family": "ale",
+    "originCountries": ["DE"],
+    "originJa": "ドイツ北部(ドルトムントが起源の可能性)",
+    "abv": { "min": 8, "max": 11 },
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": "少し煙の香りがあり、乳酸のやわらかな酸味もある。",
+    "mouthfeelJa": null,
+    "historyJa": "ドイツ北部の、色が濃くて強いエール。オークの樽で寝かせる。ドイツでは、ラガーのボックが人気になったころに姿を消したが、最近また少しずつ造られるようになった。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Germany」",
+        "url": "https://beer-styles.ebcu.org/germany/",
+        "fields": ["nameOriginal", "historyJa", "family", "originCountries", "originJa", "abv", "tasteJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-dampfbier",
+    "nameJa": "ダンプフビア",
+    "nameOriginal": "Dampfbier",
+    "aliases": [],
+    "kind": "style",
+    "family": "ale",
+    "originCountries": ["DE"],
+    "originJa": "バイエルンの森の町、ツヴィーゼル",
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "名前は「蒸気のビール」という意味。18〜20℃の暖かさで、ふたのない桶の中で激しく発酵し、大きな泡が次々にはじける。その様子が湯気を立てているように見えたことから、名がついた。ツヴィーゼルの醸造所が、1889年から造っている。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "東バイエルン観光局「Zwieseler Dampfbierbrauerei」",
+        "url": "https://www.ostbayern-tourismus.de/erleben/essen-trinken/bier-in-ostbayern/zwieseler-dampfbierbrauerei",
+        "fields": ["nameOriginal", "historyJa", "family", "originCountries", "originJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-steinbier",
+    "nameJa": "シュタインビア",
+    "nameOriginal": "Steinbier",
+    "aliases": ["石のビール"],
+    "kind": "style",
+    "family": null,
+    "originCountries": ["AT"],
+    "originJa": "ケルンテン州",
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": "カラメルのような味と、煙の香りがある。",
+    "mouthfeelJa": null,
+    "historyJa": "火で焼いた石を桶に入れて、水や麦汁を熱くして造るビール。オーストリア南部のケルンテン州では、金属の釜がなく木の桶を使っていたため、この造り方が1910年代まで続いた。苦みには、ホップのほかにネズの実や野の草も使ったという。大麦のほか、オーツ麦も芽を出させて混ぜた。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "オーストリア醸造者連盟「Kärnten」",
+        "url": "https://bierland-oesterreich.at/unser-bier/bierregionen/493-k%C3%A4rnten.html",
+        "fields": ["nameOriginal", "historyJa", "originCountries", "originJa", "tasteJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-lichtenhainer",
+    "nameJa": "リヒテンハイナー",
+    "nameOriginal": "Lichtenhainer",
+    "aliases": [],
+    "kind": "style",
+    "family": "ale",
+    "originCountries": ["DE"],
+    "originJa": "テューリンゲン地方",
+    "abv": { "min": 3.5, "max": 4.7 },
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": "軽くて酸味があり、煙の香りがする。",
+    "mouthfeelJa": null,
+    "historyJa": "煙で軽くいぶした大麦麦芽に、麦芽にしていない小麦を3〜5割混ぜて造る。もとは寝かせるうちに乳酸の酸味がついたが、近年の復活では、乳酸菌を加えて酸味を出している。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Lighter wheat beers」",
+        "url": "https://beer-styles.ebcu.org/session-strength-wheat-beers/",
+        "fields": ["nameOriginal", "historyJa", "originCountries", "originJa", "abv", "tasteJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「German session ales」",
+        "url": "https://beer-styles.ebcu.org/german-session-ales-2/",
+        "fields": ["nameOriginal", "historyJa", "family"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-broyhan",
+    "nameJa": "ブロイハン",
+    "nameOriginal": "Broyhan",
+    "aliases": [],
+    "kind": "style",
+    "family": "ale",
+    "originCountries": ["DE"],
+    "originJa": "ハノーファー",
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": "軽く、ワインを思わせる味わい。",
+    "mouthfeelJa": null,
+    "historyJa": "1526年5月31日に、コンラート・ブロイハンがハノーファー近くの村で初めて造ったとされる。当時のふつうのビールより色が明るい。ホップは入れないか、ごく少しだけ。煙のにおいがつかないように乾かした、明るい麦芽を使う。ハノーファーの大事な輸出品になり、町を豊かにした。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ハノーファー市「500 Jahre Broyhanbier」",
+        "url": "https://www.hannover.de/Kultur-Freizeit/Geschichte-Geschichten/Echt-hann%C3%B6versch/Zehn-Dinge/Zehn-Jubil%C3%A4en-2026-in-Hannover/500-Jahre-Broyhanbier",
+        "fields": ["nameOriginal", "historyJa", "family", "originCountries", "originJa", "tasteJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-brunswick-mum",
+    "nameJa": "ブランズウィック・マム",
+    "nameOriginal": "Brunswick Mum",
+    "aliases": ["ブラウンシュヴァイガー・ムンメ", "Braunschweiger Mumme"],
+    "kind": "style",
+    "family": null,
+    "originCountries": ["DE"],
+    "originJa": "ブラウンシュヴァイク",
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": "船旅用のものは、どろりと濃い。",
+    "historyJa": "麦芽をたくさん使う、ドイツのブラウンシュヴァイクのビール。1390年の市の請求書に出てくるのが、確かめられる中で最も古い。1675年には、度数を倍にして日持ちをよくした「帆船のムンメ」ができ、船乗りの食料になった。北ヨーロッパやロシアのほか、インドや中米にも運ばれた。詳しい造り方は残っていない。今は、酒ではない麦芽のエキスとしても売られている。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ブラウンシュヴァイク市「Mumme」",
+        "url": "https://www.braunschweig.de/mumme",
+        "fields": ["nameOriginal", "historyJa", "originCountries", "originJa", "mouthfeelJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-jopenbier",
+    "nameJa": "ヨーペンビア",
+    "nameOriginal": "Jopenbier",
+    "aliases": ["ピヴォ・ヨペイスキェ", "Piwo jopejskie"],
+    "kind": "style",
+    "family": null,
+    "originCountries": ["PL"],
+    "originJa": "グダニスク(ダンツィヒ)",
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": "甘く、苦みの後味がある。",
+    "mouthfeelJa": "シロップのように濃いものもある。",
+    "historyJa": "グダニスクで、少なくとも1449年から造られたとされる、とても濃いビール。ラガーの倍の麦芽を使った。ふたのない桶で、酵母や細菌がまざって発酵した。ほかのビールに混ぜて、味をよくするのにも使った。北ヨーロッパやイギリスなどへ輸出され、19世紀に姿を消していった。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "グダニスクの醸造所 PG4「Jopenbier」",
+        "url": "https://pg4.pl/en/event/jopenbier-a-unique-experience",
+        "fields": ["nameOriginal", "historyJa", "originCountries", "originJa", "mouthfeelJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "グダニスクの醸造所 PG4「History」",
+        "url": "https://pg4.pl/en/brewery/history",
+        "fields": ["nameOriginal", "historyJa", "originCountries", "originJa", "tasteJa", "mouthfeelJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-schoeps",
+    "nameJa": "シェプス",
+    "nameOriginal": "Schoeps",
+    "aliases": ["ショプス", "Schöps"],
+    "kind": "style",
+    "family": null,
+    "originCountries": ["PL"],
+    "originJa": "ヴロツワフ(旧ブレスラウ)",
+    "abv": { "min": 6, "max": 7 },
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": "小麦よりも、麦芽の味が前に出る。ホップは控えめ。",
+    "mouthfeelJa": null,
+    "historyJa": "小麦の麦芽を8割ほど使うのが、昔からの造り方。それでも、ドイツの小麦ビールのようなバナナや丁子の香りはしない。今、復活に向けた取り組みが進んでいる。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Poland」",
+        "url": "https://beer-styles.ebcu.org/poland/",
+        "fields": ["nameOriginal", "historyJa", "originCountries", "originJa", "abv", "tasteJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-keut-kuit",
+    "nameJa": "コイト(クイト)",
+    "nameOriginal": "Keut / Kuit",
+    "aliases": ["コイト", "クイト", "Kuyt", "Koyt", "Kuitbier"],
+    "kind": "style",
+    "family": "ale",
+    "originCountries": ["NL"],
+    "originJa": null,
+    "abv": { "min": 4.7, "max": 7.9 },
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": "やや苦く、ホップの香りが目立つ。",
+    "mouthfeelJa": null,
+    "historyJa": "オーツ麦を主に、大麦と小麦も使うオランダのビール。16世紀ごろまでは国を代表する飲み物で、近くの国々やイギリスにも輸出され、デルフト、ゴーダ、ハールレムが醸造の町として栄えた。日持ちがしないことや、日持ちのするラガーが広まったことなどから、姿を消した。今の決まりでは、オーツ麦の麦芽を45%以上、小麦の麦芽を20%以上使う。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Beers from other grains」",
+        "url": "https://beer-styles.ebcu.org/beers-from-other-grains/",
+        "fields": ["nameOriginal", "historyJa", "originCountries"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "スローフード協会「Koyt-Kuit-Kuyt Beer」",
+        "url": "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/koyt-kuit-kuyt-beer/",
+        "fields": ["nameOriginal", "historyJa", "family", "originCountries", "abv", "tasteJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-gruit-ale",
+    "nameJa": "グルートエール(香草)",
+    "nameOriginal": "gruit ale",
+    "aliases": ["グルート", "グルートビール"],
+    "kind": "style",
+    "family": null,
+    "originCountries": [],
+    "originJa": null,
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "ホップが広まる前に、薬草や香辛料を混ぜた「グルート」で風味と日持ちをよくしたビール。オランダやベルギーのあたりでは、湿地に生えるヤチヤナギが主な材料で、ノコギリソウやコリアンダーなども混ぜた。町はグルートに税をかけた。14世紀になると、ホップのビールが広まっていった。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Spiced beers」",
+        "url": "https://beer-styles.ebcu.org/spiced-beers/",
+        "fields": ["nameOriginal", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "スローフード協会「Gagel Beer」",
+        "url": "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/gagel-beer/",
+        "fields": ["historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-ukrainian-golden-ale",
+    "nameJa": "ウクライナ・ゴールデンエール",
+    "nameOriginal": "Ukrainian golden ale",
+    "aliases": [],
+    "kind": "style",
+    "family": "ale",
+    "originCountries": ["UA"],
+    "originJa": null,
+    "abv": { "min": 6, "max": 7.5 },
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": "麦芽が中心で、後味にほのかな甘みが長く残る。",
+    "mouthfeelJa": "コクがある。",
+    "historyJa": "ウクライナのクラフトビールから、2009年までに生まれた金色のエール。イギリスのゴールデンエールより強く、ベルギーの強いゴールデンエールより軽い。ホップは控えめで、コリアンダーを少し加えることが多い。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Ukraine」",
+        "url": "https://beer-styles.ebcu.org/ukraine/",
+        "fields": ["nameOriginal", "historyJa", "family", "originCountries", "abv", "tasteJa", "mouthfeelJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-spiced-ale",
+    "nameJa": "スパイスエール",
+    "nameOriginal": "spiced ale",
+    "aliases": ["スパイスビール", "Spiced beer"],
+    "kind": "style",
+    "family": null,
+    "originCountries": [],
+    "originJa": null,
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "香草や香辛料を加えたビール。エルダーの花、コリアンダー、しょうが、唐辛子、バニラなど、材料はさまざま。CAMRAは、加えたものの香りや味が主役になるほどのものを、この仲間に入れている。フランダース地方の醸造所は、ホップが広まったあとも、香辛料を使い続けてきた。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "CAMRA(イギリスのビール愛好者団体)「Flavoured Beer, Herbs / Spices」",
+        "url": "https://learn.camra.org.uk/beer-styles/flavoured-beer-herbs-spices",
+        "fields": ["nameOriginal", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Spiced beers」",
+        "url": "https://beer-styles.ebcu.org/spiced-beers/",
+        "fields": ["nameOriginal", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-chili-beer",
+    "nameJa": "チリビール(唐辛子)",
+    "nameOriginal": "chili beer",
+    "aliases": ["チリビール"],
+    "kind": "style",
+    "family": null,
+    "originCountries": ["US"],
+    "originJa": null,
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "唐辛子を加えたビール。アメリカで始まった、新しい工夫とされる。メキシコのクラフト醸造所が造る、辛みのあるスタウトは「モレ」とも呼ばれる。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Spiced beers」",
+        "url": "https://beer-styles.ebcu.org/spiced-beers/",
+        "fields": ["nameOriginal", "historyJa", "originCountries"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-coffee-beer",
+    "nameJa": "コーヒービール",
+    "nameOriginal": "coffee beer",
+    "aliases": [],
+    "kind": "style",
+    "family": null,
+    "originCountries": [],
+    "originJa": null,
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "コーヒーを加えたビール。挽いた豆のほか、インスタントコーヒーや香料を使う醸造所もある。麦芽をコーヒー豆のように焙煎するだけでも、似た味は出せる。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Coffee, chocolate and dessert beers」",
+        "url": "https://beer-styles.ebcu.org/coffee-and-chocolate-beers/",
+        "fields": ["nameOriginal", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-coffee-stout",
+    "nameJa": "コーヒー・スタウト",
+    "nameOriginal": "coffee stout",
+    "aliases": ["エスプレッソ・スタウト", "ブレックファスト・スタウト", "Espresso stout", "Breakfast stout"],
+    "kind": "style",
+    "family": "ale",
+    "originCountries": [],
+    "originJa": null,
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "コーヒーの風味をつけたスタウト。「エスプレッソ・スタウト」や「ブレックファスト・スタウト」と名のつくものは、ふつう、挽いたコーヒー豆が入っている。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Coffee, chocolate and dessert beers」",
+        "url": "https://beer-styles.ebcu.org/coffee-and-chocolate-beers/",
+        "fields": ["nameOriginal", "historyJa", "family"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-chocolate-beer",
+    "nameJa": "チョコレートビール",
+    "nameOriginal": "chocolate beer",
+    "aliases": [],
+    "kind": "style",
+    "family": null,
+    "originCountries": [],
+    "originJa": null,
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "チョコレートの風味があるビール。ココアを加える造り方と、加えずに、ココアの豆を煎るような機械で麦芽を焙煎して風味を出す造り方がある。スタウトやポーターに多い。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Coffee, chocolate and dessert beers」",
+        "url": "https://beer-styles.ebcu.org/coffee-and-chocolate-beers/",
+        "fields": ["nameOriginal", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-pastry-stout",
+    "nameJa": "ペストリー・スタウト",
+    "nameOriginal": "pastry stout",
+    "aliases": [],
+    "kind": "style",
+    "family": "ale",
+    "originCountries": ["US"],
+    "originJa": null,
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": "乳糖による、とても強い甘み。",
+    "mouthfeelJa": null,
+    "historyJa": "菓子のように甘いスタウト。2016年ごろからアメリカで、ふつうはデザートに使うような材料をあれこれ加えた、強くて甘いスタウトが現れた。甘いスタウトそのものは、イギリスやベルギーに昔からある。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Sweet stouts」",
+        "url": "https://beer-styles.ebcu.org/sweet-stouts/",
+        "fields": ["nameOriginal", "historyJa", "family", "originCountries", "tasteJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-fresh-hop-beer",
+    "nameJa": "フレッシュホップビール",
+    "nameOriginal": "fresh hop beer",
+    "aliases": ["グリーンホップビール", "ウェットホップビール", "Green hop beer"],
+    "kind": "style",
+    "family": null,
+    "originCountries": [],
+    "originJa": null,
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": "みずみずしい味わい。",
+    "mouthfeelJa": null,
+    "historyJa": "乾かす前の、摘みたてのホップで造るビール。ふつうは乾かすときに失われる油の成分が残る。イギリスのケント州では、摘んでから12時間以内に仕込む決まりで、秋に、新しいビールをそろって出す催しがある。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "Produced in Kent(ケント州の食の団体)「Kent Green Hop Beer Fortnight」",
+        "url": "https://www.producedinkent.co.uk/news/kent-green-hop-beer-fortnight-with-breweries-and-pubs-serving-green-hop-beer",
+        "fields": ["nameOriginal", "historyJa", "tasteJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-session-beer",
+    "nameJa": "セッションビール",
+    "nameOriginal": "session beer",
+    "aliases": [],
+    "kind": "style",
+    "family": null,
+    "originCountries": [],
+    "originJa": null,
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "仲間と話しながら、気軽に何杯か飲めるくらいの度数のビール。度数は4.0〜5.5%ほどのものが多い。イギリスやアイルランド、北欧のように酒税の高い国では、2.8%ほどの軽いものも含む。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Session, sampling & sipping beers」",
+        "url": "https://beer-styles.ebcu.org/session-sampling-sipping-strength/",
+        "fields": ["nameOriginal", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-malt-beer",
+    "nameJa": "モルト・ビール(麦芽飲料)",
+    "nameOriginal": "malt beer",
+    "aliases": ["マルツビア", "マルツトルンク", "Malzbier", "Malztrunk"],
+    "kind": "style",
+    "family": null,
+    "originCountries": ["DE"],
+    "originJa": null,
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "水、ホップ、大麦麦芽で造り、ほとんど発酵させない飲み物。ドイツでは2つを区別する。「マルツトルンク」は、とても低い温度で酵母を入れるため、度数は0.5%まで。砂糖を足してもよい。「マルツビア」は1.5%までで、砂糖は足せない。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ドイツ消費者センター「Alkohol in Lebensmitteln」",
+        "url": "https://verbraucherzentrale.de/wissen/lebensmittel/kennzeichnung-und-inhaltsstoffe/alkohol-in-lebensmitteln-worauf-eltern-achten-koennen-59477",
+        "fields": ["nameOriginal", "historyJa", "originCountries"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-craft-beer",
+    "nameJa": "クラフトビール",
+    "nameOriginal": "craft beer",
+    "aliases": ["ビエール・アルティザナル", "bière artisanale"],
+    "kind": "term",
+    "family": null,
+    "originCountries": [],
+    "originJa": null,
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "ひとつの味や造り方を指す言葉ではない。1960年代の終わりに、フランス北部とベルギー南部の小さな醸造所が、大量生産のラガーと区別して「ビエール・アルティザナル」(職人のビール)と呼び始め、のちに、ビールの書き手マイケル・ジャクソンが英語で「クラフト」と訳した。複雑で味の濃いビールを見直す動きは1970年代に始まり、インターネットが広まってから大きく花開いた。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Industrial versus craft」",
+        "url": "https://beer-styles.ebcu.org/industrial-versus-craft/",
+        "fields": ["nameOriginal", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-daisan-no-beer",
+    "nameJa": "第三のビール",
+    "nameOriginal": "第三のビール",
+    "aliases": ["新ジャンル"],
+    "kind": "term",
+    "family": null,
+    "originCountries": ["JP"],
+    "originJa": null,
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "ビールでも発泡酒でもない、ビールに似た味の日本の酒。麦芽を使わず、糖類、ホップ、水と、とうもろこし、えんどうや大豆のたんぱくなどを発酵させる。発泡酒に麦の蒸留酒を加えたものは「第四のビール」とも呼ばれた。酒税の差がこうした商品づくりを左右してきたことなどから、ビールや発泡酒と合わせて、2026年10月に税率がひとつになった。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "酒類総合研究所「ワイン・ビール」(よくある質問)",
+        "url": "https://www.nrib.go.jp/sake/sakefaq03.html",
+        "fields": ["nameOriginal", "historyJa", "originCountries"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "財務省「酒税に関する資料」",
+        "url": "https://www.mof.go.jp/tax_policy/summary/consumption/d08.htm",
+        "fields": ["historyJa", "originCountries"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-gotlandsdricka",
+    "nameJa": "ゴットランズドリッカ",
+    "nameOriginal": "Gotlandsdricka",
+    "aliases": ["ドリッカ", "Drickä"],
+    "kind": "style",
+    "family": "other",
+    "originCountries": ["SE"],
+    "originJa": "ゴットランド島",
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": "煙の香りと苦みがあり、果実やネズの風味もする。",
+    "mouthfeelJa": null,
+    "historyJa": "島の家庭で、少しずつ造られてきた飲み物。大麦、小麦、ライ麦、オーツ麦のうち、手に入るものの麦芽を使い、水か白樺の樹液、ホップ、はちみつか砂糖、ネズの枝を合わせて、木の桶で発酵させる。婚礼や夏の集まり、畑仕事のときに飲む。日持ちがしないので、商品にする試みはうまくいかなかった。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "スローフード協会「Gotlandsdricka」",
+        "url": "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/gotlandsdricka/",
+        "fields": ["nameOriginal", "historyJa", "family", "originCountries", "originJa", "tasteJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Folk beers of the Baltic rim」",
+        "url": "https://beer-styles.ebcu.org/rest-of-europe/",
+        "fields": ["nameOriginal", "historyJa", "originCountries", "originJa", "tasteJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-stjordalsol",
+    "nameJa": "ストヨルダールスウル",
+    "nameOriginal": "Stjørdalsøl",
+    "aliases": [],
+    "kind": "style",
+    "family": "other",
+    "originCountries": ["NO"],
+    "originJa": null,
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "ノルウェーに残る農家のビール(ゴーズウル)のうち、土地の名がついたもののひとつ。その起こりは、穀物を育てる農家すべてに、法律でビール造りを義務づけた時代にさかのぼるとされる。この土地には、麦芽を乾かす「ソインフース」という小屋があり、ほかではほとんど見られない。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Folk beers of the Baltic rim」",
+        "url": "https://beer-styles.ebcu.org/rest-of-europe/",
+        "fields": ["nameOriginal", "historyJa", "family", "originCountries"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ノルウェー科学技術大学の修士論文「Såinnhus i Stjørdal」(2024年)の要旨",
+        "url": "https://hdl.handle.net/11250/3159273",
+        "fields": ["historyJa", "originCountries"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-juleol",
+    "nameJa": "ユーレウル(クリスマスのビール)",
+    "nameOriginal": "juleøl",
+    "aliases": ["ユールエール", "ユーレエル"],
+    "kind": "style",
+    "family": null,
+    "originCountries": ["NO"],
+    "originJa": null,
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "ノルウェーのクリスマスのビール。中世の西部の法律(グラティング法)には、農家の夫婦が同じ量ずつ麦芽を出してビールを造り、クリスマスの夜に、実りと平和への感謝をこめて捧げる決まりがあった。守らないと司教に罰金を払い、3年続けて守らないと、財産を失うことになっていた。昔の農村では、12月21日が、できたビールの味見をする日とされた。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ノルウェーの歴史のサイト(norgeshistorie.no)「Gulatingsloven - om ølbrygging」",
+        "url": "https://www.norgeshistorie.no/kilder/hoymiddelalder/K0901-Gulatingsloven-om-%C3%B8lbrygging.html",
+        "fields": ["historyJa", "originCountries"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ノルウェー民俗博物館「Juleforberedelser i det gamle bondesamfunnet」",
+        "url": "https://norskfolkemuseum.no/juleforberedelser-i-det-gamle-bondesamfunnet",
+        "fields": ["nameOriginal", "historyJa", "originCountries"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-tonoto",
+    "nameJa": "トノト(アイヌの酒)",
+    "nameOriginal": "トノト",
+    "aliases": ["tonoto"],
+    "kind": "style",
+    "family": "other",
+    "originCountries": ["JP"],
+    "originJa": "北海道の、アイヌの人々",
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "アイヌの人々が、秋の実りに感謝する祭りや、祖先を供養する祭りで神にそなえる酒。造るのは女性たちの大事な仕事とされ、火の神に祈りの言葉をささげながら造る。漉したあとに残る酒粕は「シラリ」と呼び、鉢に盛ってそなえる。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "農林水産省 北海道農政事務所「アイヌの伝統料理」",
+        "url": "https://www.maff.go.jp/hokkaido/jigyou_shien/syokubunka/ainu-dentouryouri.html",
+        "fields": ["nameOriginal", "historyJa", "family", "originCountries", "originJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-sikaru",
+    "nameJa": "シカル",
+    "nameOriginal": "sikaru",
+    "aliases": ["シュメールのビール"],
+    "kind": "style",
+    "family": "other",
+    "originCountries": ["IQ"],
+    "originJa": "古代メソポタミア",
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "粘土板に記録が残る、古代メソポタミアのビール。大麦の麦芽と「バッピル」という材料で造り、小麦の仲間のエンマー麦を使うものもあった。ホップはまだ使われていない。「赤」「黒」「甘い黒」などの種類があった。「シカル」は、アッカド語でビールを指す言葉。醸造の女神ニンカシをたたえる詩も残っている。詳しい造り方には、わからないことが多い。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "楔形文字デジタル図書館(CDLI)「Sumerian Beer」(2012年の論文)",
+        "url": "https://cdli.earth/articles/cdlj/2012-2",
+        "fields": ["historyJa", "family", "originCountries", "originJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "CDLI「Messengers from Šuruppak」(2013年の論文)",
+        "url": "https://cdli.earth/articles/cdlj/2013-3",
+        "fields": ["nameOriginal"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-bia-hoi",
+    "nameJa": "ビア・ホイ(ベトナムの生ビール)",
+    "nameOriginal": "bia hơi",
+    "aliases": ["ビア・ホイ", "ビアホイ"],
+    "kind": "term",
+    "family": null,
+    "originCountries": ["VN"],
+    "originJa": "ハノイ",
+    "abv": { "min": 2, "max": 4 },
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "ハノイで親しまれる、軽い生ビール。それを出す店のことも指す。1890年代にフランス人がハノイに国で最初の醸造所を開き、1954年にハノイ醸造所と名を改めた。瓶のビールは高く、運ぶのも難しかったので、生ビールのビア・ホイが考え出された。1970年代は配給券が必要で、人々は長い列を作って買った。1986年に経済の改革が始まると、個人の店が何百軒も生まれた。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ベトナム国家観光局「The rise of Bia Hoi」",
+        "url": "https://vietnamtourism.gov.vn/en/post/14904",
+        "fields": ["nameOriginal", "historyJa", "originCountries", "originJa", "abv"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-australian-sparkling-ale",
+    "nameJa": "オーストラリアン・スパークリングエール",
+    "nameOriginal": "Australian sparkling ale",
+    "aliases": [],
+    "kind": "style",
+    "family": "ale",
+    "originCountries": ["AU"],
+    "originJa": "南オーストラリア州アデレード",
+    "abv": { "min": 5, "max": 6.5 },
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": "なめらかで、炭酸が強い。",
+    "historyJa": "アデレードのクーパーズ醸造所が育てたエール。靴職人だったトーマス・クーパーが、1862年に、妻の実家の作り方でビールを造り始めた。最初のスパークリングエールは、その年の5月6日に仕込んだと記録されている。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "南オーストラリア州歴史ハブ「Coopers Brewery」",
+        "url": "https://sahistoryhub.history.sa.gov.au/organisations/coopers-brewery/",
+        "fields": ["nameOriginal", "historyJa", "originCountries", "originJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "EBCU(欧州のビール消費者団体)「Rest of the world」",
+        "url": "https://beer-styles.ebcu.org/rest-of-the-world/",
+        "fields": ["nameOriginal", "historyJa", "family", "originCountries", "originJa", "abv", "mouthfeelJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-ossetian-beer",
+    "nameJa": "オセチアのビール",
+    "nameOriginal": "Ossetian beer",
+    "aliases": ["ベガニ", "бæгæны"],
+    "kind": "style",
+    "family": "other",
+    "originCountries": ["RU"],
+    "originJa": "北オセチアなど、カフカス地方のオセット人",
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "カフカス地方のオセット人が、祈りや祝いの席に欠かさない酒。生まれたときからとむらいまで、どの儀式にもビールの杯が出てくる。同じ杯で飲んで、義兄弟のちぎりや、争いの仲直りをした。山の大麦を芽吹かせて乾かし、粗くひいて、大きな銅の釜で仕込む。干し草を敷いたかごで漉す。昔は村ごとに、大麦を持ち寄って祭りのビールを造った。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "北オセチア人文社会研究所「Алания от А до Я. Бæгæны」",
+        "url": "https://soigsi.com/index.php/proekty/alaniya-ot-a-do-ya/636-alaniya-ot-a-do-ya-b-g-ny",
+        "fields": ["nameOriginal", "historyJa", "family", "originCountries", "originJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-caves",
+    "nameJa": "カーヴェス",
+    "nameOriginal": "Caves",
+    "aliases": ["Lierse Caves"],
+    "kind": "style",
+    "family": "ale",
+    "originCountries": ["BE"],
+    "originJa": "アントウェルペン州の町、リール",
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": "甘みと酸味がある。",
+    "mouthfeelJa": null,
+    "historyJa": "リールの町の記録に、1688年に初めて出てくるビール。18世紀には、この地方の大事なビールのひとつだった。昔は、町で飲む黄色いものと、ヘントのほうへ売る淡いものがあり、オーツ麦も使った。いちど絶えたが、町の同好会が1976年に復活させた。今のものは大麦と小麦で造る琥珀色のビールで、色も度数も昔とは違う。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ヘーレン・ファン・リール同好会「Caves」",
+        "url": "https://florentvanhoutte.wixsite.com/gilde/caves",
+        "fields": ["nameOriginal", "historyJa", "family", "originCountries", "originJa", "tasteJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "リールの地域ニュース「Creatief met Caves」",
+        "url": "http://lieractueel.be/articles6/WK1/WK1ART10.html",
+        "fields": ["nameOriginal", "historyJa", "originCountries", "originJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "style-small-beer",
+    "nameJa": "スモール・ビール(テーブルビール)",
+    "nameOriginal": "small beer",
+    "aliases": ["スモールビール", "テーブルビール", "Table beer"],
+    "kind": "style",
+    "family": null,
+    "originCountries": ["GB"],
+    "originJa": null,
+    "abv": null,
+    "ibu": null,
+    "color": null,
+    "aromaJa": null,
+    "tasteJa": null,
+    "mouthfeelJa": null,
+    "historyJa": "水の代わりに毎日飲んだ、度数の低いビール。「テーブルビール」や「朝食のビール」とも呼ばれた。水が安全でなかった中世のイギリスでは、子どもも飲んでいたと記録されている。18世紀には、力仕事をする人が一日に1ガロン(約4.5リットル)を超えて飲んだという。1950年代にはすたれたが、近年は2.8%より軽いビールを造る会社も出てきた。",
+    "pairingJa": [],
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "CAMRA ロンドン「Matters of Taste - Small Beer, Big Flavour!」",
+        "url": "https://londondrinker.camra.org.uk/wordpress/index.php/2019/09/18/matters-of-taste-small-beer-big-flavour/",
+        "fields": ["nameOriginal", "historyJa", "originCountries"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
   }
 ]

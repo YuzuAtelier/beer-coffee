@@ -1,0 +1,46 @@
+[
+  {
+    "id": "brewery-ie-wicklow-wolf",
+    "nameJa": "ウィックロウ・ウルフ醸造所",
+    "nameOriginal": "Wicklow Wolf Brewery",
+    "aliases": [],
+    "country": "IE",
+    "regionJa": "東部ウィックロウ県のニュータウンマウントケネディ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": "https://wicklowwolf.com/",
+    "descriptionJa": "ホップ畑とバーを併せ持つ醸造所。はじめはブレイという町にあり、2019年の終わりに今の建物へ移った。定番の「アルファ・パック」のほかに、少量だけ造る「絶滅危惧種」というシリーズを続けている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ウィックロウ・ウルフの公式サイト「Brewery」",
+        "url": "https://wicklowwolf.com/brewery/",
+        "fields": ["nameOriginal", "country", "regionJa", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ウィックロウ・ウルフの公式サイト「Endangered Species」",
+        "url": "https://wicklowwolf.com/beers/endangered-species/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ウィックロウ・ウルフの公式サイト「Extinct Beers」",
+        "url": "https://wicklowwolf.com/beers/extinct-beers/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ウィックロウ・ウルフの公式サイト「Alpha Pack」",
+        "url": "https://wicklowwolf.com/beers/alpha-pack/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

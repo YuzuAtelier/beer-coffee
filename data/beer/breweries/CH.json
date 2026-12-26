@@ -1,0 +1,101 @@
+[
+  {
+    "id": "brewery-ch-turbinenbraeu",
+    "nameJa": "トゥルビネンブロイ",
+    "nameOriginal": "Turbinenbräu",
+    "aliases": [],
+    "country": "CH",
+    "regionJa": "スイス最大の都市チューリヒ",
+    "type": "craft",
+    "foundedYear": 1997,
+    "officialUrl": "https://www.turbinenbraeu.ch/",
+    "descriptionJa": "1997年から、チューリヒの街のためにビールを造っている醸造所。加熱処理をせず、造りたてを届けることを大切にしている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "トゥルビネンブロイの公式サイト「トップページ」",
+        "url": "https://www.turbinenbraeu.ch/",
+        "fields": ["nameOriginal", "country", "regionJa", "type", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-ch-burgdorfer",
+    "nameJa": "ブルクドルファー醸造所",
+    "nameOriginal": "Burgdorfer Gasthausbrauerei",
+    "aliases": ["Burgdorfer Bier"],
+    "country": "CH",
+    "regionJa": "首都ベルンに近い町ブルクドルフ",
+    "type": "craft",
+    "foundedYear": null,
+    "officialUrl": "https://burgdorferbier.ch/",
+    "descriptionJa": "株式の形で、多くの人に支えられている町の醸造所。一部を公開していて、見学の案内のほか、店の開いている時間にも中をのぞける。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ブルクドルファー醸造所の公式サイト「Brauereibesuch」",
+        "url": "https://burgdorferbier.ch/brauereibesuch/",
+        "fields": ["nameOriginal", "country", "regionJa", "type", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-ch-docteur-gabs",
+    "nameJa": "ドクトゥール・ガブス",
+    "nameOriginal": "Docteur Gab's",
+    "aliases": ["Dr. Gab's"],
+    "country": "CH",
+    "regionJa": "スイス西部、レマン湖に近いピュイドゥー",
+    "type": "craft",
+    "foundedYear": 2001,
+    "officialUrl": "https://www.docteurgabs.ch/fr/",
+    "descriptionJa": "16歳でビール造りの道具をもらったガブリエルが、友人2人と2001年に始めた醸造所。最初は親の家の台所で、1回に20リットルずつ造っていた。2010年に本業とし、2018年に今の場所へ移った。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ドクトゥール・ガブスの公式サイト「Histoire」",
+        "url": "https://www.docteurgabs.ch/fr/la-brasserie/histoire/",
+        "fields": ["nameOriginal", "country", "regionJa", "type", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-ch-unser-bier",
+    "nameJa": "ウンザー・ビア",
+    "nameOriginal": "Unser Bier",
+    "aliases": [],
+    "country": "CH",
+    "regionJa": "バーゼルとリースタール",
+    "type": "craft",
+    "foundedYear": 1997,
+    "officialUrl": "https://www.unserbier.ch/",
+    "descriptionJa": "「わたしたちのビール」という名前の、バーゼルの醸造所。1996年に、仲間がスパゲッティの鍋でビールを造ったのが始まり。1997年に110人が株主になって会社を作り、翌年に醸造所を開いた。いまの株主は1万人を超える。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ウンザー・ビアの公式サイト「Geschichte」",
+        "url": "https://www.unserbier.ch/ueber-uns/geschichte",
+        "fields": ["nameOriginal", "country", "regionJa", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ウンザー・ビアの公式サイト「Impressum」",
+        "url": "https://www.unserbier.ch/impressum",
+        "fields": ["country", "type"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

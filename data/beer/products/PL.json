@@ -1,0 +1,255 @@
+[
+  {
+    "id": "beer-pl-kazimierz-orange",
+    "nameJa": "カジミェシュ オレンジ",
+    "nameOriginal": "Kazimierz Orange",
+    "aliases": [],
+    "breweryId": "brewery-pl-kazimierz",
+    "styleId": "style-pale-ale",
+    "abv": { "value": 5.9, "market": "PL", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "王様が気に入って自分の名を付けた、という冗談をそえた看板のペールエール。アメリカのホップをたっぷり使い、果物の香りがして、後味は乾いている。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "カジミェシュ醸造所の公式サイト「Kazimierz Orange」",
+        "url": "https://browarkazimierz.pl/katalog-piw/piwa-w-stalej-ofercie/9-kazimierz-orange",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-pl-kazimierz-ale-dzwiedz",
+    "nameJa": "カジミェシュ アレ・ジヴィェチ",
+    "nameOriginal": "Ale dźwiedź",
+    "aliases": [],
+    "breweryId": "brewery-pl-kazimierz",
+    "styleId": "style-black-ipa",
+    "abv": { "value": 6, "market": "PL", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "茶色がかった黒いIPA。軽い焦げの香りとチョコレートの風味を、アメリカのホップの強い苦味がおおう。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "カジミェシュ醸造所の公式サイト「Ale dźwiedź」",
+        "url": "https://browarkazimierz.pl/katalog-piw/piwa-w-stalej-ofercie/7-ale-dzwiedz",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-pl-kazimierz-pilsiwko",
+    "nameJa": "カジミェシュ ピルシフコ",
+    "nameOriginal": "Pilsiwko",
+    "aliases": [],
+    "breweryId": "brewery-pl-kazimierz",
+    "styleId": "style-pilsner",
+    "abv": { "value": 4.4, "market": "PL", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "2種類のドイツのホップを使う、ドイツの型のピルス。とても淡い色で、麦芽の味に上品な苦味が合わさる。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "カジミェシュ醸造所の公式サイト「Pilsiwko」",
+        "url": "https://browarkazimierz.pl/katalog-piw/piwa-w-stalej-ofercie/16-pilsiwko",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-pl-kazimierz-normalne-piwo",
+    "nameJa": "カジミェシュ ノルマルネ・ピヴォ",
+    "nameOriginal": "Normalne Piwo",
+    "aliases": [],
+    "breweryId": "brewery-pl-kazimierz",
+    "styleId": "style-pale-lager",
+    "abv": { "value": 4.9, "market": "PL", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "名前は「ふつうのビール」。凝った名前や説明を付けずに出した、いつでも飲めるラガー。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "カジミェシュ醸造所の公式サイト「Normalne Piwo」",
+        "url": "https://browarkazimierz.pl/katalog-piw/piwa-w-stalej-ofercie/15-normalne-piwo",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-pl-kazimierz-spichlerz-europy",
+    "nameJa": "カジミェシュ スピフレシュ・エウロピ",
+    "nameOriginal": "Spichlerz Europy",
+    "aliases": [],
+    "breweryId": "brewery-pl-kazimierz",
+    "styleId": "style-wheat-beer",
+    "abv": { "value": 5, "market": "PL", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "「ヨーロッパの穀物倉」という名の小麦のビール。16世紀のポーランドが、小麦の産地としてそう呼ばれていたことにちなむ。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "カジミェシュ醸造所の公式サイト「Spichlerz Europy」",
+        "url": "https://browarkazimierz.pl/katalog-piw/piwa-w-stalej-ofercie/17-spichlerz-europy",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-pl-kazimierz-stout-this-oat",
+    "nameJa": "カジミェシュ スタウト・ディス・オート",
+    "nameOriginal": "Stout This OAT",
+    "aliases": [],
+    "breweryId": "brewery-pl-kazimierz",
+    "styleId": "style-oatmeal-stout",
+    "abv": { "value": 4.5, "market": "PL", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "オーツ麦をたくさん使う、アメリカ風のスタウト。焙煎した麦芽と、苦味を出すホップも多めに入れる。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "カジミェシュ醸造所の公式サイト「Stout This OAT」",
+        "url": "https://browarkazimierz.pl/katalog-piw/piwa-w-stalej-ofercie/18-stout-this-oat",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-pl-kazimierz-kwasimierz",
+    "nameJa": "カジミェシュ クファシミェシュ",
+    "nameOriginal": "Kwasimierz",
+    "aliases": [],
+    "breweryId": "brewery-pl-kazimierz",
+    "styleId": "style-fruit-beer",
+    "abv": { "value": 3.8, "market": "PL", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "パッションフルーツと乳酸ですっぱくした、淡い色のビール。名前は「すっぱい」と醸造所の名を合わせたもの。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "カジミェシュ醸造所の公式サイト「Kwasimierz」",
+        "url": "https://browarkazimierz.pl/katalog-piw/piwa-w-stalej-ofercie/10-kwasimierz",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-pl-kazimierz-mangol",
+    "nameJa": "カジミェシュ マンゴウ",
+    "nameOriginal": "Mangoł",
+    "aliases": [],
+    "breweryId": "brewery-pl-kazimierz",
+    "styleId": "style-fruit-beer",
+    "abv": { "value": 4.2, "market": "PL", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "乳糖を加えたペールエールに、マンゴーを120キロ以上入れたビール。名前は、クラクフの祭りに出る名物の騎手「ライコニク」の話にかけている。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "カジミェシュ醸造所の公式サイト「Mangoł」",
+        "url": "https://browarkazimierz.pl/katalog-piw/piwa-w-stalej-ofercie/13-mangol",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-pl-kazimierz-latajacy-jelen",
+    "nameJa": "カジミェシュ ラタヨンツィ・イェレン",
+    "nameOriginal": "Latający Jeleń",
+    "aliases": [],
+    "breweryId": "brewery-pl-kazimierz",
+    "styleId": null,
+    "abv": { "value": 9.5, "market": "PL", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "「空飛ぶ鹿」という、1627年のオリヴァの海戦でスウェーデンに勝ったポーランドの軍艦の名を付けた、度数9.5%の強いビール。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "カジミェシュ醸造所の公式サイト「Latający Jeleń」",
+        "url": "https://browarkazimierz.pl/katalog-piw/piwa-w-stalej-ofercie/11-latajacy-jelen",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-pl-kazimierz-ela",
+    "nameJa": "カジミェシュ エラ・アンダー・マイ・アンブレラ",
+    "nameOriginal": "Ela Under My Umbrella",
+    "aliases": [],
+    "breweryId": "brewery-pl-kazimierz",
+    "styleId": null,
+    "abv": { "value": 5, "market": "PL", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ミルクティーを手本にしたビール。オーツ麦と乳糖をたくさん使い、最後にアールグレイをもとにした茶葉を加える。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "カジミェシュ醸造所の公式サイト「Ela Under My Umbrella」",
+        "url": "https://browarkazimierz.pl/katalog-piw/piwa-w-stalej-ofercie/8-ela-under-my-umbrella",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-pl-kazimierz-babcia-rozia",
+    "nameJa": "カジミェシュ バプチャ・ルジャ",
+    "nameOriginal": "Babcia Rózia",
+    "aliases": [],
+    "breweryId": "brewery-pl-kazimierz",
+    "styleId": null,
+    "abv": { "value": 6, "market": "PL", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "名前は「ルジャおばあちゃん」。ばらと桃を使ったエールで、造り手の祖母にささげている。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "カジミェシュ醸造所の公式サイト「Babcia Rózia」",
+        "url": "https://browarkazimierz.pl/katalog-piw/piwa-w-stalej-ofercie/58-babcia-rozia",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

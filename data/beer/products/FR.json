@@ -1,0 +1,396 @@
+[
+  {
+    "id": "beer-fr-page-24-blonde",
+    "nameJa": "パージュ24 ブロンド・イルデガルド",
+    "nameOriginal": "Blonde Hildegarde",
+    "aliases": [],
+    "breweryId": "brewery-fr-page-24",
+    "styleId": null,
+    "abv": { "value": 6.9, "market": "FR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "「ビエール・ド・ギャルド」という、北フランスの寝かせて造るビールの型。大会でいくつもの賞を取っている看板のビール。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "パージュ24の公式サイト「Les permanentes」",
+        "url": "https://www.page24.fr/categorie-produit/les-permanentes/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-fr-page-24-ambree",
+    "nameJa": "パージュ24 アンブレ・イルデガルド",
+    "nameOriginal": "Ambrée Hildegarde",
+    "aliases": [],
+    "breweryId": "brewery-fr-page-24",
+    "styleId": null,
+    "abv": { "value": 6.9, "market": "FR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "「ブロンド」と同じビエール・ド・ギャルドで、琥珀色のもの。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "パージュ24の公式サイト「Les permanentes」",
+        "url": "https://www.page24.fr/categorie-produit/les-permanentes/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-fr-page-24-triple",
+    "nameJa": "パージュ24 トリプル・イルデガルド",
+    "nameOriginal": "Triple Hildegarde",
+    "aliases": [],
+    "breweryId": "brewery-fr-page-24",
+    "styleId": "style-tripel",
+    "abv": { "value": 7.9, "market": "FR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ベルギーの「トリペル」の型。度数は7.9%。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "パージュ24の公式サイト「Les permanentes」",
+        "url": "https://www.page24.fr/categorie-produit/les-permanentes/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-fr-page-24-ipa",
+    "nameJa": "パージュ24 IPAイルデガルド",
+    "nameOriginal": "IPA Hildegarde",
+    "aliases": [],
+    "breweryId": "brewery-fr-page-24",
+    "styleId": "style-india-pale-ale",
+    "abv": { "value": 6.4, "market": "FR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "定番の中で、ホップを主役にしたIPA。度数は6.4%。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "パージュ24の公式サイト「Les permanentes」",
+        "url": "https://www.page24.fr/categorie-produit/les-permanentes/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-fr-page-24-quadruple",
+    "nameJa": "パージュ24 クアドルプル・イルデガルド",
+    "nameOriginal": "Quadruple Hildegarde",
+    "aliases": [],
+    "breweryId": "brewery-fr-page-24",
+    "styleId": null,
+    "abv": { "value": 9, "market": "FR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "「トリプル」より強い、度数9%の定番。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "パージュ24の公式サイト「Les permanentes」",
+        "url": "https://www.page24.fr/categorie-produit/les-permanentes/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-fr-page-24-blanche",
+    "nameJa": "パージュ24 ブランシュ・イルデガルド",
+    "nameOriginal": "Blanche Hildegarde",
+    "aliases": [],
+    "breweryId": "brewery-fr-page-24",
+    "styleId": "style-witbier",
+    "abv": { "value": 4.9, "market": "FR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "小麦に、コリアンダーとオレンジの皮を加えた白いビール。レモンのような味があり、苦味は弱く、最後は少しすっぱい。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "パージュ24の公式サイト「Les permanentes」",
+        "url": "https://www.page24.fr/categorie-produit/les-permanentes/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "パージュ24の公式サイト「Blanche Hildegarde」",
+        "url": "https://www.page24.fr/produit/biere-blanche-page-24/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-fr-page-24-brune",
+    "nameJa": "パージュ24 ブリュヌ・イルデガルド",
+    "nameOriginal": "Brune Hildegarde",
+    "aliases": [],
+    "breweryId": "brewery-fr-page-24",
+    "styleId": "style-dubbel",
+    "abv": { "value": 7.9, "market": "FR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "濃い茶色で、ベージュの泡が立つビール。チョコレートと焙煎した麦芽の香りに、黒い果物のような味が重なる。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "パージュ24の公式サイト「Les permanentes」",
+        "url": "https://www.page24.fr/categorie-produit/les-permanentes/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "パージュ24の公式サイト「Brune Hildegarde」",
+        "url": "https://www.page24.fr/produit/biere-brune-33-cl-page-24/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-fr-page-24-rouge",
+    "nameJa": "パージュ24 ルージュ・イルデガルド",
+    "nameOriginal": "Rouge Hildegarde",
+    "aliases": [],
+    "breweryId": "brewery-fr-page-24",
+    "styleId": "style-fruit-beer",
+    "abv": { "value": 7.9, "market": "FR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "赤い果物を使った、度数7.9%のビール。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "パージュ24の公式サイト「Les permanentes」",
+        "url": "https://www.page24.fr/categorie-produit/les-permanentes/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-fr-page-24-hellfest-triple",
+    "nameJa": "パージュ24 ヘルフェスト・トリプル",
+    "nameOriginal": "La Hellfest Triple",
+    "aliases": [],
+    "breweryId": "brewery-fr-page-24",
+    "styleId": "style-tripel",
+    "abv": { "value": 7.9, "market": "FR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "燃えるような銅色のトリプル。穀物の香りがはっきりし、果物と香辛料のような風味もある。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "パージュ24の公式サイト「Les permanentes」",
+        "url": "https://www.page24.fr/categorie-produit/les-permanentes/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "パージュ24の公式サイト「La Hellfest Triple」",
+        "url": "https://www.page24.fr/produit/biere-hellfest-triple/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-fr-page-24-fiere-blonde",
+    "nameJa": "ラ・フィエール ブロンド",
+    "nameOriginal": "La Fière Blonde",
+    "aliases": [],
+    "breweryId": "brewery-fr-page-24",
+    "styleId": null,
+    "abv": { "value": 6.5, "market": "FR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "「誇り高い」という名のシリーズの、金色のビール。2025年の「ワールド・ビア・アワーズ」で銅賞を取った。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "パージュ24の公式サイト「La Fière」",
+        "url": "https://www.page24.fr/categorie-produit/la-fiere/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "パージュ24の公式サイト「トップページ」",
+        "url": "https://www.page24.fr/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-fr-page-24-fiere-ipa",
+    "nameJa": "ラ・フィエール IPA",
+    "nameOriginal": "La Fière IPA",
+    "aliases": [],
+    "breweryId": "brewery-fr-page-24",
+    "styleId": "style-india-pale-ale",
+    "abv": { "value": 6.2, "market": "FR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "「ラ・フィエール」のシリーズのIPA。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "パージュ24の公式サイト「La Fière」",
+        "url": "https://www.page24.fr/categorie-produit/la-fiere/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-fr-page-24-fiere-triple",
+    "nameJa": "ラ・フィエール トリプル",
+    "nameOriginal": "La Fière Triple",
+    "aliases": [],
+    "breweryId": "brewery-fr-page-24",
+    "styleId": "style-tripel",
+    "abv": { "value": 9, "market": "FR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "「ラ・フィエール」のシリーズでいちばん強い、度数9%のトリプル。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "パージュ24の公式サイト「La Fière」",
+        "url": "https://www.page24.fr/categorie-produit/la-fiere/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-fr-page-24-printemps",
+    "nameJa": "パージュ24 春のビール",
+    "nameOriginal": "Bière de Printemps",
+    "aliases": [],
+    "breweryId": "brewery-fr-page-24",
+    "styleId": null,
+    "abv": { "value": 6, "market": "FR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "春に出す、オレンジがかった金色のビール。甘いパンやカラメルのような麦芽の味に、りんごや洋なし、蜂蜜を思わせる風味がある。",
+    "availability": "seasonal",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "パージュ24の公式サイト「Les Éphémères」",
+        "url": "https://www.page24.fr/categorie-produit/les-ephemeres/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "パージュ24の公式サイト「Bière de Printemps」",
+        "url": "https://www.page24.fr/produit/biere-de-printemps/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-fr-page-24-barley-w",
+    "nameJa": "パージュ24 バーレーW",
+    "nameOriginal": "Barley W",
+    "aliases": [],
+    "breweryId": "brewery-fr-page-24",
+    "styleId": "style-barley-wine",
+    "abv": { "value": 10.9, "market": "FR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "期間を限って出す、度数10.9%の強いビール。2025年の「ワールド・ビア・アワーズ」で、色の淡いバーレーワインの世界一に選ばれた。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "パージュ24の公式サイト「Les Éphémères」",
+        "url": "https://www.page24.fr/categorie-produit/les-ephemeres/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "パージュ24の公式サイト「トップページ」",
+        "url": "https://www.page24.fr/",
+        "fields": ["styleId", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-fr-page-24-imperial-russian-stout",
+    "nameJa": "パージュ24 インペリアル・ロシアン・スタウト",
+    "nameOriginal": "Imperial Russian Stout",
+    "aliases": [],
+    "breweryId": "brewery-fr-page-24",
+    "styleId": "style-imperial-stout",
+    "abv": { "value": 9.5, "market": "FR", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "期間を限って出す、香りの強い濃いスタウト。2025年の「ワールド・ビア・アワーズ」で金賞を取り、この型のフランスの1位になった。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "パージュ24の公式サイト「Les Éphémères」",
+        "url": "https://www.page24.fr/categorie-produit/les-ephemeres/",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "パージュ24の公式サイト「トップページ」",
+        "url": "https://www.page24.fr/",
+        "fields": ["styleId", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  }
+]

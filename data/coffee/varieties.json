@@ -4938,5 +4938,1643 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "variety-acaia-cerrado-mg-1474",
+    "nameJa": "アカイア・セラードMG 1474",
+    "nameOriginal": "Acaiá Cerrado MG 1474",
+    "aliases": ["Acaiá Cerrado"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-mundo-novo"],
+    "lineageJa": "ムンド・ノーヴォの中から選び出した。",
+    "originCountries": ["BR"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "遺伝子を調べる目印では、ムンド・ノーヴォと区別がつかない。ただし木の姿は違い、上の方が筒のように細くまとまる。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ブラジルのアラビカ種を見分ける目印」の論文(Genetics and Molecular Biology、2010年)",
+        "url": "https://doi.org/10.1590/s1415-47572010005000055",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-acaia-iac-474-19",
+    "nameJa": "アカイアIAC 474-19",
+    "nameOriginal": "Acaiá IAC 474-19",
+    "aliases": ["Acaiá"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-mundo-novo"],
+    "lineageJa": "ムンド・ノーヴォから生まれた。",
+    "originCountries": ["BR"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "植える間隔を変えて比べた試験では、間を詰めて植えるほど、畑全体のとれ高が増え、木1本あたりのとれ高は減った。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「植える密度とコーヒーの収穫」の論文(Scientia Agricola、2010年)の要旨",
+        "url": "https://doi.org/10.1590/S0103-90162010000600015",
+        "fields": ["nameOriginal", "speciesId", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「ブラジルのスペシャルティコーヒーの生産と取引」の論文(Scientific Reports、2025年)",
+        "url": "https://doi.org/10.1038/s41598-025-26620-x",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-ibairi-iac-4761",
+    "nameJa": "イバイリIAC 4761",
+    "nameOriginal": "Ibairi IAC 4761",
+    "aliases": ["Ibairi"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-bourbon"],
+    "lineageJa": "ブルボンの系統から生まれた。",
+    "originCountries": ["BR"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "ブラジルに登録された品種の中では、とれる量は少なめ。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ブラジルのスペシャルティコーヒーの生産と取引」の論文(Scientific Reports、2025年)",
+        "url": "https://doi.org/10.1038/s41598-025-26620-x",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-catucaiam",
+    "nameJa": "カトゥカイアン",
+    "nameOriginal": "Catucaiam",
+    "aliases": ["Catucaiam 24137"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": "カネフォラ種の血が少し入ったアラビカ種。",
+    "originCountries": ["BR"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "「カトゥカイアン24137」は、2019年から2022年にかけて、ブラジルのとくに質の高いアラビカ種の中に名前が挙がった。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ブラジルのスペシャルティコーヒーの生産と取引」の論文(Scientific Reports、2025年)",
+        "url": "https://doi.org/10.1038/s41598-025-26620-x",
+        "fields": ["nameOriginal", "speciesId", "lineageJa", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-mgs-catucai-pioneira",
+    "nameJa": "MGSカトゥカイ・ピオネイラ",
+    "nameOriginal": "MGS Catucaí Pioneira",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["BR"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "さび病に強い。水をまいて育てたセラードの試験では、よくとれて、豆の大きさもそろっていた。発酵に使う酵母を変えると、香りや味が変わることも調べられている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「水をまいて育てる新しい品種の試験」の論文(Bioscience Journal、2025年)の要旨",
+        "url": "https://doi.org/10.14393/BJ-v41n0a2025-72534",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「4つの品種と酵母の発酵」の論文(Foods、2025年)の要旨",
+        "url": "https://doi.org/10.3390/foods14010111",
+        "fields": ["nameOriginal", "speciesId", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-emcapa-8111",
+    "nameJa": "EMCAPA 8111",
+    "nameOriginal": "EMCAPA 8111",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": "267本の母の木から選んだ、いくつかのクローン(同じ木から増やした株)をまとめた品種。",
+    "originCountries": ["BR"],
+    "originJa": "エスピリトサント州の研究機関が、同じ州の畑のために選んだ。",
+    "flavorJa": null,
+    "historyJa": "同じ州で初めて発表された、コニロンのクローン品種3つのうちのひとつ。実が早く熟す。試験では、比べた標準の木より最大で33%多くとれた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「エスピリトサント州のコニロンのクローン品種」の論文(Pesquisa Agropecuária Brasileira、2001年)の要旨",
+        "url": "https://doi.org/10.1590/S0100-204X2001000500006",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "lineageJa", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-emcapa-8121",
+    "nameJa": "EMCAPA 8121",
+    "nameOriginal": "EMCAPA 8121",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": "267本の母の木から選んだ、いくつかのクローン(同じ木から増やした株)をまとめた品種。",
+    "originCountries": ["BR"],
+    "originJa": "エスピリトサント州の研究機関が、同じ州の畑のために選んだ。",
+    "flavorJa": null,
+    "historyJa": "同じ州で初めて発表された、コニロンのクローン品種3つのうちのひとつ。実の熟す時期は、3つの中で中くらい。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「エスピリトサント州のコニロンのクローン品種」の論文(Pesquisa Agropecuária Brasileira、2001年)の要旨",
+        "url": "https://doi.org/10.1590/S0100-204X2001000500006",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "lineageJa", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-emcapa-8131",
+    "nameJa": "EMCAPA 8131",
+    "nameOriginal": "EMCAPA 8131",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": "267本の母の木から選んだ、いくつかのクローン(同じ木から増やした株)をまとめた品種。",
+    "originCountries": ["BR"],
+    "originJa": "エスピリトサント州の研究機関が、同じ州の畑のために選んだ。",
+    "flavorJa": null,
+    "historyJa": "同じ州で初めて発表された、コニロンのクローン品種3つのうちのひとつ。3つの中ではいちばん遅く熟すので、ほかの2つと組み合わせると、収穫の時期を分けられる。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「エスピリトサント州のコニロンのクローン品種」の論文(Pesquisa Agropecuária Brasileira、2001年)の要旨",
+        "url": "https://doi.org/10.1590/S0100-204X2001000500006",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "lineageJa", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-emcapa-8141-robustao-capixaba",
+    "nameJa": "EMCAPA 8141ロブスタン・カピシャバ",
+    "nameOriginal": "EMCAPA 8141 Robustão Capixaba",
+    "aliases": ["Robustão Capixaba"],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["BR"],
+    "originJa": "エスピリトサント州の研究機関が発表した。",
+    "flavorJa": null,
+    "historyJa": "アラビカ種をつぐ台木(根の側の木)としても試された。組み合わせによって、アラビカ種の育ちが良くなることも、収穫が減ることもあった。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「台木とアラビカ種の苗の育ち」の論文(Ciência Rural、2005年)の要旨",
+        "url": "https://doi.org/10.1590/S0103-84782005000300012",
+        "fields": ["nameOriginal", "speciesId", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-es8152-conquista",
+    "nameJa": "ES8152コンキスタ",
+    "nameOriginal": "ES8152 Conquista",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["BR"],
+    "originJa": "エスピリトサント州の研究機関(Incaper)が発表した。",
+    "flavorJa": null,
+    "historyJa": null,
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-brs-ouro-preto",
+    "nameJa": "BRSオウロ・プレト",
+    "nameOriginal": "BRS Ouro Preto",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": "いくつかのクローンをまとめた品種。",
+    "originCountries": ["BR"],
+    "originJa": "ブラジルの農業研究公社(Embrapa)が発表した。",
+    "flavorJa": null,
+    "historyJa": "アマゾナス州では、2026年の時点で、発表されたただひとつのカネフォラ種の品種だった。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「アマゾナス州のロブスタの試験」の論文(Crop Breeding and Applied Biotechnology、2026年)の要旨",
+        "url": "https://periodicos.ufv.br/CBAB/article/view/24178",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "historyJa", "lineageJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-brs-1216",
+    "nameJa": "BRS 1216",
+    "nameOriginal": "BRS 1216",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["BR"],
+    "originJa": "ブラジルの農業研究公社(Embrapa)が発表した。",
+    "flavorJa": null,
+    "historyJa": "摘んだ実の重さのうち、豆になる割合が高い。アマゾナス州の試験では、土や手入れの条件が良い畑で、とくによくとれた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「アマゾンのロブスタの実と豆の割合」の論文(Agronomy、2022年)の要旨",
+        "url": "https://doi.org/10.3390/agronomy12112874",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「アマゾナス州のロブスタの試験」の論文(Crop Breeding and Applied Biotechnology、2026年)の要旨",
+        "url": "https://periodicos.ufv.br/CBAB/article/view/24178",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-brs-2299",
+    "nameJa": "BRS 2299",
+    "nameOriginal": "BRS 2299",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["BR"],
+    "originJa": "ブラジルの農業研究公社(Embrapa)が発表した。",
+    "flavorJa": null,
+    "historyJa": "アマゾナス州の3つの町で比べた試験では、場所を選ばず安定してとれた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「アマゾナス州のロブスタの試験」の論文(Crop Breeding and Applied Biotechnology、2026年)の要旨",
+        "url": "https://periodicos.ufv.br/CBAB/article/view/24178",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-brs-2314",
+    "nameJa": "BRS 2314",
+    "nameOriginal": "BRS 2314",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["BR"],
+    "originJa": "ブラジルの農業研究公社(Embrapa)が発表した。",
+    "flavorJa": null,
+    "historyJa": "西アマゾンの試験では、摘んだ実の重さのうち、豆になる割合が低いほうだった。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「アマゾンのロブスタの実と豆の割合」の論文(Agronomy、2022年)の要旨",
+        "url": "https://doi.org/10.3390/agronomy12112874",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-brs-2357",
+    "nameJa": "BRS 2357",
+    "nameOriginal": "BRS 2357",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["BR"],
+    "originJa": "ブラジルの農業研究公社(Embrapa)が発表した。",
+    "flavorJa": null,
+    "historyJa": "アマゾナス州の3つの町で比べた試験では、場所を選ばず安定してとれた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「アマゾナス州のロブスタの試験」の論文(Crop Breeding and Applied Biotechnology、2026年)の要旨",
+        "url": "https://periodicos.ufv.br/CBAB/article/view/24178",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-brs-3193",
+    "nameJa": "BRS 3193",
+    "nameOriginal": "BRS 3193",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["BR"],
+    "originJa": "ブラジルの農業研究公社(Embrapa)が発表した。",
+    "flavorJa": null,
+    "historyJa": "西アマゾンで、摘んだ実からとれる豆の割合を調べる試験に使われた。水をまく畑とまかない畑の両方で比べられた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「アマゾンのロブスタの実と豆の割合」の論文(Agronomy、2022年)の要旨",
+        "url": "https://doi.org/10.3390/agronomy12112874",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-brs-3210",
+    "nameJa": "BRS 3210",
+    "nameOriginal": "BRS 3210",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["BR"],
+    "originJa": "ブラジルの農業研究公社(Embrapa)が発表した。",
+    "flavorJa": null,
+    "historyJa": "西アマゾンで、摘んだ実からとれる豆の割合を調べる試験に使われた。水をまく畑とまかない畑の両方で比べられた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「アマゾンのロブスタの実と豆の割合」の論文(Agronomy、2022年)の要旨",
+        "url": "https://doi.org/10.3390/agronomy12112874",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-brs-3220",
+    "nameJa": "BRS 3220",
+    "nameOriginal": "BRS 3220",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["BR"],
+    "originJa": "ブラジルの農業研究公社(Embrapa)が発表した。",
+    "flavorJa": null,
+    "historyJa": "摘んだ実の重さのうち、豆になる割合が高い品種のひとつ。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「アマゾンのロブスタの実と豆の割合」の論文(Agronomy、2022年)の要旨",
+        "url": "https://doi.org/10.3390/agronomy12112874",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-colatina-pr6",
+    "nameJa": "コラチナPR6",
+    "nameOriginal": "Colatina PR6",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["BR"],
+    "originJa": "プロカフェ財団が発表した。",
+    "flavorJa": null,
+    "historyJa": null,
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-ipiranga-501",
+    "nameJa": "イピランガ501",
+    "nameOriginal": "Ipiranga 501",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["BR"],
+    "originJa": "研究機関ではなく、個人が登録した。",
+    "flavorJa": null,
+    "historyJa": null,
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-sv-2010",
+    "nameJa": "SV 2010",
+    "nameOriginal": "SV 2010",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["BR"],
+    "originJa": "研究機関ではなく、個人が登録した。",
+    "flavorJa": null,
+    "historyJa": null,
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-verdebras-g30-g35",
+    "nameJa": "ヴェルデブラスG30/G35",
+    "nameOriginal": "Verdebrás G30/G35",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["BR"],
+    "originJa": "研究機関ではなく、個人が登録した。",
+    "flavorJa": null,
+    "historyJa": null,
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-andina",
+    "nameJa": "アンジーナ",
+    "nameOriginal": "Andina",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": "農家が見つけた5つのクローン(A1、NV2、NV8、P1、ヴェルジンTA)をまとめた品種。",
+    "originCountries": ["BR"],
+    "originJa": "ゴイアス州とエスピリトサント州の教育・研究機関が発表した。",
+    "flavorJa": null,
+    "historyJa": "ふつうは低い土地で育てるコニロンの中で、高い土地に向けた初めてのクローン品種。標高850mの試験で、1ヘクタールあたり年に平均51.3袋とれた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「高地向けの初めてのコニロン」の論文(Crop Breeding and Applied Biotechnology、2019年)の要旨",
+        "url": "https://periodicos.ufv.br/CBAB/article/view/16977",
+        "fields": ["nameOriginal", "speciesId", "lineageJa", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-kr1",
+    "nameJa": "KR1",
+    "nameOriginal": "KR1",
+    "aliases": ["Kituuza Robusta 1"],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["UG"],
+    "originJa": "ウガンダの国のコーヒー研究所が、2009年に発表した。",
+    "flavorJa": null,
+    "historyJa": "「キトゥーザ・ロブスタ」と呼ばれる10品種のひとつ。木が立ち枯れる病気(CWD)でロブスタの半分近くが失われたことを受け、この病気に強い木として選ばれた。挿し木で根が出やすい条件も調べられている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「ウガンダのロブスタの挿し木」の論文(Coffee and Cocoa Research Journal、2025年)の要旨",
+        "url": "https://doi.org/10.22302/iccri.jur.pelitaperkebunan.v41i3.698",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-kr2",
+    "nameJa": "KR2",
+    "nameOriginal": "KR2",
+    "aliases": ["Kituuza Robusta 2"],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["UG"],
+    "originJa": "ウガンダの国のコーヒー研究所が、2009年に発表した。",
+    "flavorJa": null,
+    "historyJa": "「キトゥーザ・ロブスタ」と呼ばれる10品種のひとつ。木が立ち枯れる病気(CWD)でロブスタの半分近くが失われたことを受け、この病気に強い木として選ばれた。挿し木で増やす。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「ウガンダのロブスタの挿し木」の論文(Coffee and Cocoa Research Journal、2025年)の要旨",
+        "url": "https://doi.org/10.22302/iccri.jur.pelitaperkebunan.v41i3.698",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-kr3",
+    "nameJa": "KR3",
+    "nameOriginal": "KR3",
+    "aliases": ["Kituuza Robusta 3"],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["UG"],
+    "originJa": "ウガンダの国のコーヒー研究所が、2009年に発表した。",
+    "flavorJa": null,
+    "historyJa": "「キトゥーザ・ロブスタ」と呼ばれる10品種のひとつ。木が立ち枯れる病気(CWD)でロブスタの半分近くが失われたことを受け、この病気に強い木として選ばれた。挿し木で根が出やすい条件も調べられている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「ウガンダのロブスタの挿し木」の論文(Coffee and Cocoa Research Journal、2025年)の要旨",
+        "url": "https://doi.org/10.22302/iccri.jur.pelitaperkebunan.v41i3.698",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-kr4",
+    "nameJa": "KR4",
+    "nameOriginal": "KR4",
+    "aliases": ["Kituuza Robusta 4"],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["UG"],
+    "originJa": "ウガンダの国のコーヒー研究所が、2009年に発表した。",
+    "flavorJa": null,
+    "historyJa": "「キトゥーザ・ロブスタ」と呼ばれる10品種のひとつ。木が立ち枯れる病気(CWD)でロブスタの半分近くが失われたことを受け、この病気に強い木として選ばれた。挿し木で増やす試験では、比べた3品種の中で、いちばんよく根が出た。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「ウガンダのロブスタの挿し木」の論文(Coffee and Cocoa Research Journal、2025年)の要旨",
+        "url": "https://doi.org/10.22302/iccri.jur.pelitaperkebunan.v41i3.698",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-kr5",
+    "nameJa": "KR5",
+    "nameOriginal": "KR5",
+    "aliases": ["Kituuza Robusta 5"],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["UG"],
+    "originJa": "ウガンダの国のコーヒー研究所が、2009年に発表した。",
+    "flavorJa": null,
+    "historyJa": "「キトゥーザ・ロブスタ」と呼ばれる10品種のひとつ。木が立ち枯れる病気(CWD)でロブスタの半分近くが失われたことを受け、この病気に強い木として選ばれた。挿し木で増やす。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「ウガンダのロブスタの挿し木」の論文(Coffee and Cocoa Research Journal、2025年)の要旨",
+        "url": "https://doi.org/10.22302/iccri.jur.pelitaperkebunan.v41i3.698",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-kr6",
+    "nameJa": "KR6",
+    "nameOriginal": "KR6",
+    "aliases": ["Kituuza Robusta 6"],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["UG"],
+    "originJa": "ウガンダの国のコーヒー研究所が、2009年に発表した。",
+    "flavorJa": null,
+    "historyJa": "「キトゥーザ・ロブスタ」と呼ばれる10品種のひとつ。木が立ち枯れる病気(CWD)でロブスタの半分近くが失われたことを受け、この病気に強い木として選ばれた。挿し木で増やす。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「ウガンダのロブスタの挿し木」の論文(Coffee and Cocoa Research Journal、2025年)の要旨",
+        "url": "https://doi.org/10.22302/iccri.jur.pelitaperkebunan.v41i3.698",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-kr7",
+    "nameJa": "KR7",
+    "nameOriginal": "KR7",
+    "aliases": ["Kituuza Robusta 7"],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["UG"],
+    "originJa": "ウガンダの国のコーヒー研究所が、2009年に発表した。",
+    "flavorJa": null,
+    "historyJa": "「キトゥーザ・ロブスタ」と呼ばれる10品種のひとつ。木が立ち枯れる病気(CWD)でロブスタの半分近くが失われたことを受け、この病気に強い木として選ばれた。挿し木で増やす。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「ウガンダのロブスタの挿し木」の論文(Coffee and Cocoa Research Journal、2025年)の要旨",
+        "url": "https://doi.org/10.22302/iccri.jur.pelitaperkebunan.v41i3.698",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-kr8",
+    "nameJa": "KR8",
+    "nameOriginal": "KR8",
+    "aliases": ["Kituuza Robusta 8"],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["UG"],
+    "originJa": "ウガンダの国のコーヒー研究所が、2017年に発表した。",
+    "flavorJa": null,
+    "historyJa": "「キトゥーザ・ロブスタ」と呼ばれる10品種のひとつ。木が立ち枯れる病気(CWD)でロブスタの半分近くが失われたことを受け、この病気に強い木として選ばれた。挿し木で増やす。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「ウガンダのロブスタの挿し木」の論文(Coffee and Cocoa Research Journal、2025年)の要旨",
+        "url": "https://doi.org/10.22302/iccri.jur.pelitaperkebunan.v41i3.698",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-kr9",
+    "nameJa": "KR9",
+    "nameOriginal": "KR9",
+    "aliases": ["Kituuza Robusta 9"],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["UG"],
+    "originJa": "ウガンダの国のコーヒー研究所が、2017年に発表した。",
+    "flavorJa": null,
+    "historyJa": "「キトゥーザ・ロブスタ」と呼ばれる10品種のひとつ。木が立ち枯れる病気(CWD)でロブスタの半分近くが失われたことを受け、この病気に強い木として選ばれた。挿し木で増やす。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「ウガンダのロブスタの挿し木」の論文(Coffee and Cocoa Research Journal、2025年)の要旨",
+        "url": "https://doi.org/10.22302/iccri.jur.pelitaperkebunan.v41i3.698",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-kr10",
+    "nameJa": "KR10",
+    "nameOriginal": "KR10",
+    "aliases": ["Kituuza Robusta 10"],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["UG"],
+    "originJa": "ウガンダの国のコーヒー研究所が、2017年に発表した。",
+    "flavorJa": null,
+    "historyJa": "「キトゥーザ・ロブスタ」と呼ばれる10品種のひとつ。木が立ち枯れる病気(CWD)でロブスタの半分近くが失われたことを受け、この病気に強い木として選ばれた。挿し木で増やす。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「ウガンダのロブスタの挿し木」の論文(Coffee and Cocoa Research Journal、2025年)の要旨",
+        "url": "https://doi.org/10.22302/iccri.jur.pelitaperkebunan.v41i3.698",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-nyasaland",
+    "nameJa": "ニャサランド",
+    "nameOriginal": "Nyasaland",
+    "aliases": ["Bugisu local", "ブギス・ローカル"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["UG"],
+    "originJa": "外から持ちこまれた木が、ウガンダの畑に根づいた。",
+    "flavorJa": null,
+    "historyJa": "ウガンダのアラビカ種作りを支えてきた品種のひとつ。「ブギス・ローカル」とも呼ばれる。さび病や、実を黒くする病気(CBD)には弱い。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ウガンダのアラビカ種の畑と標高・木陰」の論文(PLOS ONE、2016年)",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0159392",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "historyJa", "originJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-kp423",
+    "nameJa": "KP423",
+    "nameOriginal": "KP423",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["UG"],
+    "originJa": "外から持ちこまれた木が、ウガンダの畑に根づいた。",
+    "flavorJa": null,
+    "historyJa": "ウガンダで育てられているアラビカ種のひとつ。幹に穴をあけるカミキリムシの仲間に強い可能性がある、という研究がある。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ウガンダのアラビカ種の畑と標高・木陰」の論文(PLOS ONE、2016年)",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0159392",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "historyJa", "originJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-chandragiri",
+    "nameJa": "チャンドラギリ",
+    "nameOriginal": "Chandragiri",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["IN"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "インドで商品用に広く育てられているアラビカ種。さび病への強さを長く保つため、別の強い遺伝子を足した新しい雑種の、親としても使われた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「チャンドラギリを親にした4つの雑種」の論文(Journal of Horticultural Sciences、2021年)の要旨",
+        "url": "https://doi.org/10.24154/jhs.v16i2.968",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-sln-5",
+    "nameJa": "Sln.5",
+    "nameOriginal": "Sln.5",
+    "aliases": ["Sln.5B"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["IN"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "インドで生まれた品種。枝番のついた「Sln.5B」は、根がよく張り、水を無駄なく使えるため、ロブスタをつぐ台木(根の側の木)として、日照りに強い苗を作る試験に使われた。29品種を世界の23か所で比べた試験では、さび病に強いほうだった。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「アラビカ種の台木とロブスタの日照りへの強さ」の論文(Frontiers in Climate、2026年)",
+        "url": "https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2025.1748714/full",
+        "fields": ["nameOriginal", "speciesId", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「29品種のさび病への強さを23か所で比べる」の論文(Frontiers in Plant Science、2025年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1583595/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-s-4808",
+    "nameJa": "S.4808",
+    "nameOriginal": "S.4808",
+    "aliases": ["S4808"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["IN"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "インドで生まれた品種。29品種を世界の23か所で比べた試験で、さび病に強い品種のひとつに数えられた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「29品種のさび病への強さを23か所で比べる」の論文(Frontiers in Plant Science、2025年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1583595/full",
+        "fields": ["nameOriginal", "speciesId", "historyJa", "originCountries"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-peridenia",
+    "nameJa": "パラデニヤ・ロブスタ",
+    "nameOriginal": "Paradeniya Robusta",
+    "aliases": ["Old Robusta", "オールド・ロブスタ", "Peridenia", "ペリデニア"],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["LK"],
+    "originJa": "スリランカからインドに入り、のちに「オールド・ロブスタ」と呼ばれるようになった。",
+    "flavorJa": null,
+    "historyJa": "今もインドのロブスタの中心にある品種のひとつ。いろいろな土地に合い、勢いよく育ち、味も良い。あとから生まれた品種の良し悪しを比べる物差しにもなっている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-kartika-1",
+    "nameJa": "カルティカ1",
+    "nameOriginal": "Kartika 1",
+    "aliases": ["Kartika1"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["ID"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "29品種を世界の23か所で比べた試験では、さび病への強さと、場所による差の小ささの両方がそろっていた。インドネシアのウンガラン山のコーヒー畑でも見つかっている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「29品種のさび病への強さを23か所で比べる」の論文(Frontiers in Plant Science、2025年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1583595/full",
+        "fields": ["nameOriginal", "speciesId", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「ウンガラン山のコーヒー畑の地図作り」の論文(Jurnal Abdimas、2024年)の要旨",
+        "url": "https://doi.org/10.15294/g02cgm60",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-ab3",
+    "nameJa": "AB3",
+    "nameOriginal": "AB3",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": "エチオピアの中心となる系統に入るアラビカ種。",
+    "originCountries": ["ID"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "ほかの種の血が入っていないアラビカ種はさび病に弱いことが多いが、AB3は、その中では珍しく強かった。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「29品種のさび病への強さを23か所で比べる」の論文(Frontiers in Plant Science、2025年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1583595/full",
+        "fields": ["nameOriginal", "speciesId", "historyJa", "originCountries", "lineageJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-ec15",
+    "nameJa": "EC15",
+    "nameOriginal": "EC15",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": "2つの系統をかけ合わせた、F1と呼ばれる一代限りの雑種。",
+    "originCountries": [],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "29品種を世界の23か所で比べた試験では、同じF1の4品種の中で、さび病にいちばん弱かった。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「29品種のさび病への強さを23か所で比べる」の論文(Frontiers in Plant Science、2025年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1583595/full",
+        "fields": ["nameOriginal", "speciesId", "historyJa", "lineageJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-komasti",
+    "nameJa": "コマスティ",
+    "nameOriginal": "Komasti",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": "「アンドゥンサリ3」と呼ばれる木を、いくつか混ぜた品種。",
+    "originCountries": ["ID"],
+    "originJa": "インドネシアのコーヒー・カカオ研究所が、優れたアラビカ種として広めている。",
+    "flavorJa": null,
+    "historyJa": null,
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「アンドゥンサリとコマスティの焙煎」の論文(Jurnal Biologi Universitas Andalas、2022年)の要旨",
+        "url": "https://doi.org/10.25077/jbioua.10.1.33-41.2022",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa", "lineageJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-andungsari",
+    "nameJa": "アンドゥンサリ",
+    "nameOriginal": "Andungsari",
+    "aliases": ["Andungsari 2K"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["ID"],
+    "originJa": "インドネシアのコーヒー・カカオ研究所が、優れたアラビカ種として広めている。",
+    "flavorJa": null,
+    "historyJa": null,
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「アンドゥンサリとコマスティの焙煎」の論文(Jurnal Biologi Universitas Andalas、2022年)の要旨",
+        "url": "https://doi.org/10.25077/jbioua.10.1.33-41.2022",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-sigarar-utang",
+    "nameJa": "シガラル・ウタン",
+    "nameOriginal": "Sigarar Utang",
+    "aliases": ["Sigararutang"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["ID"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "インドネシアで育てられているアラビカ種。同じ豆を3つのやり方で仕上げて比べた研究では、ハニーは甘みの成分が多く、水洗式は酸味がいちばん強かった。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「シガラル・ウタンと仕上げ方の違い」の論文(Jurnal Pangan dan Agroindustri、2024年)の要旨",
+        "url": "https://doi.org/10.21776/ub.jpa.2024.012.02.3",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「実を早く熟させる試験」の論文(AGROMIX、2024年)の要旨",
+        "url": "https://doi.org/10.35891/agx.v15i2.4503",
+        "fields": ["nameOriginal", "speciesId", "originCountries"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-ateng",
+    "nameJa": "アテン",
+    "nameOriginal": "Ateng",
+    "aliases": ["Ateng Super"],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["ID"],
+    "originJa": null,
+    "flavorJa": "スペシャルティコーヒーと認められる味になる。",
+    "historyJa": "スマトラ島のガヨ高地で広く育てられる、3つの品種のひとつ。産地では「アテン・スーパー」の名で、ガヨ1、ガヨ2と並べて扱われ、混ぜて使うことも多い。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ガヨのアラビカ種の混ぜ方」の論文(Jurnal Teknologi dan Industri Pertanian Indonesia、2023年)の要旨",
+        "url": "https://doi.org/10.17969/jtipi.v15i1.24095",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "historyJa", "flavorJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-libtukom",
+    "nameJa": "リブトゥコム",
+    "nameOriginal": "Libtukom",
+    "aliases": ["Liberika Tungkal Komposit"],
+    "kind": "variety",
+    "speciesId": "species-liberica",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["ID"],
+    "originJa": "農家が選んだ優れた木がもとになり、2010年代に国の品種として発表された。",
+    "flavorJa": null,
+    "historyJa": "スマトラ島のジャンビ州で育てられる、リベリカ種の品種。アラビカ種やロブスタが育ちにくい泥炭の土でもよく育ち、農家の暮らしを支えている。カフェインは少ない。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "Kawukiほか「ロブスタの育種の歴史」(Frontiers in Plant Science、2026年)",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1719980/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "originJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「リベリカ種とうこんの仲間の飲み物」の論文(Beverages、2025年)の要旨",
+        "url": "https://doi.org/10.3390/beverages11010009",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「ジャンビ州のコーヒー作りの進め方」の論文(Jurnal Perspektif Pembiayaan dan Pembangunan Daerah、2019年)の要旨",
+        "url": "https://doi.org/10.22437/ppd.v7i3.8666",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-barako",
+    "nameJa": "バラコ",
+    "nameOriginal": "Barako",
+    "aliases": ["Kapeng Barako", "カペン・バラコ"],
+    "kind": "variety",
+    "speciesId": "species-liberica",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["PH"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "フィリピンのリパ市が昔からの産地として知られる、リベリカ種のコーヒー。農家の95%が非水洗式で仕上げ、多くは地元の市場でじかに売る。畑が減っていることと、若い人が加わらないことが悩みになっている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「リパ市のバラココーヒーの作り方と売り方」の論文(Frontiers in Environmental Economics、2026年)",
+        "url": "https://www.frontiersin.org/journals/environmental-economics/articles/10.3389/frevc.2026.1957600/full",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「バタンガスのリベリカ種の香り」の論文(Coffee and Cocoa Research Journal、2024年)の要旨",
+        "url": "https://doi.org/10.22302/iccri.jur.pelitaperkebunan.v40i1.587",
+        "fields": ["nameOriginal", "speciesId", "originCountries"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-tr5",
+    "nameJa": "TR5",
+    "nameOriginal": "TR5",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["VN"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "ベトナムで選ばれた、優れたロブスタのクローン(同じ木から増やした株)のひとつ。ベトナムのロブスタがどこから来たのかを遺伝子で探る研究で、TR4やTR9などとともに調べられた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ベトナムのロブスタの遺伝子の成り立ち」の論文(PLOS ONE、2025年)",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0324988",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-tr6",
+    "nameJa": "TR6",
+    "nameOriginal": "TR6",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["VN"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "ベトナムで選ばれた、優れたロブスタのクローン(同じ木から増やした株)のひとつ。ベトナムのロブスタがどこから来たのかを遺伝子で探る研究で、TR4やTR9などとともに調べられた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ベトナムのロブスタの遺伝子の成り立ち」の論文(PLOS ONE、2025年)",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0324988",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-tr13",
+    "nameJa": "TR13",
+    "nameOriginal": "TR13",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["VN"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "ベトナムで選ばれた、優れたロブスタのクローン(同じ木から増やした株)のひとつ。ベトナムのロブスタがどこから来たのかを遺伝子で探る研究で、TR4やTR9などとともに調べられた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ベトナムのロブスタの遺伝子の成り立ち」の論文(PLOS ONE、2025年)",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0324988",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-maracaturra",
+    "nameJa": "マラカトゥーラ",
+    "nameOriginal": "Maracaturra",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["NI"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "ニカラグアの畑で育てられている品種。8つの品種の遺伝子を比べた研究では、パカマラにいちばん近く、同じ品種の中での違いはいちばん小さかった。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「ニカラグアのアラビカ種の遺伝子の多様さ」の論文(The Scientific World Journal、2012年)",
+        "url": "https://doi.org/10.1100/2012/939820",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-nemaya",
+    "nameJa": "ネマヤ",
+    "nameOriginal": "Nemaya",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-canephora",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": [],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "アラビカ種をつぐ台木(根の側の木)に使われるロブスタ。根を傷める線虫に強く、ハワイのコナの畑では、ネマヤについだティピカのほうが、つがない木より多くとれた。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「線虫に強い台木とコナのティピカ」の論文(HortTechnology、2020年)の要旨",
+        "url": "https://doi.org/10.21273/HORTTECH04550-20",
+        "fields": ["nameOriginal", "speciesId", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「種の違う木をついだコーヒーの育ち」の論文(Data in Brief、2023年)の要旨",
+        "url": "https://doi.org/10.1016/j.dib.2023.109560",
+        "fields": ["nameOriginal", "speciesId", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-h3",
+    "nameJa": "H3",
+    "nameOriginal": "H3",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": ["variety-caturra"],
+    "lineageJa": "カトゥーラと「エチオピア531」をかけ合わせた、F1と呼ばれる一代限りの雑種。",
+    "originCountries": [],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "コスタリカの標高1,050〜1,450mの畑で、ほかの木につぐとどう育つかが調べられた。種ではなく、体の一部を培養して苗を作る。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「種の違う木をついだコーヒーの育ち」の論文(Data in Brief、2023年)の要旨",
+        "url": "https://doi.org/10.1016/j.dib.2023.109560",
+        "fields": ["nameOriginal", "speciesId", "parentIds", "lineageJa", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-sidra",
+    "nameJa": "シドラ",
+    "nameOriginal": "Sidra",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": "遺伝子の研究では、かけ合わせで生まれたのではなく、エチオピアの在来種から選ばれた木と考えられている。",
+    "originCountries": [],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "エクアドルのスペシャルティコーヒーの農園で育てられている品種。決まった見分け方がまだなく、「シドラ」の名で買った種から、ケニアのバティアンに近い木が育った例も報告されている。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「買った種と育った木の違い(エクアドル)」の論文(Frontiers in Plant Science、2026年)",
+        "url": "https://doi.org/10.3389/fpls.2026.1868034",
+        "fields": ["nameOriginal", "speciesId", "lineageJa", "historyJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "variety-wush-wush",
+    "nameJa": "ウシュウシュ",
+    "nameOriginal": "Wush Wush",
+    "aliases": [],
+    "kind": "variety",
+    "speciesId": "species-arabica",
+    "parentIds": [],
+    "lineageJa": null,
+    "originCountries": ["ET"],
+    "originJa": null,
+    "flavorJa": null,
+    "historyJa": "エチオピア北西部の高地の試験場で育てた8つの品種を比べた研究では、豆100粒の重さと長さで上位に入った。",
+    "sources": [
+      {
+        "sourceId": "academic-paper",
+        "name": "「アムハラ州の高地の品種の豆と味」の論文(International Journal of Agronomy、2020年)の要旨",
+        "url": "https://doi.org/10.1155/2020/6420363",
+        "fields": ["nameOriginal", "speciesId", "originCountries", "historyJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "academic-paper",
+        "name": "「エチオピア北西部の品種の成分」の論文(Cogent Food & Agriculture、2020年)の要旨",
+        "url": "https://doi.org/10.1080/23311932.2020.1741319",
+        "fields": ["nameOriginal", "speciesId", "originCountries"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
   }
 ]

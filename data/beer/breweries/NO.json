@@ -51,5 +51,35 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-no-mack",
+    "nameJa": "マック醸造所",
+    "nameOriginal": "Macks Ølbryggeri",
+    "aliases": ["Mack"],
+    "country": "NO",
+    "regionJa": "北極圏の町トロムソの近く、ノールショスボトン",
+    "type": null,
+    "foundedYear": 1877,
+    "officialUrl": "https://mack.no/",
+    "descriptionJa": "1877年にルドヴィク・マルクス・マックがトロムソで始めた醸造所。「世界でいちばん北の醸造所」を名乗る。今も家族の会社で、工場はトロムソから70キロほど離れた町に移ったが、元の建物では見学を受け付けている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "マックの公式サイト「Om Mack」",
+        "url": "https://mack.no/om-mack/",
+        "fields": ["nameOriginal", "country", "regionJa", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "マックの公式サイト「トップページ」",
+        "url": "https://mack.no/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
   }
 ]
