@@ -1142,13 +1142,14 @@ function renderSources() {
   for (const x of DB.items) for (const s of x.sources) { used.add(s.sourceId); if (!count.has(s.sourceId)) count.set(s.sourceId, new Set()); count.get(s.sourceId).add(x.id); if (s.name) pages.set(s.url, [s.name, s.sourceId]); }
   let checkOnly = 0;
   for (const c of Object.values(DB.coverage.categories)) { for (const g of c.groups) for (const e of g.evidence) used.add(e.sourceId); for (const t of c.targets) { if (t.basis.level === 'wikidata') used.add('wikidata'); if (t.basis.level === 'check_only' && !DB.byId.has(t.id)) checkOnly++; } }
+  const terms = (s) => s.license === 'facts-only' ? '事実だけを参考にし、文章は使っていません' : s.license;
   const block = (s) => `<li><b>${s.url ? outside(s.url, s.nameJa) : esc(s.nameJa)}</b>
-    <p class="small">利用の条件:${s.licenseUrl ? outside(s.licenseUrl, s.license) : s.license === 'facts-only' ? '事実だけを参考にし、文章は使っていません' : esc(s.license)}<br>使った範囲:${esc(s.scopeJa)}${count.has(s.id) ? `(図鑑の${num(count.get(s.id).size)}件)` : ''}</p><p class="small muted">${esc(s.noticeJa)}</p></li>`;
+    <p class="small">利用の条件:${s.licenseUrl ? outside(s.licenseUrl, terms(s)) : esc(terms(s))}<br>使った範囲:${esc(s.scopeJa)}${count.has(s.id) ? `(図鑑の${num(count.get(s.id).size)}件)` : ''}</p><p class="small muted">${esc(s.noticeJa)}</p></li>`;
   const list = [...pages].sort((a, b) => byName(a[1][0], b[1][0]));
   view.innerHTML = `${BACK}<h1 class="brand" tabindex="-1">情報源と権利</h1>
     <div class="notice"><p>このアプリは個人が作成した非公式の図鑑です。掲載している会社や団体とは関係ありません。</p><p>会社名、銘柄名、商品名は、それぞれの権利者の商標または登録商標です。書名と資料の権利も、それぞれの権利者にあります。</p><p>説明文は作成者が独自に書いたものです。</p><p>図鑑に、商品の画像は載せていません。利用者が自分で登録した画像は、その端末の中だけに保存され、公開されません。</p><p>度数や販売状況は、国や時期によって異なることがあります。最新の情報は各公式サイトで確認してください。</p></div>
     ${USAGE.map(([usage, title, note]) => { const ss = [...DB.sources.values()].filter((s) => s.usage === usage && used.has(s.id)); return ss.length ? `<section><h2>${title}</h2>${usage === 'check' ? `<p class="small muted">${checkOnly ? `照合でだけ見つかった${num(checkOnly)}件は、名前だけを「未確認」として載せています。` : ''}</p>` : note ? `<p class="small muted">${note}</p>` : ''}<ul class="block sources">${ss.map(block).join('')}</ul></section>` : ''; }).join('')}
-    <section><h2>確認に使ったページ</h2>${fold('pages', `<b>一覧</b> <span class="small muted">${num(list.length)}件</span>`, `<ul class="list">${list.map(([url, [name]]) => `<li class="small">${outside(url, name)}</li>`).join('')}</ul>`)}<p class="small muted" style="margin-top:.5rem">どの項目の根拠にしたかは、それぞれの項目の「出典」に書いています。相手のサイトの決まりに合わせて、UCCとワドワース醸造所のページは名前だけを載せ、ドトールコーヒーはトップページにつないでいます。</p></section>`;
+    <section><h2>確認に使ったページ</h2>${fold('pages', `<b>一覧</b> <span class="small muted">${num(list.length)}件</span>`, `<ul class="list">${list.map(([url, [name]]) => `<li class="small">${outside(url, name)}</li>`).join('')}</ul>`)}<p class="small muted" style="margin-top:.5rem">どの項目の根拠にしたかは、それぞれの項目の「出典」に書いています。相手のサイトの決まりに合わせて、UCC、ワドワース醸造所、プルゼニュスキー・プラズドロイ、共同通信PRワイヤーのページは名前だけを載せ、ドトールコーヒーはトップページにつないでいます。</p></section>`;
   bindBack('#/menu');
   return '情報源と権利';
 }

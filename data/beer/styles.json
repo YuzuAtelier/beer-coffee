@@ -4235,7 +4235,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「English session ales」",
         "url": "https://beer-styles.ebcu.org/british-session-ales-english/",
         "fields": ["nameOriginal", "historyJa", "family", "originCountries"],
@@ -4271,7 +4271,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Irish session ales」",
         "url": "https://beer-styles.ebcu.org/irish-session-ales/",
         "fields": ["nameOriginal", "historyJa", "family", "originCountries", "abv"],
@@ -4300,7 +4300,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Scottish session ales」",
         "url": "https://beer-styles.ebcu.org/british-session-ales-scottish/",
         "fields": ["nameOriginal", "historyJa", "family", "originCountries", "originJa", "tasteJa"],
@@ -4336,7 +4336,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「British sipping ales」",
         "url": "https://beer-styles.ebcu.org/british-sipping-ales/",
         "fields": ["nameOriginal", "historyJa", "family", "originCountries", "abv", "tasteJa"],
@@ -4372,7 +4372,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「British sampling ales」",
         "url": "https://beer-styles.ebcu.org/british-sampling-ales/",
         "fields": ["nameOriginal", "historyJa", "family", "originCountries", "originJa", "abv", "tasteJa"],
@@ -4415,7 +4415,7 @@
         "checkedAt": "2026-12-26"
       },
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「British sipping ales」",
         "url": "https://beer-styles.ebcu.org/british-sipping-ales/",
         "fields": ["nameOriginal", "historyJa", "family"],
@@ -4444,7 +4444,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Dry stouts」",
         "url": "https://beer-styles.ebcu.org/dry-stouts/",
         "fields": ["nameOriginal", "historyJa", "family", "originCountries", "abv", "tasteJa", "mouthfeelJa"],
@@ -4480,7 +4480,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Stronger stouts」",
         "url": "https://beer-styles.ebcu.org/stronger-stouts/",
         "fields": ["nameOriginal", "historyJa", "family", "originCountries", "abv", "aromaJa", "tasteJa", "mouthfeelJa"],
@@ -4509,7 +4509,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Stronger stouts」",
         "url": "https://beer-styles.ebcu.org/stronger-stouts/",
         "fields": ["nameOriginal", "historyJa", "abv", "tasteJa"],
@@ -4538,7 +4538,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「North American session ales」",
         "url": "https://beer-styles.ebcu.org/north-american-session-ales/",
         "fields": ["nameOriginal", "historyJa", "family", "originCountries", "abv", "tasteJa"],
@@ -4567,14 +4567,14 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「North American session ales」",
         "url": "https://beer-styles.ebcu.org/north-american-session-ales/",
         "fields": ["nameOriginal", "historyJa", "family", "tasteJa"],
         "checkedAt": "2026-12-26"
       },
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「English session ales」",
         "url": "https://beer-styles.ebcu.org/british-session-ales-english/",
         "fields": ["nameOriginal", "historyJa"],
@@ -4603,7 +4603,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「North American session ales」",
         "url": "https://beer-styles.ebcu.org/north-american-session-ales/",
         "fields": ["nameOriginal", "historyJa", "family", "originCountries", "abv", "mouthfeelJa"],
@@ -4632,7 +4632,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「North American session ales」",
         "url": "https://beer-styles.ebcu.org/north-american-session-ales/",
         "fields": ["nameOriginal", "historyJa", "family", "originCountries", "abv", "tasteJa"],
@@ -4668,7 +4668,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Porters」",
         "url": "https://beer-styles.ebcu.org/porters/",
         "fields": ["nameOriginal", "historyJa", "family", "originCountries", "abv"],
@@ -4697,7 +4697,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Porters」",
         "url": "https://beer-styles.ebcu.org/porters/",
         "fields": ["nameOriginal", "historyJa", "family", "originCountries", "abv"],
@@ -4726,7 +4726,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Stronger stouts」",
         "url": "https://beer-styles.ebcu.org/stronger-stouts/",
         "fields": ["nameOriginal", "historyJa", "family", "originCountries", "abv", "tasteJa", "mouthfeelJa"],
@@ -4755,7 +4755,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Lighter wheat beers」",
         "url": "https://beer-styles.ebcu.org/session-strength-wheat-beers/",
         "fields": ["nameOriginal", "historyJa", "originCountries", "abv", "tasteJa"],
@@ -4784,7 +4784,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Rest of the world」",
         "url": "https://beer-styles.ebcu.org/rest-of-the-world/",
         "fields": ["nameOriginal", "historyJa", "family", "originCountries", "originJa", "abv", "tasteJa", "mouthfeelJa"],
@@ -4813,7 +4813,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Industrial lagers」",
         "url": "https://beer-styles.ebcu.org/industrial-lagers/",
         "fields": ["nameOriginal", "historyJa", "family", "originCountries", "tasteJa"],
@@ -4849,7 +4849,7 @@
         "checkedAt": "2026-12-26"
       },
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Industrial lagers」",
         "url": "https://beer-styles.ebcu.org/industrial-lagers/",
         "fields": ["nameOriginal", "historyJa"],
@@ -4921,7 +4921,7 @@
         "checkedAt": "2026-12-26"
       },
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Other sipping ales」",
         "url": "https://beer-styles.ebcu.org/north-american-sipping-ales/",
         "fields": ["nameOriginal", "historyJa"],
@@ -4950,7 +4950,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「North American sampling ales」",
         "url": "https://beer-styles.ebcu.org/north-american-sampling-ales/",
         "fields": ["nameOriginal", "historyJa", "family", "abv", "tasteJa"],
@@ -4979,7 +4979,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「North American sampling ales」",
         "url": "https://beer-styles.ebcu.org/north-american-sampling-ales/",
         "fields": ["nameOriginal", "historyJa", "family", "abv"],
@@ -5008,7 +5008,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「North American sampling ales」",
         "url": "https://beer-styles.ebcu.org/north-american-sampling-ales/",
         "fields": ["nameOriginal", "historyJa", "family", "abv"],
@@ -5037,7 +5037,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「North American sampling ales」",
         "url": "https://beer-styles.ebcu.org/north-american-sampling-ales/",
         "fields": ["nameOriginal", "historyJa", "family", "tasteJa"],
@@ -5066,7 +5066,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「North American sampling ales」",
         "url": "https://beer-styles.ebcu.org/north-american-sampling-ales/",
         "fields": ["nameOriginal", "historyJa", "family"],
@@ -5095,7 +5095,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「North American sampling ales」",
         "url": "https://beer-styles.ebcu.org/north-american-sampling-ales/",
         "fields": ["nameOriginal", "historyJa", "family", "originCountries", "abv"],
@@ -5131,7 +5131,7 @@
         "checkedAt": "2026-12-26"
       },
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「North American sampling ales」",
         "url": "https://beer-styles.ebcu.org/north-american-sampling-ales/",
         "fields": ["nameOriginal", "historyJa", "tasteJa"],
@@ -5160,7 +5160,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Amber lagers」",
         "url": "https://beer-styles.ebcu.org/amber-lagers/",
         "fields": ["nameOriginal", "historyJa", "family"],
@@ -5189,7 +5189,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Belgian sampling ales」",
         "url": "https://beer-styles.ebcu.org/belgian-sampling-ales/",
         "fields": ["nameOriginal", "historyJa", "family", "originCountries", "abv", "tasteJa"],
@@ -5225,7 +5225,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Belgian sipping ales」",
         "url": "https://beer-styles.ebcu.org/belgian-sipping-ales/",
         "fields": ["nameOriginal", "historyJa", "family", "originCountries", "abv"],
@@ -5254,7 +5254,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Belgian sipping ales」",
         "url": "https://beer-styles.ebcu.org/belgian-sipping-ales/",
         "fields": ["nameOriginal", "historyJa", "family", "originCountries", "abv", "tasteJa"],
@@ -5283,7 +5283,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Belgian sipping ales」",
         "url": "https://beer-styles.ebcu.org/belgian-sipping-ales/",
         "fields": ["nameOriginal", "historyJa", "family", "originCountries", "abv"],
@@ -5312,7 +5312,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Belgian session ales」",
         "url": "https://beer-styles.ebcu.org/belgian-session-ales/",
         "fields": ["nameOriginal", "historyJa", "family", "originCountries", "abv", "tasteJa"],
@@ -5341,7 +5341,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Lighter wheat beers」",
         "url": "https://beer-styles.ebcu.org/session-strength-wheat-beers/",
         "fields": ["nameOriginal", "historyJa", "originCountries", "abv"],
@@ -5377,7 +5377,7 @@
         "checkedAt": "2026-12-26"
       },
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Other sour, wild & fruit beers」",
         "url": "https://beer-styles.ebcu.org/other-sour-wild-beers/",
         "fields": ["nameOriginal", "historyJa"],
@@ -5406,7 +5406,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Amber lagers」",
         "url": "https://beer-styles.ebcu.org/amber-lagers/",
         "fields": ["nameOriginal", "historyJa", "family"],
@@ -5435,7 +5435,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Amber lagers」",
         "url": "https://beer-styles.ebcu.org/amber-lagers/",
         "fields": ["nameOriginal", "historyJa", "family", "originCountries", "originJa", "abv", "mouthfeelJa"],
@@ -5464,7 +5464,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Blond lagers」",
         "url": "https://beer-styles.ebcu.org/authentic-blond-lagers/",
         "fields": ["nameOriginal", "historyJa", "family", "originCountries"],
@@ -5493,7 +5493,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Stronger lagers」",
         "url": "https://beer-styles.ebcu.org/stronger-lagers/",
         "fields": ["nameOriginal", "historyJa", "family", "originCountries", "abv", "tasteJa"],
@@ -5550,7 +5550,7 @@
         "checkedAt": "2026-12-26"
       },
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Stronger lagers」",
         "url": "https://beer-styles.ebcu.org/stronger-lagers/",
         "fields": ["nameOriginal", "historyJa", "originCountries"],
@@ -5651,7 +5651,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Germany」",
         "url": "https://beer-styles.ebcu.org/germany/",
         "fields": ["nameOriginal", "historyJa", "family", "originCountries", "originJa", "abv", "tasteJa"],
@@ -5738,14 +5738,14 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Lighter wheat beers」",
         "url": "https://beer-styles.ebcu.org/session-strength-wheat-beers/",
         "fields": ["nameOriginal", "historyJa", "originCountries", "originJa", "abv", "tasteJa"],
         "checkedAt": "2026-12-26"
       },
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「German session ales」",
         "url": "https://beer-styles.ebcu.org/german-session-ales-2/",
         "fields": ["nameOriginal", "historyJa", "family"],
@@ -5868,7 +5868,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Poland」",
         "url": "https://beer-styles.ebcu.org/poland/",
         "fields": ["nameOriginal", "historyJa", "originCountries", "originJa", "abv", "tasteJa"],
@@ -5897,7 +5897,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Beers from other grains」",
         "url": "https://beer-styles.ebcu.org/beers-from-other-grains/",
         "fields": ["nameOriginal", "historyJa", "originCountries"],
@@ -5933,7 +5933,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Spiced beers」",
         "url": "https://beer-styles.ebcu.org/spiced-beers/",
         "fields": ["nameOriginal", "historyJa"],
@@ -5969,7 +5969,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Ukraine」",
         "url": "https://beer-styles.ebcu.org/ukraine/",
         "fields": ["nameOriginal", "historyJa", "family", "originCountries", "abv", "tasteJa", "mouthfeelJa"],
@@ -6005,7 +6005,7 @@
         "checkedAt": "2026-12-26"
       },
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Spiced beers」",
         "url": "https://beer-styles.ebcu.org/spiced-beers/",
         "fields": ["nameOriginal", "historyJa"],
@@ -6034,7 +6034,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Spiced beers」",
         "url": "https://beer-styles.ebcu.org/spiced-beers/",
         "fields": ["nameOriginal", "historyJa", "originCountries"],
@@ -6063,7 +6063,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Coffee, chocolate and dessert beers」",
         "url": "https://beer-styles.ebcu.org/coffee-and-chocolate-beers/",
         "fields": ["nameOriginal", "historyJa"],
@@ -6092,7 +6092,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Coffee, chocolate and dessert beers」",
         "url": "https://beer-styles.ebcu.org/coffee-and-chocolate-beers/",
         "fields": ["nameOriginal", "historyJa", "family"],
@@ -6121,7 +6121,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Coffee, chocolate and dessert beers」",
         "url": "https://beer-styles.ebcu.org/coffee-and-chocolate-beers/",
         "fields": ["nameOriginal", "historyJa"],
@@ -6150,7 +6150,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Sweet stouts」",
         "url": "https://beer-styles.ebcu.org/sweet-stouts/",
         "fields": ["nameOriginal", "historyJa", "family", "originCountries", "tasteJa"],
@@ -6208,7 +6208,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Session, sampling & sipping beers」",
         "url": "https://beer-styles.ebcu.org/session-sampling-sipping-strength/",
         "fields": ["nameOriginal", "historyJa"],
@@ -6266,7 +6266,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Industrial versus craft」",
         "url": "https://beer-styles.ebcu.org/industrial-versus-craft/",
         "fields": ["nameOriginal", "historyJa"],
@@ -6338,7 +6338,7 @@
         "checkedAt": "2026-12-26"
       },
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Folk beers of the Baltic rim」",
         "url": "https://beer-styles.ebcu.org/rest-of-europe/",
         "fields": ["nameOriginal", "historyJa", "originCountries", "originJa", "tasteJa"],
@@ -6367,7 +6367,7 @@
     "pairingJa": [],
     "sources": [
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Folk beers of the Baltic rim」",
         "url": "https://beer-styles.ebcu.org/rest-of-europe/",
         "fields": ["nameOriginal", "historyJa", "family", "originCountries"],
@@ -6540,7 +6540,7 @@
         "checkedAt": "2026-12-26"
       },
       {
-        "sourceId": "official-site",
+        "sourceId": "ebcu",
         "name": "EBCU(欧州のビール消費者団体)「Rest of the world」",
         "url": "https://beer-styles.ebcu.org/rest-of-the-world/",
         "fields": ["nameOriginal", "historyJa", "family", "originCountries", "originJa", "abv", "mouthfeelJa"],

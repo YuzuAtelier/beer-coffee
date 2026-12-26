@@ -52,6 +52,19 @@
     "checkedAt": "2026-12-25"
   },
   {
+    "id": "ebcu",
+    "nameJa": "EBCU(欧州のビール消費者団体の連合)「The Beer Styles of Europe and Beyond」",
+    "url": "https://beer-styles.ebcu.org/",
+    "license": "CC BY-NC-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ja",
+    "usage": "facts",
+    "allowedIn": ["data/beer/styles.json"],
+    "needsName": true,
+    "scopeJa": "ビールのスタイルの、生まれた国、分類、度数、歴史の事実の確認",
+    "noticeJa": "事実の確認だけに使い、文章と画像は載せていません。それぞれのページは、項目ごとの出典に示しています。",
+    "checkedAt": "2026-12-26"
+  },
+  {
     "id": "press-release",
     "nameJa": "PR TIMES(各社が出した公式の発表)",
     "url": "https://prtimes.jp/",
