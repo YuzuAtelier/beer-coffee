@@ -460,5 +460,153 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-far-yeast",
+    "nameJa": "Far Yeast Brewing",
+    "nameOriginal": "Far Yeast Brewing",
+    "aliases": ["ファーイーストブルーイング", "日本クラフトビール"],
+    "country": "JP",
+    "regionJa": "山梨県小菅村",
+    "type": "craft",
+    "foundedYear": 2011,
+    "officialUrl": "https://faryeast.com/",
+    "descriptionJa": "山梨県の小菅村にある醸造所。2011年に会社ができ、翌年、ベルギーの醸造所に造ってもらう「馨和 KAGUA」を売り出した。2017年に、多摩川の源流がある小菅村で、初めての自社の工場を動かし始めた。今は本社もここにある。大量生産で似通ったビールに、いろいろな味わいを取り戻すことを目標にしている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "Far Yeast Brewingの公式サイト「会社概要」",
+        "url": "https://faryeast.com/pages/company",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "type", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "Far Yeast Brewingの公式サイト「History」",
+        "url": "https://faryeast.com/pages/history",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "Far Yeast Brewingの公式サイト「Brewery」",
+        "url": "https://faryeast.com/pages/brewery",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-minami-shinshu",
+    "nameJa": "南信州ビール",
+    "nameOriginal": "南信州ビール",
+    "aliases": ["Ogna", "オグナ", "Minami Shinshu Beer"],
+    "country": "JP",
+    "regionJa": "長野県宮田村",
+    "type": "craft",
+    "foundedYear": 1996,
+    "officialUrl": "https://ms-beer.co.jp/",
+    "descriptionJa": "長野県で最初にできた、クラフトビールの会社。1996年に営業を始めた。醸造所は宮田村の、標高800mの山すそに建つ。隣にはウイスキーの蒸留所があり、仕込みには、雪解け水の混じった地下水を使う。ビールの名前は「Ogna(オグナ)」。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "南信州ビールの公式サイト「会社概要」",
+        "url": "https://ms-beer.co.jp/company",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "type", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "南信州ビールの公式サイト「駒ヶ岳醸造所」",
+        "url": "https://ms-beer.co.jp/brewery",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-hakkai-jozo",
+    "nameJa": "八海醸造",
+    "nameOriginal": "八海醸造",
+    "aliases": ["ライディーンビール", "RYDEEN BEER", "猿倉山ビール醸造所", "HAKKAISAN BREWERY"],
+    "country": "JP",
+    "regionJa": "新潟県南魚沼市",
+    "type": "craft",
+    "foundedYear": 1922,
+    "officialUrl": "https://www.rydeenbeer.jp/",
+    "descriptionJa": "日本酒「八海山」を造る、1922年創業の酒蔵。1998年に、株式会社八海山が地ビールを造り始めた。2018年に「猿倉山ビール醸造所」を開き、「ライディーンビール」を売り出した。名前は、仕込みに使う湧き水「雷電様の清水」にちなむ。1日に400トンも湧く、とても軟らかい水だという。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "八海醸造の公式サイト「会社概要」",
+        "url": "https://www.hakkaisan.co.jp/company/about/",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "foundedYear", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "八海醸造の公式サイト「沿革」",
+        "url": "https://www.hakkaisan.co.jp/company/history/",
+        "fields": ["type", "foundedYear", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ライディーンビールの公式サイト",
+        "url": "https://www.rydeenbeer.jp/index.html",
+        "fields": ["officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-johana",
+    "nameJa": "城端麦酒",
+    "nameOriginal": "城端麦酒",
+    "aliases": ["じょうはなビール", "JOHANA BEER"],
+    "country": "JP",
+    "regionJa": "富山県南砺市",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": "https://www.jo-beer.com/",
+    "descriptionJa": "富山県の南部、山のふもとの町、城端にある醸造所。ミネラルを含んだ地元の水で仕込む。古い建物が残る城端では、5月に豪華な山車が町をめぐる「曳山祭」、9月に民謡と踊りの「むぎや祭り」が開かれる。定番のビールは6種類で、紅茶や果物を使ったものもある。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "城端麦酒の公式サイト「会社案内」",
+        "url": "https://www.jo-beer.com/?mode=f1",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "城端麦酒の公式サイト「定番バラエティー6種セット」",
+        "url": "https://www.jo-beer.com/?pid=160786717",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "城端麦酒の公式サイト「EARL GREY アールグレイ」",
+        "url": "https://www.jo-beer.com/?pid=160783074",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "城端麦酒の公式サイト「BLOOD ORANGE ブラッドオレンジ」",
+        "url": "https://www.jo-beer.com/?pid=160783639",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
   }
 ]

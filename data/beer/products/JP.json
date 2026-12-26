@@ -1314,7 +1314,7 @@
     "nameOriginal": "志賀高原IPA",
     "aliases": ["志賀高原ビール IPA", "SHIGA KOGEN IPA"],
     "breweryId": "brewery-jp-tamamura-honten",
-    "styleId": null,
+    "styleId": "style-india-pale-ale",
     "abv": { "value": 6, "market": "JP", "checkedAt": "2026-12-26" },
     "flavor": null,
     "descriptionJa": "志賀高原ビールの顔といえるIPA。ホップの強い香りと苦味を、麦芽のしっかりしたコクで支えている。苦さそのもののおいしさを楽しんでもらうことを目指した。「自分たちが飲みたいビール」という、造り手の考えをよく表す1本。",
@@ -1324,7 +1324,7 @@
         "sourceId": "official-site",
         "name": "玉村本店の公式サイト「志賀高原IPA」",
         "url": "https://www.tamamura-honten.co.jp/?pid=97647144",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
         "checkedAt": "2026-12-26"
       }
     ],
@@ -1407,6 +1407,257 @@
         "sourceId": "official-site",
         "name": "奈良醸造の公式サイト「FLAGSHIP BEER」",
         "url": "https://narabrewing.com/flagshipbeer",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-far-yeast-white",
+    "nameJa": "Far Yeast White",
+    "nameOriginal": "Far Yeast White",
+    "aliases": ["ファーイースト ホワイト"],
+    "breweryId": "brewery-jp-far-yeast",
+    "styleId": "style-saison",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "小麦も使った、辛口のセゾン。飲み口がきりっとしていて、果物のような香りに、「シトラ」というホップのさわやかな香りが重なる。国際的な品評会「インターナショナル・ビアカップ」で、2015年から2018年まで4年続けて金賞を取った。苦味の数値(IBU)は20。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "Far Yeast Brewingの公式サイト「Far Yeast White」",
+        "url": "https://faryeast.com/products/fy-white",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-kagua-blanc",
+    "nameJa": "馨和 KAGUA Blanc",
+    "nameOriginal": "馨和 KAGUA Blanc",
+    "aliases": ["カグア ブラン"],
+    "breweryId": "brewery-jp-far-yeast",
+    "styleId": null,
+    "abv": { "value": 8, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "和食と一緒に楽しむことを考えた、度数の高い淡い色のエール。小麦も使っていて、華やかな香りに柚子のさわやかさが重なる。山椒とコリアンダーも入る。「馨和 KAGUA」は、2012年に売り出した、この会社で最初のブランド。この会社が考えたレシピで、ベルギーの醸造所が造っている。苦味の数値(IBU)は20。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "Far Yeast Brewingの公式サイト「馨和 KAGUA Blanc」",
+        "url": "https://faryeast.com/products/kagua-blanc",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "Far Yeast Brewingの公式サイト「History」",
+        "url": "https://faryeast.com/pages/history",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-kagua-rouge",
+    "nameJa": "馨和 KAGUA Rouge",
+    "nameOriginal": "馨和 KAGUA Rouge",
+    "aliases": ["カグア ルージュ"],
+    "breweryId": "brewery-jp-far-yeast",
+    "styleId": null,
+    "abv": { "value": 9, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "「馨和 KAGUA」のうち、色の濃いほう。焙煎した麦芽の香ばしさに、山椒のぴりっとした香りを効かせた、ベルギー風の強いエール。柚子とコリアンダーも使う。ブランと同じく、和食に合わせることを考えたレシピで、ベルギーの醸造所が造っている。苦味の数値(IBU)は45。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "Far Yeast Brewingの公式サイト「馨和 KAGUA Rouge」",
+        "url": "https://faryeast.com/products/kagua-rouge",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-ogna-golden-ale",
+    "nameJa": "Ogna ゴールデンエール",
+    "nameOriginal": "Ogna GOLDEN ALE",
+    "aliases": ["南信州ビール ゴールデンエール"],
+    "breweryId": "brewery-jp-minami-shinshu",
+    "styleId": null,
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "会社ができたころから続く、南信州ビールの定番。マスカットや柑橘に似た香りがあり、口当たりは軽い。ろ過しているので、黄金色に澄んでいる。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "南信州ビールの公式サイト「Ogna 商品ラインナップ」",
+        "url": "https://ms-beer.co.jp/ogna",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-ogna-dunkelweizen",
+    "nameJa": "Ogna デュンケルヴァイツェン",
+    "nameOriginal": "Ogna DUNKEL WEIZEN",
+    "aliases": ["南信州ビール デュンケルヴァイツェン"],
+    "breweryId": "brewery-jp-minami-shinshu",
+    "styleId": "style-dunkelweizen",
+    "abv": { "value": 6, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "小麦の麦芽を使った、黒い色のビール。焙煎した麦の香ばしさと、バナナのような濃い香りがある。10℃くらいまで温度を上げると、香りがよく出るという。造り手は、バニラやシナモンを加えて味を変える楽しみ方も紹介している。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "南信州ビールの公式サイト「Ogna 商品ラインナップ」",
+        "url": "https://ms-beer.co.jp/ogna",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-ogna-apple-hop",
+    "nameJa": "Ogna アップルホップ",
+    "nameOriginal": "Ogna APPLE HOP",
+    "aliases": ["南信州ビール アップルホップ"],
+    "breweryId": "brewery-jp-minami-shinshu",
+    "styleId": "style-fruit-beer",
+    "abv": { "value": 6.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "信州の伊那谷で採れたりんごをたっぷり使ったフルーツビール。りんごの甘みと酸味に、ホップの香りを合わせた。果汁にするりんごは仕込みごとに替わるので、品種による味の違いも楽しめる。日本の酒の区分では「発泡酒」になる。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "南信州ビールの公式サイト「Ogna 商品ラインナップ」",
+        "url": "https://ms-beer.co.jp/ogna",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-rydeen-weizen",
+    "nameJa": "ライディーンビール ヴァイツェン",
+    "nameOriginal": "ライディーンビール ヴァイツェン",
+    "aliases": ["RYDEEN BEER ヴァイツェン"],
+    "breweryId": "brewery-jp-hakkai-jozo",
+    "styleId": "style-weissbier",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "小麦の麦芽を使った、苦味の少ないビール。わずかな酸味と、やわらかな香りがある。2018年に猿倉山ビール醸造所が開いたとき、アルト、IPAとともに最初に売り出された。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ライディーンビールの公式サイト",
+        "url": "https://www.rydeenbeer.jp/index.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "八海醸造の公式サイト「沿革」",
+        "url": "https://www.hakkaisan.co.jp/company/history/",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-rydeen-alt",
+    "nameJa": "ライディーンビール アルト",
+    "nameOriginal": "ライディーンビール アルト",
+    "aliases": ["RYDEEN BEER アルト"],
+    "breweryId": "brewery-jp-hakkai-jozo",
+    "styleId": "style-altbier",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "色の濃い麦芽を使った、香ばしくてコクのあるビール。少し甘みがあり、ホップの苦味はすっきりしている。ラベルの絵は、醸造所のまわりに現れる猿をもとにしている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ライディーンビールの公式サイト",
+        "url": "https://www.rydeenbeer.jp/index.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-johana-mugiya-ale",
+    "nameJa": "麦やエール",
+    "nameOriginal": "麦やエール",
+    "aliases": ["城端麦酒 麦やエール"],
+    "breweryId": "brewery-jp-johana",
+    "styleId": "style-rice-beer",
+    "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "地元のコシヒカリを使った、金色のエール。すっきりとして角のない味に、柑橘のようなホップの香りと、軽い苦味がある。ろ過をしていないので、冷蔵庫に入れて保管する。苦味の数値(IBU)は35。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "城端麦酒の公式サイト「麦やエール」",
+        "url": "https://www.jo-beer.com/?pid=160780795",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-johana-hikiyama-black",
+    "nameJa": "曳山Black",
+    "nameOriginal": "曳山Black",
+    "aliases": ["城端麦酒 曳山Black", "曳山ブラック"],
+    "breweryId": "brewery-jp-johana",
+    "styleId": "style-black-ipa",
+    "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "黒い色をしたIPA。焙煎した麦芽の香ばしさと、ホップの苦味や香りがつり合っている。後味は重くなく、黒ビールが苦手な人にも勧めている。醸造所のある城端では、毎年5月に「曳山祭」という山車の祭りが開かれる。苦味の数値(IBU)は45。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "城端麦酒の公式サイト「曳山Black」",
+        "url": "https://www.jo-beer.com/?pid=160782882",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "城端麦酒の公式サイト「会社案内」",
+        "url": "https://www.jo-beer.com/?mode=f1",
         "fields": ["descriptionJa"],
         "checkedAt": "2026-12-26"
       }
