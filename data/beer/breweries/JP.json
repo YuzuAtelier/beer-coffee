@@ -361,5 +361,104 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-north-island",
+    "nameJa": "ノースアイランドビール",
+    "nameOriginal": "ノースアイランドビール",
+    "aliases": ["NORTH ISLAND BEER", "SOCブルーイング"],
+    "country": "JP",
+    "regionJa": "北海道江別市",
+    "type": "craft",
+    "foundedYear": 2002,
+    "officialUrl": "https://northislandbeer.jp/",
+    "descriptionJa": "北海道の江別市にある醸造所。2002年に札幌で会社をつくり、翌年、ビール造りを体験できる工房として醸造を始めた。2009年に江別へ移り、今の名前で売り出した。地元産の小麦や、北海道産のホップを使ったビールも造っている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ノースアイランドビールの公式サイト「ブルワリーについて」",
+        "url": "https://northislandbeer.jp/about",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "type", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-aqula",
+    "nameJa": "秋田あくらビール",
+    "nameOriginal": "秋田あくらビール",
+    "aliases": ["AQULA", "あくらビール"],
+    "country": "JP",
+    "regionJa": "秋田県秋田市",
+    "type": "craft",
+    "foundedYear": 1997,
+    "officialUrl": "https://www.aqula.co.jp/",
+    "descriptionJa": "秋田市の街なかにある、規模の小さな醸造所。1994年に小規模なビール造りが認められたのを機に準備を始め、1997年に醸造を始めた。戦前に日本酒の蔵があった場所を使っていて、名前もこの「蔵」に由来する。ドイツのミュンヘンで学んだ造り方をもとに、どのビールにも秋田の素材を使う。2022年から、秋田ノーザンハピネッツが運営している。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "秋田あくらビールの公式サイト「秋田あくらビールについて」",
+        "url": "https://www.aqula.co.jp/about",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "type", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-tamamura-honten",
+    "nameJa": "玉村本店",
+    "nameOriginal": "玉村本店",
+    "aliases": ["志賀高原ビール", "SHIGA KOGEN BEER"],
+    "country": "JP",
+    "regionJa": "長野県山ノ内町",
+    "type": "craft",
+    "foundedYear": 1805,
+    "officialUrl": "https://www.tamamura-honten.co.jp/",
+    "descriptionJa": "志賀高原のふもとにある、1805年創業の日本酒の蔵。2004年から「志賀高原ビール」を造っている。自分たちが飲みたいビールを造るという考えで、ホップや酒米、麦、果物まで、自分たちの畑や田で育てている。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "玉村本店の公式サイト「会社概要」",
+        "url": "https://www.tamamura-honten.co.jp/?mode=f1",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "type", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "玉村本店の公式サイト「コンセプト」",
+        "url": "https://www.tamamura-honten.co.jp/?mode=f3",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-nara-brewing",
+    "nameJa": "奈良醸造",
+    "nameOriginal": "奈良醸造",
+    "aliases": ["Nara Brewing Co.", "NBCo."],
+    "country": "JP",
+    "regionJa": "奈良県奈良市",
+    "type": "craft",
+    "foundedYear": 2017,
+    "officialUrl": "https://narabrewing.com/",
+    "descriptionJa": "奈良市にある醸造所。2017年に会社ができた。仕込みごとに水の性質まで合わせながら、幅広い種類のビールを造り、ビールという酒の広がりを伝えようとしている。社名には、奈良の外でも「奈良」という言葉を聞けるようにという願いを込めた。",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "奈良醸造の公式サイト「ABOUT US」",
+        "url": "https://narabrewing.com/about-us",
+        "fields": ["nameJa", "nameOriginal", "country", "regionJa", "type", "foundedYear", "officialUrl", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
   }
 ]

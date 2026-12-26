@@ -1141,5 +1141,277 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-north-island-pilsner",
+    "nameJa": "ノースアイランドビール ピルスナー",
+    "nameOriginal": "ノースアイランドビール ピルスナー",
+    "aliases": ["NORTH ISLAND BEER PILSNER"],
+    "breweryId": "brewery-jp-north-island",
+    "styleId": "style-pilsner",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "定番5種の中で、ただ1つの下面発酵のビール。チェコのホップ「ザーツ」を使い、のどごしだけでなく、香りも楽しめるように造る。低い温度で時間をかけて寝かせ、ろ過して澄んだ見た目に仕上げる。苦味の数値(IBU)は23。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ノースアイランドビールの公式サイト「ピルスナー」",
+        "url": "https://northislandbeer.jp/lineup/pilsner",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ノースアイランドビールの公式サイト「定番ビール・限定ビール」",
+        "url": "https://northislandbeer.jp/lineup",
+        "fields": ["abv", "availability", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-north-island-ipa",
+    "nameJa": "ノースアイランドビール I.P.A.",
+    "nameOriginal": "ノースアイランドビール I.P.A.",
+    "aliases": ["NORTH ISLAND BEER I.P.A.", "インディアペールエール"],
+    "breweryId": "brewery-jp-north-island",
+    "styleId": "style-american-ipa",
+    "abv": { "value": 6.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "アメリカのホップをたっぷり使った、柑橘のような香りと強い苦味のエール。4種類のホップを、香りを移すためにあとから漬け込む(ドライホッピング)。造り始めたころからの定番で、これを指名して買う人も多い。苦味の数値(IBU)は65。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ノースアイランドビールの公式サイト「I.P.A.」",
+        "url": "https://northislandbeer.jp/lineup/ipa",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ノースアイランドビールの公式サイト「定番ビール・限定ビール」",
+        "url": "https://northislandbeer.jp/lineup",
+        "fields": ["abv", "availability", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-north-island-coriander-black",
+    "nameJa": "ノースアイランドビール コリアンダーブラック",
+    "nameOriginal": "ノースアイランドビール コリアンダーブラック",
+    "aliases": ["NORTH ISLAND BEER CORIANDER BLACK"],
+    "breweryId": "brewery-jp-north-island",
+    "styleId": null,
+    "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "香辛料のコリアンダーの種を加えた黒ビール。種をすりつぶすと、オレンジに似た香りが出る。それが、焙煎した麦芽の香ばしさと重なる。ベルギーの白ビールから思いつき、スタウトにコリアンダーを入れたのが始まり。パクチーと同じ植物だが、葉は使っていない。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ノースアイランドビールの公式サイト「コリアンダーブラック」",
+        "url": "https://northislandbeer.jp/lineup/corianderblack",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ノースアイランドビールの公式サイト「定番ビール・限定ビール」",
+        "url": "https://northislandbeer.jp/lineup",
+        "fields": ["abv", "availability", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-aqula-namahage-ipa",
+    "nameJa": "なまはげIPA",
+    "nameOriginal": "なまはげIPA",
+    "aliases": ["あくらビール なまはげIPA"],
+    "breweryId": "brewery-jp-aqula",
+    "styleId": "style-american-ipa",
+    "abv": { "value": 6, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "秋田あくらビールの一番人気。果物のような香りと、はっきりした苦味を持つ。ニュージーランド、アメリカ、オーストラリアのホップに、秋田県横手産のホップ「IBUKI」を合わせる。2022年に、国際的な品評会「ワールドビアカップ」で金賞を取った。苦味の数値(IBU)は55。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "秋田あくらビールの公式サイト「なまはげIPA」",
+        "url": "https://www.aqula.co.jp/product/namahage-ipa",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "秋田あくらビールの公式サイト「秋田あくらビールについて」",
+        "url": "https://www.aqula.co.jp/about",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-aqula-akita-bijin",
+    "nameJa": "秋田美人のビール",
+    "nameOriginal": "秋田美人のビール",
+    "aliases": ["あくらビール 秋田美人のビール"],
+    "breweryId": "brewery-jp-aqula",
+    "styleId": "style-helles",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ミュンヘンの淡いラガー「ヘレス」の型で造る、軽くて飲みやすいビール。ふつうの造り方ではほとんど失われる、ホップのポリフェノールを残す方法を編み出し、特許を取った。ホップは秋田県横手産の「IBUKI」。苦味の数値(IBU)は18。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "秋田あくらビールの公式サイト「秋田美人のビール」",
+        "url": "https://www.aqula.co.jp/product/akita-bijin-beer",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-aqula-kodaimai-amber",
+    "nameJa": "古代米アンバー",
+    "nameOriginal": "古代米アンバー",
+    "aliases": ["あくらビール 古代米アンバー"],
+    "breweryId": "brewery-jp-aqula",
+    "styleId": "style-rice-beer",
+    "abv": { "value": 4.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "古代米の1つである黒米を使った、琥珀色のビール。この色のビールには、甘く香ばしいカラメル麦芽を使うことが多いが、これには使っていない。そのため、見た目よりも軽く、すっきりしている。苦味の数値(IBU)は32。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "秋田あくらビールの公式サイト「古代米アンバー」",
+        "url": "https://www.aqula.co.jp/product/kodaimai-amber",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-shiga-kogen-ipa",
+    "nameJa": "志賀高原IPA",
+    "nameOriginal": "志賀高原IPA",
+    "aliases": ["志賀高原ビール IPA", "SHIGA KOGEN IPA"],
+    "breweryId": "brewery-jp-tamamura-honten",
+    "styleId": null,
+    "abv": { "value": 6, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "志賀高原ビールの顔といえるIPA。ホップの強い香りと苦味を、麦芽のしっかりしたコクで支えている。苦さそのもののおいしさを楽しんでもらうことを目指した。「自分たちが飲みたいビール」という、造り手の考えをよく表す1本。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "玉村本店の公式サイト「志賀高原IPA」",
+        "url": "https://www.tamamura-honten.co.jp/?pid=97647144",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-shiga-kogen-miyama-blonde",
+    "nameJa": "Miyama Blonde",
+    "nameOriginal": "Miyama Blonde",
+    "aliases": ["ミヤマブロンド", "志賀高原ビール Miyama Blonde"],
+    "breweryId": "brewery-jp-tamamura-honten",
+    "styleId": null,
+    "abv": { "value": 6.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "ベルギーのセゾンを手本にしながら、自分たちで育てた酒米と、「信州早生」というホップで造るビール。飲み口は軽く、度数の高さを感じにくい。ほんのり甘みもある。造り手は、このビールの型を「ジャパニーズセゾン」と呼んでいる。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "玉村本店の公式サイト「Miyama Blonde」",
+        "url": "https://www.tamamura-honten.co.jp/?pid=97647129",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-nara-function",
+    "nameJa": "ファンクション",
+    "nameOriginal": "FUNCTION",
+    "aliases": ["奈良醸造 FUNCTION"],
+    "breweryId": "brewery-jp-nara-brewing",
+    "styleId": null,
+    "abv": { "value": 6, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "奈良醸造の看板商品。ベルギーのセゾンに使う酵母と、アメリカのIPAに使うホップを組み合わせた。中心になるホップは、ニュージーランドの「ネルソンソーヴィン」で、白ワインのような香りがある。苦味は控えめ。後味は乾いていて、わずかに酸味もある。缶には、目が「ファ」の字になった猫がいる。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "奈良醸造の公式サイト「FUNCTION」",
+        "url": "https://narabrewing.com/beer/function",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "奈良醸造の公式サイト「FLAGSHIP BEER」",
+        "url": "https://narabrewing.com/flagshipbeer",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-nara-lighthouse",
+    "nameJa": "ライトハウス",
+    "nameOriginal": "LIGHTHOUSE",
+    "aliases": ["奈良醸造 LIGHTHOUSE"],
+    "breweryId": "brewery-jp-nara-brewing",
+    "styleId": "style-porter",
+    "abv": { "value": 3, "market": "JP", "checkedAt": "2026-12-26" },
+    "flavor": null,
+    "descriptionJa": "度数を3%に抑えながら、飲みごたえを残したポーター。何種類もの焙煎した麦を合わせ、カカオやコーヒーのような香ばしさを出す。ぬるくなると、木の実のような香りが現れる。缶には窒素が入っていて、泡がきめ細かい。名前は「灯台」の意味で、度数を抑えたビール造りの道しるべになるようにと付けた。内容は2026年版のもの。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "奈良醸造の公式サイト「LIGHTHOUSE」",
+        "url": "https://narabrewing.com/beer/lighthouse",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "奈良醸造の公式サイト「FLAGSHIP BEER」",
+        "url": "https://narabrewing.com/flagshipbeer",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-26"
   }
 ]
