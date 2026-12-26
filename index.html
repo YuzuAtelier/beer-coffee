@@ -113,6 +113,8 @@ a.row:hover, .menu a:hover, .today:hover { background: color-mix(in srgb, var(--
 .tile svg { width: 1.6rem; height: 1.6rem; }
 .tile.none { background: repeating-linear-gradient(135deg, var(--track) 0 5px, var(--surface) 5px 10px); }
 .tile.beer { border: 1px solid var(--line); }
+.tile.photo { background: #fff; border: 1px solid var(--line); }
+.tile.photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
 .tile i { position: absolute; left: 0; right: 0; background: var(--accent); }
 
 /* 詳細 */
@@ -172,6 +174,12 @@ section > h4 { font-size: .875rem; line-height: 1.4; margin: .9rem 0 .35rem; dis
 .table thead th { border-top: 0; font-size: .8125rem; line-height: 1.4; color: var(--muted); vertical-align: bottom; }
 .table tbody a { display: block; padding: .2rem 0; }
 .prose p + p { margin-top: .6rem; }
+
+/* 自分で登録した画像 */
+#photo { margin-top: .85rem; }
+#photo [role="status"] { margin-top: .4rem; }
+#photo figure { margin: 0 0 .5rem; background: #fff; border: 1px solid var(--line); border-radius: 1rem; padding: .75rem; }
+#photo img { display: block; width: 100%; height: 18rem; object-fit: contain; }
 
 /* お気に入りと自分の記録 */
 .fav { display: inline-flex; align-items: center; gap: .5rem; margin-top: .85rem; background: var(--surface); }
@@ -369,6 +377,8 @@ const ICONS = {
   other: '<path d="M6 4h12l-1.5 16h-9z"/>',
 };
 function tile(x) {
+  const mine = PIC.thumbs.get(x.id);
+  if (mine) return `<span class="tile photo"><img src="${mine.thumb}" alt=""></span>`;
   if (x.type === 'style' || x.type === 'beer') {
     const c = (x.type === 'beer' ? DB.byId.get(x.styleId) : x)?.color;
     return c ? `<span class="tile beer" style="background:${colorBand(c, '180deg')}"></span>` : '<span class="tile none"></span>';
@@ -685,10 +695,10 @@ function sourceRow(s) {
 function renderItem(x, id) {
   if (!x) {
     // 図鑑からなくなった項目でも、自分の記録は見て直せるようにする
-    const nameJa = MY.favorites.get(id)?.nameJa ?? logsOf(id)[0]?.nameJa;
+    const nameJa = MY.favorites.get(id)?.nameJa ?? logsOf(id)[0]?.nameJa ?? PIC.thumbs.get(id)?.nameJa;
     if (nameJa) {
-      view.innerHTML = `${BACK}<header class="head"><h1 tabindex="-1">${esc(nameJa)}</h1><p class="muted">今の図鑑にはない項目です</p></header>${favButton}${mineSection}`;
-      bindBack('#/favorites'); bindFavorite(id, nameJa); drawMine(id, nameJa);
+      view.innerHTML = `${BACK}<header class="head"><h1 tabindex="-1">${esc(nameJa)}</h1><p class="muted">今の図鑑にはない項目です</p></header>${favButton}${PIC.thumbs.has(id) ? photoBox : ''}${mineSection}`;
+      bindBack('#/favorites'); bindFavorite(id, nameJa); drawPhoto(id, nameJa); drawMine(id, nameJa);
       return nameJa;
     }
     view.innerHTML = `<h1 class="brand" tabindex="-1">この項目は見つかりませんでした</h1><p><a href="#/">ホームに戻る</a></p>`;
@@ -699,11 +709,11 @@ function renderItem(x, id) {
     <header class="head"><p class="small muted">${esc(kindLabel(x))}</p><h1 tabindex="-1">${esc(x.nameJa)}</h1>${original(x) ? `<p class="muted">${original(x)}</p>` : ''}</header>
     <p class="chips"><span class="tag${x.confidence === 'verified' ? '' : ' warn'}">${x.confidence === 'verified' ? '出典で確認済み' : '要確認:出典が足りません'}</span>${provisional ? '<span class="tag warn">日本語名は仮の読み</span>' : ''}</p>
     ${x.aliases.length ? `<p class="small muted" style="margin-top:.5rem">別の呼び方:${x.aliases.map(esc).join('、')}</p>` : ''}
-    ${favButton}
+    ${favButton}${canPhoto(x.id) ? photoBox : ''}
     <dl class="block">${DETAIL[x.type](x).join('')}</dl>
     ${mineSection}
     <section><h2>出典</h2><ul class="block sources">${x.sources.map(sourceRow).join('')}</ul><p class="small muted" style="margin-top:.5rem">説明文は、出典で確かめた事実をもとに自分の言葉で書いています。最終更新 ${esc(x.updatedAt)}<br><a href="#/sources">情報源と権利</a></p></section>`;
-  bindBack(link('search', { side, kind: kindOf(x) })); bindFavorite(x.id, x.nameJa); drawMine(x.id, x.nameJa);
+  bindBack(link('search', { side, kind: kindOf(x) })); bindFavorite(x.id, x.nameJa); drawPhoto(x.id, x.nameJa); drawMine(x.id, x.nameJa);
   return x.nameJa;
 }
 
@@ -802,6 +812,92 @@ function drawMine(itemId, nameJa, message = '', focus = '') {
 const mineSection = '<section><h2>自分の記録</h2><div id="mine"></div></section>';
 const favButton = `<button type="button" class="plain fav" aria-pressed="false">${HEART}お気に入り</button><p class="small" id="fav-note" role="status"></p>`;
 
+// ───────── 自分で登録した画像 ─────────
+// 銘柄の画像。この端末のブラウザの中だけに保存し、外には送らない。公開するファイルには入れない。
+// お気に入りと記録に影響しないよう、別の保存場所に置く。画像は小さくしてから保存する(撮影場所などの情報も、このとき消える)
+// thumbs: { itemId, nameJa, thumb, size, updatedAt } 一覧用。いつも読んでおく  photos: { itemId, data } 詳細用。開いたときだけ読む
+const PIC = { conn: null, ready: false, failed: false, thumbs: new Map() };
+const PHOTO = /^data:image\/jpeg;base64,[A-Za-z0-9+/]+={0,2}$/, PHOTO_MAX = 3e6;
+const canPhoto = (id) => /^(beer|coffee)-/.test(id);
+const openPics = () => new Promise((ok, ng) => {
+  const r = indexedDB.open('beer-coffee-zukan-images', 1);
+  r.onupgradeneeded = () => { for (const name of ['thumbs', 'photos']) r.result.createObjectStore(name, { keyPath: 'itemId' }); };
+  r.onsuccess = () => { const db = r.result; db.onclose = () => { PIC.conn = null; }; db.onversionchange = () => { db.close(); PIC.conn = null; }; ok(db); };
+  r.onerror = () => ng(r.error);
+});
+// 2つの置き場所を、まとめて読み書きする。途中で失敗したら、何も変えない
+async function inPics(mode, work) {
+  const run = () => new Promise((ok, ng) => {
+    const t = PIC.conn.transaction(['thumbs', 'photos'], mode);
+    let out;
+    t.oncomplete = () => ok(out?.result); t.onabort = () => ng(t.error ?? new Error('書き込みが中止されました'));
+    try { out = work(t.objectStore('thumbs'), t.objectStore('photos')); } catch (e) { t.abort(); throw e; }
+  });
+  try { PIC.conn ??= await openPics(); return await run(); }
+  catch (e) { if (e.name !== 'InvalidStateError') throw e; PIC.conn = await openPics(); return run(); } // 接続が切れていたら、つなぎ直す
+}
+async function loadPics() {
+  try { PIC.thumbs = new Map((await inPics('readonly', (thumbs) => thumbs.getAll())).map((p) => [p.itemId, p])); PIC.failed = false; }
+  catch (e) { PIC.failed = true; console.warn('画像の保存場所を開けませんでした', e); }
+  PIC.ready = true;
+}
+async function savePhoto({ itemId, nameJa, data, thumb, updatedAt }) {
+  const small = { itemId, nameJa, thumb, size: data.length, updatedAt };
+  await inPics('readwrite', (thumbs, photos) => { thumbs.put(small); photos.put({ itemId, data }); });
+  PIC.thumbs.set(itemId, small);
+  navigator.storage?.persist?.().catch(() => {});
+}
+async function deletePhoto(itemId) {
+  await inPics('readwrite', (thumbs, photos) => { thumbs.delete(itemId); photos.delete(itemId); });
+  PIC.thumbs.delete(itemId);
+}
+const photoOf = async (itemId) => (await inPics('readonly', (thumbs, photos) => photos.get(itemId)))?.data;
+const readFile = (file) => new Promise((ok, ng) => { const r = new FileReader(); r.onload = () => ok(r.result); r.onerror = () => ng(r.error); r.readAsDataURL(file); });
+// 詳細用と一覧用の大きさに縮める。透けている所は白にする
+async function shrink(src) {
+  const img = new Image();
+  img.src = src;
+  await img.decode();
+  const w = img.naturalWidth, h = img.naturalHeight;
+  if (!w || !h) throw new Error('大きさのない画像です');
+  const draw = (max) => {
+    const k = Math.min(1, max / Math.max(w, h)), c = document.createElement('canvas'), g = c.getContext('2d');
+    c.width = Math.max(1, Math.round(w * k)); c.height = Math.max(1, Math.round(h * k));
+    g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); g.imageSmoothingQuality = 'high'; g.drawImage(img, 0, 0, c.width, c.height);
+    return c.toDataURL('image/jpeg', .86);
+  };
+  return { data: draw(1000), thumb: draw(256) };
+}
+const photoBox = '<div id="photo"></div>';
+function drawPhoto(itemId, nameJa, message = '', focus = '') {
+  const box = $('#photo');
+  if (!box) return;
+  const now = PIC.thumbs.get(itemId), again = (m, f) => { if (box.isConnected) drawPhoto(itemId, nameJa, m, f); }, say = (m) => { box.querySelector('[role="status"]').textContent = m; };
+  if (PIC.failed) { box.innerHTML = '<p class="small muted">このブラウザでは、画像を保存できません。</p>'; return; }
+  box.innerHTML = `${now ? `<figure><img src="${now.thumb}" alt="${esc(nameJa)}(自分で登録した画像)"></figure>` : ''}
+    <div class="actions"><label class="${now ? 'quiet' : 'plain'} filepick"><span>${now ? '画像を替える' : '画像を選ぶ'}</span><input type="file" accept="image/*" aria-label="${now ? '画像を替える' : '画像を選ぶ'}"></label>${now ? '<button type="button" class="quiet" data-do="ask">画像を消す</button>' : '<span class="small muted">この端末の中だけに保存します</span>'}</div>
+    <p class="small" role="status">${esc(message)}</p>`;
+  if (now) photoOf(itemId).then((data) => { const img = box.querySelector('img'); if (data && img && PIC.thumbs.get(itemId)?.updatedAt === now.updatedAt) img.src = data; }).catch(() => {}); // 先に小さな画像を出し、読めたら大きなものに替える
+  box.querySelector('input').addEventListener('change', async (e) => {
+    const file = e.target.files[0];
+    e.target.value = '';
+    if (!file) return;
+    if (file.size > 30e6) return say('画像が大きすぎます(30MBまで)。');
+    say('保存しています…');
+    let made;
+    try { made = await shrink(await readFile(file)); } catch { return say('この画像は開けませんでした。JPEGかPNGの画像を選んでください。'); }
+    try { await savePhoto({ itemId, nameJa, ...made, updatedAt: new Date().toISOString() }); again('画像を保存しました。', 'input'); }
+    catch (err) { say(saveError(err)); }
+  });
+  box.onclick = async (e) => {
+    const b = e.target.closest('[data-do]'), act = b?.dataset.do;
+    if (act === 'ask') { b.parentElement.innerHTML = '<span class="small">この画像を消しますか?</span><button type="button" class="quiet" data-do="keep">消さない</button><button type="button" class="quiet" data-do="delete">消す</button>'; box.querySelector('[data-do="keep"]').focus(); }
+    if (act === 'keep') again('', '[data-do="ask"]');
+    if (act === 'delete') { try { await deletePhoto(itemId); again('画像を消しました。', 'input'); } catch (err) { say(saveError(err)); } }
+  };
+  if (focus) box.querySelector(focus)?.focus({ preventScroll: true });
+}
+
 function renderFavorites(of) {
   if (!SIDES[of]) of = '';
   const sideFor = (id) => (DB.byId.has(id) ? sideOf(DB.byId.get(id)) : /^(style|brewery|beer)-/.test(id) ? 'beer' : 'coffee');
@@ -827,7 +923,8 @@ function planImport(data) {
   const isId = (v) => typeof v === 'string' && /^[a-z0-9-]{1,120}$/.test(v), isName = (v) => typeof v === 'string' && v.length > 0 && v.length <= 200;
   const isTime = (v) => typeof v === 'string' && /^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(\.\d+)?Z$/.test(v) && !Number.isNaN(Date.parse(v));
   const isDate = (v) => typeof v === 'string' && /^\d{4}-\d\d-\d\d$/.test(v) && !Number.isNaN(Date.parse(v)) && new Date(v).toISOString().startsWith(v);
-  const plan = { favorites: [], added: [], newer: [], older: [], same: 0, bad: 0, missing: 0 }, seen = new Set();
+  if (data.images !== undefined && !Array.isArray(data.images)) throw new Error('この図鑑で書き出したファイルではありません。');
+  const plan = { favorites: [], added: [], newer: [], older: [], pics: [], picsNewer: [], picsOlder: [], same: 0, bad: 0, missing: 0 }, seen = new Set();
   for (const f of data.favorites) {
     if (!isId(f?.itemId) || !isName(f.nameJa) || !isTime(f.addedAt) || seen.has('f' + f.itemId)) { plan.bad++; continue; }
     seen.add('f' + f.itemId);
@@ -844,23 +941,41 @@ function planImport(data) {
     (now ? (rec.updatedAt > now.updatedAt ? plan.newer : plan.older) : plan.added).push(rec);
     if (!DB.byId.has(rec.itemId)) plan.missing++;
   }
+  for (const p of data.images ?? []) {
+    const ok = isId(p?.itemId) && canPhoto(p.itemId) && isName(p.nameJa) && isTime(p.updatedAt) && typeof p.data === 'string' && p.data.length <= PHOTO_MAX && PHOTO.test(p.data);
+    if (!ok || seen.has('p' + p.itemId)) { plan.bad++; continue; }
+    seen.add('p' + p.itemId);
+    const rec = { itemId: p.itemId, nameJa: p.nameJa, data: p.data, updatedAt: p.updatedAt }, now = PIC.thumbs.get(p.itemId);
+    if (now?.updatedAt === rec.updatedAt) { plan.same++; continue; }
+    (now ? (rec.updatedAt > now.updatedAt ? plan.picsNewer : plan.picsOlder) : plan.pics).push(rec);
+    if (!DB.byId.has(rec.itemId)) plan.missing++;
+  }
   return plan;
 }
 function renderSettings() {
   view.innerHTML = `${BACK}<h1 class="brand" tabindex="-1">設定</h1>${MY.temporary ? TEMPORARY : ''}
-    <section style="margin-top:1rem"><h2>書き出し</h2><div class="notice"><p id="mine-count"></p><p class="small muted">お気に入りと記録を、1つのファイルに保存します。機種を変えるときや、もしものときの控えに使えます。</p><p><button type="button" class="solid" id="export">ファイルに書き出す</button></p><p class="small" id="export-note" role="status"></p></div></section>
-    <section><h2>読み込み</h2><div class="notice"><p class="small muted">書き出したファイルを読み込み、今の記録に加えます。今ある記録は消えません。読み込む前に、件数を確かめられます。</p><p><label class="plain filepick"><span>ファイルを選ぶ</span><input type="file" id="import" accept=".json,application/json" aria-label="書き出したファイルを選ぶ"></label></p><div id="plan" role="status"></div></div></section>
+    <section style="margin-top:1rem"><h2>書き出し</h2><div class="notice"><p id="mine-count"></p><p class="small muted">お気に入り、記録、登録した画像を、1つのファイルに保存します。機種を変えるときや、もしものときの控えに使えます。</p><p id="pics-line"><label class="check"><input type="checkbox" id="with-pics" checked><span>画像も含める<span class="small muted" id="pics-size"></span></span></label></p><p><button type="button" class="solid" id="export">ファイルに書き出す</button></p><p class="small" id="export-note" role="status"></p></div></section>
+    <section><h2>読み込み</h2><div class="notice"><p class="small muted">書き出したファイルを読み込み、今の記録と画像に加えます。今あるものは消えません。読み込む前に、件数を確かめられます。</p><p><label class="plain filepick"><span>ファイルを選ぶ</span><input type="file" id="import" accept=".json,application/json" aria-label="書き出したファイルを選ぶ"></label></p><div id="plan" role="status"></div></div></section>
     <section><h2>オフライン</h2><div class="notice"><p id="offline" role="status"></p><p><button type="button" class="plain" id="recheck">新しい図鑑があるか確かめる</button></p><p class="small" id="recheck-note" role="status"></p></div></section>
     ${matchMedia('(display-mode: standalone)').matches || navigator.standalone ? '' : `<section><h2>ホーム画面に追加</h2><div class="notice small"><p><b>Android(Chrome)</b> 右上のメニューから「ホーム画面に追加」を選びます。</p><p><b>iPhone(Safari)</b> 共有ボタンから「ホーム画面に追加」を選びます。Safariで付けた記録は、追加したアプリに引き継がれないことがあります。そのときは、書き出しと読み込みで移してください。</p></div></section>`}
-    <section><h2>記録の置き場所</h2><div class="notice small"><p>お気に入りと記録は、この端末のブラウザの中だけに保存し、外には送りません。</p><p>ブラウザの閲覧データ(サイトのデータ)を消すと、記録も消えます。iPhoneでは、長く開かないと消えることがあります。ときどき書き出しておくと安心です。</p><p id="persist" class="muted"></p></div></section>`;
-  const count = () => { $('#mine-count').textContent = `お気に入り ${num(MY.favorites.size)}件、記録 ${num(MY.logs.size)}件`; $('#export').disabled = !MY.favorites.size && !MY.logs.size; };
-  count(); showOffline();
+    <section><h2>記録の置き場所</h2><div class="notice small"><p>お気に入り、記録、登録した画像は、この端末のブラウザの中だけに保存し、外には送りません。</p><p>ブラウザの閲覧データ(サイトのデータ)を消すと、記録も画像も消えます。iPhoneでは、長く開かないと消えることがあります。ときどき書き出しておくと安心です。</p><p id="persist" class="muted"></p></div></section>`;
+  const withPics = () => PIC.thumbs.size > 0 && $('#with-pics').checked;
+  const count = () => {
+    $('#mine-count').textContent = `お気に入り ${num(MY.favorites.size)}件、記録 ${num(MY.logs.size)}件、画像 ${num(PIC.thumbs.size)}件`;
+    $('#pics-line').hidden = !PIC.thumbs.size; $('#pics-size').textContent = `(約${num(Math.max(.1, Math.round([...PIC.thumbs.values()].reduce((n, p) => n + p.size, 0) / 1e5) / 10))}MB)`;
+    $('#export').disabled = !MY.favorites.size && !MY.logs.size && !withPics();
+  };
+  count(); $('#with-pics').addEventListener('change', count); showOffline();
   $('#recheck').addEventListener('click', recheck);
   bindBack('#/menu');
   navigator.storage?.persisted?.().then((yes) => { if ($('#persist')) $('#persist').textContent = yes ? 'このブラウザは、空き容量が減っても記録を残す設定になっています。' : '端末の空き容量がとても少なくなると、ブラウザが記録を消すことがあります。'; }).catch(() => {});
   $('#export').addEventListener('click', async () => {
     if (!MY.temporary) await loadMine(); // ほかの画面で付けた記録も含めるため、読み直す
     const data = { app: BACKUP, version: 1, exportedAt: new Date().toISOString(), favorites: [...MY.favorites.values()], logs: [...MY.logs.values()] };
+    if (withPics()) {
+      try { await loadPics(); const full = new Map((await inPics('readonly', (thumbs, photos) => photos.getAll())).map((p) => [p.itemId, p.data])); data.images = [...PIC.thumbs.values()].filter((p) => full.has(p.itemId)).map((p) => ({ itemId: p.itemId, nameJa: p.nameJa, updatedAt: p.updatedAt, data: full.get(p.itemId) })); }
+      catch (err) { if ($('#export-note')) $('#export-note').textContent = `画像を読めなかったため、書き出していません。(${err?.name ?? err})`; return; }
+    }
     const a = document.createElement('a'), name = `beer-coffee-kiroku-${today()}.json`;
     a.href = URL.createObjectURL(new Blob([JSON.stringify(data, null, 1)], { type: 'application/json' })); a.download = name; a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 60000);
@@ -872,26 +987,40 @@ function renderSettings() {
     if (!file) return;
     let plan;
     try {
-      if (file.size > 20e6) throw new Error('ファイルが大きすぎます(20MBまで)。');
+      if (file.size > 150e6) throw new Error('ファイルが大きすぎます(150MBまで)。');
       const raw = await file.text();
       let data; try { data = JSON.parse(raw); } catch { throw new Error('ファイルの中身を読めませんでした。書き出したファイルか確かめてください。'); }
       if (!MY.temporary) await loadMine();
+      await loadPics();
       plan = planImport(data);
     } catch (err) { out.innerHTML = `<p>${esc(err.message)}</p>`; return; }
-    const adds = plan.favorites.length + plan.added.length + plan.newer.length;
-    const lines = [['加えるお気に入り', plan.favorites.length], ['加える記録', plan.added.length], ['上書きする記録(ファイルのほうが新しい)', plan.newer.length], ['今と同じで、変わらないもの', plan.same], ['読めないため、飛ばすもの', plan.bad], ['今の図鑑にない項目のもの(記録として残します)', plan.missing]];
+    const adds = plan.favorites.length + plan.added.length + plan.newer.length + plan.pics.length + plan.picsNewer.length, older = plan.older.length + plan.picsOlder.length;
+    const lines = [['加えるお気に入り', plan.favorites.length], ['加える記録', plan.added.length], ['上書きする記録(ファイルのほうが新しい)', plan.newer.length], ['加える画像', plan.pics.length], ['上書きする画像(ファイルのほうが新しい)', plan.picsNewer.length], ['今と同じで、変わらないもの', plan.same], ['読めないため、飛ばすもの', plan.bad], ['今の図鑑にない項目のもの(記録として残します)', plan.missing]];
     out.innerHTML = `<p><b>${esc(file.name)}</b></p><ul>${lines.filter(([, n], i) => n || i < 3).map(([l, n]) => `<li>${l}:<b>${num(n)}件</b></li>`).join('')}</ul>
-      ${plan.older.length ? `<p><label class="check"><input type="checkbox" id="overwrite"><span>今の記録のほうが新しい${num(plan.older.length)}件も、ファイルの古い内容で上書きする</span></label></p>` : ''}
-      ${adds || plan.older.length ? '<p class="actions"><button type="button" class="solid" id="go">読み込む</button><button type="button" class="quiet" id="stop">やめる</button></p>' : '<p>新しく読み込むものはありません。</p>'}`;
+      ${older ? `<p><label class="check"><input type="checkbox" id="overwrite"><span>今の記録や画像のほうが新しい${num(older)}件も、ファイルの古い内容で上書きする</span></label></p>` : ''}
+      ${adds || older ? '<p class="actions"><button type="button" class="solid" id="go">読み込む</button><button type="button" class="quiet" id="stop">やめる</button></p>' : '<p>新しく読み込むものはありません。</p>'}`;
     const over = $('#overwrite'), go = $('#go');
     const ready = () => { if (go) go.disabled = !adds && !over?.checked; };
     ready(); over?.addEventListener('change', ready);
     $('#stop')?.addEventListener('click', () => { out.innerHTML = '<p>読み込みをやめました。何も変えていません。</p>'; });
     go?.addEventListener('click', async () => {
-      const logs = [...plan.added, ...plan.newer, ...(over?.checked ? plan.older : [])];
+      const logs = [...plan.added, ...plan.newer, ...(over?.checked ? plan.older : [])], pics = [...plan.pics, ...plan.picsNewer, ...(over?.checked ? plan.picsOlder : [])];
       go.disabled = true;
       try { await saveMine([...plan.favorites.map((f) => ['favorites', 'put', f]), ...logs.map((l) => ['logs', 'put', l])]); out.innerHTML = `<p>読み込みました。お気に入り ${num(plan.favorites.length)}件、記録 ${num(logs.length)}件を反映しています。</p>`; if ($('#mine-count')) count(); }
-      catch (err) { out.innerHTML = `<p>${esc(saveError(err))} 何も変えていません。</p>`; }
+      catch (err) { out.innerHTML = `<p>${esc(saveError(err))} 何も変えていません。</p>`; return; }
+      if (!pics.length) return;
+      // 画像は1枚ずつ、開けるかを確かめてから加える
+      const p = document.createElement('p');
+      out.append(p);
+      let done = 0, broken = 0, stopped = '';
+      for (const pic of pics) {
+        p.textContent = `画像を加えています… ${num(done + broken + 1)} / ${num(pics.length)}件`;
+        let thumb;
+        try { ({ thumb } = await shrink(pic.data)); } catch { broken++; continue; }
+        try { await savePhoto({ ...pic, thumb }); done++; } catch (err) { stopped = saveError(err); break; }
+      }
+      p.textContent = `画像 ${num(done)}件を加えました。${broken ? `開けなかった${num(broken)}件は、飛ばしています。` : ''}${stopped}`;
+      if ($('#mine-count')) count();
     });
   });
   return '設定';
@@ -1017,7 +1146,7 @@ function renderSources() {
     <p class="small">利用の条件:${s.licenseUrl ? outside(s.licenseUrl, s.license) : s.license === 'facts-only' ? '事実だけを参考にし、文章は使っていません' : esc(s.license)}<br>使った範囲:${esc(s.scopeJa)}${count.has(s.id) ? `(図鑑の${num(count.get(s.id).size)}件)` : ''}</p><p class="small muted">${esc(s.noticeJa)}</p></li>`;
   const list = [...pages].sort((a, b) => byName(a[1][0], b[1][0]));
   view.innerHTML = `${BACK}<h1 class="brand" tabindex="-1">情報源と権利</h1>
-    <div class="notice"><p>このアプリは個人が作成した非公式の図鑑です。掲載している会社や団体とは関係ありません。</p><p>会社名、銘柄名、商品名は、それぞれの権利者の商標または登録商標です。書名と資料の権利も、それぞれの権利者にあります。</p><p>説明文は作成者が独自に書いたものです。</p><p>度数や販売状況は、国や時期によって異なることがあります。最新の情報は各公式サイトで確認してください。</p></div>
+    <div class="notice"><p>このアプリは個人が作成した非公式の図鑑です。掲載している会社や団体とは関係ありません。</p><p>会社名、銘柄名、商品名は、それぞれの権利者の商標または登録商標です。書名と資料の権利も、それぞれの権利者にあります。</p><p>説明文は作成者が独自に書いたものです。</p><p>図鑑に、商品の画像は載せていません。利用者が自分で登録した画像は、その端末の中だけに保存され、公開されません。</p><p>度数や販売状況は、国や時期によって異なることがあります。最新の情報は各公式サイトで確認してください。</p></div>
     ${USAGE.map(([usage, title, note]) => { const ss = [...DB.sources.values()].filter((s) => s.usage === usage && used.has(s.id)); return ss.length ? `<section><h2>${title}</h2>${usage === 'check' ? `<p class="small muted">${checkOnly ? `照合でだけ見つかった${num(checkOnly)}件は、名前だけを「未確認」として載せています。` : ''}</p>` : note ? `<p class="small muted">${note}</p>` : ''}<ul class="block sources">${ss.map(block).join('')}</ul></section>` : ''; }).join('')}
     <section><h2>確認に使ったページ</h2>${fold('pages', `<b>一覧</b> <span class="small muted">${num(list.length)}件</span>`, `<ul class="list">${list.map(([url, [name]]) => `<li class="small">${outside(url, name)}</li>`).join('')}</ul>`)}<p class="small muted" style="margin-top:.5rem">どの項目の根拠にしたかは、それぞれの項目の「出典」に書いています。相手のサイトの決まりに合わせて、UCCとワドワース醸造所のページは名前だけを載せ、ドトールコーヒーはトップページにつないでいます。</p></section>`;
   bindBack('#/menu');
@@ -1093,11 +1222,11 @@ $('#update-go').addEventListener('click', () => {
 
 // ───────── 開始 ─────────
 // 記録の読み込みに手間取っても、図鑑は使えるようにする(3秒まで待つ)
-const mineReady = loadMine();
+const mineReady = Promise.all([loadMine(), loadPics()]);
 Promise.all([load(), Promise.race([mineReady, new Promise((ok) => setTimeout(ok, 3000))])]).then(async () => {
   setSide(side); route(false);
-  if (!MY.conn) { await mineReady; MY.temporary = !MY.conn; route(false); }
-  document.addEventListener('visibilitychange', () => { if (!document.hidden && !MY.temporary) loadMine(); }); // ほかの画面で付けた記録を取り込む
+  if (!MY.conn || !PIC.ready) { await mineReady; MY.temporary = !MY.conn; route(false); }
+  document.addEventListener('visibilitychange', () => { if (document.hidden) return; if (!MY.temporary) loadMine(); loadPics(); }); // ほかの画面で付けた記録を取り込む
 }).catch((e) => {
   console.error(e);
   $('.tabs').hidden = true;

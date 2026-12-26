@@ -5,3 +5,6 @@ refs/
 .claude/
 PROMPT.md
 docs/REQUIREMENTS.md
+
+# アプリから書き出した記録(自分で登録した画像を含むことがある)。公開しない
+beer-coffee-kiroku-*.json

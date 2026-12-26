@@ -39,7 +39,7 @@ const FILES = {
   'icons/apple-touch-icon.png': '1181aa7628f52172',
   'icons/icon-192.png': 'e90f424cf66d25ff',
   'icons/icon-512.png': 'be2716cb1310d943',
-  'index.html': '518fff0c90cc8859',
+  'index.html': '8ddfa032a229c263',
   'manifest.webmanifest': '214393b1c5a65f4b',
 };
 
