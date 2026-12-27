@@ -150,6 +150,7 @@
     "breweryId": "brewery-de-haerle",
     "styleId": "style-weissbier",
     "abv": { "value": 5.4, "market": "DE", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["小麦(有機)", "大麦(有機)", "ホップ(有機)"], "basis": "partial", "asOf": null, "market": "DE", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "琥珀色のヴァイスビア。バナナとクローブのような香りに、カラメルや焙煎の風味が重なる。酵母は自分の所で育てている。小麦、大麦、ホップは有機のもので、毎年検査を受けている。",
     "availability": "unknown",
@@ -158,12 +159,12 @@
         "sourceId": "official-site",
         "name": "ヘルレ醸造所の公式サイト「Bio Clemens Weissbier」",
         "url": "https://www.haerle.de/unsere-lieblinge/clemens-weissbier",
-        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-de-unertl-weissbier-original",
@@ -257,6 +258,7 @@
     "breweryId": "brewery-de-stoertebeker",
     "styleId": "style-zwickelbier-kellerbier",
     "abv": { "value": 4.8, "market": "DE", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(有機ピルスナー)", "ホップ(ゼレクト、アコヤ、マンダリナ・ババリア)"], "basis": "partial", "asOf": null, "market": "DE", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "有機の原料で造る、酵母でにごった下面発酵のケラービア。造り方はピルスナーにならう。麦わらのような金色で、ほのかなパンの香りに、ホップから来るハーブの香りが加わる。2010年に、国際的な品評会のワールド・ビア・カップで、この種類の1位に選ばれたという。",
     "availability": "unknown",
@@ -265,12 +267,12 @@
         "sourceId": "official-site",
         "name": "シュテルテベーカーの公式サイト「Keller-Bier 1402」",
         "url": "https://www.stoertebeker.com/brauspezialitaten/sorten/keller-bier-1402",
-        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-de-stoertebeker-atlantik-ale",
@@ -280,6 +282,7 @@
     "breweryId": "brewery-de-stoertebeker",
     "styleId": null,
     "abv": { "value": 5.1, "market": "DE", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ピルスナー、小麦、淡色の特殊麦芽)", "ホップ(カスケード、シトラ、アマリロなど)"], "basis": "partial", "asOf": null, "market": "DE", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "麦わら色の、上面発酵のエール。カスケード、シトラ、アマリロなどのホップで、レモンやパイナップルに似た香りと、はっきりした苦味を付ける。麦芽は、ピルスナー用、小麦、色の淡い特別なものを合わせる。醸造所は「明るい色のエール」と呼ぶだけなので、スタイルは空けた。",
     "availability": "unknown",
@@ -288,12 +291,12 @@
         "sourceId": "official-site",
         "name": "シュテルテベーカーの公式サイト「Atlantik-Ale」",
         "url": "https://www.stoertebeker.com/brauspezialitaten/sorten/atlantik-ale",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-de-ayinger-altbairisch-dunkel",

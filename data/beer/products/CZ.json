@@ -168,6 +168,7 @@
     "breweryId": "brewery-cz-chodovar",
     "styleId": "style-czech-pale-lager",
     "abv": { "value": 5, "market": "CZ", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "ホップ", "大麦麦芽"], "basis": "label", "asOf": null, "market": "CZ", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "長く醸造長を務めたイジー・プレフカ(父)のレシピで造る、チェコの淡色ラガー。南ボヘミアのラガーの甘みと、ピルゼンのビールの苦味を、一つに合わせることをねらった。2002年に「チェコの醸造家の賞」を取っている。",
     "availability": "year_round",
@@ -176,12 +177,12 @@
         "sourceId": "official-site",
         "name": "ホドヴァル醸造所の公式サイト「Pivo」",
         "url": "https://www.chodovar.cz/id1060cz-pivo.htm",
-        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "availability"],
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-cz-chodovar-zlata-jedenactka",
@@ -191,6 +192,7 @@
     "breweryId": "brewery-cz-chodovar",
     "styleId": null,
     "abv": { "value": 4.5, "market": "CZ", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "ホップ", "大麦麦芽"], "basis": "label", "asOf": null, "market": "CZ", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "西ボヘミアで最も好まれている型だという、金色の下面発酵のビール。醸造所では150年以上造り続けている。炭酸はほどよく、麦芽のなめらかな味のあとに軽い苦味が残る。公式サイトは「レジャーク(チェコのラガー)」とだけ書いているため、スタイルは空けた。",
     "availability": "year_round",
@@ -199,12 +201,12 @@
         "sourceId": "official-site",
         "name": "ホドヴァル醸造所の公式サイト「Pivo」",
         "url": "https://www.chodovar.cz/id1060cz-pivo.htm",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-cz-chodovar-zamecky-lezak-special",
@@ -214,6 +216,7 @@
     "breweryId": "brewery-cz-chodovar",
     "styleId": "style-czech-pale-lager",
     "abv": { "value": 5.1, "market": "CZ", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "ホップ", "大麦麦芽"], "basis": "label", "asOf": null, "market": "CZ", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "麦汁の濃さが13度ある、しっかりした淡色ラガー。岩をくり抜いた地下の貯蔵庫で、2〜3か月寝かせる。ホップはチェコの香りのよい品種だけを使う。濃い金色で、麦芽の味に厚みがあり、苦味はやわらかい。名前は「城のラガー」という意味。",
     "availability": "year_round",
@@ -222,12 +225,12 @@
         "sourceId": "official-site",
         "name": "ホドヴァル醸造所の公式サイト「Pivo」",
         "url": "https://www.chodovar.cz/id1060cz-pivo.htm",
-        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "availability"],
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-cz-chodovar-zamecke-cerne",
@@ -268,6 +271,7 @@
     "breweryId": "brewery-cz-chodovar",
     "styleId": null,
     "abv": { "value": 5, "market": "CZ", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "ホップ", "大麦麦芽", "カラメル麦芽", "ロースト麦芽", "酵母"], "basis": "label", "asOf": null, "market": "CZ", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "淡い色と濃い色の中間にあたる「ポロトマヴィー(半濃色)」のラガー。香りのよいホップの苦味に、果実とカラメルの風味が合わさる。名前は「酵母入りの、岩のラガー」という意味。2005年に、ヨーロッパの品評会で賞を取った。図鑑にない型のため、スタイルは空けた。",
     "availability": "year_round",
@@ -276,12 +280,12 @@
         "sourceId": "official-site",
         "name": "ホドヴァル醸造所の公式サイト「Pivo」",
         "url": "https://www.chodovar.cz/id1060cz-pivo.htm",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-cz-pilsner-urquell",

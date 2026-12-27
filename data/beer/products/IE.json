@@ -7,6 +7,7 @@
     "breweryId": "brewery-ie-wicklow-wolf",
     "styleId": "style-pale-ale",
     "abv": { "value": 4.8, "market": "IE", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ペール、小麦、ミュンヘン)", "ホップ(モザイク、ストラータ、センテニアル、フエルメロン、タイタン)"], "basis": "partial", "asOf": null, "market": "IE", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "5種類のホップを使い、パイナップルやグレープフルーツのような香りを出したペールエール。",
     "availability": "year_round",
@@ -15,12 +16,12 @@
         "sourceId": "official-site",
         "name": "ウィックロウ・ウルフの公式サイト「Alpha Pack」",
         "url": "https://wicklowwolf.com/beers/alpha-pack/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-ie-wicklow-wolf-mammoth",
@@ -30,6 +31,7 @@
     "breweryId": "brewery-ie-wicklow-wolf",
     "styleId": "style-west-coast-ipa",
     "abv": { "value": 6.2, "market": "IE", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ペール、カラモルト)", "ホップ(ストラータ、シムコー、カスケード、チヌーク、センテニアル、タイタン)"], "basis": "partial", "asOf": null, "market": "IE", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "ホップを大量に使う、アメリカ西海岸の型のIPA。松やにと柑橘の香りを、しっかりした麦芽の味が支える。",
     "availability": "year_round",
@@ -38,12 +40,12 @@
         "sourceId": "official-site",
         "name": "ウィックロウ・ウルフの公式サイト「Alpha Pack」",
         "url": "https://wicklowwolf.com/beers/alpha-pack/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-ie-wicklow-wolf-sugarloaf",
@@ -53,6 +55,7 @@
     "breweryId": "brewery-ie-wicklow-wolf",
     "styleId": "style-new-england-ipa",
     "abv": { "value": 4.3, "market": "IE", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ペール、小麦、オート麦、カラルビー)", "ホップ(アイダホ7、チヌーク、サブロ、シトラ)"], "basis": "partial", "asOf": null, "market": "IE", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "発酵のあとにもホップを加えて、柑橘や桃のような香りを出した、にごりのあるIPA。苦味は弱い。",
     "availability": "year_round",
@@ -61,12 +64,12 @@
         "sourceId": "official-site",
         "name": "ウィックロウ・ウルフの公式サイト「Alpha Pack」",
         "url": "https://wicklowwolf.com/beers/alpha-pack/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-ie-wicklow-wolf-tundra",
@@ -107,6 +110,7 @@
     "breweryId": "brewery-ie-wicklow-wolf",
     "styleId": "style-gluten-free-beer",
     "abv": { "value": 4.3, "market": "IE", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ピルスナー、カラピルス、ミュンヘン)", "ホップ(フエルメロン、タンゴ)"], "basis": "partial", "asOf": null, "market": "IE", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "グルテンを20ppm未満まで減らしたラガー。時間をかけて寝かせ、かすかな甘さと香辛料のような風味を持たせる。",
     "availability": "year_round",
@@ -115,12 +119,12 @@
         "sourceId": "official-site",
         "name": "ウィックロウ・ウルフの公式サイト「Alpha Pack」",
         "url": "https://wicklowwolf.com/beers/alpha-pack/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-ie-wicklow-wolf-hideaway",
@@ -130,6 +134,7 @@
     "breweryId": "brewery-ie-wicklow-wolf",
     "styleId": "style-helles",
     "abv": { "value": 4, "market": "IE", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ピルスナー、ミュンヘン、カラメルピルス)", "ホップ(フエルメロン、ハラタウ・トラディション、タイタン)"], "basis": "partial", "asOf": null, "market": "IE", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "花のような香りと、ビスケットに似た麦芽の味を持つヘレス。名前は「隠れ家」という意味。",
     "availability": "year_round",
@@ -138,12 +143,12 @@
         "sourceId": "official-site",
         "name": "ウィックロウ・ウルフの公式サイト「Alpha Pack」",
         "url": "https://wicklowwolf.com/beers/alpha-pack/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-ie-wicklow-wolf-wildfire",
@@ -153,6 +158,7 @@
     "breweryId": "brewery-ie-wicklow-wolf",
     "styleId": null,
     "abv": { "value": 4.6, "market": "IE", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ペール、カラルビー、メラノイジン、オート麦、ロースト、クリスタルライ麦)", "ホップ(ソラチエース)"], "basis": "partial", "asOf": null, "market": "IE", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "ホップを前に出した、今風のレッドエール。ソラチエースというホップだけを使い、ココナッツやレモンのような香りがする。",
     "availability": "year_round",
@@ -161,12 +167,12 @@
         "sourceId": "official-site",
         "name": "ウィックロウ・ウルフの公式サイト「Alpha Pack」",
         "url": "https://wicklowwolf.com/beers/alpha-pack/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-ie-wicklow-wolf-apex",
@@ -176,6 +182,7 @@
     "breweryId": "brewery-ie-wicklow-wolf",
     "styleId": "style-oatmeal-stout",
     "abv": { "value": 6.5, "market": "IE", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ペール、チョコレート、ローストクリスタル、ブラウン、カラファ、カラなど)", "オート麦(フレーク)", "ホップ(タイタン、ソラチエース)"], "basis": "partial", "asOf": null, "market": "IE", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "アイルランド産のオーツ麦と、チョコレートやコーヒーの色をした麦芽を使うスタウト。いれたてのコーヒーのような香りがする。",
     "availability": "year_round",
@@ -184,12 +191,12 @@
         "sourceId": "official-site",
         "name": "ウィックロウ・ウルフの公式サイト「Alpha Pack」",
         "url": "https://wicklowwolf.com/beers/alpha-pack/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-ie-wicklow-wolf-solstice",
@@ -199,6 +206,7 @@
     "breweryId": "brewery-ie-wicklow-wolf",
     "styleId": "style-fruit-beer",
     "abv": { "value": 4, "market": "IE", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ピルスナー、シャトー、オート麦、カラピルス)", "ホップ(タイタン)", "マンゴー", "モモ", "アンズ"], "basis": "partial", "asOf": null, "market": "IE", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "マンゴー、桃、あんずを使った、すっぱいビール。色は金色がかったオレンジ。",
     "availability": "year_round",
@@ -207,12 +215,12 @@
         "sourceId": "official-site",
         "name": "ウィックロウ・ウルフの公式サイト「Alpha Pack」",
         "url": "https://wicklowwolf.com/beers/alpha-pack/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-ie-wicklow-wolf-zero-five",
@@ -222,6 +230,7 @@
     "breweryId": "brewery-ie-wicklow-wolf",
     "styleId": "style-low-alcohol-beer",
     "abv": { "value": 0.5, "market": "IE", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ペール、カラメルピルス、ミュンヘン、オート麦)", "ホップ(シトラ、アイダホ7、センテニアル、HBC682)"], "basis": "partial", "asOf": null, "market": "IE", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "度数0.5%のIPA。柑橘の香りがあり、グルテンも20ppm未満まで減らしている。",
     "availability": "year_round",
@@ -230,12 +239,12 @@
         "sourceId": "official-site",
         "name": "ウィックロウ・ウルフの公式サイト「Alpha Pack」",
         "url": "https://wicklowwolf.com/beers/alpha-pack/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-ie-wicklow-wolf-last-wolf",
@@ -245,6 +254,7 @@
     "breweryId": "brewery-ie-wicklow-wolf",
     "styleId": "style-imperial-stout",
     "abv": { "value": 12.5, "market": "IE", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ペール、カラモルト、ローストクリスタル、カラファ、オート麦、チョコレート)", "ホップ(タイタン、カスケード)", "ココナッツ", "カカオニブ"], "basis": "partial", "asOf": null, "market": "IE", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "アイルランドで絶滅したオオカミにささげた限定品。チョコレートとココナッツの菓子を手本にし、樽で熟成させた濃いスタウト。シリーズの74番目。",
     "availability": "unknown",
@@ -253,12 +263,12 @@
         "sourceId": "official-site",
         "name": "ウィックロウ・ウルフの公式サイト「Endangered Species」",
         "url": "https://wicklowwolf.com/beers/endangered-species/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-ie-wicklow-wolf-slaughter-hill",
@@ -268,6 +278,7 @@
     "breweryId": "brewery-ie-wicklow-wolf",
     "styleId": "style-black-ipa",
     "abv": { "value": 6.66, "market": "IE", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ペール、ダークミュンヘン、カラモルト、ダーククリスタル、カラファ)", "ホップ(ストラータ、ルミノーサ、エルドラド)"], "basis": "partial", "asOf": null, "market": "IE", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "醸造所から山へ登る古い道の名を付けた、黒いIPA。焙煎したコーヒーと黒いチョコレートの香りがある。シリーズの71番目の限定品。",
     "availability": "unknown",
@@ -276,12 +287,12 @@
         "sourceId": "official-site",
         "name": "ウィックロウ・ウルフの公式サイト「Endangered Species」",
         "url": "https://wicklowwolf.com/beers/endangered-species/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-ie-wicklow-wolf-grand-theft-amarillo",
@@ -291,6 +302,7 @@
     "breweryId": "brewery-ie-wicklow-wolf",
     "styleId": null,
     "abv": { "value": 6, "market": "IE", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ピルスナー、ペール、オート麦、カラモルト)", "ホップ(ギャラクシー、タラス、アマリロ)"], "basis": "partial", "asOf": null, "market": "IE", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "ギャラクシー、タラス、アマリロという、頭文字が「GTA」になる3つのホップで造ったIPA。シリーズの73番目の限定品。",
     "availability": "unknown",
@@ -299,12 +311,12 @@
         "sourceId": "official-site",
         "name": "ウィックロウ・ウルフの公式サイト「Endangered Species」",
         "url": "https://wicklowwolf.com/beers/endangered-species/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-ie-guinness-draught",

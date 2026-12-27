@@ -7,6 +7,7 @@
     "breweryId": "brewery-gr-septem",
     "styleId": "style-pilsner",
     "abv": { "value": 5, "market": "GR", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ピルスナー、ミュンヘン、クリスタル)", "ホップ(ノーザンブルワー、ペルレ、モトゥエカ)"], "basis": "partial", "asOf": null, "market": "GR", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "曜日シリーズの「月曜日」。金色のピルスナーで、ニュージーランドのモトゥエカなど3種のホップが、花や柑橘の香りを出す。低い温度で6週間寝かせてから出荷する。IBUは27。",
     "availability": "unknown",
@@ -15,12 +16,12 @@
         "sourceId": "official-site",
         "name": "セプテム醸造所の公式サイト「Septem Monday's Pilsner」",
         "url": "https://www.septem.gr/s-beers-monday-en.html",
-        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-gr-septem-fridays-pale-ale",
@@ -30,6 +31,7 @@
     "breweryId": "brewery-gr-septem",
     "styleId": "style-pale-ale",
     "abv": { "value": 4.7, "market": "GR", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(マリスオッター、クリスタル)", "ホップ(ザーツ、ネルソン・ソーヴィン)"], "basis": "partial", "asOf": null, "market": "GR", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "「金曜日」のペールエール。チェコのザーツと、白ワインに似た香りを持つニュージーランドのホップ、ネルソン・ソーヴィンを使う。桃やライムのような香りで、柑橘と花の後味が長く続く。",
     "availability": "unknown",
@@ -38,12 +40,12 @@
         "sourceId": "official-site",
         "name": "セプテム醸造所の公式サイト「Septem Friday's Pale Ale」",
         "url": "https://www.septem.gr/s-beers-friday-en.html",
-        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-gr-septem-saturdays-porter",
@@ -53,6 +55,7 @@
     "breweryId": "brewery-gr-septem",
     "styleId": "style-porter",
     "abv": { "value": 5.5, "market": "GR", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(マリスオッター、ミュンヘン、クリスタル、コーヒー、チョコレート)", "ホップ(ファグル)"], "basis": "partial", "asOf": null, "market": "GR", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "「土曜日」のポーター。5種類の麦芽で黒っぽい色を出し、ホップはイギリスのファグルだけを使う。いりたてのコーヒーや苦いチョコレート、ヘーゼルナッツを思わせる香りがする。",
     "availability": "unknown",
@@ -61,12 +64,12 @@
         "sourceId": "official-site",
         "name": "セプテム醸造所の公式サイト「Septem Saturday's Porter」",
         "url": "https://www.septem.gr/s-beers-saturday-en.html",
-        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-gr-septem-sundays-honey-golden-ale",
@@ -76,6 +79,7 @@
     "breweryId": "brewery-gr-septem",
     "styleId": null,
     "abv": { "value": 6.5, "market": "GR", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ピルスナー、ペールエール、クリスタル)", "ホップ(シュタイリアン・ゴールディング、テトナンガー)", "ハチミツ"], "basis": "partial", "asOf": null, "market": "GR", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "「日曜日」のビール。花の蜂蜜を使い、発酵を2回行う金色のエール。オレンジや桃に似た香りがあり、苦味は弱い。醸造所は「ハニー・ゴールデンエール」に分けていて、図鑑にない型のため、スタイルは空けた。",
     "availability": "unknown",
@@ -84,12 +88,12 @@
         "sourceId": "official-site",
         "name": "セプテム醸造所の公式サイト「Septem Sunday's Honey Golden Ale」",
         "url": "https://www.septem.gr/s-beers-sunday-en.html",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-gr-septem-8th-day-ipa",
@@ -99,6 +103,7 @@
     "breweryId": "brewery-gr-septem",
     "styleId": "style-india-pale-ale",
     "abv": { "value": 7, "market": "GR", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(マリスオッター、ミュンヘン、アンバー、アロマティック)", "ホップ(モザイク、シトラ、シムコー)"], "basis": "partial", "asOf": null, "market": "GR", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "7つの曜日の次に来る「8日目」と名付けたIPA。モザイク、シトラ、シムコーというアメリカのホップ3種を使い、みかんや桃、マンゴーのような香りがする。IBUは65と高いが、香りの強さが苦味を包むという。",
     "availability": "unknown",
@@ -107,12 +112,12 @@
         "sourceId": "official-site",
         "name": "セプテム醸造所の公式サイト「Septem 8th Day IPA」",
         "url": "https://www.septem.gr/s-beers-8thday-en.html",
-        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-gr-mythos",

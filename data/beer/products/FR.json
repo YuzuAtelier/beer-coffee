@@ -100,6 +100,7 @@
     "breweryId": "brewery-fr-page-24",
     "styleId": "style-india-pale-ale",
     "abv": { "value": 6.4, "market": "FR", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "小麦", "オート麦", "ホップ(シムコー、シトラ、モザイク)", "酵母"], "basis": "label", "asOf": null, "market": "FR", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "定番の中で、ホップを主役にしたIPA。度数は6.4%。",
     "availability": "year_round",
@@ -110,10 +111,17 @@
         "url": "https://www.page24.fr/categorie-produit/les-permanentes/",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "サン・ジェルマン醸造所(パージュ24)の公式サイト「IPA」",
+        "url": "https://www.page24.fr/produit/ipa-hildegarde/",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-fr-page-24-quadruple",
@@ -123,6 +131,7 @@
     "breweryId": "brewery-fr-page-24",
     "styleId": null,
     "abv": { "value": 9, "market": "FR", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "小麦", "オート麦", "スパイス(オレンジの皮、コリアンダー)", "ホップ", "酵母", "白いキャンディシュガー"], "basis": "label", "asOf": null, "market": "FR", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "「トリプル」より強い、度数9%の定番。",
     "availability": "year_round",
@@ -133,10 +142,17 @@
         "url": "https://www.page24.fr/categorie-produit/les-permanentes/",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "サン・ジェルマン醸造所(パージュ24)の公式サイト「Quadruple」",
+        "url": "https://www.page24.fr/produit/quadruple-hildegarde/",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-fr-page-24-blanche",
@@ -146,6 +162,7 @@
     "breweryId": "brewery-fr-page-24",
     "styleId": "style-witbier",
     "abv": { "value": 4.9, "market": "FR", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "小麦", "スパイス(コリアンダー、オレンジの皮)", "酵母"], "basis": "label", "asOf": null, "market": "FR", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "小麦に、コリアンダーとオレンジの皮を加えた白いビール。レモンのような味があり、苦味は弱く、最後は少しすっぱい。",
     "availability": "year_round",
@@ -161,12 +178,12 @@
         "sourceId": "official-site",
         "name": "パージュ24の公式サイト「Blanche Hildegarde」",
         "url": "https://www.page24.fr/produit/biere-blanche-page-24/",
-        "fields": ["descriptionJa"],
+        "fields": ["descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-fr-page-24-brune",
@@ -176,6 +193,7 @@
     "breweryId": "brewery-fr-page-24",
     "styleId": "style-dubbel",
     "abv": { "value": 7.9, "market": "FR", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "酵母"], "basis": "label", "asOf": null, "market": "FR", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "濃い茶色で、ベージュの泡が立つビール。チョコレートと焙煎した麦芽の香りに、黒い果物のような味が重なる。",
     "availability": "year_round",
@@ -191,12 +209,12 @@
         "sourceId": "official-site",
         "name": "パージュ24の公式サイト「Brune Hildegarde」",
         "url": "https://www.page24.fr/produit/biere-brune-33-cl-page-24/",
-        "fields": ["descriptionJa"],
+        "fields": ["descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-fr-page-24-rouge",
@@ -237,6 +255,7 @@
     "breweryId": "brewery-fr-page-24",
     "styleId": "style-tripel",
     "abv": { "value": 7.9, "market": "FR", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "酵母", "砂糖"], "basis": "label", "asOf": null, "market": "FR", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "燃えるような銅色のトリプル。穀物の香りがはっきりし、果物と香辛料のような風味もある。",
     "availability": "year_round",
@@ -252,12 +271,12 @@
         "sourceId": "official-site",
         "name": "パージュ24の公式サイト「La Hellfest Triple」",
         "url": "https://www.page24.fr/produit/biere-hellfest-triple/",
-        "fields": ["descriptionJa"],
+        "fields": ["descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-fr-page-24-fiere-blonde",
@@ -320,6 +339,7 @@
     "breweryId": "brewery-fr-page-24",
     "styleId": "style-tripel",
     "abv": { "value": 9, "market": "FR", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "スパイス(オレンジの皮)", "ホップ", "酵母", "白いキャンディシュガー"], "basis": "label", "asOf": null, "market": "FR", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "「ラ・フィエール」のシリーズでいちばん強い、度数9%のトリプル。",
     "availability": "unknown",
@@ -330,10 +350,17 @@
         "url": "https://www.page24.fr/categorie-produit/la-fiere/",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "サン・ジェルマン醸造所(パージュ24)の公式サイト「La Fière Triple」",
+        "url": "https://www.page24.fr/produit/la-fiere-triple/",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-fr-page-24-printemps",
@@ -343,6 +370,7 @@
     "breweryId": "brewery-fr-page-24",
     "styleId": null,
     "abv": { "value": 6, "market": "FR", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "酵母"], "basis": "label", "asOf": null, "market": "FR", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "春に出す、オレンジがかった金色のビール。甘いパンやカラメルのような麦芽の味に、りんごや洋なし、蜂蜜を思わせる風味がある。",
     "availability": "seasonal",
@@ -358,12 +386,12 @@
         "sourceId": "official-site",
         "name": "パージュ24の公式サイト「Bière de Printemps」",
         "url": "https://www.page24.fr/produit/biere-de-printemps/",
-        "fields": ["descriptionJa"],
+        "fields": ["descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-fr-page-24-barley-w",
@@ -373,6 +401,7 @@
     "breweryId": "brewery-fr-page-24",
     "styleId": "style-barley-wine",
     "abv": { "value": 10.9, "market": "FR", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "酵母"], "basis": "label", "asOf": null, "market": "FR", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "期間を限って出す、度数10.9%の強いビール。2025年の「ワールド・ビア・アワーズ」で、色の淡いバーレーワインの世界一に選ばれた。",
     "availability": "unknown",
@@ -390,10 +419,17 @@
         "url": "https://www.page24.fr/",
         "fields": ["styleId", "descriptionJa"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "サン・ジェルマン醸造所(パージュ24)の公式サイト「Barley W」",
+        "url": "https://www.page24.fr/produit/barley-w/",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-fr-page-24-imperial-russian-stout",
@@ -403,6 +439,7 @@
     "breweryId": "brewery-fr-page-24",
     "styleId": "style-imperial-stout",
     "abv": { "value": 9.5, "market": "FR", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ(シュタイリアン・ゴールディング)", "酵母"], "basis": "label", "asOf": null, "market": "FR", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "期間を限って出す、香りの強い濃いスタウト。2025年の「ワールド・ビア・アワーズ」で金賞を取り、この型のフランスの1位になった。",
     "availability": "unknown",
@@ -420,10 +457,17 @@
         "url": "https://www.page24.fr/",
         "fields": ["styleId", "descriptionJa"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "サン・ジェルマン醸造所(パージュ24)の公式サイト「Imperial Russian Stout」",
+        "url": "https://www.page24.fr/produit/imperial-russian-stout/",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-fr-1664",

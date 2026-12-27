@@ -53,6 +53,7 @@
     "breweryId": "brewery-it-mastino",
     "styleId": null,
     "abv": { "value": 5.6, "market": "IT", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ミュンヘン、カラメル)", "ホップ(マグナム、サファイア)"], "basis": "partial", "asOf": null, "market": "IT", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "「モナコ」は、イタリア語でミュンヘンのこと。赤みのある琥珀色のラガーで、ミュンヘン麦芽とカラメルの味がはっきりしている。",
     "availability": "unknown",
@@ -61,12 +62,12 @@
         "sourceId": "official-site",
         "name": "ビッラ・マスティーノの公式サイト「Amber Lager Monaco」",
         "url": "https://www.birramastino.it/birre/amber-lager-monaco/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-it-mastino-teodorico",
@@ -99,6 +100,7 @@
     "breweryId": "brewery-it-mastino",
     "styleId": null,
     "abv": { "value": 7.5, "market": "IT", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(100%)", "ホップ(マグナム、ミッテルフリュー、テトナンガー)"], "basis": "partial", "asOf": null, "market": "IT", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "「ベルン」は、ヴェローナを指す古いドイツの呼び名。麦芽だけで造るバイエルン風の強いラガーで、蜂蜜やパンの皮のような香りがする。",
     "availability": "unknown",
@@ -107,12 +109,12 @@
         "sourceId": "official-site",
         "name": "ビッラ・マスティーノの公式サイト「Imperial Lager Bern」",
         "url": "https://www.birramastino.it/birre/imperial-lager-bern/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-it-nastro-azzurro",
@@ -314,6 +316,7 @@
     "breweryId": "brewery-it-baladin",
     "styleId": null,
     "abv": { "value": 5.2, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "小麦麦芽", "小麦", "スパイスとかんきつの皮", "ホップ", "砂糖", "酵母"], "basis": "label", "asOf": null, "market": "IT", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "香辛料を使う小麦のエール。",
     "availability": "unknown",
@@ -324,10 +327,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1041910",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "バラデン醸造所の公式サイト「Isaac」",
+        "url": "https://www.baladin.it/isaac",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-it-baladin-nazionale",
@@ -368,6 +378,7 @@
     "breweryId": "brewery-it-baladin",
     "styleId": null,
     "abv": { "value": 6.9, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "小麦麦芽", "ヒトツブコムギ", "ホップ", "スパイスとかんきつの皮", "砂糖", "酵母"], "basis": "label", "asOf": null, "market": "IT", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "香辛料を使うエール。",
     "availability": "unknown",
@@ -378,10 +389,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1030587",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "バラデン醸造所の公式サイト「Nora」",
+        "url": "https://www.baladin.it/nora",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-it-peroni-stile-capri",

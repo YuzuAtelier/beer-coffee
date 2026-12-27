@@ -76,6 +76,7 @@
     "breweryId": "brewery-be-cantillon",
     "styleId": null,
     "abv": { "value": 6.5, "market": "BE", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ペールエール、100%)", "ホップ"], "basis": "partial", "asOf": null, "market": "BE", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "自然に発酵させるのはランビックと同じだが、小麦を使わず、ペールエール用の麦芽だけで仕込む琥珀色のビール。ホップは、新しいものと、長く置いたものを半分ずつ。2年の樽熟成のあと、瓶詰めの2週間前に新しいホップをもう一度加える。酸味と苦味がどちらもはっきりしている。ランビックとは造り方が違うため、スタイルは空けた。",
     "availability": "unknown",
@@ -84,12 +85,12 @@
         "sourceId": "official-site",
         "name": "カンティヨン醸造所の公式サイト「Iris」",
         "url": "https://www.cantillon.be/iris",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-be-cantillon-grand-cru-bruocsella",
@@ -242,6 +243,7 @@
     "breweryId": "brewery-be-de-dolle",
     "styleId": null,
     "abv": { "value": 9, "market": "BE", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(7種類)", "ホップ(ポペリンゲ産)"], "basis": "partial", "asOf": null, "market": "BE", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "醸造所の最初のビールで、初めての正式な仕込みは1980年11月15日。それまでの3年間は、薪の火にかけた銅の洗濯おけで試作を重ねた。7種類の麦芽を使う濃い色のビールで、麦芽の甘みを中心に、軽い苦味と酸味がある。2年以上もち、寝かせるあいだに味が変わっていく。",
     "availability": "unknown",
@@ -250,12 +252,12 @@
         "sourceId": "official-site",
         "name": "デ・ドレ・ブラウワーズの公式サイト「Oerbier」",
         "url": "https://www.dedollebrouwers.be/bieren/oerbier",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-be-de-dolle-arabier",
@@ -265,6 +267,7 @@
     "breweryId": "brewery-be-de-dolle",
     "styleId": null,
     "abv": { "value": 8, "market": "BE", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ペール)", "ホップ(ホイットブレッド・ゴールディング、ナゲット)"], "basis": "partial", "asOf": null, "market": "BE", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "濃い色のウールビアだけでなく、淡い色のビールも飲みたいという声に応えて生まれた、金色の強いビール。淡い色の麦芽1種類だけで造り、発酵のあとにホップを漬けて香りを付ける。辛口で、苦味が長く残る。",
     "availability": "unknown",
@@ -273,12 +276,12 @@
         "sourceId": "official-site",
         "name": "デ・ドレ・ブラウワーズの公式サイト「Arabier」",
         "url": "https://www.dedollebrouwers.be/bieren/arabier",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-be-de-dolle-boskeun",
@@ -288,6 +291,7 @@
     "breweryId": "brewery-be-de-dolle",
     "styleId": null,
     "abv": { "value": 9, "market": "BE", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "麦芽(ペール)", "ホップ(ポペリンゲ産ゴールディング)", "有機のサトウキビ糖", "ハチミツ"], "basis": "partial", "asOf": null, "market": "BE", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "復活祭に合わせて、年に一度だけ仕込む蜂蜜入りのビール。名前は、西フランドルの言葉で「森のうさぎ」。ヘルテレール兄弟の一人のあだ名「クーン」にもちなむ。淡い色の麦芽とポペリンゲ産のホップを使い、味はやわらかで、果実のような香りがする。",
     "availability": "seasonal",
@@ -296,12 +300,12 @@
         "sourceId": "official-site",
         "name": "デ・ドレ・ブラウワーズの公式サイト「Boskeun」",
         "url": "https://www.dedollebrouwers.be/bieren/boskeun",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-be-de-dolle-stille-nacht",
@@ -311,6 +315,7 @@
     "breweryId": "brewery-be-de-dolle",
     "styleId": null,
     "abv": { "value": 12, "market": "BE", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "白いキャンディシュガー", "ホップ(ホイットブレッド・ゴールディング)"], "basis": "partial", "asOf": null, "market": "BE", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "クリスマスに合わせて造る、醸造所の自慢の強いビール。たくさんの麦芽に、キャンディシュガー(ベルギーのビールによく使う氷砂糖のような糖)を加えて、長い時間煮る。熟した果実のような香りで、味は甘めで重く、飲むと体が温まる。瓶のまま長く寝かせることもできる。",
     "availability": "seasonal",
@@ -319,12 +324,12 @@
         "sourceId": "official-site",
         "name": "デ・ドレ・ブラウワーズの公式サイト「Stille Nacht」",
         "url": "https://www.dedollebrouwers.be/bieren/stille-nacht",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-be-de-dolle-export-stout",

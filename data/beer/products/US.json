@@ -7,6 +7,7 @@
     "breweryId": "brewery-us-schlafly",
     "styleId": "style-pale-ale",
     "abv": { "value": 4.4, "market": "US", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ペール、カラメル)", "ホップ(イースト・ケント・ゴールディング、ノースダウン、ピルグリム)"], "basis": "partial", "asOf": null, "market": "US", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "この醸造所の看板。イギリスの型を手本に、イギリスのホップと麦芽で造る銅色のエールで、かすかに果物の香りがある。",
     "availability": "year_round",
@@ -15,12 +16,12 @@
         "sourceId": "official-site",
         "name": "シュラフリーの公式サイト「Year-Round Beers」",
         "url": "https://www.schlafly.com/year-round-beers",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-us-schlafly-kolsch",
@@ -30,6 +31,7 @@
     "breweryId": "brewery-us-schlafly",
     "styleId": "style-kolsch",
     "abv": { "value": 4.8, "market": "US", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ペール、小麦、ミュンヘン、カラピルス)", "ホップ(ペルレ、ハラタウ・トラディション)"], "basis": "partial", "asOf": null, "market": "US", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "ケルンのガッフェル醸造所から分けてもらった酵母で造る。エールらしい繊細な香りと、ラガーのようなすっきりした後味を併せ持つ。「ワールド・ビア・カップ」で金賞を取ったことがある。",
     "availability": "year_round",
@@ -38,12 +40,12 @@
         "sourceId": "official-site",
         "name": "シュラフリーの公式サイト「Year-Round Beers」",
         "url": "https://www.schlafly.com/year-round-beers",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-us-schlafly-hazy-ipa",
@@ -53,6 +55,7 @@
     "breweryId": "brewery-us-schlafly",
     "styleId": null,
     "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ペール、白小麦)", "ホップ(チヌーク、カスケード、サブロ、モザイク、シトラ、アマリロ)"], "basis": "partial", "asOf": null, "market": "US", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "名前のとおり、少しだけにごったIPA。南国の果物と柑橘を思わせるホップを合わせ、軽めの味にしている。",
     "availability": "year_round",
@@ -61,12 +64,12 @@
         "sourceId": "official-site",
         "name": "シュラフリーの公式サイト「Year-Round Beers」",
         "url": "https://www.schlafly.com/year-round-beers",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-us-schlafly-oatmeal-stout",
@@ -76,6 +79,7 @@
     "breweryId": "brewery-us-schlafly",
     "styleId": "style-oatmeal-stout",
     "abv": { "value": 5.7, "market": "US", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ペール、カラメル)", "ローストした大麦", "オート麦(フレーク)", "ホップ(ノースダウン、マリンカ)"], "basis": "partial", "asOf": null, "market": "US", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "イギリスの型の、なめらかで少し甘いスタウト。焙煎したコーヒー豆やカカオの香りに、干しぶどうのような風味が混じる。",
     "availability": "year_round",
@@ -84,12 +88,12 @@
         "sourceId": "official-site",
         "name": "シュラフリーの公式サイト「Year-Round Beers」",
         "url": "https://www.schlafly.com/year-round-beers",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-us-schlafly-coffee-stout",
@@ -99,6 +103,7 @@
     "breweryId": "brewery-us-schlafly",
     "styleId": "style-stout",
     "abv": { "value": 5.7, "market": "US", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ペール、カラメル)", "ローストした大麦", "オート麦(フレーク)", "ホップ(ノースダウン、マリンカ)", "コーヒー"], "basis": "partial", "asOf": null, "market": "US", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "冬のスタウト。地元の焙煎所「カルディズ」の豆を水出しにして加え、焙煎した大麦とチョコレートの香りに重ねる。",
     "availability": "seasonal",
@@ -107,12 +112,12 @@
         "sourceId": "official-site",
         "name": "シュラフリーの公式サイト「Seasonal Beers」",
         "url": "https://www.schlafly.com/seasonal-beers",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-us-schlafly-white-lager",
@@ -122,6 +127,7 @@
     "breweryId": "brewery-us-schlafly",
     "styleId": null,
     "abv": { "value": 5.5, "market": "US", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ピルスナー、小麦、ミュンヘン、カラピルス)", "ホップ(マグナム、ポラリス、マンダリナ・ババリア)"], "basis": "partial", "asOf": null, "market": "US", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "冬に出す、にごったラガー。ふつうは取り除く酵母を残し、オレンジの皮のような香りと、軽いすっぱさを出している。",
     "availability": "seasonal",
@@ -130,12 +136,12 @@
         "sourceId": "official-site",
         "name": "シュラフリーの公式サイト「Seasonal Beers」",
         "url": "https://www.schlafly.com/seasonal-beers",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-us-schlafly-oktoberfest",
@@ -145,6 +151,7 @@
     "breweryId": "brewery-us-schlafly",
     "styleId": "style-marzen",
     "abv": { "value": 5.5, "market": "US", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ペール、カラメル、ミュンヘン、アロマティック)", "ホップ(マリンカ、テトナング、ミッテルフリュー)"], "basis": "partial", "asOf": null, "market": "US", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "バイエルンの秋祭りのビールにならった、秋のメルツェン。香ばしい麦芽の味で、琥珀色をしている。",
     "availability": "seasonal",
@@ -153,12 +160,12 @@
         "sourceId": "official-site",
         "name": "シュラフリーの公式サイト「Seasonal Beers」",
         "url": "https://www.schlafly.com/seasonal-beers",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-us-schlafly-raspberry-hefeweizen",
@@ -168,6 +175,7 @@
     "breweryId": "brewery-us-schlafly",
     "styleId": "style-fruit-beer",
     "abv": { "value": 4.1, "market": "US", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ペール、小麦、ミュンヘン)", "ホップ(マリンカ、テトナング)", "ラズベリー"], "basis": "partial", "asOf": null, "market": "US", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "夏に出す、桃色のにごったビール。香料ではなく本物のラズベリーを、最初の発酵のときに入れる。甘さは控えめで、すっぱい。",
     "availability": "seasonal",
@@ -176,12 +184,12 @@
         "sourceId": "official-site",
         "name": "シュラフリーの公式サイト「Seasonal Beers」",
         "url": "https://www.schlafly.com/seasonal-beers",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-us-schlafly-summer-lager",
@@ -191,6 +199,7 @@
     "breweryId": "brewery-us-schlafly",
     "styleId": "style-helles",
     "abv": { "value": 4.5, "market": "US", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ペール、ピルスナー、カラピルス)", "ホップ(ミッテルフリュー、マグナム)"], "basis": "partial", "asOf": null, "market": "US", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "春から夏に出す、ヘレスの型の金色のラガー。ミッテルフリューというドイツのホップが、レモンのような風味をそえる。",
     "availability": "seasonal",
@@ -199,12 +208,12 @@
         "sourceId": "official-site",
         "name": "シュラフリーの公式サイト「Seasonal Beers」",
         "url": "https://www.schlafly.com/seasonal-beers",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-us-schlafly-american-ipa",
@@ -214,6 +223,7 @@
     "breweryId": "brewery-us-schlafly",
     "styleId": "style-american-ipa",
     "abv": { "value": 7.2, "market": "US", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ペール、カラメル)", "ホップ(アマリロ、シムコー)"], "basis": "partial", "asOf": null, "market": "US", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "ホップがすべてアメリカ産の、冬のIPA。造り手が毎年農園へ出向いて、アマリロとシムコーを選んでくる。",
     "availability": "seasonal",
@@ -222,12 +232,12 @@
         "sourceId": "official-site",
         "name": "シュラフリーの公式サイト「Special Release Beers」",
         "url": "https://www.schlafly.com/special-release-beers",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-us-schlafly-christmas-ale",
@@ -237,6 +247,7 @@
     "breweryId": "brewery-us-schlafly",
     "styleId": "style-christmas-beer",
     "abv": { "value": 8, "market": "US", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ペール、カラメル、ミュンヘン、チョコレート)", "ホップ(ノースダウン)", "スパイス"], "basis": "partial", "asOf": null, "market": "US", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "香辛料を入れて温めたワインなど、冬の飲み物から思いついた、強めのエール。香辛料の香りと、カラメルのような麦芽の甘さがある。",
     "availability": "seasonal",
@@ -245,12 +256,12 @@
         "sourceId": "official-site",
         "name": "シュラフリーの公式サイト「Special Release Beers」",
         "url": "https://www.schlafly.com/special-release-beers",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-us-schlafly-pumpkin-ale",
@@ -260,6 +271,7 @@
     "breweryId": "brewery-us-schlafly",
     "styleId": null,
     "abv": { "value": 8, "market": "US", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ペール、カラメル、ミュンヘン、チョコレート)", "ホップ", "カボチャ", "スパイス"], "basis": "partial", "asOf": null, "market": "US", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "かぼちゃのパイを思わせる、秋のエール。甘さと香辛料のつり合いを大切にしている。バニラを加えた種類もある。",
     "availability": "seasonal",
@@ -268,12 +280,12 @@
         "sourceId": "official-site",
         "name": "シュラフリーの公式サイト「Special Release Beers」",
         "url": "https://www.schlafly.com/special-release-beers",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-us-budweiser",
@@ -1267,6 +1279,7 @@
     "breweryId": "brewery-us-avery",
     "styleId": "style-witbier",
     "abv": { "value": 5.6, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["麦芽(2条大麦、小麦)", "ホップ(スターリング)", "コリアンダー", "オレンジの皮"], "basis": "partial", "asOf": null, "market": "US", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1277,10 +1290,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1031115",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "エイブリー醸造所の公式サイト「White Rascal」",
+        "url": "https://www.averybrewing.com/brews/white-rascal",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-us-avery-ipa",
@@ -1290,6 +1310,7 @@
     "breweryId": "brewery-us-avery",
     "styleId": "style-india-pale-ale",
     "abv": { "value": 6.5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["麦芽(2条大麦、ミュンヘン、C-120)", "ホップ(コロンバス、センテニアル、カスケード、チヌーク、アイダホ7、シムコー)"], "basis": "partial", "asOf": null, "market": "US", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1300,10 +1321,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1041651",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "エイブリー醸造所の公式サイト「Avery IPA」",
+        "url": "https://www.averybrewing.com/brews/avery-ipa",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-us-avery-maharaja",
@@ -1313,6 +1341,7 @@
     "breweryId": "brewery-us-avery",
     "styleId": "style-double-ipa",
     "abv": { "value": 10, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["麦芽(2条大麦、アロマティック、C-120)", "ホップ(コロンバス、シムコー、センテニアル、チヌーク、アイダホ7、ヴィックシークレット)"], "basis": "partial", "asOf": null, "market": "US", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1323,10 +1352,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1021748",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "エイブリー醸造所の公式サイト「Maharaja IPA」",
+        "url": "https://www.averybrewing.com/brews/maharaja-ipa",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-us-avery-the-reverend",
@@ -1336,6 +1372,7 @@
     "breweryId": "brewery-us-avery",
     "styleId": "style-quadrupel",
     "abv": { "value": 10, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["麦芽(2条大麦、アロマティック、カラ20、カラ45、スペシャルB)", "濃色のキャンディシュガー", "ホップ(スターリング)"], "basis": "partial", "asOf": null, "market": "US", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1346,10 +1383,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1029820",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "エイブリー醸造所の公式サイト「The Reverend」",
+        "url": "https://www.averybrewing.com/brews/the-reverend",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-us-avery-the-kaiser",
@@ -1359,6 +1403,7 @@
     "breweryId": "brewery-us-avery",
     "styleId": null,
     "abv": { "value": 8, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["麦芽(2条大麦、ウィーン、ミュンヘン、ダークミュンヘン、アロマティック)", "ホップ(ヘルスブルッカー、ブラーヴォ)"], "basis": "partial", "asOf": null, "market": "US", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1369,10 +1414,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1023676",
         "fields": ["nameOriginal", "breweryId", "abv"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "エイブリー醸造所の公式サイト「The Kaiser」",
+        "url": "https://www.averybrewing.com/brews/the-kaiser",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-us-keystone-light",
