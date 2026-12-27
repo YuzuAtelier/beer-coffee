@@ -2451,13 +2451,12 @@
   },
   {
     "id": "beer-de-bitburger-radler",
-    "nameJa": "ビットブルガー・ラドラー",
-    "nameOriginal": "Bitburger Radler",
+    "nameJa": "ビットブルガー・ラドラー・ナトゥアトリュープ",
+    "nameOriginal": "Bitburger Radler Naturtrüb",
     "aliases": [],
     "breweryId": "brewery-de-bitburger",
     "styleId": null,
     "abv": { "value": 1.9, "market": "US", "checkedAt": "2026-12-27" },
-    "ingredients": { "itemsJa": ["ビール(水、大麦麦芽、ホップ、ホップエキス)", "レモネード(水、砂糖、炭酸、クエン酸、天然レモン・ライム香料)"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -2468,17 +2467,10 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1080002",
         "fields": ["nameOriginal", "breweryId", "abv"],
         "checkedAt": "2026-12-27"
-      },
-      {
-        "sourceId": "off-label",
-        "name": "Open Food Facts の写真「Bitburger Radler」(度数2.5%のラベル)",
-        "url": "https://world.openfoodfacts.org/product/4102430023393",
-        "fields": ["ingredients"],
-        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-de-ayinger-jahrhundert",

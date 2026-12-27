@@ -354,9 +354,16 @@
     "abv": { "value": 5.6, "market": "US", "checkedAt": "2026-12-27" },
     "ingredients": { "itemsJa": ["水", "大麦麦芽", "大麦", "ロースト大麦", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": "DE", "checkedAt": "2026-12-27" },
     "flavor": null,
-    "descriptionJa": null,
+    "descriptionJa": "アメリカでの記録は、2015年が5.41%、2019年が5.6%。",
     "availability": "unknown",
     "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「GUINNESS EXTRA STOUT」(2015年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=917218",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-28"
+      },
       {
         "sourceId": "tabc",
         "name": "承認済みラベルの記録「GUINNESS EXTRA STOUT」(2019年に承認)",
@@ -373,7 +380,7 @@
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-ie-guinness-foreign-extra",

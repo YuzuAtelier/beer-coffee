@@ -124,9 +124,16 @@
     "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
     "ingredients": { "itemsJa": ["水", "大麦麦芽", "ブドウ糖シロップ", "大麦", "ホップ", "ホップエキス"], "basis": "photo", "asOf": null, "market": "GB", "checkedAt": "2026-12-27" },
     "flavor": null,
-    "descriptionJa": "アメリカには「ラガー」の名で登録されている。オーストラリア生まれの銘柄。アメリカで売られる分は、アメリカの会社の名で登録されている。",
+    "descriptionJa": "アメリカには「ラガー」の名で登録されている。オーストラリア生まれの銘柄。アメリカで売られる分は、アメリカの会社の名で登録されている。度数は2021年の記録の値で、2015年の記録では4%だった。",
     "availability": "unknown",
     "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「FOSTER'S LAGER (REVISION)」(2015年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=930475",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-28"
+      },
       {
         "sourceId": "tabc",
         "name": "承認済みラベルの記録「FOSTER'S LAGER」(2021年に承認)",
@@ -150,7 +157,7 @@
       }
     ],
     "confidence": "needs_check",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-au-boags-premium",

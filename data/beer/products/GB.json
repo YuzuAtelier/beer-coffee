@@ -2098,9 +2098,16 @@
     "abv": { "value": 5.5, "market": "US", "checkedAt": "2026-12-27" },
     "ingredients": { "itemsJa": ["水", "大麦麦芽", "砂糖", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
-    "descriptionJa": "アメリカには「エール」の名で登録されている。",
+    "descriptionJa": "アメリカには「エール」の名で登録されている。醸造元がチャールズ・ウェルズだった2017年の記録では、度数は5.2%だった。",
     "availability": "unknown",
     "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「WELLS BOMBARDIER GLORIOUS ENGLISH PREMIU」(2017年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=981801",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-28"
+      },
       {
         "sourceId": "tabc",
         "name": "承認済みラベルの記録「MARSTON'S BOMBARDIER PREMIUM ALE」(2019年に承認)",
@@ -2117,7 +2124,7 @@
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-gb-mcewans-scotch-ale",
