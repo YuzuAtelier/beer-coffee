@@ -578,5 +578,212 @@
     ],
     "confidence": "needs_check",
     "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-be-halve-maan",
+    "nameJa": "デ・ハルヴ・マーン醸造所",
+    "nameOriginal": "Brouwerij De Halve Maan",
+    "aliases": [],
+    "country": "BE",
+    "regionJa": "ブルージュ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「Brouwerij De Halve Maan BV」(Brugge)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=200189135",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-be-du-bocq",
+    "nameJa": "デュ・ボック醸造所",
+    "nameOriginal": "Brasserie du Bocq",
+    "aliases": [],
+    "country": "BE",
+    "regionJa": "イヴォワールのピュルノード",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「Brasserie Du Bocq SA」(Yvoir)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=200186155",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-be-st-feuillien",
+    "nameJa": "サン・フーヤン醸造所",
+    "nameOriginal": "Brasserie St-Feuillien",
+    "aliases": [],
+    "country": "BE",
+    "regionJa": "ル・ルー",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「BRASSERIE ST FEUILLIEN S.A.」(La Roeulx)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=102769332",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-be-de-brabandere",
+    "nameJa": "デ・ブラバンデレ醸造所",
+    "nameOriginal": "Brouwerij De Brabandere",
+    "aliases": [],
+    "country": "BE",
+    "regionJa": "バヴィクホーフェ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「Brouwerij De Brabandere」(Bavikhove)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=200207163",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-be-het-anker",
+    "nameJa": "ヘット・アンケル醸造所",
+    "nameOriginal": "Brouwerij Het Anker",
+    "aliases": [],
+    "country": "BE",
+    "regionJa": "メヘレン",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「Brouwerij Het Anker」(Mechelen)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=200056768",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-be-dubuisson",
+    "nameJa": "デュビュイッソン醸造所",
+    "nameOriginal": "Brasserie Dubuisson",
+    "aliases": [],
+    "country": "BE",
+    "regionJa": "ピペ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「BRASSERIE DUBUISSON」(Pipaix)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=105781043",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-be-lefebvre",
+    "nameJa": "ルフェーブル醸造所",
+    "nameOriginal": "Brasserie Lefebvre",
+    "aliases": [],
+    "country": "BE",
+    "regionJa": "クナスト",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「BRASSERIE LEFEBVRE」(Quenast)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=121328210",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-be-val-dieu",
+    "nameJa": "ヴァル・デュー修道院醸造所",
+    "nameOriginal": "Brasserie de l'Abbaye du Val-Dieu",
+    "aliases": [],
+    "country": "BE",
+    "regionJa": "オーベル",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「Brasserie de l'Abbaye du Val-Dieu」(Aubel)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=200077789",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-be-timmermans",
+    "nameJa": "ティママンス醸造所",
+    "nameOriginal": "Brouwerij Timmermans",
+    "aliases": [],
+    "country": "BE",
+    "regionJa": "イッテルベーク",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「Timmermans Brewery」(Itterbeek)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=200081932",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
   }
 ]

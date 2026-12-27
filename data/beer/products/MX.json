@@ -661,5 +661,97 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-mx-corona-premier",
+    "nameJa": "コロナ・プレミア",
+    "nameOriginal": "Corona Premier",
+    "aliases": [],
+    "breweryId": "brewery-mx-modelo",
+    "styleId": null,
+    "abv": { "value": 4, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「CORONA PREMIER LIMITED EDITION PROTECT OUR BEACHES」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1109988",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-mx-corona-familiar",
+    "nameJa": "コロナ・ファミリアール",
+    "nameOriginal": "Corona Familiar",
+    "aliases": [],
+    "breweryId": "brewery-mx-modelo",
+    "styleId": null,
+    "abv": { "value": 4.8, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「CORONA FAMILIAR」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1098100",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-mx-tecate-light",
+    "nameJa": "テカテ・ライト",
+    "nameOriginal": "Tecate Light",
+    "aliases": [],
+    "breweryId": "brewery-mx-cuauhtemoc",
+    "styleId": "style-light-beer",
+    "abv": { "value": 3.9, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「TECATE LIGHT」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1085330",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-mx-bohemia-oscura",
+    "nameJa": "ボヘミア・オスクーラ",
+    "nameOriginal": "Bohemia Oscura",
+    "aliases": [],
+    "breweryId": "brewery-mx-cuauhtemoc",
+    "styleId": null,
+    "abv": { "value": 4.9, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BOHEMIA OSCURA」(2017年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1002613",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
   }
 ]

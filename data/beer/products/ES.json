@@ -143,5 +143,51 @@
     ],
     "confidence": "needs_check",
     "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-es-1906-reserva-especial",
+    "nameJa": "1906 レセルバ・エスペシアル",
+    "nameOriginal": "1906 Reserva Especial",
+    "aliases": ["1906", "エストレージャ・ガリシア 1906"],
+    "breweryId": "brewery-es-rivera",
+    "styleId": null,
+    "abv": { "value": 6.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカの登録名には、ドイツの「ヘレスボック」の名が付いている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「HIJOS DE RIVERA 1906 RESERVA ESPECIAL HELLES BOCK」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1102986",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-es-moritz",
+    "nameJa": "モリッツ",
+    "nameOriginal": "Moritz",
+    "aliases": ["モーリッツ"],
+    "breweryId": "brewery-es-moritz",
+    "styleId": "style-pilsner",
+    "abv": { "value": 5.22, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「MORITZ ORIGINAL PILSNER LAGER」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1059287",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
   }
 ]

@@ -36,9 +36,9 @@
     "aliases": ["マルエフ", "アサヒ生ビール(マルエフ)"],
     "breweryId": "brewery-jp-asahi",
     "styleId": null,
-    "abv": null,
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
-    "descriptionJa": "口当たりがやわらかく、まろやかなうまみのあるビール。1986年に発売された。開発中の社内の呼び名「マルエフ」が、そのまま愛称になった。もとになったのは「幸運の不死鳥」を表す英語。長く飲食店向けの樽だけだったが、2021年9月に缶が復活した。2025年1月の製造分で、発売後はじめて中味を変えている。度数は、2021年と2023年の発表では4.5%、2026年の数量限定の缶の発表では5%。ふつうの缶の今の値を確かめられないため、「不明」にした。",
+    "descriptionJa": "口当たりがやわらかく、まろやかなうまみのあるビール。1986年に発売された。開発中の社内の呼び名「マルエフ」が、そのまま愛称になった。もとになったのは「幸運の不死鳥」を表す英語。長く飲食店向けの樽だけだったが、2021年9月に缶が復活した。2025年1月の製造分で、発売後はじめて中味を変えている。度数は、2026年4月に発売されたデザイン缶の値。中味を変える前の、2021年と2023年の発表では4.5%だった。",
     "availability": "unknown",
     "sources": [
       {
@@ -66,12 +66,19 @@
         "sourceId": "press-release",
         "name": "アサヒビールの発表「『アサヒ生ビール 生ジョッキ缶』」(2026年7月)",
         "url": "https://prtimes.jp/main/html/rd/p/000001537.000016166.html",
-        "fields": ["descriptionJa"],
+        "fields": ["descriptionJa", "abv"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "press-release",
+        "name": "アサヒビールの発表「阪神タイガースデザイン缶」(2026年4月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001490.000016166.html",
+        "fields": ["abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
       }
     ],
-    "confidence": "needs_check",
-    "updatedAt": "2026-12-26"
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-asahi-kuronama",
@@ -6279,5 +6286,1641 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-jp-asahi-gold",
+    "nameJa": "アサヒ ゴールド",
+    "nameOriginal": "アサヒ ゴールド",
+    "aliases": ["Asahi Gold"],
+    "breweryId": "brewery-jp-asahi",
+    "styleId": null,
+    "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "2026年4月に始まった、麦芽だけを使うビール。会社のそれまでの商品より麦芽を約1.5倍に増やし、酵母はスーパードライと同じものを使う。麦の味の濃さと、後味の軽さの両立をねらっている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "アサヒビールの発表「『アサヒ ゴールド』4月14日発売」(2026年4月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001460.000016166.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-asahi-clear",
+    "nameJa": "クリア アサヒ<生>",
+    "nameOriginal": "クリア アサヒ<生>",
+    "aliases": ["クリアアサヒ", "クリア アサヒ", "クリアアサヒ生"],
+    "breweryId": "brewery-jp-asahi",
+    "styleId": null,
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "2008年に、ビールに似せた手ごろな酒「新ジャンル」として始まった。2026年10月の酒税の見直しに合わせて、麦芽の割合を増やしてビールに変わり、名前に<生>が付いた。黄色と白の缶が目印。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "アサヒビールの発表「新『クリア アサヒ<生>』10月27日発売」(2026年10月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001563.000016166.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-asahi-shokusai",
+    "nameJa": "アサヒ食彩",
+    "nameOriginal": "アサヒ食彩",
+    "aliases": ["食彩", "アサヒ食彩 生ジョッキ缶"],
+    "breweryId": "brewery-jp-asahi",
+    "styleId": null,
+    "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "2023年7月に出たプレミアムビール。ふたが大きく開き、泡がひとりでに立ち上がる「生ジョッキ缶」に入っている。フランス産の「アラミス」など、5種類のホップを使う。発売したときは、コンビニだけで売られた。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "アサヒビールの発表「プレミアムビールの新ブランド『アサヒ食彩』」(2023年7月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001060.000016166.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-asahi-style-free",
+    "nameJa": "アサヒスタイルフリー<生>",
+    "nameOriginal": "アサヒスタイルフリー<生>",
+    "aliases": ["スタイルフリー", "アサヒスタイルフリー"],
+    "breweryId": "brewery-jp-asahi",
+    "styleId": "style-happoshu",
+    "abv": { "value": 4, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "2007年に、糖質ゼロをうたう最初の発泡酒として発売された。その後も、味や香りを何度か見直している。度数は、2023年の発表の値。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "アサヒビールの発表「『アサヒスタイルフリー<生>』パッケージリニューアル」(2023年)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001007.000016166.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "press-release",
+        "name": "アサヒビールの発表「『アサヒスタイルフリートリプルゼロ』3月31日発売」(2026年3月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001465.000016166.html",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-asahi-style-free-triple-zero",
+    "nameJa": "アサヒスタイルフリートリプルゼロ",
+    "nameOriginal": "アサヒスタイルフリートリプルゼロ",
+    "aliases": ["スタイルフリー トリプルゼロ"],
+    "breweryId": "brewery-jp-asahi",
+    "styleId": "style-happoshu",
+    "abv": { "value": 6, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "2026年3月に出た発泡酒。プリン体、糖質、甘味料の3つを使わない、または基準より少なくしている。会社のそれまでの商品より麦芽を5倍に増やし、ビールに近い飲みごたえをねらった。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "アサヒビールの発表「『アサヒスタイルフリートリプルゼロ』3月31日発売」(2026年3月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001465.000016166.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-asahi-off",
+    "nameJa": "アサヒ オフ",
+    "nameOriginal": "アサヒ オフ",
+    "aliases": ["アサヒオフ"],
+    "breweryId": "brewery-jp-asahi",
+    "styleId": "style-happoshu",
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": "プリン体と糖質をゼロ、カロリーも低くおさえた発泡酒。2009年に「新ジャンル」として発売され、2024年2月に麦芽の割合を増やして発泡酒に変わった。度数は、2022年の発表で「3%以上4%未満」と幅で書かれているため、数字を決めずに「不明」にしている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "アサヒビールの発表「『アサヒオフ』クオリティアップ」(2024年2月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001157.000016166.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "press-release",
+        "name": "アサヒビールの発表「『アサヒ オフ』」(2022年)",
+        "url": "https://prtimes.jp/main/html/rd/p/000000848.000016166.html",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-asahi-the-rich",
+    "nameJa": "アサヒ ザ・リッチ",
+    "nameOriginal": "アサヒ ザ・リッチ",
+    "aliases": ["ザ・リッチ"],
+    "breweryId": "brewery-jp-asahi",
+    "styleId": "style-daisan-no-beer",
+    "abv": { "value": 6, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "濃いめの味をねらった「新ジャンル」。2023年3月に中味を作り直し、ミュンヘン麦芽を使って余分な甘みをおさえた。度数はそのときの値で、今も売られているかは確かめていない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "アサヒビールの発表「『アサヒ ザ・リッチ』フルリニューアル」(2023年3月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001000.000016166.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-asahi-jukusen",
+    "nameJa": "アサヒ 熟撰",
+    "nameOriginal": "アサヒ 熟撰",
+    "aliases": ["アサヒプレミアム生ビール熟撰", "熟撰"],
+    "breweryId": "brewery-jp-asahi",
+    "styleId": null,
+    "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "2004年に発売されたプレミアムビール。役割の違う3種類のホップを、3回に分けて入れる。おもに飲食店で出され、2015年12月には、セブン-イレブンなどの系列の店だけで缶が売られた。度数はそのときの値。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "アサヒビールの発表「お店が撰んだプレミアムビール「アサヒ 熟撰」」(2015年12月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000000016.000016166.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-kirin-lager",
+    "nameJa": "キリンラガービール",
+    "nameOriginal": "キリンラガービール",
+    "aliases": ["ラガービール", "Kirin Lager Beer", "キリンビール"],
+    "breweryId": "brewery-jp-kirin",
+    "styleId": null,
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "1888年に「キリンビール」の名で発売された、キリンの原点になったビール。1988年に今の名前になった。2020年7月に、10年ぶりに味を見直した。度数はそのときの値。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "キリンのニュースリリース「キリンラガービール」を10年ぶりにリニューアル(2020年7月)",
+        "url": "https://www.kirinholdings.com/jp/newsroom/release/2020/0707_02.pdf",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "キリン歴史ミュージアム「キリンビール」",
+        "url": "https://museum.kirinholdings.com/brand/01.html",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-kirin-classic-lager",
+    "nameJa": "キリン クラシックラガー",
+    "nameOriginal": "キリン クラシックラガー",
+    "aliases": ["クラシックラガー"],
+    "breweryId": "brewery-jp-kirin",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": "キリンのラガービールの1つ。2008年のキャンペーンの発表に、キリンラガービールや一番搾りと並んで名前がある。度数の書かれた公式の発表が見つからないため、「不明」にしている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "キリンのニュースリリース(2008年4月14日)",
+        "url": "https://www.kirinholdings.com/jp/newsroom/release/2008/0414_01.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-kirin-heartland",
+    "nameJa": "ハートランドビール",
+    "nameOriginal": "ハートランドビール",
+    "aliases": ["ハートランド", "Heartland Beer"],
+    "breweryId": "brewery-jp-kirin",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": "1986年に、東京に開いたビアハウス「ハートランド」の店のビールとして生まれた。麦芽だけを使う。模様を浮き彫りにした緑のびんが目印で、紙のラベルは首のまわりにしかない。びんは2022年に、ガラスびんの賞で特別賞を受けた。度数は、公式の発表で見つからないため「不明」にしている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "キリン歴史ミュージアム「ハートランドビール」",
+        "url": "https://museum.kirinholdings.com/brand/04.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "press-release",
+        "name": "キリンビールの発表「「第18回ガラスびんアワード2022」特別賞」(2022年)",
+        "url": "https://prtimes.jp/main/html/rd/p/000000347.000073077.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-kirin-spring-valley-496",
+    "nameJa": "SPRING VALLEY BREWERY 豊潤ラガー 496",
+    "nameOriginal": "SPRING VALLEY BREWERY 豊潤ラガー 496",
+    "aliases": ["SPRING VALLEY 豊潤〈496〉", "スプリングバレー 豊潤496", "豊潤496"],
+    "breweryId": "brewery-jp-kirin",
+    "styleId": null,
+    "abv": { "value": 6, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "キリンのクラフトビールの銘柄「SPRING VALLEY BREWERY」の1つ。以前は「豊潤〈496〉」という名前だった。2025年12月ごろの製造分から、缶のデザインが変わった。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "キリンビールの発表「「SPRING VALLEY BREWERY」ブランドリニューアル」(2025年12月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001388.000073077.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-kirin-spring-valley-silk",
+    "nameJa": "SPRING VALLEY BREWERY シルクエール 白",
+    "nameOriginal": "SPRING VALLEY BREWERY シルクエール 白",
+    "aliases": ["SPRING VALLEY シルクエール〈白〉", "スプリングバレー シルクエール白"],
+    "breweryId": "brewery-jp-kirin",
+    "styleId": null,
+    "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "キリンのクラフトビールの銘柄「SPRING VALLEY BREWERY」の1つ。以前は「シルクエール〈白〉」という名前だった。2025年12月ごろの製造分から、缶のデザインが変わった。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "キリンビールの発表「「SPRING VALLEY BREWERY」ブランドリニューアル」(2025年12月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001388.000073077.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-kirin-spring-valley-japan-ale",
+    "nameJa": "SPRING VALLEY BREWERY JAPANエール 香",
+    "nameOriginal": "SPRING VALLEY BREWERY JAPANエール 香",
+    "aliases": ["SPRING VALLEY JAPAN ALE〈香〉", "スプリングバレー ジャパンエール香"],
+    "breweryId": "brewery-jp-kirin",
+    "styleId": null,
+    "abv": { "value": 6, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "キリンのクラフトビールの銘柄「SPRING VALLEY BREWERY」の1つ。2023年10月に発売された。キリンが育てた日本のホップ「ムラカミセブン」と「IBUKI」を、海外のホップと合わせて使う。2025年12月ごろの製造分から中味も変わった。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "キリンビールの発表「「SPRING VALLEY BREWERY」ブランドリニューアル」(2025年12月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001388.000073077.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-kirin-ichiban-white",
+    "nameJa": "キリン一番搾り ホワイトビール",
+    "nameOriginal": "キリン一番搾り ホワイトビール",
+    "aliases": ["一番搾り ホワイトビール"],
+    "breweryId": "brewery-jp-kirin",
+    "styleId": "style-wheat-beer",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "一番搾りの仲間として、2025年4月に発売された。小麦の麦芽を一部に使う。ビールは苦くて重い、と感じる人にも手に取ってもらうことをねらっている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "キリンビールの発表「「キリン一番搾り ホワイトビール」を新発売」(2025年4月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001133.000073077.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-kirin-ichiban-black",
+    "nameJa": "キリン一番搾り〈黒生〉",
+    "nameOriginal": "キリン一番搾り〈黒生〉",
+    "aliases": ["一番搾り黒生", "一番搾り〈黒生〉"],
+    "breweryId": "brewery-jp-kirin",
+    "styleId": "style-black-beer",
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": "一番搾りの黒ビール。2026年の歳暮の詰め合わせにも入っている。度数は、公式の発表で見つからないため「不明」にしている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "キリンビールの発表「2026年キリンビール歳暮ギフトセット発売」(2026年10月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001627.000073077.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-kirin-ichiban-premium",
+    "nameJa": "一番搾り プレミアム",
+    "nameOriginal": "一番搾り プレミアム",
+    "aliases": ["キリン一番搾り プレミアム"],
+    "breweryId": "brewery-jp-kirin",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": "一番搾りの上位の銘柄で、2026年の歳暮の詰め合わせに入っている。度数は、公式の発表で見つからないため「不明」にしている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "キリンビールの発表「2026年キリンビール歳暮ギフトセット発売」(2026年10月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001627.000073077.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-kirin-nodogoshi",
+    "nameJa": "キリン のどごし<生>",
+    "nameOriginal": "キリン のどごし<生>",
+    "aliases": ["のどごし生", "のどごし<生>"],
+    "breweryId": "brewery-jp-kirin",
+    "styleId": "style-daisan-no-beer",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "2005年に発売された「新ジャンル」。軽く、ごくごく飲めることを大切にしてきた。20年目の2024年4月に中味を見直した。度数はそのときの値。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "キリンビールの発表「発売20年目を迎える「キリン のどごし<生>」をリニューアル!」(2024年4月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000000920.000073077.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-kirin-nodogoshi-zero",
+    "nameJa": "キリン のどごし ZERO",
+    "nameOriginal": "キリン のどごし ZERO",
+    "aliases": ["のどごしZERO", "のどごし ゼロ"],
+    "breweryId": "brewery-jp-kirin",
+    "styleId": "style-daisan-no-beer",
+    "abv": { "value": 4, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "のどごし<生>の仲間で、糖質とプリン体をゼロとしている。度数は、2023年の発表の値。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "キリンビールの発表「「キリン のどごし ZERO」のパッケージをリニューアル」(2023年)",
+        "url": "https://prtimes.jp/main/html/rd/p/000000715.000073077.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-kirin-tanrei",
+    "nameJa": "淡麗極上〈生〉",
+    "nameOriginal": "淡麗極上〈生〉",
+    "aliases": ["淡麗", "麒麟淡麗〈生〉", "淡麗生"],
+    "breweryId": "brewery-jp-kirin",
+    "styleId": "style-happoshu",
+    "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "1998年に「麒麟淡麗〈生〉」として発売された、長く続く発泡酒。2015年2月に、今の名前に変わった。度数は、2023年の発表の値。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "キリンビールの発表「「淡麗プラチナダブル」をフルリニューアル」(2023年)",
+        "url": "https://prtimes.jp/main/html/rd/p/000000773.000073077.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-kirin-tanrei-green",
+    "nameJa": "淡麗グリーンラベル",
+    "nameOriginal": "淡麗グリーンラベル",
+    "aliases": ["グリーンラベル", "麒麟淡麗グリーンラベル"],
+    "breweryId": "brewery-jp-kirin",
+    "styleId": "style-happoshu",
+    "abv": { "value": 4.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "2002年に発売された、糖質を70%減らした発泡酒。2026年4月の下旬の製造分から、大麦を増やした中味に変わった。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "キリンビールの発表「「淡麗グリーンラベル」を2年ぶりにリニューアル」(2026年4月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001486.000073077.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-kirin-tanrei-platinum",
+    "nameJa": "淡麗プラチナダブル",
+    "nameOriginal": "淡麗プラチナダブル",
+    "aliases": ["プラチナダブル", "麒麟淡麗プラチナダブル"],
+    "breweryId": "brewery-jp-kirin",
+    "styleId": "style-happoshu",
+    "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "2014年に発売された、プリン体と糖質をどちらもゼロとする発泡酒。2026年11月の中ごろの製造分から、3年ぶりに中味が変わった。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "キリンビールの発表「「淡麗プラチナダブル」が3年ぶりにリニューアル」(2026年11月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001651.000073077.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-kirin-akiaji",
+    "nameJa": "キリン秋味",
+    "nameOriginal": "キリン秋味",
+    "aliases": ["秋味", "キリン秋味(期間限定)"],
+    "breweryId": "brewery-jp-kirin",
+    "styleId": null,
+    "abv": { "value": 6, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "毎年、秋を前に売り出される期間限定のビール。麦芽をいつもの約1.3本分使い、度数も少し高い。2026年は8月18日に発売され、36年目になった。",
+    "availability": "seasonal",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "キリンビールの発表「発売36年目の秋の定番ビール、「キリン秋味(期間限定)」を発売」(2026年7月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001561.000073077.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-sapporo-gold-star",
+    "nameJa": "サッポロ GOLD STAR",
+    "nameOriginal": "サッポロ GOLD STAR",
+    "aliases": ["ゴールドスター", "GOLD STAR"],
+    "breweryId": "brewery-jp-sapporo",
+    "styleId": null,
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "手ごろな価格の銘柄。「新ジャンル」だったが、2026年10月の酒税の見直しに合わせてビールに変わった。飲み口の切れと、すっきりした後味を強めている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "サッポロビールの発表「「サッポロ GOLD STAR」「サッポロ 麦とホップ」ビールへ品目変更」(2026年10月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000003256.000012361.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-sapporo-mugi-to-hop",
+    "nameJa": "サッポロ 麦とホップ",
+    "nameOriginal": "サッポロ 麦とホップ",
+    "aliases": ["麦とホップ"],
+    "breweryId": "brewery-jp-sapporo",
+    "styleId": null,
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "手ごろな価格の銘柄。「新ジャンル」だったが、2026年10月の酒税の見直しに合わせてビールに変わった。麦芽の割合を増やし、飲みごたえとこくを強めている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "サッポロビールの発表「「サッポロ GOLD STAR」「サッポロ 麦とホップ」ビールへ品目変更」(2026年10月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000003256.000012361.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-sapporo-sorachi-1984",
+    "nameJa": "サッポロ SORACHI 1984",
+    "nameOriginal": "サッポロ SORACHI 1984",
+    "aliases": ["SORACHI 1984", "ソラチ1984"],
+    "breweryId": "brewery-jp-sapporo",
+    "styleId": null,
+    "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "1984年にサッポロが作り出したホップ「ソラチエース」だけを使うビール。ヒノキやレモングラスにたとえられる香りがある。2019年4月から1年を通して売られている。ホップの多くはアメリカ産で、北海道の上富良野や東北のものを少しずつ増やしている。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "サッポロビールの発表「「サッポロ SORACHI 1984」リニューアル発売」(2026年1月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000003097.000012361.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-sapporo-premium",
+    "nameJa": "SAPPORO PREMIUM BEER",
+    "nameOriginal": "SAPPORO PREMIUM BEER",
+    "aliases": ["サッポロプレミアム", "サッポロ プレミアムビール", "Sapporo Premium"],
+    "breweryId": "brewery-jp-sapporo",
+    "styleId": null,
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "海外向けに作られ、世界の60を超える国と地域で売られている。日本では2026年12月1日に、会社の150周年を記念した缶が、数を限って初めて発売された。中味はふだんのものと同じ。度数はその缶の値で、アメリカでは4.9%で登録されている(2020年)。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "サッポロビールの発表「「SAPPORO PREMIUM BEER」日本初発売」(2026年11月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000003321.000012361.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「SAPPORO PREMIUM BEER」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1084876",
+        "fields": ["nameOriginal", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-yebisu-infinity",
+    "nameJa": "ヱビス∞(インフィニティ)",
+    "nameOriginal": "ヱビス∞(インフィニティ)",
+    "aliases": ["ヱビス インフィニティ", "エビス インフィニティ"],
+    "breweryId": "brewery-jp-sapporo",
+    "styleId": null,
+    "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "東京・恵比寿の醸造所「YEBISU BREWERY TOKYO」の看板ビール。はじめはその場でしか飲めなかったが、2026年4月から、持ち帰り用の瓶が1年を通して売られている。",
+    "availability": "year_round",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "サッポロビールの発表「フラッグシップビール「ヱビス∞(インフィニティ)」瓶 4月4日から通年発売開始」(2026年4月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000003161.000012361.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-yebisu-kohaku",
+    "nameJa": "琥珀ヱビス プレミアムアンバー",
+    "nameOriginal": "琥珀ヱビス プレミアムアンバー",
+    "aliases": ["琥珀ヱビス", "琥珀エビス", "ヱビス 琥珀"],
+    "breweryId": "brewery-jp-sapporo",
+    "styleId": null,
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "琥珀色のヱビス。ふだんは飲食店の樽生で出され、2023年の冬には、家で飲める缶が数を限って売られた。度数はその缶の値。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "サッポロビールの発表「「琥珀ヱビス プレミアムアンバー」数量限定発売」(2023年11月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000002347.000012361.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-sapporo-winter-story",
+    "nameJa": "サッポロ 冬物語",
+    "nameOriginal": "サッポロ 冬物語",
+    "aliases": ["冬物語"],
+    "breweryId": "brewery-jp-sapporo",
+    "styleId": null,
+    "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "1988年から毎年の冬に出ている、季節限定ビールの草分け。小麦の麦芽を一部に使って口当たりをなめらかにし、チェコのザーツ産のホップで香りを付けている。度数は2025年の値。",
+    "availability": "seasonal",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "サッポロビールの発表「「サッポロ 冬物語」10月21日数量限定発売」(2025年10月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000002971.000012361.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-sapporo-edelpils",
+    "nameJa": "エーデルピルス",
+    "nameOriginal": "エーデルピルス",
+    "aliases": ["Edelpils", "サッポロ エーデルピルス"],
+    "breweryId": "brewery-jp-sapporo",
+    "styleId": "style-pilsner",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "1987年から、ビヤホールなどの飲食店で樽生として出されているピルスナー。チェコのザーツ産のホップだけを使う。飲食店では、3回に分けて注ぐやり方がすすめられている。2026年12月には、缶が数を限って売られた。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "サッポロビールの発表「「エーデルピルス」缶12月8日数量限定発売」(2026年12月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000003284.000012361.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-sapporo-goku-zero",
+    "nameJa": "サッポロ 極ZERO",
+    "nameOriginal": "サッポロ 極ZERO",
+    "aliases": ["極ZERO", "ゴクゼロ"],
+    "breweryId": "brewery-jp-sapporo",
+    "styleId": "style-happoshu",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "プリン体と糖質、人工甘味料をゼロとする発泡酒。2016年9月に中味を見直した。度数はそのときの値で、今は違うかもしれない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "サッポロビールの発表「「サッポロ 極ZERO」リニューアル発売」(2016年7月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000000379.000012361.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-sapporo-draft-one",
+    "nameJa": "サッポロ ドラフトワン",
+    "nameOriginal": "サッポロ ドラフトワン",
+    "aliases": ["ドラフトワン", "Draft One"],
+    "breweryId": "brewery-jp-sapporo",
+    "styleId": "style-daisan-no-beer",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "麦芽を使わず、エンドウ豆のたんぱくとホップ、糖類で造る、ビールに似た酒。2019年5月に、缶の大きさが330mlと470mlに変わった。度数はそのときの値で、今も売られているかは確かめていない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "サッポロビールの発表「「サッポロ ドラフトワン」リニューアル発売」(2019年)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001114.000012361.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-sapporo-hokkaido-namashibori",
+    "nameJa": "サッポロ 北海道生搾り",
+    "nameOriginal": "サッポロ 北海道生搾り",
+    "aliases": ["北海道生搾り"],
+    "breweryId": "brewery-jp-sapporo",
+    "styleId": "style-happoshu",
+    "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "北海道産の大麦の麦芽と、富良野産のホップを使う発泡酒。2015年の春に作り方を見直した。度数はそのときの値で、今は違うかもしれない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "サッポロビールの発表「「サッポロ 北海道生搾り」リニューアル発売」(2015年)",
+        "url": "https://prtimes.jp/main/html/rd/p/000000033.000012361.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-sapporo-white-belg",
+    "nameJa": "サッポロ ホワイトベルグ",
+    "nameOriginal": "サッポロ ホワイトベルグ",
+    "aliases": ["ホワイトベルグ"],
+    "breweryId": "brewery-jp-sapporo",
+    "styleId": "style-daisan-no-beer",
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": "ベルギーの白ビールを手本にした「新ジャンル」。2014年に発売された。小麦の麦芽と、コリアンダーの種、オレンジの皮を使う。度数は、発表の本文で見つからないため「不明」にしている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "サッポロビールの発表「「サッポロ ホワイトベルグ」「ダイヤモンド テイスト アワード」受賞!」(2020年7月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001545.000012361.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-suntory-kinmugi-off",
+    "nameJa": "金麦〈糖質75%オフ〉",
+    "nameOriginal": "金麦〈糖質75%オフ〉",
+    "aliases": ["金麦オフ", "金麦 糖質75%オフ"],
+    "breweryId": "brewery-jp-suntory",
+    "styleId": null,
+    "abv": { "value": 4, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "金麦の仲間で、糖質を金麦より75%減らしている。「新ジャンル」だったが、2026年10月にビールに変わった。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "サントリーの発表「ビールになった新「金麦」誕生」(2026年)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001567.000042435.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-suntory-kinmugi-hojun",
+    "nameJa": "金麦〈豊潤〉",
+    "nameOriginal": "金麦〈豊潤〉",
+    "aliases": ["金麦豊潤"],
+    "breweryId": "brewery-jp-suntory",
+    "styleId": null,
+    "abv": { "value": 6, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "金麦の仲間として、2026年10月に始まったラガービール。麦のうまみの満足感をねらい、度数も金麦より少し高い。出だしが好調で、その年の販売の計画を1.5倍に引き上げた。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "サントリーの発表「ビールになった新「金麦」誕生」(2026年)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001567.000042435.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "press-release",
+        "name": "サントリーの発表「「金麦〈豊潤〉」2026年販売計画を上方修正」(2026年11月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001655.000042435.html",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-suntory-tokyo-craft-pale-ale",
+    "nameJa": "東京クラフト〈ペールエール〉",
+    "nameOriginal": "東京クラフト〈ペールエール〉",
+    "aliases": ["TOKYO CRAFT", "東京クラフト ペールエール"],
+    "breweryId": "brewery-jp-suntory",
+    "styleId": "style-pale-ale",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "東京・武蔵野の工場から生まれた、サントリーのクラフトビールの銘柄。「マンダリーナババリア」というホップを一部に使い、かんきつに似た香りを出している。度数は、2023年5月に中味を見直したときの値。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "サントリーの発表「「東京クラフト〈ペールエール〉」リニューアル新発売」(2023年)",
+        "url": "https://prtimes.jp/main/html/rd/p/000000867.000042435.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-suntory-beer-ball",
+    "nameJa": "ビアボール",
+    "nameOriginal": "ビアボール",
+    "aliases": ["BEERBALL", "サントリー ビアボール"],
+    "breweryId": "brewery-jp-suntory",
+    "styleId": null,
+    "abv": { "value": 16, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "氷を入れて炭酸水で割り、好きな濃さで飲むビール。度数16%は、サントリーのビールでいちばん高い。2024年5月に、びんが軽く、ふたを閉め直せる形に変わった。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "サントリーの発表「「ビアボール」パッケージリニューアル新発売」(2024年5月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001047.000042435.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-suntory-premium-malts-black",
+    "nameJa": "ザ・プレミアム・モルツ〈黒〉",
+    "nameOriginal": "ザ・プレミアム・モルツ〈黒〉",
+    "aliases": ["プレモル黒", "プレミアムモルツ 黒"],
+    "breweryId": "brewery-jp-suntory",
+    "styleId": "style-black-beer",
+    "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "ザ・プレミアム・モルツの黒ビール。麦汁の一部を2回煮出す造り方で、こくを引き出している。数を限って何度か売られていて、度数は2023年12月のときの値。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "サントリーの発表「「ザ・プレミアム・モルツ〈黒〉」数量限定新発売」(2023年11月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000000977.000042435.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-orion-southern-star",
+    "nameJa": "オリオン サザンスター",
+    "nameOriginal": "オリオン サザンスター",
+    "aliases": ["サザンスター"],
+    "breweryId": "brewery-jp-orion",
+    "styleId": null,
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "軽い飲み口と、のどごしのよさをねらった銘柄。2026年10月の酒税の見直しに合わせて、ビールに変わった。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "オリオンビールの発表「「サザンスター」「麦職人」がビールになって新登場!」(2026年)",
+        "url": "https://prtimes.jp/main/html/rd/p/000000304.000044607.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-orion-mugi-shokunin",
+    "nameJa": "オリオン 麦職人",
+    "nameOriginal": "オリオン 麦職人",
+    "aliases": ["麦職人"],
+    "breweryId": "brewery-jp-orion",
+    "styleId": null,
+    "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "20年ほど続く、飲みごたえと切れを大切にした銘柄。2026年10月の酒税の見直しに合わせて、ビールに変わった。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "オリオンビールの発表「「サザンスター」「麦職人」がビールになって新登場!」(2026年)",
+        "url": "https://prtimes.jp/main/html/rd/p/000000304.000044607.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-orion-75beer",
+    "nameJa": "オリオン 75BEER ピルスナー",
+    "nameOriginal": "オリオン 75BEER ピルスナー",
+    "aliases": ["75BEER", "ナゴビール", "75ビール"],
+    "breweryId": "brewery-jp-orion",
+    "styleId": "style-pilsner",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "「75BEER」はオリオンのクラフトビールの銘柄で、2019年12月に生まれた。「ナゴビール」と読む。ピルスナーは2026年7月に作り直され、名護湾に沈む夕日になぞらえた琥珀色をしている。沖縄県と奄美群島、公式の通販で売られる。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "オリオンビールの発表「「オリオン 75BEER ピルスナー」新発売」(2026年7月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000000278.000044607.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "press-release",
+        "name": "オリオンビールの発表「オリオンのクラフトビール「75BEER」リニューアル」(2025年4月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000000201.000044607.html",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-orion-75beer-white-ale",
+    "nameJa": "オリオン 75BEER 島空ホワイトエール",
+    "nameOriginal": "オリオン 75BEER 島空ホワイトエール",
+    "aliases": ["75BEER ホワイトエール", "ナゴビール シマゾラホワイトエール"],
+    "breweryId": "brewery-jp-orion",
+    "styleId": "style-witbier",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "「75BEER」はオリオンのクラフトビールの銘柄で、2019年12月に生まれた。「ナゴビール」と読む。これは2025年4月に出た白ビールで、小麦のほか、オレンジの皮とコリアンダーを使う。ホップの一部は、沖縄で育てたもの。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "オリオンビールの発表「オリオンのクラフトビール「75BEER」リニューアル」(2025年4月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000000201.000044607.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-orion-75beer-pale-ale",
+    "nameJa": "オリオン 75BEER 島色ペールエール",
+    "nameOriginal": "オリオン 75BEER 島色ペールエール",
+    "aliases": ["75BEER ペールエール", "ナゴビール シマイロペールエール"],
+    "breweryId": "brewery-jp-orion",
+    "styleId": "style-pale-ale",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "「75BEER」はオリオンのクラフトビールの銘柄で、2019年12月に生まれた。「ナゴビール」と読む。これは2025年5月に出たペールエールで、沖縄で育てた大麦を使う。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "オリオンビールの発表「「75BEER」「島色ペールエール」を新発売」(2025年5月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000000206.000044607.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-orion-75beer-tropical-ipa",
+    "nameJa": "オリオン 75BEER 島旅トロピカルIPA",
+    "nameOriginal": "オリオン 75BEER 島旅トロピカルIPA",
+    "aliases": ["75BEER トロピカルIPA"],
+    "breweryId": "brewery-jp-orion",
+    "styleId": "style-india-pale-ale",
+    "abv": { "value": 6, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "「75BEER」はオリオンのクラフトビールの銘柄で、2019年12月に生まれた。「ナゴビール」と読む。これは2026年4月に出たIPAで、石垣島のパイナップルの果汁と、ベルギーのセゾンの酵母を使う。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "オリオンビールの発表「「75BEER」「島旅トロピカルIPA」を発売」(2026年3月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000000260.000044607.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-orion-zero-life",
+    "nameJa": "オリオン ゼロライフ",
+    "nameOriginal": "オリオン ゼロライフ",
+    "aliases": ["ゼロライフ"],
+    "breweryId": "brewery-jp-orion",
+    "styleId": "style-daisan-no-beer",
+    "abv": { "value": 4, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "2009年に発売された、糖質ゼロの「新ジャンル」。2023年4月の製造分から、麦芽を3倍に増やした。度数はそのときの値。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "オリオンビールの発表「糖質ゼロの「オリオン ゼロライフ」がリニューアル!」(2023年)",
+        "url": "https://prtimes.jp/main/html/rd/p/000000126.000044607.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-orion-ichiban-zakura",
+    "nameJa": "オリオン いちばん桜",
+    "nameOriginal": "オリオン いちばん桜",
+    "aliases": ["いちばん桜"],
+    "breweryId": "brewery-jp-orion",
+    "styleId": null,
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "沖縄県産の「寒緋桜」を使う、冬の季節限定ビール。沖縄は桜が日本でいちばん早く咲くことから、この名が付いた。2026年は11月10日に発売された。",
+    "availability": "seasonal",
+    "sources": [
+      {
+        "sourceId": "press-release",
+        "name": "オリオンビールの発表「季節限定ビール「オリオン いちばん桜」11月10日発売」(2026年11月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000000307.000044607.html",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-dondabada",
+    "nameJa": "裏通りのドンダバダ",
+    "nameOriginal": "裏通りのドンダバダ",
+    "aliases": ["ドンダバダ"],
+    "breweryId": "brewery-jp-yoho",
+    "styleId": null,
+    "abv": { "value": 6, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "ベルギーのゴールデンエールをもとに、今風に組み立て直したビール。白ワイン用のぶどう「シャルドネ」を思わせる香りがある。全国のスーパーなどで買える。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ヤッホーブルーイングの公式サイト「裏通りのドンダバダ」",
+        "url": "https://yohobrewing.com/products/dondabada",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-uchoten-aliens",
+    "nameJa": "有頂天エイリアンズ",
+    "nameOriginal": "有頂天エイリアンズ",
+    "aliases": ["有頂点エイリアンズ"],
+    "breweryId": "brewery-jp-yoho",
+    "styleId": "style-new-england-ipa",
+    "abv": { "value": 6, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "にごりのあるヘイジーIPA。小麦の麦芽とオーツ麦も使い、口当たりがなめらか。全国のセブン-イレブンだけで売られている。商品のページでは「有頂点」とも書かれている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ヤッホーブルーイングの公式サイト「有頂天エイリアンズ」",
+        "url": "https://yohobrewing.com/products/uchotenaliens",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-karuizawa-wild-forest",
+    "nameJa": "軽井沢高原ビール ワイルドフォレスト",
+    "nameOriginal": "軽井沢高原ビール ワイルドフォレスト",
+    "aliases": ["軽井沢高原ビール", "ワイルドフォレスト"],
+    "breweryId": "brewery-jp-yoho",
+    "styleId": "style-blonde-ale",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "軽井沢のまわりを中心に、長野県だけで売られているブロンドエール。高原の気候に合わせて、飲みやすさと香りのつり合いを取っている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ヤッホーブルーイングの公式サイト「軽井沢高原ビール ワイルドフォレスト」",
+        "url": "https://yohobrewing.com/products/wildforest",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-karuizawa-organic",
+    "nameJa": "軽井沢高原ビール オーガニック",
+    "nameOriginal": "軽井沢高原ビール オーガニック",
+    "aliases": ["軽井沢高原ビール オーガニックゴールデンエール"],
+    "breweryId": "brewery-jp-yoho",
+    "styleId": null,
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "認証を受けた有機の麦芽とホップだけを使うビール。長野県だけで売られている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ヤッホーブルーイングの公式サイト「軽井沢高原ビール オーガニック」",
+        "url": "https://yohobrewing.com/products/karuizawa_organic",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-craftsaurus-pale-ale",
+    "nameJa": "軽井沢ビール クラフトザウルス ペールエール",
+    "nameOriginal": "軽井沢ビール クラフトザウルス ペールエール",
+    "aliases": ["クラフトザウルス ペールエール"],
+    "breweryId": "brewery-jp-yoho",
+    "styleId": "style-american-pale-ale",
+    "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "軽井沢のまわりだけで売られている「クラフトザウルス」シリーズの看板。ホップの香りを前に出したペールエール。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ヤッホーブルーイングの公式サイト「軽井沢ビール クラフトザウルス ペールエール」",
+        "url": "https://yohobrewing.com/products/craftsaurus_paleale",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-craftsaurus-black-ipa",
+    "nameJa": "軽井沢ビール クラフトザウルス ブラックIPA",
+    "nameOriginal": "軽井沢ビール クラフトザウルス ブラックIPA",
+    "aliases": ["クラフトザウルス ブラックIPA"],
+    "breweryId": "brewery-jp-yoho",
+    "styleId": "style-black-ipa",
+    "abv": { "value": 6.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "殻を取り除いた焙煎麦芽で色を付け、焦げた香りをおさえてホップの香りを立てた黒いIPA。軽井沢のまわりで、季節を限って売られる。",
+    "availability": "seasonal",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ヤッホーブルーイングの公式サイト「軽井沢ビール クラフトザウルス ブラックIPA」",
+        "url": "https://yohobrewing.com/products/craftsaurus_blackipa",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-craftsaurus-brut-ipa",
+    "nameJa": "軽井沢ビール クラフトザウルス ブリュットIPA",
+    "nameOriginal": "軽井沢ビール クラフトザウルス ブリュットIPA",
+    "aliases": ["クラフトザウルス ブリュットIPA"],
+    "breweryId": "brewery-jp-yoho",
+    "styleId": "style-brut-ipa",
+    "abv": { "value": 7, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "酵素で糖をほとんどなくし、辛口に仕上げたIPA。軽井沢のまわりで、季節を限って売られる。",
+    "availability": "seasonal",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ヤッホーブルーイングの公式サイト「軽井沢ビール クラフトザウルス ブリュットIPA」",
+        "url": "https://yohobrewing.com/products/craftsaurus_brutipa",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-yamanoue-newee",
+    "nameJa": "山の上ニューイ",
+    "nameOriginal": "山の上ニューイ",
+    "aliases": ["ニューイ"],
+    "breweryId": "brewery-jp-yoho",
+    "styleId": null,
+    "abv": { "value": 4.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "長野と山梨で生まれた「信州早生」と「かいこがね」を含む、6種類のホップを使うエール。両県のコンビニやスーパーなどで売られている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ヤッホーブルーイングの公式サイト「山の上ニューイ」",
+        "url": "https://yohobrewing.com/products/newee",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-play-ball-ale",
+    "nameJa": "そらとしば Play Ball! Ale",
+    "nameOriginal": "そらとしば Play Ball! Ale",
+    "aliases": ["プレイボールエール", "そらとしば"],
+    "breweryId": "brewery-jp-yoho",
+    "styleId": "style-session-ipa",
+    "abv": { "value": 4.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "北海道の野球場「エスコンフィールドHOKKAIDO」の中にある醸造所の、看板ビールを缶にしたもの。北海道で季節を限って売られる。",
+    "availability": "seasonal",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ヤッホーブルーイングの公式サイト「そらとしば Play Ball! Ale」",
+        "url": "https://yohobrewing.com/products/soratoshiba_playballale",
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-hitachino-nest-white-ale",
+    "nameJa": "常陸野ネストビール ホワイトエール",
+    "nameOriginal": "Hitachino Nest White Ale",
+    "aliases": ["常陸野ネスト ホワイトエール"],
+    "breweryId": "brewery-jp-kiuchi",
+    "styleId": "style-witbier",
+    "abv": { "value": 5.7, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「KIUCHI HITACHINO NEST WHITE ALE」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1041249",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-hitachino-nest-red-rice-ale",
+    "nameJa": "常陸野ネストビール レッドライスエール",
+    "nameOriginal": "Hitachino Nest Red Rice Ale",
+    "aliases": [],
+    "breweryId": "brewery-jp-kiuchi",
+    "styleId": "style-rice-beer",
+    "abv": { "value": 6.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「KIUCHI HITACHINO NEST RED RICE ALE」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1091758",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-hitachino-nest-japanese-classic-ale",
+    "nameJa": "常陸野ネストビール ジャパニーズクラシックエール",
+    "nameOriginal": "Hitachino Nest Japanese Classic Ale",
+    "aliases": [],
+    "breweryId": "brewery-jp-kiuchi",
+    "styleId": null,
+    "abv": { "value": 7, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「エール」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「KIUCHI HITACHINO NEST JAPANESE CLASSIC ALE」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1091888",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-hitachino-nest-dai-dai-ale",
+    "nameJa": "常陸野ネストビール だいだいエール",
+    "nameOriginal": "Hitachino Nest Dai Dai Ale",
+    "aliases": [],
+    "breweryId": "brewery-jp-kiuchi",
+    "styleId": null,
+    "abv": { "value": 6, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「エール」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「KIUCHI HITACHINO NEST DAI DAI ALE」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1092022",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-hitachino-nest-saison-du-japon",
+    "nameJa": "常陸野ネストビール セゾン・ドゥ・ジャポン",
+    "nameOriginal": "Hitachino Nest Saison du Japon",
+    "aliases": [],
+    "breweryId": "brewery-jp-kiuchi",
+    "styleId": "style-saison",
+    "abv": { "value": 5.4, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「KIUCHI HITACHINO NEST SAISON DU JAPON」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1092245",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-hitachino-nest-real-ginger",
+    "nameJa": "常陸野ネストビール ジンジャーエール",
+    "nameOriginal": "Hitachino Nest Real Ginger Ale",
+    "aliases": [],
+    "breweryId": "brewery-jp-kiuchi",
+    "styleId": null,
+    "abv": { "value": 8, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「エール」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「KIUCHI HITACHINO NEST REAL GINGER ALE」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1096228",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-hitachino-nest-yuzu-lager",
+    "nameJa": "常陸野ネストビール ゆずラガー",
+    "nameOriginal": "Hitachino Nest Yuzu Lager",
+    "aliases": [],
+    "breweryId": "brewery-jp-kiuchi",
+    "styleId": null,
+    "abv": { "value": 5.2, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「ラガー」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「KIUCHI HITACHINO NEST YUZU LAGER」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1003145",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-echigo-stout",
+    "nameJa": "エチゴビール スタウト",
+    "nameOriginal": "Echigo Stout",
+    "aliases": [],
+    "breweryId": "brewery-jp-echigo",
+    "styleId": "style-stout",
+    "abv": { "value": 7, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ECHIGO STOUT」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1112334",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-echigo-red-ale",
+    "nameJa": "エチゴビール レッドエール",
+    "nameOriginal": "Echigo Red Ale",
+    "aliases": [],
+    "breweryId": "brewery-jp-echigo",
+    "styleId": null,
+    "abv": { "value": 6, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「エール」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ECHIGO RED ALE」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1112337",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-echigo-weizen",
+    "nameJa": "エチゴビール ヴァイツェン",
+    "nameOriginal": "Echigo Weizen",
+    "aliases": [],
+    "breweryId": "brewery-jp-echigo",
+    "styleId": "style-weissbier",
+    "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ECHIGO WEIZEN」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1112336",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-echigo-koshihikari",
+    "nameJa": "こしひかり越後ビール",
+    "nameOriginal": "Echigo Koshihikari Echigo Beer",
+    "aliases": ["越後ビール", "コシヒカリ越後ビール"],
+    "breweryId": "brewery-jp-echigo",
+    "styleId": null,
+    "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ECHIGO KOSHIHIKARI ECHIGO BEER」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1112338",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-jp-echigo-flying-ipa",
+    "nameJa": "エチゴビール FLYING IPA",
+    "nameOriginal": "Echigo Flying IPA",
+    "aliases": [],
+    "breweryId": "brewery-jp-echigo",
+    "styleId": "style-india-pale-ale",
+    "abv": { "value": 6, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ECHIGO FLYING IPA」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1098246",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
   }
 ]

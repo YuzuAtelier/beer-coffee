@@ -601,5 +601,74 @@
     ],
     "confidence": "needs_check",
     "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-gb-marstons",
+    "nameJa": "マーストンズ",
+    "nameOriginal": "Marston's",
+    "aliases": [],
+    "country": "GB",
+    "regionJa": "ウルヴァーハンプトン",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「MARSTON'S PLC」(Wolverhampton)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=105981269",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-gb-wychwood",
+    "nameJa": "ウィッチウッド醸造所",
+    "nameOriginal": "Wychwood Brewery",
+    "aliases": [],
+    "country": "GB",
+    "regionJa": "オックスフォードシャー州ウィットニー",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「Wychwood Brewery」(Witney)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=200047523",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-gb-harviestoun",
+    "nameJa": "ハーヴィストン醸造所",
+    "nameOriginal": "Harviestoun Brewery",
+    "aliases": [],
+    "country": "GB",
+    "regionJa": "スコットランドのアルヴァ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「HARVIESTOUN BREWERY」(Alva)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=104335988",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
   }
 ]

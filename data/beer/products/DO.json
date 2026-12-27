@@ -21,5 +21,28 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-do-presidente-light",
+    "nameJa": "プレジデンテ・ライト",
+    "nameOriginal": "Presidente Light",
+    "aliases": [],
+    "breweryId": "brewery-do-cnd",
+    "styleId": "style-light-beer",
+    "abv": { "value": 4.3, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「PRESIDENTE LIGHT PILSNER STYLE BEER」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1110182",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
   }
 ]

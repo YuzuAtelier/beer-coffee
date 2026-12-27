@@ -624,5 +624,51 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-nl-la-trappe-bockbier",
+    "nameJa": "ラ・トラップ・ボックビア",
+    "nameOriginal": "La Trappe Bockbier",
+    "aliases": [],
+    "breweryId": "brewery-nl-koningshoeven",
+    "styleId": "style-bock",
+    "abv": { "value": 7, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「LA TRAPPE BOCK」(2013年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=832887",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-nl-la-trappe-isidor",
+    "nameJa": "ラ・トラップ・イシドール",
+    "nameOriginal": "La Trappe Isid'or",
+    "aliases": [],
+    "breweryId": "brewery-nl-koningshoeven",
+    "styleId": null,
+    "abv": { "value": 7.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「エール」の名で登録されている。度数は2009年の登録のもので、今は違うかもしれない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「LA TRAPPE ISID'OR TRAPPIST ALE」(2009年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=726054",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
   }
 ]

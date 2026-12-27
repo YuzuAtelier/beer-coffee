@@ -74,5 +74,51 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-fr-saint-sylvestre",
+    "nameJa": "サン・シルヴェストル醸造所",
+    "nameOriginal": "Brasserie de Saint-Sylvestre",
+    "aliases": [],
+    "country": "FR",
+    "regionJa": null,
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「3 MONTS - CLASSIC GOLDEN ALE」(2012年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=795586",
+        "fields": ["nameOriginal", "country"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-fr-gayant",
+    "nameJa": "ブラッスール・ド・ガイヤン",
+    "nameOriginal": "Les Brasseurs de Gayant",
+    "aliases": [],
+    "country": "FR",
+    "regionJa": null,
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BELZEBUTH GOLDEN ALE」(2015年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=899796",
+        "fields": ["nameOriginal", "country"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
   }
 ]

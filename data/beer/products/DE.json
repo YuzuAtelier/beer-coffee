@@ -1417,5 +1417,810 @@
     ],
     "confidence": "needs_check",
     "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-gaffel-koelsch",
+    "nameJa": "ガッフェル・ケルシュ",
+    "nameOriginal": "Gaffel Kölsch",
+    "aliases": [],
+    "breweryId": "brewery-de-gaffel",
+    "styleId": "style-kolsch",
+    "abv": { "value": 4.8, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「GAFFEL KOLSCH」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1132922",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-astra-urtyp",
+    "nameJa": "アストラ・ウアティープ",
+    "nameOriginal": "Astra Urtyp",
+    "aliases": [],
+    "breweryId": "brewery-de-carlsberg-deutschland",
+    "styleId": null,
+    "abv": { "value": 4.9, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "ハンブルクにある、カールスバーグのドイツの会社の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「CARLSBERG ASTRA URTYP」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1131651",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-benediktiner-weissbier",
+    "nameJa": "ベネディクティナー・ヴァイスビア",
+    "nameOriginal": "Benediktiner Weissbier",
+    "aliases": [],
+    "breweryId": "brewery-de-benediktiner",
+    "styleId": "style-weissbier",
+    "abv": { "value": 5.4, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BENEDIKTINER WEISSBIER」(2017年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=972973",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-benediktiner-hell",
+    "nameJa": "ベネディクティナー・ヘル",
+    "nameOriginal": "Benediktiner Hell",
+    "aliases": [],
+    "breweryId": "brewery-de-benediktiner",
+    "styleId": "style-helles",
+    "abv": { "value": 4.99, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BENEDIKTINER HELLES LAGERBIER」(2015年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=906833",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-andechser-hell",
+    "nameJa": "アンデクサー・ヘル",
+    "nameOriginal": "Andechser Hell",
+    "aliases": [],
+    "breweryId": "brewery-de-andechs",
+    "styleId": "style-helles",
+    "abv": { "value": 4.8, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「KLOSTERBRAUEREI ANDECHS VOLLBIER HELL」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1130058",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-andechser-weissbier-hell",
+    "nameJa": "アンデクサー・ヴァイスビア・ヘル",
+    "nameOriginal": "Andechser Weissbier Hell",
+    "aliases": [],
+    "breweryId": "brewery-de-andechs",
+    "styleId": "style-weissbier",
+    "abv": { "value": 5.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「KLOSTERBRAUEREI ANDECHS WEISSBIER HELL」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1130061",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-andechser-weissbier-dunkel",
+    "nameJa": "アンデクサー・ヴァイスビア・ドゥンケル",
+    "nameOriginal": "Andechser Weissbier Dunkel",
+    "aliases": [],
+    "breweryId": "brewery-de-andechs",
+    "styleId": "style-dunkelweizen",
+    "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「KLOSTERBRAUEREI ANDECHS WEISSBIER DUNKEL」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1131268",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-andechser-doppelbock-dunkel",
+    "nameJa": "アンデクサー・ドッペルボック・ドゥンケル",
+    "nameOriginal": "Andechser Doppelbock Dunkel",
+    "aliases": [],
+    "breweryId": "brewery-de-andechs",
+    "styleId": "style-doppelbock",
+    "abv": { "value": 7.1, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「KLOSTER ANDECHS DOPPELBOCK DUNKEL」(2015年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=920483",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-paulaner-muenchner-hell",
+    "nameJa": "パウラーナー・ミュンヒナー・ヘル",
+    "nameOriginal": "Paulaner Original Münchner",
+    "aliases": [],
+    "breweryId": "brewery-de-paulaner",
+    "styleId": null,
+    "abv": { "value": 4.9, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「ラガー」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「PAULANER ORIGINAL MUNCHNER LAGER」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1082035",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-paulaner-pils",
+    "nameJa": "パウラーナー・ピルス",
+    "nameOriginal": "Paulaner Pils",
+    "aliases": [],
+    "breweryId": "brewery-de-paulaner",
+    "styleId": "style-pilsner",
+    "abv": { "value": 4.8, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「PAULANER PILS BAVARIAN STYLE PILS」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1097893",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-paulaner-grapefruit-radler",
+    "nameJa": "パウラーナー・グレープフルーツ・ラドラー",
+    "nameOriginal": "Paulaner Grapefruit Radler",
+    "aliases": [],
+    "breweryId": "brewery-de-paulaner",
+    "styleId": null,
+    "abv": { "value": 2.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「PAULANER GRAPEFRUIT RADLER」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1086316",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-weihenstephaner-helles",
+    "nameJa": "ヴァイエンシュテファナー・ヘレス",
+    "nameOriginal": "Weihenstephaner Helles",
+    "aliases": [],
+    "breweryId": "brewery-de-weihenstephan",
+    "styleId": "style-helles",
+    "abv": { "value": 4.8, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「WEIHENSTEPHANER HELLES」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1108149",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-weihenstephaner-korbinian",
+    "nameJa": "ヴァイエンシュテファナー・コルビニアン",
+    "nameOriginal": "Weihenstephaner Korbinian",
+    "aliases": [],
+    "breweryId": "brewery-de-weihenstephan",
+    "styleId": "style-doppelbock",
+    "abv": { "value": 7.4, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "度数は2011年の登録のもので、今は違うかもしれない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「WEIHENSTEPHANER KORBINIAN DOPPELBOCK, MA」(2011年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=789539",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-weihenstephaner-pilsner",
+    "nameJa": "ヴァイエンシュテファナー・ピルスナー",
+    "nameOriginal": "Weihenstephaner Pilsner",
+    "aliases": [],
+    "breweryId": "brewery-de-weihenstephan",
+    "styleId": "style-pilsner",
+    "abv": { "value": 5.1, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「WEIHENSTEPHAN PILSNER」(2013年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=836654",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-weihenstephaner-original",
+    "nameJa": "ヴァイエンシュテファナー・オリジナル",
+    "nameOriginal": "Weihenstephaner Original",
+    "aliases": [],
+    "breweryId": "brewery-de-weihenstephan",
+    "styleId": null,
+    "abv": { "value": 5.1, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「WEIHENSTEPHAN ORIGINAL」(2013年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=836649",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-weihenstephaner-festbier",
+    "nameJa": "ヴァイエンシュテファナー・フェストビア",
+    "nameOriginal": "Weihenstephaner Festbier",
+    "aliases": [],
+    "breweryId": "brewery-de-weihenstephan",
+    "styleId": "style-festbier",
+    "abv": { "value": 5.8, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「WEIHENSTEPHAN OCTOBERFESTBIER」(2013年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=838720",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-erdinger-urweisse",
+    "nameJa": "エルディンガー・ウアヴァイセ",
+    "nameOriginal": "Erdinger Urweisse",
+    "aliases": [],
+    "breweryId": "brewery-de-erdinger",
+    "styleId": "style-weissbier",
+    "abv": { "value": 4.9, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ERDINGER URWEISSE」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1077398",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-erdinger-pikantus",
+    "nameJa": "エルディンガー・ピカントゥス",
+    "nameOriginal": "Erdinger Pikantus",
+    "aliases": [],
+    "breweryId": "brewery-de-erdinger",
+    "styleId": "style-weizenbock",
+    "abv": { "value": 7.3, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ERDINGER PIKANTUS WEIZEN-BOCK」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1077405",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-erdinger-oktoberfest",
+    "nameJa": "エルディンガー・オクトーバーフェスト",
+    "nameOriginal": "Erdinger Oktoberfest",
+    "aliases": [],
+    "breweryId": "brewery-de-erdinger",
+    "styleId": null,
+    "abv": { "value": 5.7, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ERDINGER OKTOBERFEST」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1077403",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-schneider-original",
+    "nameJa": "シュナイダー・ヴァイセ・オリジナル",
+    "nameOriginal": "Schneider Weisse Original",
+    "aliases": [],
+    "breweryId": "brewery-de-schneider",
+    "styleId": "style-weissbier",
+    "abv": { "value": 5.4, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「SCHNEIDER WEISSE ORIGINAL」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1034606",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-schneider-helle-weisse",
+    "nameJa": "シュナイダー・ヴァイセ・ヘレ・ヴァイセ",
+    "nameOriginal": "Schneider Weisse Helle Weisse",
+    "aliases": [],
+    "breweryId": "brewery-de-schneider",
+    "styleId": "style-weissbier",
+    "abv": { "value": 4.9, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「SCHNEIDER WEISSE HELLE WEISSE WEISSBIER」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1119279",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-schneider-hopfenweisse",
+    "nameJa": "シュナイダー・ホップフェンヴァイセ",
+    "nameOriginal": "Schneider Hopfenweisse",
+    "aliases": [],
+    "breweryId": "brewery-de-schneider",
+    "styleId": null,
+    "abv": { "value": 8.2, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "名前に「ホップ」が付く、淡い色の小麦のビール。度数は2012年の登録のもので、今は違うかもしれない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「SCHNEIDER WEISSE - HOPFENWEISSE PALE WHE」(2012年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=811779",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-hofbraeu-oktoberfestbier",
+    "nameJa": "ホフブロイ・オクトーバーフェストビア",
+    "nameOriginal": "Hofbräu Oktoberfestbier",
+    "aliases": [],
+    "breweryId": "brewery-de-hofbraeu",
+    "styleId": "style-festbier",
+    "abv": { "value": 6.3, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「HOFBRAUHAUS MUNCHEN HOFBRAU OKTOBERFESTB」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1023000",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-hofbraeu-maibock",
+    "nameJa": "ホフブロイ・マイボック",
+    "nameOriginal": "Hofbräu Maibock",
+    "aliases": [],
+    "breweryId": "brewery-de-hofbraeu",
+    "styleId": "style-maibock",
+    "abv": { "value": 7.2, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「HOFBRAUHAUS MUNCHEN HOFBRAU MAIBOCK」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1023001",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-spaten-oktoberfest",
+    "nameJa": "シュパーテン・オクトーバーフェスト",
+    "nameOriginal": "Spaten Oktoberfest",
+    "aliases": [],
+    "breweryId": "brewery-de-spaten-franziskaner",
+    "styleId": "style-marzen",
+    "abv": { "value": 5.9, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「SPATEN OKTOBERFEST UR-MARZEN」(2015年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=904184",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-franziskaner-dunkel",
+    "nameJa": "フランツィスカーナー・ドゥンケル",
+    "nameOriginal": "Franziskaner Dunkel",
+    "aliases": [],
+    "breweryId": "brewery-de-spaten-franziskaner",
+    "styleId": null,
+    "abv": { "value": 5.2, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「FRANZISKANER DUNKEL ALE」(2013年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=835923",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-hacker-pschorr-oktoberfest",
+    "nameJa": "ハッカー・プショール・オクトーバーフェスト・メルツェン",
+    "nameOriginal": "Hacker-Pschorr Oktoberfest Märzen",
+    "aliases": [],
+    "breweryId": "brewery-de-hacker-pschorr",
+    "styleId": "style-marzen",
+    "abv": { "value": 5.8, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「HACKER-PSCHORR OKTOBERFEST MARZEN」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1082030",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-koenig-ludwig-weissbier-hell",
+    "nameJa": "ケーニヒ・ルートヴィヒ・ヴァイスビア・ヘル",
+    "nameOriginal": "König Ludwig Weissbier Hell",
+    "aliases": [],
+    "breweryId": "brewery-de-koenig-ludwig",
+    "styleId": "style-weissbier",
+    "abv": { "value": 5.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「KONIG LUDWIG WEISSBIER HELL ALE」(2015年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=911877",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-koenig-ludwig-weissbier-dunkel",
+    "nameJa": "ケーニヒ・ルートヴィヒ・ヴァイスビア・ドゥンケル",
+    "nameOriginal": "König Ludwig Weissbier Dunkel",
+    "aliases": [],
+    "breweryId": "brewery-de-koenig-ludwig",
+    "styleId": "style-dunkelweizen",
+    "abv": { "value": 5.51, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「KONIG LUDWIG WEISSBIER DUNKEL BEER」(2015年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=898864",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-tucher-helles-hefe-weizen",
+    "nameJa": "トゥーハー・ヘレス・ヘーフェヴァイツェン",
+    "nameOriginal": "Tucher Helles Hefe Weizen",
+    "aliases": [],
+    "breweryId": "brewery-de-tucher",
+    "styleId": "style-weissbier",
+    "abv": { "value": 5.2, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「TUCHER HELLES HEFE WEIZEN」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1124473",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-bitburger-radler",
+    "nameJa": "ビットブルガー・ラドラー",
+    "nameOriginal": "Bitburger Radler",
+    "aliases": [],
+    "breweryId": "brewery-de-bitburger",
+    "styleId": null,
+    "abv": { "value": 1.9, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BITBURGER RADLER NATURTRUB」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1080002",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-ayinger-jahrhundert",
+    "nameJa": "アイインガー・ヤールフンデルト",
+    "nameOriginal": "Ayinger Jahrhundert Bier",
+    "aliases": [],
+    "breweryId": "brewery-de-ayinger",
+    "styleId": null,
+    "abv": { "value": 5.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「AYINGER JAHRHUNDERT BIER」(2014年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=863416",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-ayinger-bavarian-pils",
+    "nameJa": "アイインガー・バイエリッシュ・ピルス",
+    "nameOriginal": "Ayinger Bavarian Pils",
+    "aliases": [],
+    "breweryId": "brewery-de-ayinger",
+    "styleId": "style-pilsner",
+    "abv": { "value": 5.3, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「AYINGER BAVARIAN PILS」(2017年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=975718",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-einbecker-ur-bock-dunkel",
+    "nameJa": "アインベッカー・ウアボック・ドゥンケル",
+    "nameOriginal": "Einbecker Ur-Bock Dunkel",
+    "aliases": [],
+    "breweryId": "brewery-de-einbecker",
+    "styleId": "style-bock",
+    "abv": { "value": 6.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「EINBECKER UR-BOCK DUNKEL」(2014年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=888602",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-einbecker-mai-ur-bock",
+    "nameJa": "アインベッカー・マイ・ウアボック",
+    "nameOriginal": "Einbecker Mai-Ur-Bock",
+    "aliases": [],
+    "breweryId": "brewery-de-einbecker",
+    "styleId": "style-maibock",
+    "abv": { "value": 6.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「EINBECKER MAI-UR-BOCK」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1049439",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
   }
 ]

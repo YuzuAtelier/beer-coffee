@@ -1425,5 +1425,51 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-jp-kiuchi",
+    "nameJa": "木内酒造",
+    "nameOriginal": "木内酒造",
+    "aliases": [],
+    "country": "JP",
+    "regionJa": "茨城県那珂市",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「KIUCHI SYUZOU GOUSHI KAISYA」(Naka-Shi)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=103459531",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-jp-echigo",
+    "nameJa": "エチゴビール",
+    "nameOriginal": "エチゴビール",
+    "aliases": [],
+    "country": "JP",
+    "regionJa": null,
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ECHIGO STOUT」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1112334",
+        "fields": ["nameOriginal", "country"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
   }
 ]

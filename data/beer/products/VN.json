@@ -272,5 +272,28 @@
     ],
     "confidence": "needs_check",
     "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-vn-33-export",
+    "nameJa": "33 エクスポート",
+    "nameOriginal": "33 Export",
+    "aliases": ["33エクスポート", "バーバーバー エクスポート"],
+    "breweryId": "brewery-vn-vbl-tien-giang",
+    "styleId": null,
+    "abv": { "value": 4.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "名前に「33」と「エクスポート(輸出)」が付く、ベトナムの銘柄。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「VBL TIEN GIANG LIMITED 33 EXPORT」(2016年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=937003",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
   }
 ]

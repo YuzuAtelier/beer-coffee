@@ -107,9 +107,16 @@
     "styleId": null,
     "abv": null,
     "flavor": null,
-    "descriptionJa": null,
+    "descriptionJa": "アメリカには、北京の燕京ビールの会社の名で登録されている。記録に度数は書かれていない。",
     "availability": "unknown",
     "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「YANJING BEER」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1058850",
+        "fields": ["nameOriginal", "breweryId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
       {
         "sourceId": "wikidata",
         "name": "Wikidata「Beijing Yanjing Brewery」(Q2060769)",
@@ -118,7 +125,7 @@
         "checkedAt": "2026-12-27"
       }
     ],
-    "confidence": "needs_check",
+    "confidence": "verified",
     "updatedAt": "2026-12-27"
   },
   {
@@ -130,9 +137,16 @@
     "styleId": null,
     "abv": null,
     "flavor": null,
-    "descriptionJa": null,
+    "descriptionJa": "アメリカには、2006年に「ラガー」の名で登録された。記録に度数は書かれていない。",
     "availability": "unknown",
     "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「HARBIN LAGER」(2006年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=626553",
+        "fields": ["nameOriginal", "breweryId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
       {
         "sourceId": "wikidata",
         "name": "Wikidata「Harbin」(Q34488894)",
@@ -141,7 +155,7 @@
         "checkedAt": "2026-12-27"
       }
     ],
-    "confidence": "needs_check",
+    "confidence": "verified",
     "updatedAt": "2026-12-27"
   }
 ]

@@ -219,5 +219,488 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ca-unibroue-terrible",
+    "nameJa": "テリブル",
+    "nameOriginal": "Terrible",
+    "aliases": [],
+    "breweryId": "brewery-ca-unibroue",
+    "styleId": null,
+    "abv": { "value": 10.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「UNIBROUE TERRIBLE BOTTLE 10.5 ALC/VOL」(2017年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=973658",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ca-trois-pistoles",
+    "nameJa": "トロワ・ピストル",
+    "nameOriginal": "Trois Pistoles",
+    "aliases": [],
+    "breweryId": "brewery-ca-unibroue",
+    "styleId": null,
+    "abv": { "value": 9, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「UNIBROUE TROIS PISTOLES BOTTLE 9.0 ALC/V」(2016年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=942358",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ca-don-de-dieu",
+    "nameJa": "ドン・ド・デュー",
+    "nameOriginal": "Don de Dieu",
+    "aliases": [],
+    "breweryId": "brewery-ca-unibroue",
+    "styleId": "style-tripel",
+    "abv": { "value": 9, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「UNIBROUE DON DE DIEU BELGIAN STYLE TRIPL」(2016年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=939210",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ca-ephemere-apple",
+    "nameJa": "エフェメール・アップル",
+    "nameOriginal": "Éphémère Apple",
+    "aliases": [],
+    "breweryId": "brewery-ca-unibroue",
+    "styleId": null,
+    "abv": { "value": 5.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "りんごの名が付いたエール。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「UNIBROUE EPHEMERE APPLE BOTTLE 5.5 ALC/」(2016年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=942088",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ca-lucky-lager",
+    "nameJa": "ラッキー・ラガー",
+    "nameOriginal": "Lucky Lager",
+    "aliases": [],
+    "breweryId": "brewery-ca-labatt",
+    "styleId": null,
+    "abv": { "value": 5, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "カナダの州の商品一覧には「ラガー」の名で載っている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「LABATT - LUCKY LAGER CAN」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ca-sleeman-original",
+    "nameJa": "スリーマン・オリジナル・ラガー",
+    "nameOriginal": "Sleeman Original Lager",
+    "aliases": [],
+    "breweryId": "brewery-ca-sleeman",
+    "styleId": null,
+    "abv": { "value": 5, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "カナダの州の商品一覧には「ラガー」の名で載っている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「SLEEMAN - ORIGINAL LAGER CAN」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ca-sleeman-clear",
+    "nameJa": "スリーマン・クリア",
+    "nameOriginal": "Sleeman Clear",
+    "aliases": [],
+    "breweryId": "brewery-ca-sleeman",
+    "styleId": null,
+    "abv": { "value": 4, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「SLEEMAN - CLEAR CAN」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ca-okanagan-spring-pale-ale",
+    "nameJa": "オカナガン・スプリング・ペールエール",
+    "nameOriginal": "Okanagan Spring Pale Ale",
+    "aliases": [],
+    "breweryId": "brewery-ca-okanagan-spring",
+    "styleId": "style-pale-ale",
+    "abv": { "value": 5, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「OKANAGAN SPRING - PALE ALE CAN」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ca-okanagan-spring-1516",
+    "nameJa": "オカナガン・スプリング 1516",
+    "nameOriginal": "Okanagan Spring 1516 Bavarian Lager",
+    "aliases": [],
+    "breweryId": "brewery-ca-okanagan-spring",
+    "styleId": null,
+    "abv": { "value": 5, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "カナダの州の商品一覧には「ラガー」の名で載っている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「OKANAGAN SPRING - 1516 BAVARIAN LAGER CAN」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ca-steam-whistle-pilsner",
+    "nameJa": "スチームホイッスル・ピルスナー",
+    "nameOriginal": "Steam Whistle Pilsner",
+    "aliases": [],
+    "breweryId": "brewery-ca-steam-whistle",
+    "styleId": "style-pilsner",
+    "abv": { "value": 5, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「STEAM WHISTLE - PILSNER TALL CAN」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ca-cariboo-genuine-draft",
+    "nameJa": "カリブー・ジェニュイン・ドラフト",
+    "nameOriginal": "Cariboo Genuine Draft",
+    "aliases": [],
+    "breweryId": "brewery-ca-pacific-western",
+    "styleId": null,
+    "abv": { "value": 5.5, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「PACIFIC WESTERN - CARIBOO GENUINE DRAFT CAN」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ca-phillips-blue-buck",
+    "nameJa": "ブルー・バック",
+    "nameOriginal": "Phillips Blue Buck Ale",
+    "aliases": [],
+    "breweryId": "brewery-ca-phillips",
+    "styleId": null,
+    "abv": { "value": 5, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "カナダの州の商品一覧には「エール」の名で載っている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「PHILLIPS BREWING - BLUE BUCK ALE CAN」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ca-fat-tug-ipa",
+    "nameJa": "ファット・タグ IPA",
+    "nameOriginal": "Fat Tug IPA",
+    "aliases": [],
+    "breweryId": "brewery-ca-driftwood",
+    "styleId": "style-india-pale-ale",
+    "abv": { "value": 7, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「DRIFTWOOD BREWERY - FAT TUG IPA CAN 12 PK」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ca-big-rock-traditional-ale",
+    "nameJa": "ビッグロック・トラディショナル・エール",
+    "nameOriginal": "Big Rock Traditional Ale",
+    "aliases": [],
+    "breweryId": "brewery-ca-big-rock",
+    "styleId": null,
+    "abv": { "value": 5, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "カナダの州の商品一覧には「エール」の名で載っている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「BIG ROCK - TRADITIONAL ALE CAN 15 PACK」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ca-33-acres-of-life",
+    "nameJa": "33 エーカーズ・オブ・ライフ",
+    "nameOriginal": "33 Acres of Life",
+    "aliases": [],
+    "breweryId": "brewery-ca-33-acres",
+    "styleId": null,
+    "abv": { "value": 4.8, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "カナダの州の商品一覧には「ラガー」の名で載っている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「33 ACRES OF LIFE LAGER」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ca-33-acres-of-sunshine",
+    "nameJa": "33 エーカーズ・オブ・サンシャイン",
+    "nameOriginal": "33 Acres of Sunshine",
+    "aliases": [],
+    "breweryId": "brewery-ca-33-acres",
+    "styleId": "style-witbier",
+    "abv": { "value": 5, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「33 ACRES OF SUNSHINE BLANCHE」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ca-steamworks-flagship-ipa",
+    "nameJa": "スチームワークス・フラッグシップ IPA",
+    "nameOriginal": "Steamworks Flagship IPA",
+    "aliases": [],
+    "breweryId": "brewery-ca-steamworks",
+    "styleId": "style-india-pale-ale",
+    "abv": { "value": 6.7, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「STEAMWORKS - FLAGSHIP IPA TALL CAN」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ca-steamworks-pilsner",
+    "nameJa": "スチームワークス・ピルスナー",
+    "nameOriginal": "Steamworks Pilsner",
+    "aliases": [],
+    "breweryId": "brewery-ca-steamworks",
+    "styleId": "style-pilsner",
+    "abv": { "value": 5, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「STEAMWORKS - PILSNER TALL CAN 473ML」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ca-parallel-49-craft-lager",
+    "nameJa": "パラレル49 クラフトラガー",
+    "nameOriginal": "Parallel 49 Craft Lager",
+    "aliases": [],
+    "breweryId": "brewery-ca-parallel-49",
+    "styleId": null,
+    "abv": { "value": 5, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "カナダの州の商品一覧には「ラガー」の名で載っている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「PARALLEL 49 - CRAFT LAGER TALL CAN」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ca-parallel-49-trash-panda",
+    "nameJa": "トラッシュ・パンダ IPA",
+    "nameOriginal": "Trash Panda IPA",
+    "aliases": [],
+    "breweryId": "brewery-ca-parallel-49",
+    "styleId": "style-india-pale-ale",
+    "abv": { "value": 5.5, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「PARALLEL 49 - TRASH PANDA I.P.A CAN」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ca-stanley-park-windstorm",
+    "nameJa": "スタンレーパーク・ウィンドストーム",
+    "nameOriginal": "Stanley Park Windstorm",
+    "aliases": [],
+    "breweryId": "brewery-ca-stanley-park",
+    "styleId": null,
+    "abv": { "value": 5.4, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「STANLEY PARK BREWING - WINDSTORM TALL CAN」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
   }
 ]

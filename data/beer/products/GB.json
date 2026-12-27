@@ -1989,5 +1989,350 @@
     ],
     "confidence": "needs_check",
     "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-gb-bombardier",
+    "nameJa": "ボンバルディア",
+    "nameOriginal": "Bombardier",
+    "aliases": [],
+    "breweryId": "brewery-gb-marstons",
+    "styleId": null,
+    "abv": { "value": 5.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「エール」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「MARSTON'S BOMBARDIER PREMIUM ALE」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1065289",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-gb-mcewans-scotch-ale",
+    "nameJa": "マキューアンズ・スコッチエール",
+    "nameOriginal": "McEwan's Scotch Ale",
+    "aliases": ["マクイーワンズ"],
+    "breweryId": "brewery-gb-marstons",
+    "styleId": "style-scotch-ale",
+    "abv": { "value": 8, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「MARSTON'S MCEWAN'S SCOTCH ALE」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1063777",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-gb-banana-bread-beer",
+    "nameJa": "バナナ・ブレッド・ビール",
+    "nameOriginal": "Banana Bread Beer",
+    "aliases": [],
+    "breweryId": "brewery-gb-marstons",
+    "styleId": null,
+    "abv": { "value": 5.2, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「MARSTON'S BANANA BREAD BEER」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1070556",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-gb-hobgoblin-ruby",
+    "nameJa": "ホブゴブリン・ルビー",
+    "nameOriginal": "Hobgoblin Ruby",
+    "aliases": [],
+    "breweryId": "brewery-gb-wychwood",
+    "styleId": null,
+    "abv": { "value": 4.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「WYCHWOOD HOBGOBLIN ENGLISH RUBY BEER」(2017年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=983725",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-gb-youngs-double-chocolate-stout",
+    "nameJa": "ヤングス・ダブル・チョコレート・スタウト",
+    "nameOriginal": "Young's Double Chocolate Stout",
+    "aliases": [],
+    "breweryId": "brewery-gb-marstons",
+    "styleId": "style-stout",
+    "abv": { "value": 5.2, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「YOUNG'S DOUBLE CHOCOLATE STOUT」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1067702",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-gb-belhaven-scottish-ale",
+    "nameJa": "ベルヘイヴン・スコティッシュエール",
+    "nameOriginal": "Belhaven Scottish Ale",
+    "aliases": [],
+    "breweryId": "brewery-gb-belhaven",
+    "styleId": "style-scottish-ale",
+    "abv": { "value": 5.2, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BELHAVEN SCOTTISH ALE」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1064398",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-gb-belhaven-wee-heavy",
+    "nameJa": "ベルヘイヴン・ウィー・ヘビー",
+    "nameOriginal": "Belhaven Wee Heavy",
+    "aliases": [],
+    "breweryId": "brewery-gb-belhaven",
+    "styleId": "style-scotch-ale",
+    "abv": { "value": 7.4, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BELHAVEN WEE HEAVY」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1066445",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-gb-belhaven-twisted-thistle",
+    "nameJa": "ツイステッド・シスル IPA",
+    "nameOriginal": "Belhaven Twisted Thistle IPA",
+    "aliases": [],
+    "breweryId": "brewery-gb-belhaven",
+    "styleId": "style-india-pale-ale",
+    "abv": { "value": 5.6, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BELHAVEN TWISTED THISTLE IPA」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1026408",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-gb-tennents-scotch-ale",
+    "nameJa": "テネンツ・スコッチエール",
+    "nameOriginal": "Tennent's Scotch Ale",
+    "aliases": [],
+    "breweryId": "brewery-gb-tennent",
+    "styleId": "style-scotch-ale",
+    "abv": { "value": 9, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「TENNENT'S - SCOTCH ALE」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-gb-old-golden-hen",
+    "nameJa": "オールド・ゴールデン・ヘン",
+    "nameOriginal": "Old Golden Hen",
+    "aliases": [],
+    "breweryId": "brewery-gb-morland",
+    "styleId": null,
+    "abv": { "value": 4, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「MORLAND OLD GOLDEN HEN ENGLISH BEER」(2013年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=850389",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-gb-old-crafty-hen",
+    "nameJa": "オールド・クラフティ・ヘン",
+    "nameOriginal": "Old Crafty Hen",
+    "aliases": [],
+    "breweryId": "brewery-gb-morland",
+    "styleId": null,
+    "abv": { "value": 6.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「エール」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「MORLAND OLD CRAFTY HEN ALE」(2013年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=850344",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-gb-abbot-ale",
+    "nameJa": "アボット・エール",
+    "nameOriginal": "Abbot Ale",
+    "aliases": ["Abbott Ale"],
+    "breweryId": "brewery-gb-greene-king",
+    "styleId": null,
+    "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカの登録では「ABBOTT」とつづられている。度数は2011年の登録のもので、今は違うかもしれない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ABBOTT ALE」(2011年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=767873",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-gb-wexford",
+    "nameJa": "ウェックスフォード・アイリッシュ・クリームエール",
+    "nameOriginal": "Wexford Irish Style Cream Ale",
+    "aliases": [],
+    "breweryId": "brewery-gb-greene-king",
+    "styleId": null,
+    "abv": { "value": 5.2, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「GREENE KING WEXFORD IRISH STYLE CREAM AL」(2013年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=850401",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-gb-old-engine-oil",
+    "nameJa": "オールド・エンジン・オイル",
+    "nameOriginal": "Old Engine Oil",
+    "aliases": [],
+    "breweryId": "brewery-gb-harviestoun",
+    "styleId": null,
+    "abv": { "value": 5.8, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「エール」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「HARVIESTOUN OLD ENGINE OIL BLACK ALE」(2017年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=985505",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-gb-samuel-smith-winter-welcome",
+    "nameJa": "サミエルスミス・ウィンター・ウェルカム・エール",
+    "nameOriginal": "Samuel Smith's Winter Welcome Ale",
+    "aliases": [],
+    "breweryId": "brewery-gb-samuel-smith",
+    "styleId": null,
+    "abv": { "value": 6, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「エール」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「SAMUEL SMITH 2021 2022 WINTER WELCOME ALE」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1116822",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
   }
 ]

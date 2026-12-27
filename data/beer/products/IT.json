@@ -265,5 +265,97 @@
     ],
     "confidence": "needs_check",
     "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-it-baladin-isaac",
+    "nameJa": "バラデン・イザック",
+    "nameOriginal": "Baladin Isaac",
+    "aliases": [],
+    "breweryId": "brewery-it-baladin",
+    "styleId": null,
+    "abv": { "value": 5.2, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "香辛料を使う小麦のエール。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BALADIN ISAAC WHEAT ALE WITH SPICES」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1041910",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-it-baladin-nazionale",
+    "nameJa": "バラデン・ナツィオナーレ",
+    "nameOriginal": "Baladin Nazionale",
+    "aliases": [],
+    "breweryId": "brewery-it-baladin",
+    "styleId": null,
+    "abv": { "value": 7.1, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "香辛料を使うビール。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BALADIN BIRRA NAZIONALE WITH SPICES」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1020177",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-it-baladin-nora",
+    "nameJa": "バラデン・ノラ",
+    "nameOriginal": "Baladin Nora",
+    "aliases": [],
+    "breweryId": "brewery-it-baladin",
+    "styleId": null,
+    "abv": { "value": 6.9, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "香辛料を使うエール。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BALADIN NORA ALE BREWED WITH SPICES」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1030587",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-it-peroni-stile-capri",
+    "nameJa": "ペローニ・ナストロアズーロ・スティーレ・カプリ",
+    "nameOriginal": "Peroni Nastro Azzurro Stile Capri",
+    "aliases": [],
+    "breweryId": "brewery-it-peroni",
+    "styleId": null,
+    "abv": { "value": 4.2, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "ペローニ・ナストロアズーロより、度数の低い銘柄。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「PERONI NASTRO AZZURRO STILE CAPRI」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
   }
 ]

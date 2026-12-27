@@ -90,5 +90,28 @@
     ],
     "confidence": "needs_check",
     "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-vn-vbl-tien-giang",
+    "nameJa": "VBL ティエンザン",
+    "nameOriginal": "VBL Tien Giang",
+    "aliases": [],
+    "country": "VN",
+    "regionJa": null,
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「VBL TIEN GIANG LIMITED 33 EXPORT」(2016年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=937003",
+        "fields": ["nameOriginal", "country"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
   }
 ]

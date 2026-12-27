@@ -44,5 +44,28 @@
     ],
     "confidence": "needs_check",
     "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-sk-urpiner-exclusive",
+    "nameJa": "ウルピネル・エクスクルーシブ",
+    "nameOriginal": "Urpiner Exclusive Golden",
+    "aliases": [],
+    "breweryId": "brewery-sk-urpiner",
+    "styleId": null,
+    "abv": { "value": 7, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「URPINER - EXCLUSIVE GOLDEN CRAFT BEER TALL CAN」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
   }
 ]

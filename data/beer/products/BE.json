@@ -1603,5 +1603,725 @@
     ],
     "confidence": "needs_check",
     "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-brugse-zot",
+    "nameJa": "ブルッグス・ゾット",
+    "nameOriginal": "Brugse Zot",
+    "aliases": ["ブルグス・ゾット"],
+    "breweryId": "brewery-be-halve-maan",
+    "styleId": null,
+    "abv": { "value": 6, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「エール」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「HALVE MAAN BRUGSE ZOT BELGIAN ALE」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1007494",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-straffe-hendrik-tripel",
+    "nameJa": "ストラッフェ・ヘンドリック・トリペル",
+    "nameOriginal": "Straffe Hendrik Brugs Tripel",
+    "aliases": [],
+    "breweryId": "brewery-be-halve-maan",
+    "styleId": "style-tripel",
+    "abv": { "value": 9, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「HALVE MAAN STRAFFE HENDRIK BRUGES TRIPEL」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1007495",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-straffe-hendrik-quadrupel",
+    "nameJa": "ストラッフェ・ヘンドリック・クアドルペル",
+    "nameOriginal": "Straffe Hendrik Quadrupel",
+    "aliases": [],
+    "breweryId": "brewery-be-halve-maan",
+    "styleId": "style-quadrupel",
+    "abv": { "value": 11, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「HALVE MAAN STRAFFE HENDRIK BRUGES QUADRU」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1006479",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-corsendonk-agnus",
+    "nameJa": "コルセンドンク・アグヌス",
+    "nameOriginal": "Corsendonk Agnus",
+    "aliases": [],
+    "breweryId": "brewery-be-du-bocq",
+    "styleId": "style-tripel",
+    "abv": { "value": 7.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "ラベルの登録では、デュ・ボック醸造所が造っている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「CORSENDONK AGNUS TRIPEL ALE」(2013年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=837622",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-corsendonk-pater",
+    "nameJa": "コルセンドンク・パーテル",
+    "nameOriginal": "Corsendonk Pater",
+    "aliases": [],
+    "breweryId": "brewery-be-du-bocq",
+    "styleId": "style-dubbel",
+    "abv": { "value": 6.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "ラベルの登録では、デュ・ボック醸造所が造っている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「CORSENDONK PATER DUBBEL ALE」(2013年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=838780",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-st-feuillien-tripel",
+    "nameJa": "サン・フーヤン・トリプル",
+    "nameOriginal": "St-Feuillien Triple",
+    "aliases": [],
+    "breweryId": "brewery-be-st-feuillien",
+    "styleId": "style-tripel",
+    "abv": { "value": 8.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "度数は2012年の登録のもので、今は違うかもしれない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ST FEUILLIEN TRIPLE BELGIAN ABBEY ALE」(2012年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=796786",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-st-feuillien-quadrupel",
+    "nameJa": "サン・フーヤン・クアドルペル",
+    "nameOriginal": "St-Feuillien Quadrupel",
+    "aliases": [],
+    "breweryId": "brewery-be-st-feuillien",
+    "styleId": "style-quadrupel",
+    "abv": { "value": 11, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ST. FEUILLIEN QUADRUPEL BELGIAN ABBEY ALE」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1083734",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-st-feuillien-saison",
+    "nameJa": "サン・フーヤン・セゾン",
+    "nameOriginal": "St-Feuillien Saison",
+    "aliases": [],
+    "breweryId": "brewery-be-st-feuillien",
+    "styleId": "style-saison",
+    "abv": { "value": 6.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ST. FEUILLIEN SAISON, BELGIAN FARMHOUSE」(2013年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=832883",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-grisette-blanche",
+    "nameJa": "グリゼット・ブランシュ",
+    "nameOriginal": "Grisette Blanche",
+    "aliases": [],
+    "breweryId": "brewery-be-st-feuillien",
+    "styleId": "style-grisette",
+    "abv": { "value": 5.2, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ST. FEUILLIEN GRISETTE BLANCHE BEER」(2017年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=980843",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-petrus-aged-pale",
+    "nameJa": "ペトリュス・エイジド・ペール",
+    "nameOriginal": "Petrus Aged Pale",
+    "aliases": [],
+    "breweryId": "brewery-be-de-brabandere",
+    "styleId": null,
+    "abv": { "value": 7.3, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「エール」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BRABANDERE PETRUS AGED PALE ALE」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1130809",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-petrus-aged-red",
+    "nameJa": "ペトリュス・エイジド・レッド",
+    "nameOriginal": "Petrus Aged Red",
+    "aliases": [],
+    "breweryId": "brewery-be-de-brabandere",
+    "styleId": null,
+    "abv": { "value": 8.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「エール」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BRABANDERE PETRUS AGED RED ALE」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1130816",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-bavik-super-pils",
+    "nameJa": "バヴィック・スーパー・ピルス",
+    "nameOriginal": "Bavik Super Pils",
+    "aliases": [],
+    "breweryId": "brewery-be-de-brabandere",
+    "styleId": "style-pilsner",
+    "abv": { "value": 5.2, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BRABANDERE BAVIK SUPER PILS」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1130805",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-gouden-carolus-classic",
+    "nameJa": "グーデン・カロルス・クラシック",
+    "nameOriginal": "Gouden Carolus Classic",
+    "aliases": [],
+    "breweryId": "brewery-be-het-anker",
+    "styleId": null,
+    "abv": { "value": 8.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカの登録名には「ベルギーの茶色いエール」とある。度数は2009年の登録のもので、今は違うかもしれない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「GOUDEN CAROLUS CLASSIC, BELGIAN BROWN AL」(2009年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=711766",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-gouden-carolus-tripel",
+    "nameJa": "グーデン・カロルス・トリペル",
+    "nameOriginal": "Gouden Carolus Tripel",
+    "aliases": [],
+    "breweryId": "brewery-be-het-anker",
+    "styleId": "style-tripel",
+    "abv": { "value": 9, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「HET ANKER GOUDEN CAROLUS TRIPEL」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1007491",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-gouden-carolus-ambrio",
+    "nameJa": "グーデン・カロルス・アンブリオ",
+    "nameOriginal": "Gouden Carolus Ambrio",
+    "aliases": [],
+    "breweryId": "brewery-be-het-anker",
+    "styleId": null,
+    "abv": { "value": 8, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「HET ANKER GOUDEN CAROLUS AMBRIO BELGIAN」(2017年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1002607",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-gouden-carolus-noel",
+    "nameJa": "グーデン・カロルス・ノエル",
+    "nameOriginal": "Gouden Carolus Noël",
+    "aliases": [],
+    "breweryId": "brewery-be-het-anker",
+    "styleId": "style-christmas-beer",
+    "abv": { "value": 10.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「HET ANKER GOUDEN CAROLUS NOEL BELGIAN AL」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1005894",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-lucifer",
+    "nameJa": "ルシフェル",
+    "nameOriginal": "Lucifer",
+    "aliases": ["ルシファー"],
+    "breweryId": "brewery-be-het-anker",
+    "styleId": null,
+    "abv": { "value": 8, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「エール」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「LUCIFER BELGIAN ALE」(2015年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=908066",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-cuvee-des-trolls",
+    "nameJa": "キュヴェ・デ・トロル",
+    "nameOriginal": "Cuvée des Trolls",
+    "aliases": [],
+    "breweryId": "brewery-be-dubuisson",
+    "styleId": null,
+    "abv": { "value": 7, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「エール」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「CUVEE DES TROLLS BELGIAN ALE」(2013年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=840143",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-scaldis",
+    "nameJa": "スカルディス(ブッシュ)",
+    "nameOriginal": "Scaldis",
+    "aliases": ["Bush", "ブッシュ・アンバー"],
+    "breweryId": "brewery-be-dubuisson",
+    "styleId": null,
+    "abv": { "value": 12, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「エール」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「SCALDIS BELGIAN ALE」(2013年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=840148",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-barbar",
+    "nameJa": "バルバール",
+    "nameOriginal": "Barbãr",
+    "aliases": [],
+    "breweryId": "brewery-be-lefebvre",
+    "styleId": null,
+    "abv": { "value": 8, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "はちみつと香辛料を使うエール。度数は2007年の登録のもので、今は違うかもしれない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BARBAR ALE WITH HONEY AND SPICES」(2007年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=657859",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-fruli",
+    "nameJa": "フリュリ",
+    "nameOriginal": "Früli",
+    "aliases": ["Fruli", "Früli Strawberry", "フルーリ"],
+    "breweryId": "brewery-be-huyghe",
+    "styleId": "style-fruit-beer",
+    "abv": { "value": 4.1, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "いちごを使う果物のビール。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「L. HUYGHE FRULI STRAWBERRY BEER」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1009619",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「FRULI - STRAWBERRY BEER」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-val-dieu-triple",
+    "nameJa": "ヴァル・デュー・トリプル",
+    "nameOriginal": "Val-Dieu Triple",
+    "aliases": [],
+    "breweryId": "brewery-be-val-dieu",
+    "styleId": "style-tripel",
+    "abv": { "value": 9, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「VAL-DIEU TRIPLE BELGIAN ABBEY ALE」(2016年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=951060",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-val-dieu-blonde",
+    "nameJa": "ヴァル・デュー・ブロンド",
+    "nameOriginal": "Val-Dieu Blonde",
+    "aliases": [],
+    "breweryId": "brewery-be-val-dieu",
+    "styleId": null,
+    "abv": { "value": 6, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「エール」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「VAL-DIEU BLOND BELGIAN ABBEY ALE」(2016年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=951065",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-blanche-de-namur",
+    "nameJa": "ブランシュ・ド・ナミュール",
+    "nameOriginal": "Blanche de Namur",
+    "aliases": [],
+    "breweryId": "brewery-be-du-bocq",
+    "styleId": "style-witbier",
+    "abv": { "value": 4.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BLANCHE DE NAMUR BELGIAN BEER」(2013年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=833389",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-timmermans-kriek",
+    "nameJa": "ティママンス・クリーク",
+    "nameOriginal": "Timmermans Kriek",
+    "aliases": ["ティマーマンス クリーク"],
+    "breweryId": "brewery-be-timmermans",
+    "styleId": "style-kriek",
+    "abv": { "value": 4, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "度数は2010年の登録のもので、今は違うかもしれない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「TIMMERMANS KRIEK BELGIAN LAMBIC BEER」(2010年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=756962",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-delirium-noel",
+    "nameJa": "デリリウム・ノエル",
+    "nameOriginal": "Delirium Noël",
+    "aliases": [],
+    "breweryId": "brewery-be-huyghe",
+    "styleId": "style-christmas-beer",
+    "abv": { "value": 10, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「L. HUYGHE DELIRIUM NOEL BELGIAN ALE」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1009237",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-kasteel-tripel",
+    "nameJa": "カステール・トリペル",
+    "nameOriginal": "Kasteel Tripel",
+    "aliases": [],
+    "breweryId": "brewery-be-van-honsebrouck",
+    "styleId": "style-tripel",
+    "abv": { "value": 11, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「KASTEEL TRIPEL BELGIAN ALE」(2014年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=887634",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-st-bernardus-pater-6",
+    "nameJa": "セント・ベルナルデュス・パーテル6",
+    "nameOriginal": "St. Bernardus Pater 6",
+    "aliases": [],
+    "breweryId": "brewery-be-st-bernardus",
+    "styleId": null,
+    "abv": { "value": 6.7, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「エール」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ST. BERNARDUS PATER 6 ABBEY ALE」(2017年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=993878",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-st-bernardus-christmas",
+    "nameJa": "セント・ベルナルデュス・クリスマスエール",
+    "nameOriginal": "St. Bernardus Christmas Ale",
+    "aliases": [],
+    "breweryId": "brewery-be-st-bernardus",
+    "styleId": "style-christmas-beer",
+    "abv": { "value": 10, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ST. BERNARDUS CHRISTMAS ALE BELGIAN ABBE」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1034892",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-st-bernardus-prior-8",
+    "nameJa": "セント・ベルナルデュス・プリオール8",
+    "nameOriginal": "St. Bernardus Prior 8",
+    "aliases": [],
+    "breweryId": "brewery-be-st-bernardus",
+    "styleId": null,
+    "abv": { "value": 8, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「エール」の名で登録されている。度数は2007年の登録のもので、今は違うかもしれない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ST BERNARD PRIOR 8, ABBEY ALE」(2007年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=656731",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-st-bernardus-tripel",
+    "nameJa": "セント・ベルナルデュス・トリペル",
+    "nameOriginal": "St. Bernardus Tripel",
+    "aliases": [],
+    "breweryId": "brewery-be-st-bernardus",
+    "styleId": "style-tripel",
+    "abv": { "value": 8, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "度数は2007年の登録のもので、今は違うかもしれない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ST BERNARD TRIPEL ABBEY ALE」(2007年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=656730",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
   }
 ]

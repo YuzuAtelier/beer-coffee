@@ -21,5 +21,51 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-sv-pilsener",
+    "nameJa": "ピルセネール",
+    "nameOriginal": "Pilsener",
+    "aliases": ["Pilsener de El Salvador", "ピルスナー(エルサルバドル)"],
+    "breweryId": "brewery-sv-la-constancia",
+    "styleId": null,
+    "abv": { "value": 4.6, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「ラガー」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「PILSENER LAGER BEER OF EL SAVADOR」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1098394",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-sv-regia-extra",
+    "nameJa": "レヒア・エクストラ",
+    "nameOriginal": "Regia Extra",
+    "aliases": [],
+    "breweryId": "brewery-sv-la-constancia",
+    "styleId": null,
+    "abv": { "value": 4.6, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「ラガー」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「REGIA EXTRA SMOOTH LAGER BEER」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1098396",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
   }
 ]

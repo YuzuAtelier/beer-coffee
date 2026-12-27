@@ -79,7 +79,7 @@
       "data/beer/"
     ],
     "needsName": true,
-    "scopeJa": "主要なビールの名前と度数",
+    "scopeJa": "主要なビールの名前、度数、造り手の名前",
     "noticeJa": "Contains information licensed under the Open Government Licence – British Columbia. 名前と度数を選び、日本語の表記を加えています。",
     "checkedAt": "2026-12-27"
   },

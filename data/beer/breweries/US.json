@@ -573,5 +573,396 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-us-leinenkugel",
+    "nameJa": "ジェイコブ・ライネンクーゲル醸造所",
+    "nameOriginal": "Jacob Leinenkugel Brewing Company",
+    "aliases": [],
+    "country": "US",
+    "regionJa": null,
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「LEINENKUGEL'S SUNSET WHEAT」(2006年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=635061",
+        "fields": ["nameOriginal", "country"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-us-genesee",
+    "nameJa": "ジェネシー醸造所",
+    "nameOriginal": "Genesee Brewery",
+    "aliases": [],
+    "country": "US",
+    "regionJa": "ニューヨーク州ロチェスター",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「HIGH FALLS OPERATING CO LLC MAGIC HAT BREWING COMPANY MAGIC …」(Rochester)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=122291598",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-us-firestone-walker",
+    "nameJa": "ファイアストーン・ウォーカー",
+    "nameOriginal": "Firestone Walker Brewing Company",
+    "aliases": [],
+    "country": "US",
+    "regionJa": "カリフォルニア州パソロブレス",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「FIRESTONE WALKER BREWING COMPANY/FIRESTONE WALKER BARRELWORK…」(Paso Robles)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=124476077",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-us-cigar-city",
+    "nameJa": "シガー・シティ・ブルーイング",
+    "nameOriginal": "Cigar City Brewing",
+    "aliases": [],
+    "country": "US",
+    "regionJa": "フロリダ州タンパ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「CIGAR CITY BREWING」(Tampa)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=200057411",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-us-alaskan",
+    "nameJa": "アラスカン・ブルーイング",
+    "nameOriginal": "Alaskan Brewing Co.",
+    "aliases": [],
+    "country": "US",
+    "regionJa": "アラスカ州ジュノー",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「ALASKAN BREWING CO.」(Juneau)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=123063194",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-us-abita",
+    "nameJa": "アビータ・ブルーイング",
+    "nameOriginal": "Abita Brewing Company",
+    "aliases": [],
+    "country": "US",
+    "regionJa": "ルイジアナ州コビントン",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「ABITA BREWING COMPANY L.L.C.」(Covington)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=101346556",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-us-boulevard",
+    "nameJa": "ブルバード・ブルーイング",
+    "nameOriginal": "Boulevard Brewing Company",
+    "aliases": [],
+    "country": "US",
+    "regionJa": "ミズーリ州カンザスシティ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「BOULEVARD BREWING COMPANY」(Kansas City)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=123808397",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-us-harpoon",
+    "nameJa": "ハープーン醸造所",
+    "nameOriginal": "Harpoon Brewery",
+    "aliases": [],
+    "country": "US",
+    "regionJa": "マサチューセッツ州ボストン",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「HARPOON DISTRIBUTING COMPANY INC.」(Boston)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=101987270",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-us-magic-hat",
+    "nameJa": "マジック・ハット",
+    "nameOriginal": "Magic Hat Brewing Company",
+    "aliases": [],
+    "country": "US",
+    "regionJa": "ニューヨーク州ロチェスター",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「HIGH FALLS OPERATING CO LLC MAGIC HAT BREWING COMPANY MAGIC …」(Rochester)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=122291598",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-us-saint-arnold",
+    "nameJa": "セント・アーノルド",
+    "nameOriginal": "Saint Arnold Brewing Company",
+    "aliases": [],
+    "country": "US",
+    "regionJa": null,
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「SAINT ARNOLD AMBER ALE」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1012019",
+        "fields": ["nameOriginal", "country"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-us-karbach",
+    "nameJa": "カーバック・ブルーイング",
+    "nameOriginal": "Karbach Brewing Company",
+    "aliases": [],
+    "country": "US",
+    "regionJa": null,
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「KARBACH HOPADILLO IPA」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1059762",
+        "fields": ["nameOriginal", "country"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-us-odell",
+    "nameJa": "オデル・ブルーイング",
+    "nameOriginal": "Odell Brewing Company",
+    "aliases": [],
+    "country": "US",
+    "regionJa": "コロラド州フォートコリンズ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「ODELL BREWING COMPANY」(Fort Collins)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=123646520",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-us-left-hand",
+    "nameJa": "レフトハンド・ブルーイング",
+    "nameOriginal": "Left Hand Brewing Co.",
+    "aliases": [],
+    "country": "US",
+    "regionJa": "コロラド州ロングモント",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「LEFT HAND BREWING CO.」(Longmont)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=120133041",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-us-great-divide",
+    "nameJa": "グレート・ディバイド",
+    "nameOriginal": "Great Divide Brewing Company",
+    "aliases": [],
+    "country": "US",
+    "regionJa": "コロラド州デンバー",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「GREAT DIVIDE BREWING COMPANY」(Denver)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=121179193",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-us-north-coast",
+    "nameJa": "ノースコースト・ブルーイング",
+    "nameOriginal": "North Coast Brewing Company",
+    "aliases": [],
+    "country": "US",
+    "regionJa": "カリフォルニア州フォートブラッグ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「NORTH COAST BREWING CO. INC.」(Fort Bragg)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=120188659",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-us-bear-republic",
+    "nameJa": "ベア・リパブリック",
+    "nameOriginal": "Bear Republic Brewing Co.",
+    "aliases": [],
+    "country": "US",
+    "regionJa": "カリフォルニア州クローバーデール",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「BEAR REPUBLIC BREWING CO. INC.」(Cloverdale)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=121375679",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-us-anderson-valley",
+    "nameJa": "アンダーソンバレー・ブルーイング",
+    "nameOriginal": "Anderson Valley Brewing Company",
+    "aliases": [],
+    "country": "US",
+    "regionJa": "カリフォルニア州ブーンビル",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「ANDERSON VALLEY BREWING COMPANY」(Boonville)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=200168429",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
   }
 ]

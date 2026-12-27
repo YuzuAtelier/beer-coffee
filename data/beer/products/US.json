@@ -1293,5 +1293,2075 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-keystone-light",
+    "nameJa": "キーストーン・ライト",
+    "nameOriginal": "Keystone Light",
+    "aliases": [],
+    "breweryId": "brewery-us-molson-coors",
+    "styleId": "style-light-beer",
+    "abv": { "value": 4.1, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「KEYSTONE LIGHT」(2017年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=976349",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-icehouse",
+    "nameJa": "アイスハウス",
+    "nameOriginal": "Icehouse",
+    "aliases": [],
+    "breweryId": "brewery-us-molson-coors",
+    "styleId": null,
+    "abv": { "value": 5.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ICEHOUSE」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1091871",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-steel-reserve",
+    "nameJa": "スティール・リザーブ",
+    "nameOriginal": "Steel Reserve",
+    "aliases": [],
+    "breweryId": "brewery-us-molson-coors",
+    "styleId": null,
+    "abv": { "value": 8.1, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「ラガー」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「STEEL RESERVE HIGH GRAVITY LAGER」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1116666",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-miller64",
+    "nameJa": "ミラー64",
+    "nameOriginal": "Miller64",
+    "aliases": [],
+    "breweryId": "brewery-us-molson-coors",
+    "styleId": "style-light-beer",
+    "abv": { "value": 2.8, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「MILLER 64 EXTRA LIGHT BEER」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1064139",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-milwaukees-best",
+    "nameJa": "ミルウォーキーズ・ベスト",
+    "nameOriginal": "Milwaukee's Best",
+    "aliases": [],
+    "breweryId": "brewery-us-molson-coors",
+    "styleId": null,
+    "abv": { "value": 4.8, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「MILWAUKEE'S BEST」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1093210",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-olde-english-800",
+    "nameJa": "オールド・イングリッシュ800",
+    "nameOriginal": "Olde English 800",
+    "aliases": [],
+    "breweryId": "brewery-us-molson-coors",
+    "styleId": null,
+    "abv": { "value": 5.9, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「OLDE ENGLISH 800」(2017年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=979934",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-hamms",
+    "nameJa": "ハムズ",
+    "nameOriginal": "Hamm's",
+    "aliases": [],
+    "breweryId": "brewery-us-molson-coors",
+    "styleId": null,
+    "abv": { "value": 4.65, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「HAMM'S BEER」(2013年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=856681",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-killians-irish-red",
+    "nameJa": "キリアンズ・アイリッシュ・レッド",
+    "nameOriginal": "George Killian's Irish Red",
+    "aliases": [],
+    "breweryId": "brewery-us-molson-coors",
+    "styleId": null,
+    "abv": { "value": 5.11, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "度数は2012年の登録のもので、今は違うかもしれない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「GEORGE KILLIAN'S IRISH RED, ALE IN TX」(2012年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=825379",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-blue-moon-lightsky",
+    "nameJa": "ブルームーン・ライトスカイ",
+    "nameOriginal": "Blue Moon LightSky",
+    "aliases": [],
+    "breweryId": "brewery-us-molson-coors",
+    "styleId": null,
+    "abv": { "value": 4, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "かんきつを使う小麦のビール。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BLUE MOON LIGHTSKY CITRUS WHEAT」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1115366",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-leinenkugels-original",
+    "nameJa": "ライネンクーゲル・オリジナル",
+    "nameOriginal": "Leinenkugel's Original",
+    "aliases": [],
+    "breweryId": "brewery-us-leinenkugel",
+    "styleId": null,
+    "abv": { "value": 4.7, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「LEINENKUGEL'S ORIGINAL BEER」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1115589",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-leinenkugels-honey-weiss",
+    "nameJa": "ライネンクーゲル・ハニー・ヴァイス",
+    "nameOriginal": "Leinenkugel's Honey Weiss",
+    "aliases": [],
+    "breweryId": "brewery-us-leinenkugel",
+    "styleId": null,
+    "abv": { "value": 4.9, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「LEINENKUGEL'S HONEY WEISS」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1101199",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-leinenkugels-summer-shandy",
+    "nameJa": "ライネンクーゲル・サマー・シャンディ",
+    "nameOriginal": "Leinenkugel's Summer Shandy",
+    "aliases": [],
+    "breweryId": "brewery-us-leinenkugel",
+    "styleId": null,
+    "abv": { "value": 4.2, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「LEINENKUGEL'S SUMMER SHANDY」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1099410",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-busch-light",
+    "nameJa": "ブッシュ・ライト",
+    "nameOriginal": "Busch Light",
+    "aliases": [],
+    "breweryId": "brewery-us-anheuser-busch",
+    "styleId": "style-light-beer",
+    "abv": { "value": 4.1, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BUSCH LIGHT」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1092553",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-natural-ice",
+    "nameJa": "ナチュラル・アイス",
+    "nameOriginal": "Natural Ice",
+    "aliases": [],
+    "breweryId": "brewery-us-anheuser-busch",
+    "styleId": "style-ice-beer",
+    "abv": { "value": 5.9, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「NATURAL ICE LAGER」(2017年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=999404",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-bud-ice",
+    "nameJa": "バド・アイス",
+    "nameOriginal": "Bud Ice",
+    "aliases": [],
+    "breweryId": "brewery-us-anheuser-busch",
+    "styleId": "style-ice-beer",
+    "abv": { "value": 5.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BUD ICE LAGER」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1014338",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-budweiser-select",
+    "nameJa": "バドワイザー・セレクト",
+    "nameOriginal": "Budweiser Select",
+    "aliases": [],
+    "breweryId": "brewery-us-anheuser-busch",
+    "styleId": null,
+    "abv": { "value": 4.3, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BUDWEISER SELECT」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1078496",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-michelob-amberbock",
+    "nameJa": "ミケロブ・アンバーボック",
+    "nameOriginal": "Michelob AmberBock",
+    "aliases": [],
+    "breweryId": "brewery-us-anheuser-busch",
+    "styleId": null,
+    "abv": { "value": 5.2, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「ラガー」の名で登録されている。度数は2012年の登録のもので、今は違うかもしれない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「MICHELOB AMBERBOCK DARK LAGER DRAFT ALE」(2012年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=807089",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-old-milwaukee",
+    "nameJa": "オールド・ミルウォーキー",
+    "nameOriginal": "Old Milwaukee",
+    "aliases": [],
+    "breweryId": "brewery-us-pabst",
+    "styleId": null,
+    "abv": { "value": 4.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「OLD MILWAUKEE BEER」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1096706",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-lone-star",
+    "nameJa": "ローンスター",
+    "nameOriginal": "Lone Star",
+    "aliases": [],
+    "breweryId": "brewery-us-pabst",
+    "styleId": null,
+    "abv": { "value": 4.7, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「LONE STAR BEER」(2014年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=887141",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-colt-45",
+    "nameJa": "コルト45",
+    "nameOriginal": "Colt 45",
+    "aliases": ["Colt 45 Malt Liquor"],
+    "breweryId": "brewery-us-pabst",
+    "styleId": null,
+    "abv": { "value": 5.6, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「COLT 45 ORIGINAL」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1107292",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-genesee-beer",
+    "nameJa": "ジェネシー",
+    "nameOriginal": "Genesee Beer",
+    "aliases": [],
+    "breweryId": "brewery-us-genesee",
+    "styleId": null,
+    "abv": { "value": 4.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「GENESEE BEER」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1045688",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-genesee-cream-ale",
+    "nameJa": "ジェネシー・クリームエール",
+    "nameOriginal": "Genesee Cream Ale",
+    "aliases": [],
+    "breweryId": "brewery-us-genesee",
+    "styleId": "style-cream-ale",
+    "abv": { "value": 5.1, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「GENESEE CREAM ALE」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1094594",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-sierra-nevada-hazy-little-thing",
+    "nameJa": "シエラネバダ・ヘイジー・リトル・シング",
+    "nameOriginal": "Sierra Nevada Hazy Little Thing",
+    "aliases": [],
+    "breweryId": "brewery-us-sierra-nevada",
+    "styleId": "style-new-england-ipa",
+    "abv": { "value": 6.7, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「SIERRA NEVADA HAZY LITTLE THING IPA」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1095288",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-sierra-nevada-torpedo",
+    "nameJa": "シエラネバダ・トルピード",
+    "nameOriginal": "Sierra Nevada Torpedo Extra IPA",
+    "aliases": [],
+    "breweryId": "brewery-us-sierra-nevada",
+    "styleId": "style-india-pale-ale",
+    "abv": { "value": 7.2, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「SIERRA NEVADA TORPEDO EXTRA IPA」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1049536",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-sierra-nevada-celebration",
+    "nameJa": "シエラネバダ・セレブレーション",
+    "nameOriginal": "Sierra Nevada Celebration",
+    "aliases": [],
+    "breweryId": "brewery-us-sierra-nevada",
+    "styleId": "style-india-pale-ale",
+    "abv": { "value": 6.8, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「SIERRA NEVADA CELEBRATION FRESH HOP IPA」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1129886",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-805",
+    "nameJa": "805",
+    "nameOriginal": "805",
+    "aliases": ["Firestone Walker 805"],
+    "breweryId": "brewery-us-firestone-walker",
+    "styleId": null,
+    "abv": { "value": 4.7, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「エール」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「FIRESTONE 805 ALE」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1120191",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-firestone-union-jack",
+    "nameJa": "ユニオン・ジャック IPA",
+    "nameOriginal": "Firestone Union Jack",
+    "aliases": [],
+    "breweryId": "brewery-us-firestone-walker",
+    "styleId": "style-india-pale-ale",
+    "abv": { "value": 7, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「FIRESTONE UNION JACK IPA」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1132651",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-firestone-mind-haze",
+    "nameJa": "マインド・ヘイズ",
+    "nameOriginal": "Firestone Mind Haze",
+    "aliases": [],
+    "breweryId": "brewery-us-firestone-walker",
+    "styleId": "style-new-england-ipa",
+    "abv": { "value": 6.2, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「FIRESTONE MIND HAZE HAZY IPA」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1120210",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-firestone-pivo",
+    "nameJa": "ピヴォ・ピルス",
+    "nameOriginal": "Firestone Pivo Pils",
+    "aliases": [],
+    "breweryId": "brewery-us-firestone-walker",
+    "styleId": "style-pilsner",
+    "abv": { "value": 5.3, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「FIRESTONE PIVO PILSNER」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1124056",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-firestone-double-barrel-ale",
+    "nameJa": "ダブル・バレル・エール",
+    "nameOriginal": "Firestone Double Barrel Ale",
+    "aliases": [],
+    "breweryId": "brewery-us-firestone-walker",
+    "styleId": null,
+    "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「エール」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「FIRESTONE DOUBLE BARREL ALE」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1124054",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-jai-alai",
+    "nameJa": "ハイアライ IPA",
+    "nameOriginal": "Jai Alai",
+    "aliases": ["Cigar City Jai Alai"],
+    "breweryId": "brewery-us-cigar-city",
+    "styleId": "style-india-pale-ale",
+    "abv": { "value": 7.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「CIGAR CITY JAI ALAI IPA」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1099202",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-deschutes-fresh-squeezed",
+    "nameJa": "フレッシュ・スクイーズド IPA",
+    "nameOriginal": "Deschutes Fresh Squeezed IPA",
+    "aliases": [],
+    "breweryId": "brewery-us-deschutes",
+    "styleId": "style-india-pale-ale",
+    "abv": { "value": 6.4, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「DESCHUTES FRESH SQUEEZED IPA」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1048227",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-deschutes-mirror-pond",
+    "nameJa": "ミラー・ポンド・ペールエール",
+    "nameOriginal": "Deschutes Mirror Pond Pale Ale",
+    "aliases": [],
+    "breweryId": "brewery-us-deschutes",
+    "styleId": "style-pale-ale",
+    "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「DESCHUTES MIRROR POND PALE ALE」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1116377",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-deschutes-obsidian-stout",
+    "nameJa": "オブシディアン・スタウト",
+    "nameOriginal": "Deschutes Obsidian Stout",
+    "aliases": [],
+    "breweryId": "brewery-us-deschutes",
+    "styleId": "style-stout",
+    "abv": { "value": 6.4, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「DESCHUTES OBSIDIAN STOUT」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1102251",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-founders-centennial-ipa",
+    "nameJa": "ファウンダーズ・センテニアル IPA",
+    "nameOriginal": "Founders Centennial IPA",
+    "aliases": [],
+    "breweryId": "brewery-us-founders",
+    "styleId": "style-india-pale-ale",
+    "abv": { "value": 7.2, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「FOUNDERS CENTENNIAL IPA」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1091192",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-founders-breakfast-stout",
+    "nameJa": "ファウンダーズ・ブレックファスト・スタウト",
+    "nameOriginal": "Founders Breakfast Stout",
+    "aliases": [],
+    "breweryId": "brewery-us-founders",
+    "styleId": "style-stout",
+    "abv": { "value": 8.3, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「FOUNDERS BREAKFAST STOUT」(2015年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=916314",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-founders-kbs",
+    "nameJa": "ファウンダーズ KBS",
+    "nameOriginal": "Founders KBS",
+    "aliases": [],
+    "breweryId": "brewery-us-founders",
+    "styleId": null,
+    "abv": { "value": 12, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "樽で寝かせる「バレルエイジド」のシリーズの1つ。度数は年ごとに少し違う。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「FOUNDERS BARREL AGED SERIES KBS」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1071388",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-founders-dirty-bastard",
+    "nameJa": "ファウンダーズ・ダーティ・バスタード",
+    "nameOriginal": "Founders Dirty Bastard",
+    "aliases": [],
+    "breweryId": "brewery-us-founders",
+    "styleId": "style-scotch-ale",
+    "abv": { "value": 8.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「FOUNDERS DIRTY BASTARD SCOTCH STYLE ALE」(2015年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=920463",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-founders-porter",
+    "nameJa": "ファウンダーズ・ポーター",
+    "nameOriginal": "Founders Porter",
+    "aliases": [],
+    "breweryId": "brewery-us-founders",
+    "styleId": "style-porter",
+    "abv": { "value": 6.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「FOUNDERS PORTER」(2015年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=916300",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-alaskan-amber",
+    "nameJa": "アラスカン・アンバー",
+    "nameOriginal": "Alaskan Amber",
+    "aliases": [],
+    "breweryId": "brewery-us-alaskan",
+    "styleId": null,
+    "abv": { "value": 5.3, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "ドイツのアルトビールの流れをくむエール。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ALASKAN AMBER ALT STYLE ALE」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1043276",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-abita-amber",
+    "nameJa": "アビータ・アンバー",
+    "nameOriginal": "Abita Amber",
+    "aliases": [],
+    "breweryId": "brewery-us-abita",
+    "styleId": null,
+    "abv": { "value": 4.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ABITA AMBER」(2016年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=940462",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-boulevard-tank-7",
+    "nameJa": "タンク7",
+    "nameOriginal": "Boulevard Tank 7",
+    "aliases": [],
+    "breweryId": "brewery-us-boulevard",
+    "styleId": "style-saison",
+    "abv": { "value": 8.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BOULEVARD SMOKESTACK SERIES TANK 7 AMERICAN SAISON ALE」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1076236",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-stone-arrogant-bastard",
+    "nameJa": "アロガント・バスタード・エール",
+    "nameOriginal": "Arrogant Bastard Ale",
+    "aliases": [],
+    "breweryId": "brewery-us-stone",
+    "styleId": null,
+    "abv": { "value": 7.2, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「エール」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「STONE ARROGANT BASTARD ALE」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1103133",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-stone-delicious-ipa",
+    "nameJa": "ストーン・デリシャス IPA",
+    "nameOriginal": "Stone Delicious IPA",
+    "aliases": [],
+    "breweryId": "brewery-us-stone",
+    "styleId": "style-india-pale-ale",
+    "abv": { "value": 7.7, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「STONE DELICIOUS IPA」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1118571",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-stone-ruination",
+    "nameJa": "ストーン・ルイネーション",
+    "nameOriginal": "Stone Ruination",
+    "aliases": [],
+    "breweryId": "brewery-us-stone",
+    "styleId": "style-double-ipa",
+    "abv": { "value": 8.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "登録名に「2.0」と「ろ過していない」という言葉が付いた版の度数。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「STONE RUINATION UNFILTERED DOUBLE IPA 2.」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1026231",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-lagunitas-little-sumpin",
+    "nameJa": "リトル・サンピン・サンピン",
+    "nameOriginal": "Lagunitas Little Sumpin' Sumpin'",
+    "aliases": [],
+    "breweryId": "brewery-us-lagunitas",
+    "styleId": null,
+    "abv": { "value": 7.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「エール」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「LAGUNITAS A LITTLE SUMPIN' SUMPIN' ALE」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1090058",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-lagunitas-maximus",
+    "nameJa": "ラグニタス・マキシマス",
+    "nameOriginal": "Lagunitas Maximus",
+    "aliases": [],
+    "breweryId": "brewery-us-lagunitas",
+    "styleId": "style-india-pale-ale",
+    "abv": { "value": 9, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「LAGUNITAS MAXIMUS COLOSSAL IPA」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1104086",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-lagunitas-daytime",
+    "nameJa": "ラグニタス・デイタイム",
+    "nameOriginal": "Lagunitas DayTime",
+    "aliases": [],
+    "breweryId": "brewery-us-lagunitas",
+    "styleId": "style-india-pale-ale",
+    "abv": { "value": 4, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「LAGUNITAS DAYTIME IPA」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1074866",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-anchor-liberty-ale",
+    "nameJa": "アンカー・リバティ・エール",
+    "nameOriginal": "Anchor Liberty Ale",
+    "aliases": [],
+    "breweryId": "brewery-us-anchor",
+    "styleId": null,
+    "abv": { "value": 5.9, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "新しい登録は、サッポロの会社の名で出ている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ANCHOR LIBERTY ALE」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1099702",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-anchor-porter",
+    "nameJa": "アンカー・ポーター",
+    "nameOriginal": "Anchor Porter",
+    "aliases": [],
+    "breweryId": "brewery-us-anchor",
+    "styleId": "style-porter",
+    "abv": { "value": 5.6, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "新しい登録は、サッポロの会社の名で出ている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ANCHOR PORTER」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1098057",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-samuel-adams-summer-ale",
+    "nameJa": "サミュエル・アダムス・サマーエール",
+    "nameOriginal": "Samuel Adams Summer Ale",
+    "aliases": [],
+    "breweryId": "brewery-us-boston-beer",
+    "styleId": null,
+    "abv": { "value": 5.3, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "かんきつを使う小麦のエール。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「SAMUEL ADAMS SUMMER ALE CITRUS WHEAT ALE」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1108761",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-samuel-adams-octoberfest",
+    "nameJa": "サミュエル・アダムス・オクトーバーフェスト",
+    "nameOriginal": "Samuel Adams OctoberFest",
+    "aliases": [],
+    "breweryId": "brewery-us-boston-beer",
+    "styleId": null,
+    "abv": { "value": 5.3, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「SAMUEL ADAMS OCTOBERFEST」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1121455",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-samuel-adams-winter-lager",
+    "nameJa": "サミュエル・アダムス・ウィンター・ラガー",
+    "nameOriginal": "Samuel Adams Winter Lager",
+    "aliases": [],
+    "breweryId": "brewery-us-boston-beer",
+    "styleId": null,
+    "abv": { "value": 5.6, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「ラガー」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「SAMUEL ADAMS WINTER LAGER」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1132850",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-samuel-adams-cherry-wheat",
+    "nameJa": "サミュエル・アダムス・チェリー・ウィート",
+    "nameOriginal": "Samuel Adams Cherry Wheat",
+    "aliases": [],
+    "breweryId": "brewery-us-boston-beer",
+    "styleId": null,
+    "abv": { "value": 5.3, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「エール」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「SAMUEL ADAMS CHERRY WHEAT ALE」(2017年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=974714",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-new-belgium-1554",
+    "nameJa": "ニューベルジャン 1554",
+    "nameOriginal": "New Belgium 1554",
+    "aliases": [],
+    "breweryId": "brewery-us-new-belgium",
+    "styleId": null,
+    "abv": { "value": 6, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「エール」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「NEW BELGIUM 1554 ENLIGHTENED DARK ALE W/ SPICE」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1130416",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-new-belgium-trippel",
+    "nameJa": "ニューベルジャン・トリッペル",
+    "nameOriginal": "New Belgium Trippel",
+    "aliases": [],
+    "breweryId": "brewery-us-new-belgium",
+    "styleId": "style-tripel",
+    "abv": { "value": 8.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「NEW BELGIUM TRIPPEL BELGIAN STYLE ALE W/」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1042946",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-voodoo-ranger-juicy-haze",
+    "nameJa": "ブードゥー・レンジャー・ジューシー・ヘイズ IPA",
+    "nameOriginal": "Voodoo Ranger Juicy Haze IPA",
+    "aliases": [],
+    "breweryId": "brewery-us-new-belgium",
+    "styleId": "style-new-england-ipa",
+    "abv": { "value": 7.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「NEW BELGIUM VOODOO RANGER JUICY HAZE IPA」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1080797",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-voodoo-ranger-imperial-ipa",
+    "nameJa": "ブードゥー・レンジャー・インペリアル IPA",
+    "nameOriginal": "Voodoo Ranger Imperial IPA",
+    "aliases": [],
+    "breweryId": "brewery-us-new-belgium",
+    "styleId": "style-double-ipa",
+    "abv": { "value": 9, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「NEW BELGIUM VOODOO RANGER IMPERIAL IPA」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1130409",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-harpoon-ipa",
+    "nameJa": "ハープーン IPA",
+    "nameOriginal": "Harpoon IPA",
+    "aliases": [],
+    "breweryId": "brewery-us-harpoon",
+    "styleId": "style-india-pale-ale",
+    "abv": { "value": 6, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「HARPOON IPA」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1126562",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-harpoon-ufo-white",
+    "nameJa": "UFO ホワイト",
+    "nameOriginal": "Harpoon UFO White",
+    "aliases": [],
+    "breweryId": "brewery-us-harpoon",
+    "styleId": null,
+    "abv": { "value": 4.8, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「HARPOON UFO WHITE WHEAT BEER」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1080107",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-magic-hat-9",
+    "nameJa": "マジック・ハット #9",
+    "nameOriginal": "Magic Hat #9",
+    "aliases": [],
+    "breweryId": "brewery-us-magic-hat",
+    "styleId": null,
+    "abv": { "value": 5.1, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "登録名には「ペールエールとは言い切れない」という意味の言葉が付いている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「MAGIC HAT 9 NOT QUITE PALE ALE」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1097478",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-dogfish-seaquench",
+    "nameJa": "シークエンチ・エール",
+    "nameOriginal": "Dogfish Head SeaQuench Ale",
+    "aliases": [],
+    "breweryId": "brewery-us-dogfish-head",
+    "styleId": null,
+    "abv": { "value": 4.9, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "度数をおさえた、酸味のあるエール。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「DOGFISH HEAD SEAQUENCH SESSION SOUR ALE」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1107282",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-saint-arnold-fancy-lawnmower",
+    "nameJa": "ファンシー・ローンモウアー",
+    "nameOriginal": "Saint Arnold Fancy Lawnmower",
+    "aliases": [],
+    "breweryId": "brewery-us-saint-arnold",
+    "styleId": "style-kolsch",
+    "abv": { "value": 4.9, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「SAINT ARNOLD FANCY LAWNMOWER KOLSCH STYLE BEER」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1070535",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-saint-arnold-amber-ale",
+    "nameJa": "セント・アーノルド・アンバーエール",
+    "nameOriginal": "Saint Arnold Amber Ale",
+    "aliases": [],
+    "breweryId": "brewery-us-saint-arnold",
+    "styleId": "style-amber-ale",
+    "abv": { "value": 6.2, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「SAINT ARNOLD AMBER ALE」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1012019",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-shiner-ruby-redbird",
+    "nameJa": "シャイナー・ルビー・レッドバード",
+    "nameOriginal": "Shiner Ruby Redbird",
+    "aliases": [],
+    "breweryId": "brewery-us-spoetzl",
+    "styleId": null,
+    "abv": { "value": 4, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「SHINER RUBY REDBIRD」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1106884",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-karbach-love-street",
+    "nameJa": "ラブ・ストリート",
+    "nameOriginal": "Karbach Love Street",
+    "aliases": [],
+    "breweryId": "brewery-us-karbach",
+    "styleId": null,
+    "abv": { "value": 4.9, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカの登録名には「ブロンド(金色のビール)」とある。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「KARBACH LOVE STREET BLONDE」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1078500",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-karbach-hopadillo",
+    "nameJa": "ホパディロ IPA",
+    "nameOriginal": "Karbach Hopadillo IPA",
+    "aliases": [],
+    "breweryId": "brewery-us-karbach",
+    "styleId": "style-india-pale-ale",
+    "abv": { "value": 6.6, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「KARBACH HOPADILLO IPA」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1059762",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-odell-ipa",
+    "nameJa": "オデル IPA",
+    "nameOriginal": "Odell IPA",
+    "aliases": [],
+    "breweryId": "brewery-us-odell",
+    "styleId": "style-india-pale-ale",
+    "abv": { "value": 7, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ODELL IPA」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1104064",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-odell-90-shilling",
+    "nameJa": "90シリング・エール",
+    "nameOriginal": "Odell 90 Shilling",
+    "aliases": [],
+    "breweryId": "brewery-us-odell",
+    "styleId": null,
+    "abv": { "value": 5.3, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「エール」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ODELL 90 SHILLING ALE」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1004142",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-left-hand-milk-stout",
+    "nameJa": "レフトハンド・ミルクスタウト・ナイトロ",
+    "nameOriginal": "Left Hand Milk Stout Nitro",
+    "aliases": [],
+    "breweryId": "brewery-us-left-hand",
+    "styleId": "style-sweet-stout",
+    "abv": { "value": 6, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「LEFT HAND MILK STOUT NITRO」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1101228",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-great-divide-yeti",
+    "nameJa": "イエティ・インペリアル・スタウト",
+    "nameOriginal": "Great Divide Yeti",
+    "aliases": [],
+    "breweryId": "brewery-us-great-divide",
+    "styleId": "style-imperial-stout",
+    "abv": { "value": 9.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「GREAT DIVIDE YETI IMPERIAL STOUT」(2017年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=973659",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-mamas-little-yella-pils",
+    "nameJa": "ママズ・リトル・イエラ・ピルス",
+    "nameOriginal": "Mama's Little Yella Pils",
+    "aliases": [],
+    "breweryId": "brewery-us-oskar-blues",
+    "styleId": "style-pilsner",
+    "abv": { "value": 4.7, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「OSKAR BLUES MAMA'S LITTLE YELLA PILS」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1096801",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-old-chub",
+    "nameJa": "オールド・チャブ",
+    "nameOriginal": "Old Chub",
+    "aliases": [],
+    "breweryId": "brewery-us-oskar-blues",
+    "styleId": "style-scotch-ale",
+    "abv": { "value": 8, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「OSKAR BLUES OLD CHUB SCOTCH ALE」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1065562",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-ten-fidy",
+    "nameJa": "テン・フィディ",
+    "nameOriginal": "Ten FIDY",
+    "aliases": [],
+    "breweryId": "brewery-us-oskar-blues",
+    "styleId": "style-imperial-stout",
+    "abv": { "value": 10.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「OSKAR BLUES TEN FIDY IMPERIAL STOUT」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1065358",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-old-rasputin",
+    "nameJa": "オールド・ラスプーチン",
+    "nameOriginal": "Old Rasputin",
+    "aliases": [],
+    "breweryId": "brewery-us-north-coast",
+    "styleId": "style-imperial-stout",
+    "abv": { "value": 9, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「NORTH COAST OLD RASPUTIN RUSSIAN IMPERIA」(2015年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=904173",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-scrimshaw",
+    "nameJa": "スクリムショー・ピルスナー",
+    "nameOriginal": "Scrimshaw",
+    "aliases": [],
+    "breweryId": "brewery-us-north-coast",
+    "styleId": "style-pilsner",
+    "abv": { "value": 4.71, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「NORTH COAST SCRIMSHAW PILSNER STYLE BEER」(2015年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=904171",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-racer-5",
+    "nameJa": "レーサー5 IPA",
+    "nameOriginal": "Racer 5 IPA",
+    "aliases": [],
+    "breweryId": "brewery-us-bear-republic",
+    "styleId": "style-india-pale-ale",
+    "abv": { "value": 7.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BEAR REPUBLIC RACER 5 IPA」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1076563",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-boont-amber-ale",
+    "nameJa": "ブーント・アンバー・エール",
+    "nameOriginal": "Boont Amber Ale",
+    "aliases": [],
+    "breweryId": "brewery-us-anderson-valley",
+    "styleId": "style-amber-ale",
+    "abv": { "value": 5.8, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ANDERSON VALLEY BOONT AMBER ALE」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1115286",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-goose-honkers-ale",
+    "nameJa": "グースアイランド・ホンカーズ・エール",
+    "nameOriginal": "Goose Island Honker's Ale",
+    "aliases": [],
+    "breweryId": "brewery-us-goose-island",
+    "styleId": null,
+    "abv": { "value": 4.3, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「エール」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「GOOSE ISLAND HONKERS ALE」(2014年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=879320",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-goose-matilda",
+    "nameJa": "マチルダ",
+    "nameOriginal": "Goose Island Matilda",
+    "aliases": [],
+    "breweryId": "brewery-us-goose-island",
+    "styleId": null,
+    "abv": { "value": 7, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカの登録名には「ベルギー風のペールエール」とある。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「GOOSE ISLAND MATILDA BELGIAN-STYLE PALE」(2014年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=867626",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-goose-sofie",
+    "nameJa": "ソフィー",
+    "nameOriginal": "Goose Island Sofie",
+    "aliases": [],
+    "breweryId": "brewery-us-goose-island",
+    "styleId": null,
+    "abv": { "value": 6.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカの登録名には「ベルギー風のファームハウスエール(農家のエール)」とある。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「GOOSE ISLAND SOFIE BELGIAN STYLE FARMHOU」(2014年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=867627",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-goose-bourbon-county",
+    "nameJa": "バーボン・カウンティ・スタウト",
+    "nameOriginal": "Goose Island Bourbon County Stout",
+    "aliases": [],
+    "breweryId": "brewery-us-goose-island",
+    "styleId": "style-stout",
+    "abv": { "value": 14.3, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "度数は年ごとに違い、13.5〜15%の版が登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「GOOSE ISLAND BOURBON COUNTY BRAND STOUT」(2015年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=927791",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-kona-hanalei",
+    "nameJa": "ハナレイ・アイランド IPA",
+    "nameOriginal": "Kona Hanalei Island IPA",
+    "aliases": [],
+    "breweryId": "brewery-us-kona",
+    "styleId": "style-india-pale-ale",
+    "abv": { "value": 4.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「KONA HANALEI ISLAND IPA」(2017年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=970485",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-kona-fire-rock",
+    "nameJa": "ファイアロック・ペールエール",
+    "nameOriginal": "Kona Fire Rock Pale Ale",
+    "aliases": [],
+    "breweryId": "brewery-us-kona",
+    "styleId": "style-pale-ale",
+    "abv": { "value": 6, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「KONA FIRE ROCK PALE ALE」(2013年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=849633",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-elysian-superfuzz",
+    "nameJa": "スーパーファズ",
+    "nameOriginal": "Elysian Superfuzz",
+    "aliases": [],
+    "breweryId": "brewery-us-elysian",
+    "styleId": "style-pale-ale",
+    "abv": { "value": 6.4, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "赤いオレンジ(ブラッドオレンジ)を使うエール。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ELYSIAN SUPERFUZZ BLOOD ORANGE PALE ALE」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1064348",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-grapefruit-sculpin",
+    "nameJa": "グレープフルーツ・スカルピン",
+    "nameOriginal": "Grapefruit Sculpin",
+    "aliases": [],
+    "breweryId": "brewery-us-ballast-point",
+    "styleId": "style-india-pale-ale",
+    "abv": { "value": 7, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "スカルピンに、グレープフルーツの風味を加えたもの。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BALLAST POINT GRAPEFRUIT SCULPIN IPA」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1092673",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-ballast-victory-at-sea",
+    "nameJa": "ヴィクトリー・アット・シー",
+    "nameOriginal": "Victory at Sea",
+    "aliases": [],
+    "breweryId": "brewery-us-ballast-point",
+    "styleId": "style-porter",
+    "abv": { "value": 10, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "コーヒーとバニラを加えた黒いビール。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BALLAST POINT VICTORY AT SEA PORTER W/ COFFEE VANILLA」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1102027",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-bells-official",
+    "nameJa": "オフィシャル・ヘイジー IPA",
+    "nameOriginal": "Bell's Official Hazy IPA",
+    "aliases": [],
+    "breweryId": "brewery-us-bells",
+    "styleId": "style-new-england-ipa",
+    "abv": { "value": 6.4, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BELL'S OFFICIAL HAZY IPA」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1109214",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-bells-hopslam",
+    "nameJa": "ホップスラム",
+    "nameOriginal": "Bell's Hopslam",
+    "aliases": [],
+    "breweryId": "brewery-us-bells",
+    "styleId": "style-double-ipa",
+    "abv": { "value": 10, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "はちみつを加えた、度数の高いIPA。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BELL'S HOPSLAM ALE DOUBLE IPA W/ HONEY」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1098355",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-us-bells-kalamazoo-stout",
+    "nameJa": "カラマズー・スタウト",
+    "nameOriginal": "Bell's Kalamazoo Stout",
+    "aliases": [],
+    "breweryId": "brewery-us-bells",
+    "styleId": "style-stout",
+    "abv": { "value": 6, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BELL'S KALAMAZOO STOUT BREWED WITH BREWE」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1048329",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
   }
 ]

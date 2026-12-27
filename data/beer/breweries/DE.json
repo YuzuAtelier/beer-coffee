@@ -852,5 +852,166 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-de-gaffel",
+    "nameJa": "ガッフェル",
+    "nameOriginal": "Privatbrauerei Gaffel Becker & Co.",
+    "aliases": [],
+    "country": "DE",
+    "regionJa": "ノルトライン=ヴェストファーレン州",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「PRIVATBRAUEREI GAFFEL BECKER & CO OHG」(Nordrhein-Westfalen)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=107245539",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-de-carlsberg-deutschland",
+    "nameJa": "カールスバーグ・ドイツ",
+    "nameOriginal": "Carlsberg Supply Company Deutschland",
+    "aliases": [],
+    "country": "DE",
+    "regionJa": "ハンブルク",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「Carlsberg Supply Company Deutschland GmbH」(Hamburg)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=200161787",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-de-benediktiner",
+    "nameJa": "ベネディクティナー・ヴァイスブロイ",
+    "nameOriginal": "Benediktiner Weissbräu",
+    "aliases": [],
+    "country": "DE",
+    "regionJa": "バイエルン州エッタール",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「BENEDIKTINER WEISSBRAU GMBH」(Ettal)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=124785707",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-de-andechs",
+    "nameJa": "アンデクス修道院醸造所",
+    "nameOriginal": "Klosterbrauerei Andechs",
+    "aliases": [],
+    "country": "DE",
+    "regionJa": "バイエルン州アンデクス",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「KLOSTERBRAUEREI ANDECHS」(Andechs)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=107108462",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-de-koenig-ludwig",
+    "nameJa": "ケーニヒ・ルートヴィヒ(カルテンベルク城醸造所)",
+    "nameOriginal": "König Ludwig Schlossbrauerei Kaltenberg",
+    "aliases": [],
+    "country": "DE",
+    "regionJa": "バイエルン州フュルステンフェルトブルック",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「Konig Ludwig GMBH & Co KG Schlobbrauerei Kaltenberg」(Furstenfeldbruck)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=200166100",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-de-tucher",
+    "nameJa": "トゥーハー醸造所",
+    "nameOriginal": "Tucher Privatbrauerei",
+    "aliases": [],
+    "country": "DE",
+    "regionJa": "バイエルン州フュルト",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「TUCHER PRIVATBRAUEREI GMBH & CO. KG」(Furth)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=200102874",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-de-einbecker",
+    "nameJa": "アインベッカー",
+    "nameOriginal": "Einbecker Brauhaus",
+    "aliases": [],
+    "country": "DE",
+    "regionJa": "アインベック",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「EINBECKER BRAUHAUS AG」(Einbeck)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=124036482",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
   }
 ]

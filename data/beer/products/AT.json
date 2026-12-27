@@ -454,5 +454,51 @@
     ],
     "confidence": "needs_check",
     "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-at-stiegl-radler-zitrone",
+    "nameJa": "シュティーグル・ラドラー・ツィトローネ",
+    "nameOriginal": "Stiegl Radler Zitrone",
+    "aliases": [],
+    "breweryId": "brewery-at-stiegl",
+    "styleId": null,
+    "abv": { "value": 2.25, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「STIEGL RADLER ZITRONE LEMON」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1083516",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-at-eggenberg-hopfenkoenig",
+    "nameJa": "エッゲンベルク・ホップフェンケーニヒ",
+    "nameOriginal": "Eggenberg Hopfenkönig",
+    "aliases": [],
+    "breweryId": "brewery-at-eggenberg",
+    "styleId": "style-pilsner",
+    "abv": { "value": 5.1, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「EGGENBERG HOPFEN KONIG AUSTRIAN PILSENER」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1091705",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
   }
 ]
