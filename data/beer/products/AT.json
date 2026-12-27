@@ -244,6 +244,7 @@
     "breweryId": "brewery-at-engelszell",
     "styleId": null,
     "abv": { "value": 10.5, "market": "AT", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "蜂蜜", "ホップ", "酵母"], "basis": "label", "asOf": null, "market": "AT", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "蜂蜜を使った、度数10.5%の強いビール。原料は水、大麦麦芽、蜂蜜、ホップ、酵母。醸造所は、トラピスト会の修道士から受け継いだレシピでビールを造っている。公式サイトでは「蜂蜜の強いビール」に分けていて、図鑑にない型のため、スタイルは空けた。",
     "availability": "unknown",
@@ -252,7 +253,7 @@
         "sourceId": "official-site",
         "name": "エンゲルスツェル醸造所の公式通販「Gregorius」",
         "url": "https://engelszeller.com/produkt/gregorius-20er-karton/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       },
       {
@@ -264,7 +265,7 @@
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-at-engelszeller-benno",
@@ -274,6 +275,7 @@
     "breweryId": "brewery-at-engelszell",
     "styleId": null,
     "abv": { "value": 6.7, "market": "AT", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "蜂蜜", "ホップ", "酵母"], "basis": "label", "asOf": null, "market": "AT", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "大麦麦芽とホップに、蜂蜜を加えて造るビール。同じ醸造所の「グレゴリウス」と原料は同じで、度数はこちらの方が低い。公式サイトでは「蜂蜜の特別なビール」に分けていて、図鑑にない型のため、スタイルは空けた。",
     "availability": "unknown",
@@ -282,7 +284,7 @@
         "sourceId": "official-site",
         "name": "エンゲルスツェル醸造所の公式通販「Benno」",
         "url": "https://engelszeller.com/produkt/benno-20er-karton/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       },
       {
@@ -294,7 +296,7 @@
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-at-stiegl-hell",

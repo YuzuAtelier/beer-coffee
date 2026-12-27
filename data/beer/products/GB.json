@@ -343,6 +343,7 @@
     "breweryId": "brewery-gb-batemans",
     "styleId": null,
     "abv": { "value": 4.5, "market": "GB", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(マリスオッター、カラ、クリスタル)", "小麦", "ホップ(ネルソン・ソーヴィン、チヌーク、カスケード)"], "basis": "partial", "asOf": null, "market": "GB", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "金色のペールエール。マリスオッターなどの麦芽に、アメリカとニュージーランドのホップを合わせる。花や果物の香りがし、最後は柑橘のようにすっきり終わる。",
     "availability": "unknown",
@@ -351,12 +352,12 @@
         "sourceId": "official-site",
         "name": "ベイトマンズの公式サイト「Yella Belly Gold」",
         "url": "https://www.batemansbrewery.co.uk/our-beers/yella-belly-gold-500ml-bottled-beer/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-gb-batemans-5g",
@@ -366,6 +367,7 @@
     "breweryId": "brewery-gb-batemans",
     "styleId": "style-session-ipa",
     "abv": { "value": 4.2, "market": "GB", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(マリスオッター、カラ、オート麦、クリスタル・オート麦、小麦)", "ホップ(ファグル、ハーレクイン、オリカナ)"], "basis": "partial", "asOf": null, "market": "GB", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "創業から150年と、5代にわたる家族の歩みを祝って造ったセッションIPA。色は明るい琥珀。イングランドのハーレクイン、ファグル、オリカーナというホップが、桃やパイナップルのような香りを出す。",
     "availability": "unknown",
@@ -374,12 +376,12 @@
         "sourceId": "official-site",
         "name": "ベイトマンズの公式サイト「5G (Five Generations)」",
         "url": "https://www.batemansbrewery.co.uk/our-beers/5g-five-generations-500ml-bottled-beer/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-gb-batemans-triple-xb",
@@ -389,6 +391,7 @@
     "breweryId": "brewery-gb-batemans",
     "styleId": null,
     "abv": { "value": 4.8, "market": "GB", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(マリスオッター、クリスタル、小麦、ペールチョコレート)", "ホップ(ゴールディングス、ボベック、チャレンジャー)"], "basis": "partial", "asOf": null, "market": "GB", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "3種類の麦芽と3種類のホップを使う、褐色のエール。ビスケットと果物の香りのあとに、胡椒のようなホップの風味が続く。イギリスのビール愛好家の団体CAMRAのコンテストで、プレミアム部門の最優秀に選ばれたことがある。",
     "availability": "unknown",
@@ -397,12 +400,12 @@
         "sourceId": "official-site",
         "name": "ベイトマンズの公式サイト「Triple XB (XXXB)」",
         "url": "https://www.batemansbrewery.co.uk/our-beers/triple-xb-xxxb-bottled-beer/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-gb-batemans-victory-ale",
@@ -412,6 +415,7 @@
     "breweryId": "brewery-gb-batemans",
     "styleId": null,
     "abv": { "value": 5.6, "market": "GB", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(マリスオッター、クリスタル、小麦、ペールチョコレート)", "ホップ(ゴールディングス、チャレンジャー)"], "basis": "partial", "asOf": null, "market": "GB", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "イングランド産のゴールディングスとチャレンジャーのホップで香りを付けた、強めのエール。苦いオレンジを思わせる香りがあり、ホップの苦味が長く残る。",
     "availability": "unknown",
@@ -420,12 +424,12 @@
         "sourceId": "official-site",
         "name": "ベイトマンズの公式サイト「Victory Ale」",
         "url": "https://www.batemansbrewery.co.uk/our-beers/victory-ale-bottled-beer/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-gb-batemans-triple-hop",
@@ -435,6 +439,7 @@
     "breweryId": "brewery-gb-batemans",
     "styleId": "style-india-pale-ale",
     "abv": { "value": 5.3, "market": "GB", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(マリスオッター、カラモルト、小麦)", "ホップ(サミット、サブロ、アイダホ7)"], "basis": "partial", "asOf": null, "market": "GB", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "世界のホップの産地をめぐる企画から生まれたIPA。ホップはすべてアメリカ産。",
     "availability": "unknown",
@@ -443,12 +448,12 @@
         "sourceId": "official-site",
         "name": "ベイトマンズの公式サイト「Triple Hop」",
         "url": "https://www.batemansbrewery.co.uk/our-beers/triple-hop-bottled-beer/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-gb-batemans-skull-hammers",
@@ -458,6 +463,7 @@
     "breweryId": "brewery-gb-batemans",
     "styleId": "style-american-ipa",
     "abv": { "value": 5.5, "market": "GB", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(マリスオッター、カラモルト、小麦)", "ホップ(チヌーク、カスケード、シトラ)"], "basis": "partial", "asOf": null, "market": "GB", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "小さな仕込みで造る、色の淡いアメリカンIPA。チヌーク、カスケード、シトラのホップを使い、柑橘の味と、松のような後味がある。2023年に、世界のビールの大会で銀賞を取った。",
     "availability": "unknown",
@@ -466,12 +472,12 @@
         "sourceId": "official-site",
         "name": "ベイトマンズの公式サイト「Skull & Hammers」",
         "url": "https://www.batemansbrewery.co.uk/our-beers/skull-hammers-bottled-beer/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-gb-batemans-mocha",
@@ -504,6 +510,7 @@
     "breweryId": "brewery-gb-batemans",
     "styleId": null,
     "abv": { "value": 4.7, "market": "GB", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(マリスオッター、クリスタル、ライ麦、オート麦、小麦)", "ホップ(ボベック)"], "basis": "partial", "asOf": null, "market": "GB", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "大麦のほかに、小麦、オーツ麦、ライ麦も使うビール。ホップと柑橘、ビスケットのような麦芽の味がそろう。",
     "availability": "unknown",
@@ -512,12 +519,12 @@
         "sourceId": "official-site",
         "name": "ベイトマンズの公式サイト「Combined Harvest」",
         "url": "https://www.batemansbrewery.co.uk/our-beers/combined-harvest-bottled-beer/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-gb-batemans-dark-m",
@@ -527,6 +534,7 @@
     "breweryId": "brewery-gb-batemans",
     "styleId": null,
     "abv": { "value": 3.4, "market": "GB", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(マリスオッター、クリスタル、小麦、ペールチョコレート)", "ホップ(ゴールディングス、ボベック、チャレンジャー)"], "basis": "partial", "asOf": null, "market": "GB", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "濃い赤紫がかった黒い色のエール。見た目は濃いが、度数は3.4%で味は軽い。焦がした砂糖菓子や、黒っぽい果物のような風味がある。",
     "availability": "unknown",
@@ -535,12 +543,12 @@
         "sourceId": "official-site",
         "name": "ベイトマンズの公式サイト「Dark M」",
         "url": "https://www.batemansbrewery.co.uk/our-beers/dark-m/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-gb-batemans-salem-porter",
@@ -550,6 +558,7 @@
     "breweryId": "brewery-gb-batemans",
     "styleId": "style-porter",
     "abv": { "value": 4.7, "market": "GB", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(マリスオッター、クリスタル、小麦、ペールチョコレート、ブラック)", "ホップ(ゴールディングス、ボベック、チャレンジャー)"], "basis": "partial", "asOf": null, "market": "GB", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "ヘーゼルナッツ、アーモンド、甘草のような風味に、焙煎した穀物の香ばしさが混じるポーター。口当たりはクリームのよう。",
     "availability": "unknown",
@@ -558,12 +567,12 @@
         "sourceId": "official-site",
         "name": "ベイトマンズの公式サイト「Salem Porter」",
         "url": "https://www.batemansbrewery.co.uk/our-beers/salem-porter/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-gb-batemans-rosey-nosey",
@@ -603,6 +612,7 @@
     "breweryId": "brewery-gb-batemans",
     "styleId": null,
     "abv": { "value": 7.8, "market": "GB", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(マリスオッター、クリスタル、ペールチョコレート)", "ホップ(チャレンジャー)"], "basis": "partial", "asOf": null, "market": "GB", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "40年前のバーレーワインをもとにした限定品。2024年の創業150周年に向けて、10年以上前に仕込んでおいたもので、510本だけ瓶に詰めた。",
     "availability": "unknown",
@@ -611,12 +621,12 @@
         "sourceId": "official-site",
         "name": "ベイトマンズの公式サイト「Tradition with Ambition」",
         "url": "https://www.batemansbrewery.co.uk/our-beers/tradition-with-ambition-500ml-bottled-beer/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-gb-st-peters-organic-best-bitter",

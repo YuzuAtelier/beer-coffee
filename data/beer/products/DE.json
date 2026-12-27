@@ -226,6 +226,7 @@
     "breweryId": "brewery-de-riegele",
     "styleId": null,
     "abv": { "value": 5.2, "market": "DE", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "DE", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "金色に澄んだ、下面発酵のビール。麦芽の殻を分けてから仕込む、手間のかかる古い方法で造る。苦味は10段階の4。名前は、1904年に醸造所を継いだセバスティアン・リーゲレと、その肩書き(商業顧問官)から。公式サイトに型の名前がないため、スタイルは空けた。",
     "availability": "unknown",
@@ -234,7 +235,7 @@
         "sourceId": "official-site",
         "name": "リーゲレ醸造所の公式サイト「Commerzienrat Riegele Privat」",
         "url": "https://www.riegele.de/bier/commerzienrat-riegele-privat/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       },
       {
@@ -246,7 +247,7 @@
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-de-stoertebeker-keller-bier-1402",
@@ -371,6 +372,7 @@
     "breweryId": "brewery-de-kuchlbauer",
     "styleId": "style-weissbier",
     "abv": { "value": 5.2, "market": "DE", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "小麦麦芽", "大麦麦芽", "ホップ", "酵母"], "basis": "label", "asOf": null, "market": "DE", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "濃い金色で、きめの細かい泡が立つ小麦のビール。バナナや熟したあんずのような香りがし、苦味はおだやか。",
     "availability": "unknown",
@@ -379,12 +381,12 @@
         "sourceId": "official-site",
         "name": "クフルバウアーの公式サイト「Kuchlbauer Weisse」",
         "url": "https://kuchlbauer.de/bier-und-kunst/weissbiere/kuchlbauer-weisse/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-de-kuchlbauer-turmweisse",
@@ -394,6 +396,7 @@
     "breweryId": "brewery-de-kuchlbauer",
     "styleId": "style-weissbier",
     "abv": { "value": 5.9, "market": "DE", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "小麦麦芽", "大麦麦芽", "ホップ", "酵母"], "basis": "label", "asOf": null, "market": "DE", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "赤みのある青銅色の、にごった小麦のビール。名前の「トゥルム」は「塔」のこと。あんずやマンダリンのような香りがし、炭酸は強め。",
     "availability": "unknown",
@@ -402,12 +405,12 @@
         "sourceId": "official-site",
         "name": "クフルバウアーの公式サイト「Turmweisse」",
         "url": "https://kuchlbauer.de/bier-und-kunst/weissbiere/turmweisse/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-de-kuchlbauer-alte-liebe",
@@ -417,6 +420,7 @@
     "breweryId": "brewery-de-kuchlbauer",
     "styleId": "style-weissbier",
     "abv": { "value": 5.2, "market": "DE", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "小麦麦芽", "大麦麦芽", "ホップ", "酵母"], "basis": "label", "asOf": null, "market": "DE", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "「昔の恋」という名の、黒みがかった赤い色の小麦のビール。おだやかに焙煎した麦芽から、カカオとカラメルの香りが出る。",
     "availability": "unknown",
@@ -425,12 +429,12 @@
         "sourceId": "official-site",
         "name": "クフルバウアーの公式サイト「Alte Liebe」",
         "url": "https://kuchlbauer.de/bier-und-kunst/weissbiere/alte-liebe/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-de-kuchlbauer-aloysius",
@@ -440,6 +444,7 @@
     "breweryId": "brewery-de-kuchlbauer",
     "styleId": "style-weizenbock",
     "abv": { "value": 7.2, "market": "DE", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "小麦麦芽", "大麦麦芽", "ホップ", "酵母"], "basis": "label", "asOf": null, "market": "DE", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "この醸造所でいちばん味の濃い、小麦のボック。深い赤茶色で、熟したバナナ、いちじく、すもものような香りがする。",
     "availability": "unknown",
@@ -448,12 +453,12 @@
         "sourceId": "official-site",
         "name": "クフルバウアーの公式サイト「Aloysius」",
         "url": "https://kuchlbauer.de/bier-und-kunst/weissbiere/aloysius/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-de-becks",

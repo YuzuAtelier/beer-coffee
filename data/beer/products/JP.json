@@ -7,6 +7,7 @@
     "breweryId": "brewery-jp-asahi",
     "styleId": null,
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(外国製造又は国内製造(5%未満))", "ホップ", "米", "コーン", "スターチ"], "basis": "label", "asOf": "2019-10", "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "1987年3月に発売された、アサヒの看板ビール。「辛口」という考え方をビールに持ち込み、後味の切れのよさを大切にしてきた。発売から36年目の2022年に、初めて中味を全面的に見直した。2026年8月からの製造分では、麦芽の割合を増やして飲みごたえを強め、よく冷やして飲む味を目指している。度数は、2026年4月に発売された限定デザイン缶の値。",
     "availability": "unknown",
@@ -24,10 +25,17 @@
         "url": "https://prtimes.jp/main/html/rd/p/000001490.000016166.html",
         "fields": ["nameJa", "abv", "descriptionJa"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "press-release",
+        "name": "アサヒビールの発表「アサヒスーパードライ うまさ実感チルド便」(2019年)",
+        "url": "https://prtimes.jp/main/html/rd/p/000000491.000016166.html",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-asahi-nama",
@@ -164,6 +172,7 @@
     "breweryId": "brewery-jp-kirin",
     "styleId": null,
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(100%)", "ホップ"], "basis": "partial", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "麦のうまみがあり、飲みやすさも大切にしたビール。麦のもろみをこすとき、最初に自然と流れ出る汁(一番搾り麦汁)だけを使うことが、名前の由来になっている。この汁は、渋みが少ない。原料は麦芽100%。1990年3月に発売された。2026年8月の製造分から、ホップの配合と、麦の糖を引き出す方法を変えている。",
     "availability": "unknown",
@@ -172,7 +181,7 @@
         "sourceId": "official-site",
         "name": "キリンのニュースリリース「キリン一番搾り生ビール」のリニューアル(2026年5月)",
         "url": "https://www.kirinholdings.com/jp/newsroom/release/2026/0527_01.html",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       },
       {
@@ -191,7 +200,7 @@
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-kirin-harekaze",
@@ -201,6 +210,7 @@
     "breweryId": "brewery-jp-kirin",
     "styleId": null,
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(100%)", "ホップ"], "basis": "partial", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "うまみと飲みごたえを残しながら、飲みやすさも追ったビール。2024年4月に発売された。原料は麦芽100%。日本産のホップ「IBUKI」を使い、柑橘を思わせる香りをほのかに付けている。飲みにくさにつながる強い酸味は、造り方の工夫で抑えた。売上の一部は、花見や花火など、日本の風物詩を守る活動に使われる。",
     "availability": "unknown",
@@ -209,12 +219,12 @@
         "sourceId": "official-site",
         "name": "キリンのニュースリリース「キリンビール 晴れ風」の誕生(2024年3月)",
         "url": "https://www.kirinholdings.com/jp/newsroom/release/2024/0326_01.html",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-kirin-good-ale",
@@ -224,6 +234,7 @@
     "breweryId": "brewery-jp-kirin",
     "styleId": null,
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(100%)", "ホップ"], "basis": "partial", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "果物のような香りと、後味のよさを両立させた、麦芽100%のビール。日本の大手に多いラガーではなく、上面発酵のエールの酵母で造る。ホップの香りの成分だけを取り出した「クライオホップ」を使っている。2025年10月に発売され、キリンは、一番搾り、晴れ風に続く3本目の柱と位置づけている。",
     "availability": "unknown",
@@ -232,12 +243,12 @@
         "sourceId": "official-site",
         "name": "キリンのニュースリリース「キリングッドエール」誕生(2025年9月)",
         "url": "https://www.kirinholdings.com/jp/newsroom/release/2025/0922_01.html",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-kirin-ichiban-zero",
@@ -247,6 +258,7 @@
     "breweryId": "brewery-jp-kirin",
     "styleId": null,
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "ホップ", "糖類"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "一番搾りの仲間で、糖質をゼロにしたビール。2020年10月に発売された。2025年6月の製造分から、麦汁の一部を煮る工程を2回くり返す造り方に変え、ホップの種類も増やして、飲みごたえと飲みやすさを高めた。",
     "availability": "unknown",
@@ -257,10 +269,17 @@
         "url": "https://www.kirinholdings.com/jp/newsroom/release/2025/0625_01.html",
         "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "キリン お客様相談室「キリン一番搾り 糖質ゼロ」の案内",
+        "url": "https://faq.kirin.co.jp/faq_detail.html?id=50658",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-kirin-hon-kirin",
@@ -431,6 +450,7 @@
     "breweryId": "brewery-jp-sapporo",
     "styleId": null,
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "ホップ"], "basis": "label", "asOf": "2017-01", "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "北海道だけで一年中売られている、麦芽100%のビール。1985年に、地域を限って売るビールの先がけとして生まれた。素材のうまみと、さわやかな飲み心地の両方を大切にしている。2022年からは、北海道産のホップと大麦麦芽も一部に使う。",
     "availability": "year_round",
@@ -448,10 +468,17 @@
         "url": "https://prtimes.jp/main/html/rd/p/000003073.000012361.html",
         "fields": ["abv", "descriptionJa"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "サッポロビールの発表「サッポロ クラシック できたて出荷」(2017年)",
+        "url": "https://www.sapporobreweries.com/newsroom/release/detail/20170106000001.html",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-sapporo-nanamaru",
@@ -484,6 +511,7 @@
     "breweryId": "brewery-jp-sapporo",
     "styleId": null,
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "ホップ"], "basis": "label", "asOf": "2015-07", "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "ヱビスの黒ビール。備長炭で炭焼きにした黒い麦芽を一部に使う。ホップを2回に分けて加え、あとから入れる量を増やすことで、コクの余韻が続くようにしている。原料は麦芽とホップだけ。度数は2021年、造り方は2015年の発表による。",
     "availability": "unknown",
@@ -499,12 +527,12 @@
         "sourceId": "press-release",
         "name": "サッポロビールの発表「『ヱビス プレミアムブラック』リニューアル」(2015年)",
         "url": "https://prtimes.jp/main/html/rd/p/000000129.000012361.html",
-        "fields": ["abv", "descriptionJa"],
+        "fields": ["abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-sapporo-black-label",
@@ -514,6 +542,7 @@
     "breweryId": "brewery-jp-sapporo",
     "styleId": null,
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(外国製造又は国内製造(5%未満))", "ホップ", "米", "コーン", "スターチ"], "basis": "label", "asOf": "2019-01", "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "麦のうまみがありながら、後味は軽やかな生ビール。熱処理をしたビールが主流だった1977年に、酵母をこし取る独自の技術を使った「サッポロびん生」として生まれた。1989年2月にいったん終売となったが、同じ年の9月に「黒ラベル」の名で復活した。",
     "availability": "unknown",
@@ -531,10 +560,17 @@
         "url": "https://www.sapporobreweries.com/who-we-are/history/",
         "fields": ["descriptionJa"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "press-release",
+        "name": "サッポロビールの発表「サッポロ生ビール黒ラベル」のリニューアル(2019年)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001054.000012361.html",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-yebisu",
@@ -544,6 +580,7 @@
     "breweryId": "brewery-jp-sapporo",
     "styleId": null,
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(外国製造又は国内製造(5%未満))", "ホップ"], "basis": "label", "asOf": "2020-01", "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "麦芽100%で、時間をかけて熟成させるビール。バイエルン産のアロマホップと「ヱビス酵母」を使う。1890年に「恵比寿ビール」として発売され、1900年のパリ万博で金賞を受けた。東京の恵比寿駅は、このビールを運ぶために1901年にできた貨物駅が始まり。戦争中の1943年に商標が使えなくなり、1971年に28年ぶりに復活した。",
     "availability": "unknown",
@@ -561,10 +598,17 @@
         "url": "https://www.sapporobreweries.com/who-we-are/history/",
         "fields": ["descriptionJa"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "press-release",
+        "name": "サッポロビールの発表「ヱビスビール誕生130年」(2020年)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001393.000012361.html",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-orion-the-draft",
@@ -574,6 +618,7 @@
     "breweryId": "brewery-jp-orion",
     "styleId": null,
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(外国製造)", "ホップ", "大麦", "米", "コーン", "スターチ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "すっきりとした飲み口に、麦の味わいも残したビール。沖縄県産の大麦を原料の一部に使い、沖縄県北部「やんばる」の水で仕込む。雑味のもとを、こす工程で念入りに取り除いている。麦芽、ホップ、大麦のほかに、米、コーン、スターチも使う。",
     "availability": "unknown",
@@ -582,7 +627,7 @@
         "sourceId": "official-site",
         "name": "オリオンビールの公式サイト「オリオン ザ・ドラフト」",
         "url": "https://www.orionbeer.co.jp/brand/draft/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       },
       {
@@ -594,7 +639,7 @@
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-yona-yona-ale",
@@ -604,6 +649,7 @@
     "breweryId": "brewery-jp-yoho",
     "styleId": "style-pale-ale",
     "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(外国製造又は国内製造(5%未満))", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "ホップ「カスケード」の華やかな香りに、麦芽の甘みがほんのり重なるエール。苦味の数値(IBU)は35。アメリカで人気だったアメリカン・ペールエールを手本に、造り手が現地で学び、試作を重ねて仕上げた。1997年7月7日に発売した、ヤッホーブルーイングの看板商品。香りとコクのあるエールを、毎晩の楽しみにしてもらいたいという願いから名付けた。",
     "availability": "unknown",
@@ -612,7 +658,7 @@
         "sourceId": "official-site",
         "name": "ヤッホーブルーイングの公式サイト「よなよなエール」",
         "url": "https://yohobrewing.com/products/yonayonaale",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       },
       {
@@ -624,7 +670,7 @@
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-coedo-beniaka",
@@ -634,6 +680,7 @@
     "breweryId": "brewery-jp-coedo",
     "styleId": null,
     "abv": { "value": 7, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "さつま芋", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "焼き芋にしたさつま芋を使う、香ばしい甘みのビール。色は赤みのある琥珀色で、こさずに瓶に詰める。芋は川越で育つ「紅赤」という品種。醸造所は、型を「インペリアル・スウィートポテト・アンバー」と呼んでいる。芋を使うため、日本の酒税法では発泡酒になる。醸造所を開いたころに造った「サツマイモラガー」がもとになった。",
     "availability": "year_round",
@@ -642,7 +689,7 @@
         "sourceId": "official-site",
         "name": "コエドブルワリーの公式サイト「COEDOのこだわりと商品」",
         "url": "https://coedobrewery.com/pages/beer",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       },
       {
@@ -654,7 +701,7 @@
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-sankt-gallen-golden-ale",
@@ -664,6 +711,7 @@
     "breweryId": "brewery-jp-sankt-gallen",
     "styleId": "style-pale-ale",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "オレンジやマスカットに似た香りと、軽やかな苦味をもつ、淡い金色のエール。苦味の数値(IBU)は21。醸造所は、型をアメリカン・ペールエールとしている。サンフランシスコの小さな醸造所のゴールデンエールに、創業者の父が夢中になったことが、ビール造りの出発点。1993年に現地で醸造を始めたとき、最初に仕込んだのもこのビールだった。",
     "availability": "year_round",
@@ -672,7 +720,7 @@
         "sourceId": "official-site",
         "name": "サンクトガーレンの公式サイト「ゴールデンエール」",
         "url": "https://www.sanktgallenbrewery.com/beers/golden-ale.html",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       },
       {
@@ -684,7 +732,7 @@
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-baeren-classic",
@@ -724,6 +772,7 @@
     "breweryId": "brewery-jp-yoho",
     "styleId": "style-india-pale-ale",
     "abv": { "value": 7, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(外国製造又は国内製造(5%未満))", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "ホップを惜しみなく使った、強い苦味のIPA。グレープフルーツを思わせる香りが立つ。苦味の数値(IBU)は60で、同じ醸造所の「よなよなエール」の35を大きく上回る。2019年に、審査会「ジャパン・グレート・ビア・アワーズ」で金賞を受けた。",
     "availability": "year_round",
@@ -732,7 +781,7 @@
         "sourceId": "official-site",
         "name": "ヤッホーブルーイングの公式サイト「インドの青鬼」",
         "url": "https://yohobrewing.com/products/indonoaooni",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "availability"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       },
       {
@@ -744,7 +793,7 @@
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-suiyoubi-no-neko",
@@ -754,6 +803,7 @@
     "breweryId": "brewery-jp-yoho",
     "styleId": "style-witbier",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["大麦麦芽(海外および国内製造)", "小麦麦芽", "ホップ", "オレンジピール", "コリアンダーシード"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "ベルギー生まれの白いビール、ベルジャン・ホワイトを手本にしたエール。小麦の麦芽でやわらかな口当たりにし、オレンジの皮とコリアンダーの種で、さわやかな香りと軽い酸味を出す。苦味の数値(IBU)は11と低い。日本での品目は、ビールではなく発泡酒。",
     "availability": "unknown",
@@ -762,12 +812,12 @@
         "sourceId": "official-site",
         "name": "ヤッホーブルーイングの公式サイト「水曜日のネコ」",
         "url": "https://yohobrewing.com/products/suiyoubinoneko",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-coedo-ruri",
@@ -777,6 +827,7 @@
     "breweryId": "brewery-jp-coedo",
     "styleId": "style-pilsner",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "澄んだ金色に白い泡がのる、口当たりの軽いピルスナー。軽いだけでなく、ホップの香りと苦味にも厚みがあり、料理を選ばない。名前は、透き通った見た目を瑠璃にたとえたもの。原料は麦芽とホップだけ。",
     "availability": "year_round",
@@ -785,12 +836,12 @@
         "sourceId": "official-site",
         "name": "コエドブルワリーの公式サイト「COEDOのこだわりと商品」",
         "url": "https://coedobrewery.com/pages/beer",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "availability"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-coedo-shikkoku",
@@ -800,6 +851,7 @@
     "breweryId": "brewery-jp-coedo",
     "styleId": null,
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "長く寝かせて造る黒いラガー。黒い麦芽2種類と、ほかの麦芽を組み合わせ、まろやかなのに重くない味にしている。泡は茶色がかった白で、きめが細かい。醸造所は、型を「ブラックラガー」と呼んでいる。名前は、つやのある深い黒を表す日本語から付けた。",
     "availability": "year_round",
@@ -808,12 +860,12 @@
         "sourceId": "official-site",
         "name": "コエドブルワリーの公式サイト「COEDOのこだわりと商品」",
         "url": "https://coedobrewery.com/pages/beer",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-sankt-gallen-imperial-chocolate-stout",
@@ -823,6 +875,7 @@
     "breweryId": "brewery-jp-sankt-gallen",
     "styleId": "style-imperial-stout",
     "abv": { "value": 9, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "ビターチョコレートのような味わいの、とても濃い黒ビール。泡まで黒い。チョコレートそのものは入っておらず、原材料は麦芽とホップだけ。仕込みに使う材料の量は、一般的な黒ビールのおよそ3倍。昔のロシア皇帝に贈られたと伝わる、インペリアル・スタウトの型に沿って造る。苦味の数値(IBU)は47。冷蔵すれば、2年かけて熟成を楽しめる。",
     "availability": "seasonal",
@@ -831,7 +884,7 @@
         "sourceId": "official-site",
         "name": "サンクトガーレンの公式サイト「インペリアルチョコレートスタウト」",
         "url": "https://www.sanktgallenbrewery.com/beers/imperial-chocolate-stout.html",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       },
       {
@@ -843,7 +896,7 @@
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-baeren-schwarz",
@@ -906,6 +959,7 @@
     "breweryId": "brewery-jp-sapporo",
     "styleId": null,
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(外国製造又は国内製造(5%未満))", "ホップ", "米", "コーン", "スターチ"], "basis": "label", "asOf": "2020-05", "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "生ビールとは違い、熱処理をして仕上げる、厚みのある味のビール。1877年に開拓使麦酒醸造所が売り出した「札幌ビール」にさかのぼり、サッポロビールは、今も残る日本のビールの銘柄で最も古いとしている。ふだんは主に飲食店向けの瓶だけで、缶は数量を限って売られる。「赤星」と呼ばれるのは、ラベルに赤い北極星が描かれているため。この星は、もともと開拓使の印だった。",
     "availability": "unknown",
@@ -916,10 +970,17 @@
         "url": "https://www.sapporobreweries.com/newsroom/release/detail/20260701000003.html",
         "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "press-release",
+        "name": "サッポロビールの発表「サッポロラガービール」缶(2020年)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001491.000012361.html",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-orion-the-premium",
@@ -929,6 +990,7 @@
     "breweryId": "brewery-jp-orion",
     "styleId": null,
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(外国製造)", "ホップ", "大麦"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "沖縄で見つけた酵母で造る、果物のような華やかな香りのビール。県内の花や草木から3年かけて約3000の酵母を集め、その中からシロツメクサに付いていた「OB-001」を選んだ。原料は麦芽、ホップ、大麦。今の缶の絵柄は、県民から募った約600点から投票で決めた。売られているのは主に沖縄県と奄美群島。",
     "availability": "unknown",
@@ -937,12 +999,12 @@
         "sourceId": "official-site",
         "name": "オリオンビールの公式サイト「オリオン ザ・プレミアム」",
         "url": "https://www.orionbeer.co.jp/brand/thepremium/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-ginga-kogen-wheat",
@@ -952,6 +1014,7 @@
     "breweryId": "brewery-jp-yoho",
     "styleId": "style-weissbier",
     "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(外国製造又は国内製造(5%未満))", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "ドイツの白ビール、ヘーフェヴァイツェンを手本にした、口当たりのまろやかなビール。小麦と酵母の風味が中心で、苦味の数値(IBU)は11と低い。1996年に発売された。今はヤッホーブルーイングが扱っている。2023年に、審査会「インターナショナル・ビアカップ」で金賞を受けた。",
     "availability": "unknown",
@@ -960,12 +1023,12 @@
         "sourceId": "official-site",
         "name": "ヤッホーブルーイングの公式サイト「銀河高原ビール 小麦のビール」",
         "url": "https://yohobrewing.com/products/gingakogen",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-boku-beer-kimi-beer",
@@ -975,6 +1038,7 @@
     "breweryId": "brewery-jp-yoho",
     "styleId": "style-saison",
     "abv": { "value": 4.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["大麦麦芽(海外および国内製造)", "小麦麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "レモンやハーブに似た香りの、軽やかなセゾン。苦味は後に残らず、すっと消える。苦味の数値(IBU)は28。大麦のほかに小麦の麦芽も使う。店頭では、ローソンの系列と成城石井だけで売られている。2022年に、審査会「ジャパン・グレート・ビア・アワーズ」で金賞を受けた。",
     "availability": "unknown",
@@ -983,12 +1047,12 @@
         "sourceId": "official-site",
         "name": "ヤッホーブルーイングの公式サイト「僕ビール君ビール」",
         "url": "https://yohobrewing.com/products/bokukimi",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-coedo-kyara",
@@ -998,6 +1062,7 @@
     "breweryId": "brewery-jp-coedo",
     "styleId": null,
     "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "白ぶどうや、香辛料のきいた柑橘を思わせる香りのラガー。色は赤みの濃い黄褐色。苦味ははっきりしているが、低い温度で発酵させるので、後味は切れがよい。醸造所は、型を「インディア・ペール・ラガー」と呼んでいる。受賞の記録には、2012年5月より前は別の型(メルツェン)だったとある。",
     "availability": "year_round",
@@ -1006,12 +1071,12 @@
         "sourceId": "official-site",
         "name": "コエドブルワリーの公式サイト「COEDOのこだわりと商品」",
         "url": "https://coedobrewery.com/pages/beer",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-coedo-shiro",
@@ -1021,6 +1086,7 @@
     "breweryId": "brewery-jp-coedo",
     "styleId": "style-weissbier",
     "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "小麦の麦芽を使う、白く濁ったヘーフェ・ヴァイツェン。こさずに仕上げるので、瓶の底に酵母がたまることがある。専用に選んだ酵母が、果物のような甘い香りを生む。口当たりはなめらかで、さわやかさとコクの両方がある。2018年に、ビールの国際大会「World Beer Cup」で銀賞を受けた。",
     "availability": "year_round",
@@ -1029,12 +1095,12 @@
         "sourceId": "official-site",
         "name": "コエドブルワリーの公式サイト「COEDOのこだわりと商品」",
         "url": "https://coedobrewery.com/pages/beer",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "availability"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-coedo-marihana",
@@ -1044,6 +1110,7 @@
     "breweryId": "brewery-jp-coedo",
     "styleId": "style-session-ipa",
     "abv": { "value": 4.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "度数を抑えたセッションIPA。柑橘に似たホップの香りを前に出し、苦味もしっかり効かせながら、すいすい飲める軽さに仕上げている。色は淡い金色。名前は、ホップの花を表す「毬花」から。",
     "availability": "year_round",
@@ -1052,12 +1119,12 @@
         "sourceId": "official-site",
         "name": "コエドブルワリーの公式サイト「COEDOのこだわりと商品」",
         "url": "https://coedobrewery.com/pages/beer",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "availability"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-sankt-gallen-amber-ale",
@@ -1067,6 +1134,7 @@
     "breweryId": "brewery-jp-sankt-gallen",
     "styleId": null,
     "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "焼いたパンのような香ばしさと、ほどよい甘みのある、赤みがかった褐色のエール。軽く焦がした麦芽でコクを出し、ザーツとウィラメットというホップで味を引き締める。苦味の数値(IBU)は24。醸造所は、型を「アメリカンアンバーエール」としている。アメリカで造っていたころに、最も人気があったビールだという。",
     "availability": "year_round",
@@ -1075,7 +1143,7 @@
         "sourceId": "official-site",
         "name": "サンクトガーレンの公式サイト「アンバーエール」",
         "url": "https://www.sanktgallenbrewery.com/beers/amber-ale.html",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       },
       {
@@ -1087,7 +1155,7 @@
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-sankt-gallen-pale-ale",
@@ -1097,6 +1165,7 @@
     "breweryId": "brewery-jp-sankt-gallen",
     "styleId": "style-pale-ale",
     "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "柑橘のようなホップの香りと、強めの苦味をもつアメリカン・ペールエール。色は赤みのある金色。一般的なビールと比べて、麦芽は約1.2倍、ホップは約2倍使う。苦味の数値(IBU)は36で、同じ醸造所のゴールデンエールの21より高い。",
     "availability": "year_round",
@@ -1105,7 +1174,7 @@
         "sourceId": "official-site",
         "name": "サンクトガーレンの公式サイト「ペールエール」",
         "url": "https://www.sanktgallenbrewery.com/beers/pale-ale.html",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       },
       {
@@ -1124,7 +1193,7 @@
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-baeren-weizen",
@@ -1574,6 +1643,7 @@
     "breweryId": "brewery-jp-hakkai-jozo",
     "styleId": "style-weissbier",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "小麦の麦芽を使った、苦味の少ないビール。わずかな酸味と、やわらかな香りがある。2018年に猿倉山ビール醸造所が開いたとき、アルト、IPAとともに最初に売り出された。",
     "availability": "unknown",
@@ -1582,7 +1652,7 @@
         "sourceId": "official-site",
         "name": "ライディーンビールの公式サイト",
         "url": "https://www.rydeenbeer.jp/index.html",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       },
       {
@@ -1594,7 +1664,7 @@
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-rydeen-alt",
@@ -1604,6 +1674,7 @@
     "breweryId": "brewery-jp-hakkai-jozo",
     "styleId": "style-altbier",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "色の濃い麦芽を使った、香ばしくてコクのあるビール。少し甘みがあり、ホップの苦味はすっきりしている。ラベルの絵は、醸造所のまわりに現れる猿をもとにしている。",
     "availability": "unknown",
@@ -1612,12 +1683,12 @@
         "sourceId": "official-site",
         "name": "ライディーンビールの公式サイト",
         "url": "https://www.rydeenbeer.jp/index.html",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-johana-mugiya-ale",
@@ -1680,6 +1751,7 @@
     "breweryId": "brewery-jp-miyashita",
     "styleId": "style-pilsner",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "地ビール「独歩」の、淡い色のビール。ホップの香りと苦味をはっきり出していて、生きた酵母が入っている。原材料は麦芽とホップだけ。国内の品評会「全国酒類コンクール」の地ビール部門で、2020年などに1位を取った。",
     "availability": "unknown",
@@ -1688,12 +1760,12 @@
         "sourceId": "official-site",
         "name": "宮下酒造の公式サイト「ピルスナー瓶」",
         "url": "https://www.msb.co.jp/product/1331/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-doppo-dunkel",
@@ -1703,6 +1775,7 @@
     "breweryId": "brewery-jp-miyashita",
     "styleId": "style-dunkel",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "ミュンヘンで育った濃い色のビール、デュンケルの型で造る。色はこい茶色で、苦味は弱め、味わいは濃い。飲み終えたあとも、麦芽の甘さと香ばしさがかすかに残る。2025年に、国際的な品評会「ワールド・ビア・アワード」のラガー部門で、日本の銀賞を取った。",
     "availability": "unknown",
@@ -1711,12 +1784,12 @@
         "sourceId": "official-site",
         "name": "宮下酒造の公式サイト「デュンケル瓶」",
         "url": "https://www.msb.co.jp/product/1334/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-doppo-schwarz",
@@ -1726,6 +1799,7 @@
     "breweryId": "brewery-jp-miyashita",
     "styleId": "style-schwarzbier",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "麦芽の甘さと香ばしさをしっかり感じる、濃いめの黒ビール。「独歩」を造り始めた翌年の1996年に、もう品評会で金賞を取っている。2026年にも、国内の「全国地ビール品質審査会」で優秀賞に選ばれた。",
     "availability": "unknown",
@@ -1734,7 +1808,7 @@
         "sourceId": "official-site",
         "name": "宮下酒造の公式サイト「シュバルツ瓶」",
         "url": "https://www.msb.co.jp/product/1340/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       },
       {
@@ -1746,7 +1820,7 @@
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-doppo-omachi-lager",
@@ -1756,6 +1830,7 @@
     "breweryId": "brewery-jp-miyashita",
     "styleId": "style-rice-beer",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "米", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "「雄町米」という米を、吟醸酒と同じくらい(精米歩合60%)まで磨いて、副原料にしたビール。日本酒造りの考え方を取り入れ、ふつうより低い温度で発酵させてから、時間をかけて寝かせる。軽やかで、澄んだ味わいになる。",
     "availability": "unknown",
@@ -1764,12 +1839,12 @@
         "sourceId": "official-site",
         "name": "宮下酒造の公式サイト「雄町米ラガービール瓶」",
         "url": "https://www.msb.co.jp/product/1351/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-zumona-golden-pilsner",
@@ -1779,6 +1854,7 @@
     "breweryId": "brewery-jp-kamihei",
     "styleId": "style-pilsner",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ドイツ製造)", "ホップ(遠野産)"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "ズモナの顔といえるビール。遠野で育ったホップ「IBUKI」をたっぷり使い、柑橘のような香りがある。後味は軽くて切れがよく、麦の味もしっかり感じられる。国際的な品評会「インターナショナル・ビアカップ」で、2018年と2021年に金賞を取った。",
     "availability": "year_round",
@@ -1787,7 +1863,7 @@
         "sourceId": "official-site",
         "name": "上閉伊酒造の公式サイト「遠野麦酒ZUMONA ゴールデンピルスナー」",
         "url": "https://kamihei-shuzo.jp/product/zumona_pilsner/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       },
       {
@@ -1799,7 +1875,7 @@
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-zumona-weizen",
@@ -1809,6 +1885,7 @@
     "breweryId": "brewery-jp-kamihei",
     "styleId": "style-weissbier",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ドイツ製造)", "小麦麦芽", "ホップ(遠野産)"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "大麦と小麦の麦芽で造る、上面発酵のビール。バナナのような果物の香りに、地元のホップ「IBUKI」の香りが加わる。口当たりはやわらかく、苦味は弱い。2015年に「インターナショナル・ビアカップ」で金賞を取った。",
     "availability": "year_round",
@@ -1817,12 +1894,12 @@
         "sourceId": "official-site",
         "name": "上閉伊酒造の公式サイト「遠野麦酒ZUMONA ヴァイツェン」",
         "url": "https://kamihei-shuzo.jp/product/zumona_weizen/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-zumona-alt",
@@ -1832,6 +1909,7 @@
     "breweryId": "brewery-jp-kamihei",
     "styleId": "style-altbier",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ドイツ製造)", "ホップ(遠野産)"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "デュッセルドルフに伝わる「アルト」の型で造る、赤みがかった銅色のビール。焙煎した麦芽の香ばしさと、深みのある甘みを持ち、地元のホップ「IBUKI」がおだやかに香る。造り手は、肉料理だけでなく、デザートとも合わせてほしいと勧めている。",
     "availability": "year_round",
@@ -1840,12 +1918,12 @@
         "sourceId": "official-site",
         "name": "上閉伊酒造の公式サイト「遠野麦酒ZUMONA アルト」",
         "url": "https://kamihei-shuzo.jp/product/zumona_alt/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-mojiko-weizen",
@@ -1901,6 +1979,7 @@
     "breweryId": "brewery-jp-mojiko",
     "styleId": "style-pilsner",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "100年ほど前の大正時代、門司の工場から出荷されていたビールを、残っていた成分の記録を手がかりに再現した。うっすらと琥珀色をしたラガーで、香ばしい。もとの「サクラビール」は、1913年に、九州で最初のビール工場で生まれた。売り上げの一部は、その工場の建物を残す活動に使われる。度数は、公式サイトでは「約5.0%」と書かれている。苦味の数値(IBU)は21。",
     "availability": "unknown",
@@ -1909,12 +1988,12 @@
         "sourceId": "official-site",
         "name": "門司港ビールの公式サイト「ビール」",
         "url": "https://mojibeer.ntf.ne.jp/mojikobeer/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-karuizawa-clear",
@@ -1924,6 +2003,7 @@
     "breweryId": "brewery-jp-karuizawa",
     "styleId": "style-pilsner",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(カナダ製造、ドイツ製造)", "ホップ", "米", "コーン", "スターチ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "ピルスナーの型で造る、すっきりしたビール。地元の佐久でとれた米などを副原料に使い、軽くてやわらかな味にしている。ホップの香りがあり、後味は切れがよい。造り手は、焼肉のような脂の多い料理と合わせることを勧めている。",
     "availability": "unknown",
@@ -1932,12 +2012,12 @@
         "sourceId": "official-site",
         "name": "THE軽井沢ビールの公式サイト「クリア」",
         "url": "https://brewery.co.jp/product/clear/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-karuizawa-dark",
@@ -1947,6 +2027,7 @@
     "breweryId": "brewery-jp-karuizawa",
     "styleId": null,
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(カナダ製造、ドイツ製造)", "ホップ", "米", "コーン", "スターチ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "淡い「クリア」に対して、色を濃くしたほうのラガー。焙煎した麦芽が香ばしく、飲んだあとに、甘みがかすかに残る。公式サイトは、型を「デュンケルまたはアンバーラガー」と書いている。造り手は、鍋や煮込みのような温かい料理と、ゆっくり味わうことを勧めている。",
     "availability": "unknown",
@@ -1955,12 +2036,12 @@
         "sourceId": "official-site",
         "name": "THE軽井沢ビールの公式サイト「ダーク」",
         "url": "https://brewery.co.jp/product/dark/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-karuizawa-premium-clear",
@@ -1970,6 +2051,7 @@
     "breweryId": "brewery-jp-karuizawa",
     "styleId": "style-pilsner",
     "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(カナダ製造、ドイツ製造)", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "麦芽100%で造る、金色のピルスナー。麦芽のうまみを引き出す「デコクション法」という仕込み方と、ホップの香りを生かす煮方を使う。ホップは「ザーツ」。苦味は引き締まり、後味は切れがよい。ラベルと缶には、日本画家の千住博の絵「星のふる夜に」を使っている。",
     "availability": "unknown",
@@ -1978,12 +2060,12 @@
         "sourceId": "official-site",
         "name": "THE軽井沢ビールの公式サイト「プレミアム・クリア」",
         "url": "https://brewery.co.jp/product/premium-clear/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-karuizawa-black",
@@ -1993,6 +2075,7 @@
     "breweryId": "brewery-jp-karuizawa",
     "styleId": "style-schwarzbier",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(カナダ製造、ドイツ製造、他)", "ホップ", "米", "コーン", "スターチ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "シュバルツの型で造る黒ビール。チョコレート麦芽から出るコーヒーのような香ばしさと苦味が、甘みとつり合っている。しっかりした味なのに、重く感じにくい。温めた「ホットブラック」を、食後のコーヒーの代わりに飲む楽しみ方も紹介されている。",
     "availability": "unknown",
@@ -2001,12 +2084,12 @@
         "sourceId": "official-site",
         "name": "THE軽井沢ビールの公式サイト「黒ビール(ブラック)」",
         "url": "https://brewery.co.jp/product/black/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-kamakura-tsuki",
@@ -2016,6 +2099,7 @@
     "breweryId": "brewery-jp-kamakura",
     "styleId": "style-altbier",
     "abv": { "value": 6, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "赤みのある褐色をした、アルトの型のビール。カラメル麦芽の風味が心地よく、香りは落ち着いていて、苦味は控えめ。月の光を浴びて咲くといわれ、「月草」とも呼ばれる露草の花から名付けた。2010年に、国際的な品評会「ワールド・ビア・アワード」で、アルトの世界最高賞を取った。",
     "availability": "unknown",
@@ -2024,12 +2108,12 @@
         "sourceId": "official-site",
         "name": "鎌倉ビールの公式サイト「月(アルト)」",
         "url": "https://www.kamakura-beer.co.jp/product/moon/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-kamakura-hoshi",
@@ -2039,6 +2123,7 @@
     "breweryId": "brewery-jp-kamakura",
     "styleId": "style-pale-ale",
     "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "淡い黄金色のペールエール。柑橘のようなホップの香りがあり、のどごしはおだやかで、苦味がほのかに残る。谷あいの日陰に咲く「しゃが」の花を、夜空の星に見立てて名付けた。造り手は、刺身のようなさっぱりした和食や、カマンベールチーズと合わせることを勧めている。",
     "availability": "unknown",
@@ -2047,12 +2132,12 @@
         "sourceId": "official-site",
         "name": "鎌倉ビールの公式サイト「星(ペールエール)」",
         "url": "https://www.kamakura-beer.co.jp/product/star/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-kamakura-hana",
@@ -2062,6 +2147,7 @@
     "breweryId": "brewery-jp-kamakura",
     "styleId": "style-brown-ale",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "深い褐色のブラウンエール。麦芽の甘みと香ばしさがあり、味は濃いが、口当たりはおだやか。鎌倉の市の花、りんどうにちなむ。2011年に「ワールド・ビア・アワード」で、濃い色のブラウンエールの世界最高賞を取った。肉料理のほか、チョコレートケーキなどの菓子とも合うという。",
     "availability": "unknown",
@@ -2070,12 +2156,12 @@
         "sourceId": "official-site",
         "name": "鎌倉ビールの公式サイト「花(ブラウン)」",
         "url": "https://www.kamakura-beer.co.jp/product/flower/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-brewmaster",
@@ -2419,6 +2505,7 @@
     "breweryId": "brewery-jp-kotobuki",
     "styleId": "style-kolsch",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["大麦麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "ドイツのケルンに伝わるビールを手本に、日本の食事に合うように造る。大麦麦芽だけを使い、香りはハーブのようにおだやかで、後味はほどよく切れる。2021年に「ジャパン・グレートビア・アワーズ」で金賞を取った。苦味の数値(IBU)は25。",
     "availability": "unknown",
@@ -2427,12 +2514,12 @@
         "sourceId": "official-site",
         "name": "壽酒造の公式サイト「蔵ケルシュ」",
         "url": "https://kuninocho.jp/beer/513",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-kuninocho-kura-amber",
@@ -2442,6 +2529,7 @@
     "breweryId": "brewery-jp-kotobuki",
     "styleId": null,
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["大麦麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "カラメル麦芽の甘みと香ばしさに、ホップの柑橘の香りを合わせたアンバーエール。料理を引き立てるように、わざと苦味を抑えている。味の濃い肉料理に向く。以前は「ブラウンエール」という名前だった。苦味の数値(IBU)は20。",
     "availability": "unknown",
@@ -2450,12 +2538,12 @@
         "sourceId": "official-site",
         "name": "壽酒造の公式サイト「蔵アンバー」",
         "url": "https://kuninocho.jp/beer/207",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-kuninocho-kijo-gold",
@@ -2465,6 +2553,7 @@
     "breweryId": "brewery-jp-kotobuki",
     "styleId": "style-happoshu",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["大麦麦芽", "清酒", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "麦の汁を清酒の酵母で発酵させ、途中で純米酒を加える、この蔵だけの型の発泡酒。日本酒の「貴醸酒」の造り方を参考にしていて、果物のような甘い味わいがある。加える純米酒には、あらかじめホップの香りを移しておく。「アジア・ビアカップ」で2011年と2012年に金賞を取った。",
     "availability": "unknown",
@@ -2473,12 +2562,12 @@
         "sourceId": "official-site",
         "name": "壽酒造の公式サイト「貴醸GOLD」",
         "url": "https://kuninocho.jp/beer/210",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-kuninocho-kijo-brown",
@@ -2488,6 +2577,7 @@
     "breweryId": "brewery-jp-kotobuki",
     "styleId": "style-happoshu",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["大麦麦芽", "清酒", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "「貴醸GOLD」の仲間で、9月の初めごろから売る季節の発泡酒。発酵の途中に、長く寝かせた日本酒の古酒を加える。カラメル麦芽もたっぷり使い、こくと甘みを深くしている。ベルギーの修道院のビールの日本版を思い描いて造ったという。",
     "availability": "seasonal",
@@ -2496,12 +2586,12 @@
         "sourceId": "official-site",
         "name": "壽酒造の公式サイト「貴醸BROWN(季節限定)」",
         "url": "https://kuninocho.jp/beer/217",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-kitashinchi-beer",
@@ -2511,6 +2601,7 @@
     "breweryId": "brewery-jp-kotobuki",
     "styleId": "style-kolsch",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["大麦麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "大阪の繁華街、北新地で飲まれているビール。もとは、北新地にあった「堂島麦酒醸造所」が造っていた。今はそのケルシュを、高槻の壽酒造が受け継いでいる。すっきりしたのどごしで、麦芽の味がほのかにする。",
     "availability": "unknown",
@@ -2519,12 +2610,12 @@
         "sourceId": "official-site",
         "name": "壽酒造の公式サイト「北新地ビール」",
         "url": "https://kuninocho.jp/beer/592",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-ymarket-hysteric-ipa",
@@ -2946,6 +3037,7 @@
     "breweryId": "brewery-jp-derailleur",
     "styleId": null,
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(イギリス製造)", "ホップ", "炭酸ガス"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "アメリカのペールエールを手本にしたビール。センテニアルとチヌークのホップを使い、カラメルの甘みの奥に、ほのかな苦味と果物のような香りがある。「ライオット」は暴動のこと。敵どうしが向かい合って笑える酒を造る、という物語が付いている。苦味の数値(IBU)は21。",
     "availability": "unknown",
@@ -2954,12 +3046,12 @@
         "sourceId": "official-site",
         "name": "ディレイラ・ブリュー・ワークスの公式サイト「西成ライオットエール」",
         "url": "https://derailleurbrewworks.com/product_detail/riotale",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-derailleur-citrus-sour-ale",
@@ -2969,6 +3061,7 @@
     "breweryId": "brewery-jp-derailleur",
     "styleId": null,
     "abv": { "value": 4, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(イギリス製造)", "乳糖", "柚子ピール", "ホップ", "炭酸ガス"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "ゆずの皮の香りがする、甘酸っぱいビール。乳酸を出す酵母で発酵させて、酸味を付けている。小麦とオーツ麦を多めに使うので、少しかすんで、口当たりはまろやか。以前の銘柄「きみのわなかのわなかもね」の配合を受け継いだ。",
     "availability": "unknown",
@@ -2977,12 +3070,12 @@
         "sourceId": "official-site",
         "name": "ディレイラ・ブリュー・ワークスの公式サイト「Citrus Sour Ale」",
         "url": "https://derailleurbrewworks.com/product_detail/citrussourale",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-derailleur-hazy-ipa",
@@ -2992,6 +3085,7 @@
     "breweryId": "brewery-jp-derailleur",
     "styleId": "style-new-england-ipa",
     "abv": { "value": 6.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ドイツ製造)", "ホップ", "炭酸ガス"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "5種類のホップを使った、にごったオレンジ色のIPA。オーツ麦と小麦で、絹のような口当たりを出している。マンゴーやパッションフルーツのような香りが強い。苦味の数値(IBU)は28。",
     "availability": "unknown",
@@ -3000,12 +3094,12 @@
         "sourceId": "official-site",
         "name": "ディレイラ・ブリュー・ワークスの公式サイト「Hazy IPA」",
         "url": "https://derailleurbrewworks.com/product_detail/hazyipa",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-derailleur-pilsner",
@@ -3015,6 +3109,7 @@
     "breweryId": "brewery-jp-derailleur",
     "styleId": "style-pilsner",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ドイツ製造)", "ホップ", "炭酸ガス"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "ドイツ風のピルスナー。余計なものを引いていく考え方で造り、草やハーブのような香りがさわやか。原料はドイツの麦芽とホップだけ。苦味の数値(IBU)は14と低い。",
     "availability": "unknown",
@@ -3023,12 +3118,12 @@
         "sourceId": "official-site",
         "name": "ディレイラ・ブリュー・ワークスの公式サイト「PRODUCT」",
         "url": "https://derailleurbrewworks.com/product/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-derailleur-mix-juiced-ipa",
@@ -3038,6 +3133,7 @@
     "breweryId": "brewery-jp-derailleur",
     "styleId": "style-india-pale-ale",
     "abv": { "value": 7, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ドイツ製造)", "バナナ濃縮果汁", "黄桃濃縮果汁", "乳糖", "ホップ", "炭酸ガス"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "大阪で親しまれている飲み物「ミックスジュース」を、ビールで表したIPA。バナナと黄桃の濃い果汁、乳糖を使う。苦味の数値(IBU)は18。",
     "availability": "unknown",
@@ -3046,12 +3142,12 @@
         "sourceId": "official-site",
         "name": "ディレイラ・ブリュー・ワークスの公式サイト「PRODUCT」",
         "url": "https://derailleurbrewworks.com/product/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-derailleur-wc-ipa",
@@ -3061,6 +3157,7 @@
     "breweryId": "brewery-jp-derailleur",
     "styleId": "style-west-coast-ipa",
     "abv": { "value": 7, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(カナダ製造、ドイツ製造)", "ブドウ糖", "ホップ", "炭酸ガス"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "南国の果物や柑橘のような香りの、ウエストコーストIPA。苦味ははっきりしていて、後味は切れがよい。苦味の数値(IBU)は60で、この醸造所の「ヘイジーIPA」の倍以上ある。",
     "availability": "unknown",
@@ -3069,12 +3166,12 @@
         "sourceId": "official-site",
         "name": "ディレイラ・ブリュー・ワークスの公式サイト「PRODUCT」",
         "url": "https://derailleurbrewworks.com/product/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-hopkotan-upopo",
@@ -3735,6 +3832,7 @@
     "breweryId": "brewery-jp-matsumoto",
     "styleId": "style-pale-ale",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "北アルプスのふもとの水で造る、この醸造所の1番目のビール。味のつり合いを取り、飲みあきないように仕上げている。",
     "availability": "unknown",
@@ -3743,12 +3841,12 @@
         "sourceId": "official-site",
         "name": "松本ブルワリーの公式サイト「Line up」",
         "url": "https://matsu-brew.com/line-up",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-matsumoto-session-ipa",
@@ -3758,6 +3856,7 @@
     "breweryId": "brewery-jp-matsumoto",
     "styleId": "style-session-ipa",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "アメリカのホップを何種類か使い、柑橘のさわやかな香りを出したIPA。味は切れがよい。",
     "availability": "unknown",
@@ -3766,12 +3865,12 @@
         "sourceId": "official-site",
         "name": "松本ブルワリーの公式サイト「Line up」",
         "url": "https://matsu-brew.com/line-up",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-matsumoto-awesome-pale-ale",
@@ -3781,6 +3880,7 @@
     "breweryId": "brewery-jp-matsumoto",
     "styleId": "style-pale-ale",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(イギリス製造、アメリカ製造)", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "「オーサム」は、アメリカの若者がうれしいときに口にする言葉。アメリカのホップを何種類か使っていて、果物のような香りがする。",
     "availability": "unknown",
@@ -3789,12 +3889,12 @@
         "sourceId": "official-site",
         "name": "松本ブルワリーの公式サイト「Line up」",
         "url": "https://matsu-brew.com/line-up",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-matsumoto-traditional-bitter",
@@ -3804,6 +3904,7 @@
     "breweryId": "brewery-jp-matsumoto",
     "styleId": "style-bitter",
     "abv": { "value": 4, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "イギリスで親しまれている「ビター」の型。麦芽をぜいたくに使い、麦の風味をゆっくり味わえるように造る。度数は4%と低め。",
     "availability": "unknown",
@@ -3812,12 +3913,12 @@
         "sourceId": "official-site",
         "name": "松本ブルワリーの公式サイト「Line up」",
         "url": "https://matsu-brew.com/line-up",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-matsumoto-castle-stout",
@@ -3827,6 +3928,7 @@
     "breweryId": "brewery-jp-matsumoto",
     "styleId": "style-stout",
     "abv": { "value": 6, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "黒い天守で知られる松本城を思い描いたスタウト。焙煎した大麦を使い、どっしりした味にしている。",
     "availability": "unknown",
@@ -3835,12 +3937,12 @@
         "sourceId": "official-site",
         "name": "松本ブルワリーの公式サイト「Line up」",
         "url": "https://matsu-brew.com/line-up",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-matsumoto-scotch-ale",
@@ -3850,6 +3952,7 @@
     "breweryId": "brewery-jp-matsumoto",
     "styleId": null,
     "abv": { "value": 6.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "ホップの苦味よりも麦芽のうまみを楽しむ、スコットランド風のエール。口に含むと、しっかりした飲みごたえがある。",
     "availability": "unknown",
@@ -3858,12 +3961,12 @@
         "sourceId": "official-site",
         "name": "松本ブルワリーの公式サイト「Line up」",
         "url": "https://matsu-brew.com/line-up",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-hopjapan-ipa",
@@ -4126,6 +4229,7 @@
     "breweryId": "brewery-jp-kizakura",
     "styleId": null,
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "ホップ", "米"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "犬の絵が目印のビール。アメリカ産のホップ「シトラ」をたっぷり使い、柑橘の香りと鋭い苦味を出している。原料に米も使う。肉料理に合うという。",
     "availability": "unknown",
@@ -4134,12 +4238,12 @@
         "sourceId": "official-site",
         "name": "黄桜のクラフトビールの公式サイト「LUCKY BREW」",
         "url": "https://kizakurabeer.com/lucky.html",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-kizakura-lucky-cat",
@@ -4149,6 +4253,7 @@
     "breweryId": "brewery-jp-kizakura",
     "styleId": null,
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "ホップ", "米", "ゆず", "山椒"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "猫の絵が目印のビール。ゆずの香りに、かくし味の山椒を合わせた軽い味わいで、魚料理と相性がよいという。",
     "availability": "unknown",
@@ -4157,12 +4262,12 @@
         "sourceId": "official-site",
         "name": "黄桜のクラフトビールの公式サイト「LUCKY BREW」",
         "url": "https://kizakurabeer.com/lucky.html",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-kizakura-lucky-chicken",
@@ -4172,6 +4277,7 @@
     "breweryId": "brewery-jp-kizakura",
     "styleId": null,
     "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "ホップ", "米"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "「ラッキーブリュー」の3種類のうち、いちばん度数が高い。ホップ「モザイク」の香りとしっかりした苦味に、カラメル麦芽のほのかな甘みが重なる。鶏肉の料理に向く。",
     "availability": "unknown",
@@ -4180,12 +4286,12 @@
         "sourceId": "official-site",
         "name": "黄桜のクラフトビールの公式サイト「LUCKY BREW」",
         "url": "https://kizakurabeer.com/lucky.html",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-kizakura-akuma-red-session-ipa",
@@ -4195,6 +4301,7 @@
     "breweryId": "brewery-jp-kizakura",
     "styleId": "style-session-ipa",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "ホップ", "米"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "悪魔の絵が目印の「悪魔のビール」の1作目。赤い色で、南国の果物のようなホップの香りと、しっかりした苦味がある。",
     "availability": "unknown",
@@ -4203,12 +4310,12 @@
         "sourceId": "official-site",
         "name": "黄桜のクラフトビールの公式サイト「Devil's Beer」",
         "url": "https://kizakurabeer.com/akuma.html",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-kizakura-akuma-american-black-ale",
@@ -4218,6 +4325,7 @@
     "breweryId": "brewery-jp-kizakura",
     "styleId": null,
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "「悪魔のビール」の2作目。麦芽の香ばしさがある黒いエールで、ホップの香りはさわやか。チョコレートと合わせることを勧めている。",
     "availability": "unknown",
@@ -4226,12 +4334,12 @@
         "sourceId": "official-site",
         "name": "黄桜のクラフトビールの公式サイト「Devil's Beer」",
         "url": "https://kizakurabeer.com/akuma.html",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-kizakura-akuma-white-ale",
@@ -4241,6 +4349,7 @@
     "breweryId": "brewery-jp-kizakura",
     "styleId": null,
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["大麦麦芽", "小麦麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "「悪魔のビール」の3作目。小麦麦芽を使い、果物のようなホップの香りと苦味を出している。カルパッチョに合うという。",
     "availability": "unknown",
@@ -4249,12 +4358,12 @@
         "sourceId": "official-site",
         "name": "黄桜のクラフトビールの公式サイト「Devil's Beer」",
         "url": "https://kizakurabeer.com/akuma.html",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-wcb-starwatcher",
@@ -4501,6 +4610,7 @@
     "breweryId": "brewery-jp-harvestmoon",
     "styleId": "style-pilsner",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(カナダ製造)", "糖類", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "新年を祝うビール。ラベルにその年の干支を描く。2026年の暮れに出たものは、アメリカ産のホップ「サブロ」を使い、苦味を抑えて軽く仕上げている。",
     "availability": "seasonal",
@@ -4509,12 +4619,12 @@
         "sourceId": "official-site",
         "name": "ハーヴェスト・ムーンの公式サイト「ニュース」",
         "url": "https://www.ikspiari.com/harvestmoon/news/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-harvestmoon-fuyumi",
@@ -4524,6 +4634,7 @@
     "breweryId": "brewery-jp-harvestmoon",
     "styleId": "style-fruit-beer",
     "abv": { "value": 4.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(イギリス製造、ドイツ製造)", "みかん果汁", "オレンジピール", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "温州みかんの果汁とオレンジの皮を使う、冬の小麦のエール。熟したみかんを頬ばったような香りがする。日本の酒税法では「発泡酒」になる。",
     "availability": "seasonal",
@@ -4532,12 +4643,12 @@
         "sourceId": "official-site",
         "name": "ハーヴェスト・ムーンの公式サイト「ニュース」",
         "url": "https://www.ikspiari.com/harvestmoon/news/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-harvestmoon-brut-barley-wine",
@@ -4547,6 +4658,7 @@
     "breweryId": "brewery-jp-harvestmoon",
     "styleId": "style-barley-wine",
     "abv": { "value": 11, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(イギリス製造)", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "「大麦のワイン」という名を持つ、強いビール。麦芽とホップをたくさん使い、長く寝かせてから、12月に出荷する。",
     "availability": "seasonal",
@@ -4555,12 +4667,12 @@
         "sourceId": "official-site",
         "name": "ハーヴェスト・ムーンの公式サイト「ニュース」",
         "url": "https://www.ikspiari.com/harvestmoon/news/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-harvestmoon-sumomo",
@@ -4570,6 +4682,7 @@
     "breweryId": "brewery-jp-harvestmoon",
     "styleId": "style-fruit-beer",
     "abv": { "value": 4.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(イギリス製造)", "すももピューレ", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "ペールエールをもとに、国産のすもものピューレを加えたビール。すっぱさはおだやか。2026年11月に、数を限って売り出された。",
     "availability": "seasonal",
@@ -4578,12 +4691,12 @@
         "sourceId": "official-site",
         "name": "ハーヴェスト・ムーンの公式サイト「ニュース」",
         "url": "https://www.ikspiari.com/harvestmoon/news/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-harvestmoon-yuzu-saison",
@@ -4593,6 +4706,7 @@
     "breweryId": "brewery-jp-harvestmoon",
     "styleId": "style-saison",
     "abv": { "value": 4.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(カナダ製造、ドイツ製造)", "ゆず果汁", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "ベルギーの「セゾン」の型に、ゆずの果汁を加えて発酵させたビール。辛口で、香辛料のような風味がある。夏の終わりに、数を限って売られる。",
     "availability": "seasonal",
@@ -4601,12 +4715,12 @@
         "sourceId": "official-site",
         "name": "ハーヴェスト・ムーンの公式サイト「ニュース」",
         "url": "https://www.ikspiari.com/harvestmoon/news/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-harvestmoon-beibaku-mariage",
@@ -4616,6 +4730,7 @@
     "breweryId": "brewery-jp-harvestmoon",
     "styleId": "style-rice-beer",
     "abv": { "value": 6, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(国内製造、ドイツ製造)", "米糠", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "全国の醸造所が「日本らしいビール」を造る共同の企画に合わせた、米のビール。福島県産の米「夢の香」の白い糠と、群馬県産の大麦、国産のホップを使う。2026年10月に、数を限って売り出された。",
     "availability": "seasonal",
@@ -4624,12 +4739,12 @@
         "sourceId": "official-site",
         "name": "ハーヴェスト・ムーンの公式サイト「ニュース」",
         "url": "https://www.ikspiari.com/harvestmoon/news/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-umenishiki-pilsner",
@@ -4639,6 +4754,7 @@
     "breweryId": "brewery-jp-umenishiki",
     "styleId": "style-pilsner",
     "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(カナダ製造、英国製造、ドイツ製造)", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "選んだホップで、心地よい香りを出したラガー。原料は麦芽とホップだけで、麦芽の割合は100%。",
     "availability": "unknown",
@@ -4647,12 +4763,12 @@
         "sourceId": "official-site",
         "name": "梅錦山川の公式サイト「ピルスナー」",
         "url": "https://www.umenishiki.com/lineup/387/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-umenishiki-bock",
@@ -4662,6 +4778,7 @@
     "breweryId": "brewery-jp-umenishiki",
     "styleId": "style-bock",
     "abv": { "value": 7, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(英国製造、カナダ製造、ドイツ製造)", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "焼き具合のちがう6種類の麦芽を使った黒いビール。味は力強く、度数は7%ある。",
     "availability": "unknown",
@@ -4670,12 +4787,12 @@
         "sourceId": "official-site",
         "name": "梅錦山川の公式サイト「ボック」",
         "url": "https://www.umenishiki.com/lineup/386/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-umenishiki-weizen",
@@ -4685,6 +4802,7 @@
     "breweryId": "brewery-jp-umenishiki",
     "styleId": "style-weissbier",
     "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ドイツ製造、カナダ製造、英国製造)", "小麦(愛媛県産)", "大麦(愛媛県産裸麦)", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "南ドイツに伝わる小麦のビール。愛媛県産の小麦を使い、まろやかさと酸味をほどよく合わせている。",
     "availability": "unknown",
@@ -4693,12 +4811,12 @@
         "sourceId": "official-site",
         "name": "梅錦山川の公式サイト「ヴァイツェン」",
         "url": "https://www.umenishiki.com/lineup/385/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-umenishiki-aromatic-ale",
@@ -4708,6 +4826,7 @@
     "breweryId": "brewery-jp-umenishiki",
     "styleId": null,
     "abv": { "value": 8.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(英国製造)", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "熟した果物のような甘い香りのエール。味は複雑で深く、度数は8.5%と高い。",
     "availability": "unknown",
@@ -4716,12 +4835,12 @@
         "sourceId": "official-site",
         "name": "梅錦山川の公式サイト「アロマティックエール」",
         "url": "https://www.umenishiki.com/lineup/384/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-umenishiki-blanche",
@@ -4731,6 +4850,7 @@
     "breweryId": "brewery-jp-umenishiki",
     "styleId": "style-witbier",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ドイツ製造、カナダ製造、英国製造)", "小麦(愛媛県産)", "大麦(愛媛県産裸麦)", "伊予柑ピール", "コリアンダー", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "ベルギーの白いビールを、この蔵なりに変えたもの。いよかんの皮とコリアンダーを使い、まろやかななかに、ほどよい苦味がある。",
     "availability": "unknown",
@@ -4739,12 +4859,12 @@
         "sourceId": "official-site",
         "name": "梅錦山川の公式サイト「ブロンシュ」",
         "url": "https://www.umenishiki.com/lineup/272/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-umenishiki-iyokan-weizen",
@@ -4754,6 +4874,7 @@
     "breweryId": "brewery-jp-umenishiki",
     "styleId": "style-weissbier",
     "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "小麦", "大麦", "伊予柑ピール", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "ヴァイツェンに、いよかんの皮の香りを合わせた季節限定のビール。ラベルには、愛媛県のキャラクター「みきゃん」が描かれている。",
     "availability": "seasonal",
@@ -4762,12 +4883,12 @@
         "sourceId": "official-site",
         "name": "梅錦山川の公式サイト「いよかんヴァイツェン」",
         "url": "https://www.umenishiki.com/lineup/560/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-umenishiki-lemon-wheat-lager",
@@ -4777,6 +4898,7 @@
     "breweryId": "brewery-jp-umenishiki",
     "styleId": null,
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "小麦", "大麦(裸麦)", "レモンピール", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "「青いレモンの島」と呼ばれる、愛媛県の岩城島のレモンの皮を使ったラガー。県産の小麦と裸麦が、口当たりをやわらかくしている。",
     "availability": "unknown",
@@ -4785,12 +4907,12 @@
         "sourceId": "official-site",
         "name": "梅錦山川の公式サイト「檸檬ウィートラガー」",
         "url": "https://www.umenishiki.com/lineup/268/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-umenishiki-sokujo",
@@ -4800,6 +4922,7 @@
     "breweryId": "brewery-jp-umenishiki",
     "styleId": "style-happoshu",
     "abv": { "value": 7, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(カナダ製造、英国製造、ドイツ製造)", "米麹(国内産)", "米(国内産)", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "日本酒の酒母の造り方を取り入れた発泡酒。麦芽に米麹と酒米を合わせていて、日本酒のような華やかな香りがする。2025年に仕込んだものは、タンクで1年寝かせた。",
     "availability": "unknown",
@@ -4808,12 +4931,12 @@
         "sourceId": "official-site",
         "name": "梅錦山川の公式サイト「速醸(SOKUJO)2025ver.タンク1年貯蔵」",
         "url": "https://www.umenishiki.com/lineup/266/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-yokohama-orange-pale-ale",
@@ -5973,6 +6096,7 @@
     "breweryId": "brewery-jp-derailleur",
     "styleId": "style-double-ipa",
     "abv": { "value": 8, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ドイツ製造)", "ブドウ糖", "ホップ", "炭酸ガス"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "千葉の「KAIGAN BREWERY」と一緒に造った、にごりのあるダブルIPA。口当たりがやわらかく果物のようだが、8%と強い。",
     "availability": "unknown",
@@ -5981,12 +6105,12 @@
         "sourceId": "official-site",
         "name": "ディレイラブリューワークスの公式サイト「PRODUCT」",
         "url": "https://derailleurbrewworks.com/product/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-derailleur-d2my-men",
@@ -5996,6 +6120,7 @@
     "breweryId": "brewery-jp-derailleur",
     "styleId": null,
     "abv": { "value": 6.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ドイツ製造)", "ホップ", "蜂蜜", "炭酸ガス"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "蜂蜜と7種類のホップを使ったIPA。透き通った蜂蜜の色をしている。",
     "availability": "unknown",
@@ -6004,12 +6129,12 @@
         "sourceId": "official-site",
         "name": "ディレイラブリューワークスの公式サイト「PRODUCT」",
         "url": "https://derailleurbrewworks.com/product/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-derailleur-bananafish",
@@ -6019,6 +6144,7 @@
     "breweryId": "brewery-jp-derailleur",
     "styleId": "style-weizenbock",
     "abv": { "value": 7.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ドイツ製造)", "バナナピューレ", "ホップ", "炭酸ガス"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "バナナのピューレを加えたヴァイツェンボック。小麦のビールらしくなめらかで、どっしりしている。",
     "availability": "unknown",
@@ -6027,12 +6153,12 @@
         "sourceId": "official-site",
         "name": "ディレイラブリューワークスの公式サイト「PRODUCT」",
         "url": "https://derailleurbrewworks.com/product/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-derailleur-set-in-motion",
@@ -6042,6 +6168,7 @@
     "breweryId": "brewery-jp-derailleur",
     "styleId": "style-sour-ipa",
     "abv": { "value": 6.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ドイツ製造)", "ブドウ糖", "ホップ", "クエン酸", "クミン", "メース", "カスリメティ", "炭酸ガス"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "函館の店「ホワイトシード」と一緒に造った、香辛料入りのすっぱいIPA。クミン、メース、カスリメティを使う。",
     "availability": "unknown",
@@ -6050,12 +6177,12 @@
         "sourceId": "official-site",
         "name": "ディレイラブリューワークスの公式サイト「PRODUCT」",
         "url": "https://derailleurbrewworks.com/product/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-derailleur-barazoku",
@@ -6065,6 +6192,7 @@
     "breweryId": "brewery-jp-derailleur",
     "styleId": null,
     "abv": { "value": 8.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ドイツ製造)", "ホップ", "サツマイモペースト", "ローズペタル", "炭酸ガス"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "薔薇の香りのもとになる成分を多く含むホップを使った、赤いIPA。ルビーのような色で、熟したベリーの香りがする。",
     "availability": "unknown",
@@ -6075,10 +6203,17 @@
         "url": "https://derailleurbrewworks.com/product/",
         "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ディレイラブリューワークス 商品一覧(2ページ目)",
+        "url": "https://derailleurbrewworks.com/product/page/2/",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-derailleur-umekita-good-things",
@@ -6088,6 +6223,7 @@
     "breweryId": "brewery-jp-derailleur",
     "styleId": null,
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ドイツ製造)", "ホップ", "炭酸ガス"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "西海岸の型のピルスナー。ホップがさわやかに香り、あと味は辛口で切れがよい。",
     "availability": "unknown",
@@ -6098,10 +6234,17 @@
         "url": "https://derailleurbrewworks.com/product/",
         "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ディレイラブリューワークス 商品一覧(2ページ目)",
+        "url": "https://derailleurbrewworks.com/product/page/2/",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-derailleur-sui",
@@ -6111,6 +6254,7 @@
     "breweryId": "brewery-jp-derailleur",
     "styleId": "style-helles",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ドイツ製造)", "ホップ", "炭酸ガス"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "ドイツの「ヘレス」の型のラガー。麦の香ばしさがあり、すっきりしている。",
     "availability": "unknown",
@@ -6121,10 +6265,17 @@
         "url": "https://derailleurbrewworks.com/product/page/2/",
         "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ディレイラブリューワークス 商品一覧(3ページ目)",
+        "url": "https://derailleurbrewworks.com/product/page/3/",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-derailleur-sibyajihen",
@@ -6134,6 +6285,7 @@
     "breweryId": "brewery-jp-derailleur",
     "styleId": "style-smoked-beer",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ドイツ製造)", "ホップ", "ヒノキチップ", "ピンクペッパーコーン", "炭酸ガス"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "東京の渋谷の直営店の3周年を祝う、煙の香りのラガー。ヒノキとピンクペッパーを使う。",
     "availability": "unknown",
@@ -6144,10 +6296,17 @@
         "url": "https://derailleurbrewworks.com/product/page/2/",
         "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ディレイラブリューワークス 商品一覧(3ページ目)",
+        "url": "https://derailleurbrewworks.com/product/page/3/",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-derailleur-kabocha-yn-2",
@@ -6157,6 +6316,7 @@
     "breweryId": "brewery-jp-derailleur",
     "styleId": "style-pumpkin-ale",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(アメリカ製造)", "パンプキンペースト", "金柑ペースト", "ホップ", "クミン", "カルダモン", "スターアニス", "炭酸ガス"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "かぼちゃと香辛料を使ったセゾン。運気も一緒に飲み込もう、と呼びかけている。",
     "availability": "unknown",
@@ -6167,10 +6327,17 @@
         "url": "https://derailleurbrewworks.com/product/page/2/",
         "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ディレイラブリューワークス 商品一覧(3ページ目)",
+        "url": "https://derailleurbrewworks.com/product/page/3/",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-derailleur-anonymous-brewholic-4",
@@ -6180,6 +6347,7 @@
     "breweryId": "brewery-jp-derailleur",
     "styleId": null,
     "abv": { "value": 7, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(イギリス製造)", "米", "麹", "ホップ", "炭酸ガス"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "米と米麹を使い、日本酒らしさを出したIPA。力強くふくよかだが、飲みやすい。",
     "availability": "unknown",
@@ -6190,10 +6358,17 @@
         "url": "https://derailleurbrewworks.com/product/page/2/",
         "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ディレイラブリューワークス 商品一覧(3ページ目)",
+        "url": "https://derailleurbrewworks.com/product/page/3/",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-derailleur-boy-nakamura",
@@ -6226,6 +6401,7 @@
     "breweryId": "brewery-jp-derailleur",
     "styleId": null,
     "abv": { "value": 8, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ドイツ製造)", "ゴーヤ", "ホップ", "炭酸ガス"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "ゴーヤの苦味を重ねた、とても苦いIPA。苦味の数値(IBU)は100を超える。",
     "availability": "unknown",
@@ -6236,10 +6412,17 @@
         "url": "https://derailleurbrewworks.com/product/page/3/",
         "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ディレイラブリューワークス 商品一覧(4ページ目)",
+        "url": "https://derailleurbrewworks.com/product/page/4/",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-derailleur-new-world-order",
@@ -6249,6 +6432,7 @@
     "breweryId": "brewery-jp-derailleur",
     "styleId": "style-witbier",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ドイツ製造)", "ブラッドオレンジ果汁", "ホップ", "コリアンダーシード", "スイートオレンジピール", "炭酸ガス"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "ブラッドオレンジの果汁と、煙でいぶした麦芽を使った白いビール。カクテルのような味わい。",
     "availability": "unknown",
@@ -6259,10 +6443,17 @@
         "url": "https://derailleurbrewworks.com/product/page/3/",
         "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ディレイラブリューワークス 商品一覧(4ページ目)",
+        "url": "https://derailleurbrewworks.com/product/page/4/",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-matsumoto-kogei-no-gogatsu-neipa",
@@ -6272,6 +6463,7 @@
     "breweryId": "brewery-jp-matsumoto",
     "styleId": "style-new-england-ipa",
     "abv": { "value": 6, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(カナダ製造、ドイツ製造)", "オーツ麦", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "松本の催し「工芸の五月」と組み、毎年この時期にだけ出すビールの2024年版。柑橘や南国の果物のような香りで、口当たりはやわらかく、あと味はすっきりしている。",
     "availability": "seasonal",
@@ -6280,12 +6472,12 @@
         "sourceId": "official-site",
         "name": "松本ブルワリーの公式サイト「Line up」",
         "url": "https://matsu-brew.com/line-up",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-asahi-gold",
@@ -6295,6 +6487,7 @@
     "breweryId": "brewery-jp-asahi",
     "styleId": null,
     "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["麦芽(100%)", "ホップ"], "basis": "partial", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "2026年4月に始まった、麦芽だけを使うビール。会社のそれまでの商品より麦芽を約1.5倍に増やし、酵母はスーパードライと同じものを使う。麦の味の濃さと、後味の軽さの両立をねらっている。",
     "availability": "unknown",
@@ -6303,7 +6496,7 @@
         "sourceId": "press-release",
         "name": "アサヒビールの発表「『アサヒ ゴールド』4月14日発売」(2026年4月)",
         "url": "https://prtimes.jp/main/html/rd/p/000001460.000016166.html",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -6546,6 +6739,7 @@
     "breweryId": "brewery-jp-kirin",
     "styleId": null,
     "abv": null,
+    "ingredients": { "itemsJa": ["麦芽(100%)", "ホップ"], "basis": "partial", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "1986年に、東京に開いたビアハウス「ハートランド」の店のビールとして生まれた。麦芽だけを使う。模様を浮き彫りにした緑のびんが目印で、紙のラベルは首のまわりにしかない。びんは2022年に、ガラスびんの賞で特別賞を受けた。度数は、公式の発表で見つからないため「不明」にしている。",
     "availability": "unknown",
@@ -6561,7 +6755,7 @@
         "sourceId": "press-release",
         "name": "キリンビールの発表「「第18回ガラスびんアワード2022」特別賞」(2022年)",
         "url": "https://prtimes.jp/main/html/rd/p/000000347.000073077.html",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "descriptionJa"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -6898,6 +7092,7 @@
     "breweryId": "brewery-jp-sapporo",
     "styleId": null,
     "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["麦芽(外国製造又は国内製造(5%未満))", "ホップ"], "basis": "label", "asOf": "2020-03", "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "1984年にサッポロが作り出したホップ「ソラチエース」だけを使うビール。ヒノキやレモングラスにたとえられる香りがある。2019年4月から1年を通して売られている。ホップの多くはアメリカ産で、北海道の上富良野や東北のものを少しずつ増やしている。",
     "availability": "year_round",
@@ -6907,6 +7102,13 @@
         "name": "サッポロビールの発表「「サッポロ SORACHI 1984」リニューアル発売」(2026年1月)",
         "url": "https://prtimes.jp/main/html/rd/p/000003097.000012361.html",
         "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "press-release",
+        "name": "サッポロビールの発表「サッポロ SORACHI 1984」のリニューアル(2020年)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001455.000012361.html",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -6951,6 +7153,7 @@
     "breweryId": "brewery-jp-sapporo",
     "styleId": null,
     "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["麦芽(100%)", "ホップ"], "basis": "partial", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "東京・恵比寿の醸造所「YEBISU BREWERY TOKYO」の看板ビール。はじめはその場でしか飲めなかったが、2026年4月から、持ち帰り用の瓶が1年を通して売られている。",
     "availability": "year_round",
@@ -6959,7 +7162,7 @@
         "sourceId": "press-release",
         "name": "サッポロビールの発表「フラッグシップビール「ヱビス∞(インフィニティ)」瓶 4月4日から通年発売開始」(2026年4月)",
         "url": "https://prtimes.jp/main/html/rd/p/000003161.000012361.html",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "availability", "ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -6974,6 +7177,7 @@
     "breweryId": "brewery-jp-sapporo",
     "styleId": null,
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["麦芽(外国製造又は国内製造(5%未満))", "ホップ"], "basis": "label", "asOf": "2020-07", "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "琥珀色のヱビス。ふだんは飲食店の樽生で出され、2023年の冬には、家で飲める缶が数を限って売られた。度数はその缶の値。",
     "availability": "unknown",
@@ -6983,6 +7187,13 @@
         "name": "サッポロビールの発表「「琥珀ヱビス プレミアムアンバー」数量限定発売」(2023年11月)",
         "url": "https://prtimes.jp/main/html/rd/p/000002347.000012361.html",
         "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "press-release",
+        "name": "サッポロビールの発表「琥珀ヱビス プレミアムアンバー」(2020年)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001527.000012361.html",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -6997,6 +7208,7 @@
     "breweryId": "brewery-jp-sapporo",
     "styleId": null,
     "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["麦芽(外国製造又は国内製造(5%未満))", "ホップ", "米", "コーン", "スターチ"], "basis": "label", "asOf": "2020-09", "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "1988年から毎年の冬に出ている、季節限定ビールの草分け。小麦の麦芽を一部に使って口当たりをなめらかにし、チェコのザーツ産のホップで香りを付けている。度数は2025年の値。",
     "availability": "seasonal",
@@ -7006,6 +7218,13 @@
         "name": "サッポロビールの発表「「サッポロ 冬物語」10月21日数量限定発売」(2025年10月)",
         "url": "https://prtimes.jp/main/html/rd/p/000002971.000012361.html",
         "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "press-release",
+        "name": "サッポロビールの発表「サッポロ 冬物語」(2020年)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001577.000012361.html",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -7066,6 +7285,7 @@
     "breweryId": "brewery-jp-sapporo",
     "styleId": "style-daisan-no-beer",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["ホップ", "糖類(国内製造)", "エンドウたんぱく", "カラメル色素"], "basis": "label", "asOf": "2019-03", "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "麦芽を使わず、エンドウ豆のたんぱくとホップ、糖類で造る、ビールに似た酒。2019年5月に、缶の大きさが330mlと470mlに変わった。度数はそのときの値で、今も売られているかは確かめていない。",
     "availability": "unknown",
@@ -7074,7 +7294,7 @@
         "sourceId": "press-release",
         "name": "サッポロビールの発表「「サッポロ ドラフトワン」リニューアル発売」(2019年)",
         "url": "https://prtimes.jp/main/html/rd/p/000001114.000012361.html",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -7089,6 +7309,7 @@
     "breweryId": "brewery-jp-sapporo",
     "styleId": "style-happoshu",
     "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["麦芽", "ホップ", "大麦", "糖類"], "basis": "label", "asOf": "2015-02", "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "北海道産の大麦の麦芽と、富良野産のホップを使う発泡酒。2015年の春に作り方を見直した。度数はそのときの値で、今は違うかもしれない。",
     "availability": "unknown",
@@ -7097,7 +7318,7 @@
         "sourceId": "press-release",
         "name": "サッポロビールの発表「「サッポロ 北海道生搾り」リニューアル発売」(2015年)",
         "url": "https://prtimes.jp/main/html/rd/p/000000033.000012361.html",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -7112,6 +7333,7 @@
     "breweryId": "brewery-jp-sapporo",
     "styleId": "style-daisan-no-beer",
     "abv": null,
+    "ingredients": { "itemsJa": ["発泡酒(国内製造)(麦芽(大麦麦芽、小麦麦芽)、ホップ、大麦、コリアンダーシード、オレンジピール)", "スピリッツ(大麦)"], "basis": "label", "asOf": "2019-06", "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "ベルギーの白ビールを手本にした「新ジャンル」。2014年に発売された。小麦の麦芽と、コリアンダーの種、オレンジの皮を使う。度数は、発表の本文で見つからないため「不明」にしている。",
     "availability": "unknown",
@@ -7121,6 +7343,13 @@
         "name": "サッポロビールの発表「「サッポロ ホワイトベルグ」「ダイヤモンド テイスト アワード」受賞!」(2020年7月)",
         "url": "https://prtimes.jp/main/html/rd/p/000001545.000012361.html",
         "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "サッポロビールの発表「サッポロ ホワイトベルグ」(2019年)",
+        "url": "https://www.sapporobreweries.com/newsroom/release/detail/20190612000001.html",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -7257,6 +7486,7 @@
     "breweryId": "brewery-jp-orion",
     "styleId": null,
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["麦芽(外国製造)", "ホップ", "米", "スターチ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "軽い飲み口と、のどごしのよさをねらった銘柄。2026年10月の酒税の見直しに合わせて、ビールに変わった。",
     "availability": "unknown",
@@ -7265,7 +7495,7 @@
         "sourceId": "press-release",
         "name": "オリオンビールの発表「「サザンスター」「麦職人」がビールになって新登場!」(2026年)",
         "url": "https://prtimes.jp/main/html/rd/p/000000304.000044607.html",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -7280,6 +7510,7 @@
     "breweryId": "brewery-jp-orion",
     "styleId": null,
     "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["麦芽(外国製造)", "ホップ", "大麦", "米", "スターチ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "20年ほど続く、飲みごたえと切れを大切にした銘柄。2026年10月の酒税の見直しに合わせて、ビールに変わった。",
     "availability": "unknown",
@@ -7288,7 +7519,7 @@
         "sourceId": "press-release",
         "name": "オリオンビールの発表「「サザンスター」「麦職人」がビールになって新登場!」(2026年)",
         "url": "https://prtimes.jp/main/html/rd/p/000000304.000044607.html",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -7303,6 +7534,7 @@
     "breweryId": "brewery-jp-orion",
     "styleId": "style-pilsner",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["麦芽(外国製造)", "ホップ", "大麦"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "「75BEER」はオリオンのクラフトビールの銘柄で、2019年12月に生まれた。「ナゴビール」と読む。ピルスナーは2026年7月に作り直され、名護湾に沈む夕日になぞらえた琥珀色をしている。沖縄県と奄美群島、公式の通販で売られる。",
     "availability": "unknown",
@@ -7311,7 +7543,7 @@
         "sourceId": "press-release",
         "name": "オリオンビールの発表「「オリオン 75BEER ピルスナー」新発売」(2026年7月)",
         "url": "https://prtimes.jp/main/html/rd/p/000000278.000044607.html",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-27"
       },
       {
@@ -7333,6 +7565,7 @@
     "breweryId": "brewery-jp-orion",
     "styleId": "style-witbier",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["麦芽(外国製造)(大麦麦芽、小麦麦芽)", "ホップ", "小麦", "オレンジピール", "コリアンダーシード"], "basis": "label", "asOf": "2025-03", "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "「75BEER」はオリオンのクラフトビールの銘柄で、2019年12月に生まれた。「ナゴビール」と読む。これは2025年4月に出た白ビールで、小麦のほか、オレンジの皮とコリアンダーを使う。ホップの一部は、沖縄で育てたもの。",
     "availability": "unknown",
@@ -7341,7 +7574,7 @@
         "sourceId": "press-release",
         "name": "オリオンビールの発表「オリオンのクラフトビール「75BEER」リニューアル」(2025年4月)",
         "url": "https://prtimes.jp/main/html/rd/p/000000201.000044607.html",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -7356,6 +7589,7 @@
     "breweryId": "brewery-jp-orion",
     "styleId": "style-pale-ale",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["麦芽(外国製造)(大麦麦芽、小麦麦芽)", "ホップ", "小麦", "大麦", "オレンジピール", "コリアンダーシード"], "basis": "label", "asOf": "2025-04", "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "「75BEER」はオリオンのクラフトビールの銘柄で、2019年12月に生まれた。「ナゴビール」と読む。これは2025年5月に出たペールエールで、沖縄で育てた大麦を使う。",
     "availability": "unknown",
@@ -7364,7 +7598,7 @@
         "sourceId": "press-release",
         "name": "オリオンビールの発表「「75BEER」「島色ペールエール」を新発売」(2025年5月)",
         "url": "https://prtimes.jp/main/html/rd/p/000000206.000044607.html",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -7379,6 +7613,7 @@
     "breweryId": "brewery-jp-orion",
     "styleId": "style-india-pale-ale",
     "abv": { "value": 6, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["麦芽(外国製造)", "ホップ", "パイナップル果汁"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "「75BEER」はオリオンのクラフトビールの銘柄で、2019年12月に生まれた。「ナゴビール」と読む。これは2026年4月に出たIPAで、石垣島のパイナップルの果汁と、ベルギーのセゾンの酵母を使う。",
     "availability": "unknown",
@@ -7387,7 +7622,7 @@
         "sourceId": "press-release",
         "name": "オリオンビールの発表「「75BEER」「島旅トロピカルIPA」を発売」(2026年3月)",
         "url": "https://prtimes.jp/main/html/rd/p/000000260.000044607.html",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -7402,6 +7637,7 @@
     "breweryId": "brewery-jp-orion",
     "styleId": "style-daisan-no-beer",
     "abv": { "value": 4, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["発泡酒(国内製造)(麦芽、ホップ、小麦、大麦、糖類、食物繊維、酵母エキス、大豆ペプチド)", "スピリッツ(大麦)", "カラメル色素", "甘味料(アセスルファムK)"], "basis": "label", "asOf": "2023-04", "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "2009年に発売された、糖質ゼロの「新ジャンル」。2023年4月の製造分から、麦芽を3倍に増やした。度数はそのときの値。",
     "availability": "unknown",
@@ -7410,7 +7646,7 @@
         "sourceId": "press-release",
         "name": "オリオンビールの発表「糖質ゼロの「オリオン ゼロライフ」がリニューアル!」(2023年)",
         "url": "https://prtimes.jp/main/html/rd/p/000000126.000044607.html",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -7425,6 +7661,7 @@
     "breweryId": "brewery-jp-orion",
     "styleId": null,
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["麦芽(外国製造)", "ホップ", "大麦", "乾燥桜花"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "沖縄県産の「寒緋桜」を使う、冬の季節限定ビール。沖縄は桜が日本でいちばん早く咲くことから、この名が付いた。2026年は11月10日に発売された。",
     "availability": "seasonal",
@@ -7433,7 +7670,7 @@
         "sourceId": "press-release",
         "name": "オリオンビールの発表「季節限定ビール「オリオン いちばん桜」11月10日発売」(2026年11月)",
         "url": "https://prtimes.jp/main/html/rd/p/000000307.000044607.html",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "availability", "ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -7448,6 +7685,7 @@
     "breweryId": "brewery-jp-yoho",
     "styleId": null,
     "abv": { "value": 6, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["麦芽(外国製造又は国内製造(5%未満))", "ホップ", "糖類"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "ベルギーのゴールデンエールをもとに、今風に組み立て直したビール。白ワイン用のぶどう「シャルドネ」を思わせる香りがある。全国のスーパーなどで買える。",
     "availability": "unknown",
@@ -7456,7 +7694,7 @@
         "sourceId": "official-site",
         "name": "ヤッホーブルーイングの公式サイト「裏通りのドンダバダ」",
         "url": "https://yohobrewing.com/products/dondabada",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -7471,6 +7709,7 @@
     "breweryId": "brewery-jp-yoho",
     "styleId": "style-new-england-ipa",
     "abv": { "value": 6, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["大麦麦芽(外国製造又は国内製造(5%未満))", "小麦麦芽", "ホップ", "オーツ麦", "糖類"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "にごりのあるヘイジーIPA。小麦の麦芽とオーツ麦も使い、口当たりがなめらか。全国のセブン-イレブンだけで売られている。商品のページでは「有頂点」とも書かれている。",
     "availability": "unknown",
@@ -7479,7 +7718,7 @@
         "sourceId": "official-site",
         "name": "ヤッホーブルーイングの公式サイト「有頂天エイリアンズ」",
         "url": "https://yohobrewing.com/products/uchotenaliens",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -7494,6 +7733,7 @@
     "breweryId": "brewery-jp-yoho",
     "styleId": "style-blonde-ale",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["麦芽(外国製造又は国内製造(5%未満))", "ホップ", "小麦"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "軽井沢のまわりを中心に、長野県だけで売られているブロンドエール。高原の気候に合わせて、飲みやすさと香りのつり合いを取っている。",
     "availability": "unknown",
@@ -7502,7 +7742,7 @@
         "sourceId": "official-site",
         "name": "ヤッホーブルーイングの公式サイト「軽井沢高原ビール ワイルドフォレスト」",
         "url": "https://yohobrewing.com/products/wildforest",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -7517,6 +7757,7 @@
     "breweryId": "brewery-jp-yoho",
     "styleId": null,
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["有機麦芽(外国製造)", "有機ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "認証を受けた有機の麦芽とホップだけを使うビール。長野県だけで売られている。",
     "availability": "unknown",
@@ -7525,7 +7766,7 @@
         "sourceId": "official-site",
         "name": "ヤッホーブルーイングの公式サイト「軽井沢高原ビール オーガニック」",
         "url": "https://yohobrewing.com/products/karuizawa_organic",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -7540,6 +7781,7 @@
     "breweryId": "brewery-jp-yoho",
     "styleId": "style-american-pale-ale",
     "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["麦芽(外国製造又は国内製造(5%未満))", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "軽井沢のまわりだけで売られている「クラフトザウルス」シリーズの看板。ホップの香りを前に出したペールエール。",
     "availability": "unknown",
@@ -7548,7 +7790,7 @@
         "sourceId": "official-site",
         "name": "ヤッホーブルーイングの公式サイト「軽井沢ビール クラフトザウルス ペールエール」",
         "url": "https://yohobrewing.com/products/craftsaurus_paleale",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -7563,6 +7805,7 @@
     "breweryId": "brewery-jp-yoho",
     "styleId": "style-black-ipa",
     "abv": { "value": 6.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["大麦麦芽(外国製造又は国内製造(5%未満))", "小麦麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "殻を取り除いた焙煎麦芽で色を付け、焦げた香りをおさえてホップの香りを立てた黒いIPA。軽井沢のまわりで、季節を限って売られる。",
     "availability": "seasonal",
@@ -7571,7 +7814,7 @@
         "sourceId": "official-site",
         "name": "ヤッホーブルーイングの公式サイト「軽井沢ビール クラフトザウルス ブラックIPA」",
         "url": "https://yohobrewing.com/products/craftsaurus_blackipa",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -7586,6 +7829,7 @@
     "breweryId": "brewery-jp-yoho",
     "styleId": "style-brut-ipa",
     "abv": { "value": 7, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["麦芽(外国製造又は国内製造(5%未満))", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "酵素で糖をほとんどなくし、辛口に仕上げたIPA。軽井沢のまわりで、季節を限って売られる。",
     "availability": "seasonal",
@@ -7594,7 +7838,7 @@
         "sourceId": "official-site",
         "name": "ヤッホーブルーイングの公式サイト「軽井沢ビール クラフトザウルス ブリュットIPA」",
         "url": "https://yohobrewing.com/products/craftsaurus_brutipa",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -7609,6 +7853,7 @@
     "breweryId": "brewery-jp-yoho",
     "styleId": null,
     "abv": { "value": 4.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["大麦麦芽(外国製造又は国内製造(5%未満))", "小麦麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "長野と山梨で生まれた「信州早生」と「かいこがね」を含む、6種類のホップを使うエール。両県のコンビニやスーパーなどで売られている。",
     "availability": "unknown",
@@ -7617,7 +7862,7 @@
         "sourceId": "official-site",
         "name": "ヤッホーブルーイングの公式サイト「山の上ニューイ」",
         "url": "https://yohobrewing.com/products/newee",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -7632,6 +7877,7 @@
     "breweryId": "brewery-jp-yoho",
     "styleId": "style-session-ipa",
     "abv": { "value": 4.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["麦芽(外国製造又は国内製造(5%未満))", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "北海道の野球場「エスコンフィールドHOKKAIDO」の中にある醸造所の、看板ビールを缶にしたもの。北海道で季節を限って売られる。",
     "availability": "seasonal",
@@ -7640,7 +7886,7 @@
         "sourceId": "official-site",
         "name": "ヤッホーブルーイングの公式サイト「そらとしば Play Ball! Ale」",
         "url": "https://yohobrewing.com/products/soratoshiba_playballale",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],

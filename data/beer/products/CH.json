@@ -145,6 +145,7 @@
     "breweryId": "brewery-ch-burgdorfer",
     "styleId": "style-pale-lager",
     "abv": { "value": 4.9, "market": "CH", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "酵母"], "basis": "label", "asOf": null, "market": "CH", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "4種類の麦芽を合わせた、醸造所の定番。苦味はおだやかで、後に残らない。",
     "availability": "unknown",
@@ -153,12 +154,12 @@
         "sourceId": "official-site",
         "name": "ブルクドルファー醸造所の公式サイト「Das Helle」",
         "url": "https://burgdorferbier.ch/beer-type/das-helle-2/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-ch-burgdorfer-aemme",
@@ -168,6 +169,7 @@
     "breweryId": "brewery-ch-burgdorfer",
     "styleId": null,
     "abv": { "value": 5.4, "market": "CH", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "酵母"], "basis": "label", "asOf": null, "market": "CH", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "町を流れるエメ川の名を付けた、濃い琥珀色のビール。素朴で力強いが、苦味は控えめで、口当たりはやわらかい。",
     "availability": "year_round",
@@ -176,12 +178,12 @@
         "sourceId": "official-site",
         "name": "ブルクドルファー醸造所の公式サイト「Das Aemme」",
         "url": "https://burgdorferbier.ch/beer-type/das-aemme/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-ch-burgdorfer-weizen",
@@ -191,6 +193,7 @@
     "breweryId": "brewery-ch-burgdorfer",
     "styleId": "style-weissbier",
     "abv": { "value": 5.4, "market": "CH", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "小麦麦芽", "大麦麦芽", "ホップ", "酵母"], "basis": "label", "asOf": null, "market": "CH", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "金色の小麦のビール。炭酸はやや強めで、果物のような香りがあり、暑い日によく合う。",
     "availability": "unknown",
@@ -199,12 +202,12 @@
         "sourceId": "official-site",
         "name": "ブルクドルファー醸造所の公式サイト「Das Weizen」",
         "url": "https://burgdorferbier.ch/beer-type/weizen/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-ch-burgdorfer-weizen-ipa",
@@ -214,6 +217,7 @@
     "breweryId": "brewery-ch-burgdorfer",
     "styleId": null,
     "abv": { "value": 7.2, "market": "CH", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "小麦麦芽", "大麦麦芽", "ホップ", "酵母"], "basis": "label", "asOf": null, "market": "CH", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "小麦のビールのなめらかさと、IPAの強い苦味を合わせた、度数の高いビール。バナナとホップの香りがする。",
     "availability": "unknown",
@@ -222,12 +226,12 @@
         "sourceId": "official-site",
         "name": "ブルクドルファー醸造所の公式サイト「Das Weizen IPA」",
         "url": "https://burgdorferbier.ch/beer-type/das-weizen-ipa/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-ch-burgdorfer-festbier",
@@ -237,6 +241,7 @@
     "breweryId": "brewery-ch-burgdorfer",
     "styleId": "style-festbier",
     "abv": { "value": 5.8, "market": "CH", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "酵母"], "basis": "label", "asOf": null, "market": "CH", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "秋と冬に出す、銅色のビール。焼きたてのパンやカラメルのような香りがし、煮込みなど寒い季節の料理に合う。",
     "availability": "seasonal",
@@ -245,12 +250,12 @@
         "sourceId": "official-site",
         "name": "ブルクドルファー醸造所の公式サイト「Das Festbier」",
         "url": "https://burgdorferbier.ch/beer-type/das-festbier/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-ch-burgdorfer-duschbier",
@@ -260,6 +265,7 @@
     "breweryId": "brewery-ch-burgdorfer",
     "styleId": "style-pilsner",
     "abv": { "value": 4.8, "market": "CH", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "酵母"], "basis": "label", "asOf": null, "market": "CH", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "名前は「シャワーのビール」。試合や練習のあと、シャワーを浴びながら飲む1本を思い描いて造ったピルスナー。",
     "availability": "unknown",
@@ -268,12 +274,12 @@
         "sourceId": "official-site",
         "name": "ブルクドルファー醸造所の公式サイト「Das Duschbier」",
         "url": "https://burgdorferbier.ch/beer-type/das-duschbier/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-ch-docteur-gabs-houleuse",
@@ -421,6 +427,7 @@
     "breweryId": "brewery-ch-unser-bier",
     "styleId": "style-stout",
     "abv": { "value": 5.4, "market": "CH", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽(ドイツ産)", "大麦フレーク、オート麦フレーク(ドイツ産)", "ホップ(イギリス産)", "酵母"], "basis": "label", "asOf": null, "market": "CH", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "リースタールの小さな醸造所で、一度だけ仕込んだ黒いビール。コーヒーや黒いチョコレートのような香ばしさがあり、口当たりはクリームのようにやわらかい。イギリスのホップを使う。",
     "availability": "unknown",
@@ -429,12 +436,12 @@
         "sourceId": "official-site",
         "name": "ウンザー・ビアの公式サイト「Unser Bier Stout」",
         "url": "https://www.unserbier.ch/product-page/unser-bier-stout-schweizer-craft-bier-i-33-cl",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-ch-unser-bier-ipa",
@@ -444,6 +451,7 @@
     "breweryId": "brewery-ch-unser-bier",
     "styleId": "style-india-pale-ale",
     "abv": { "value": 6.2, "market": "CH", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽、小麦麦芽(ドイツ産)", "ホップ(アメリカ産)", "酵母"], "basis": "label", "asOf": null, "market": "CH", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "アメリカのホップを4種類使い、熱帯の果物や柑橘の香りと、きりっとした苦味を出したIPA。あと味は辛口。",
     "availability": "unknown",
@@ -452,12 +460,12 @@
         "sourceId": "official-site",
         "name": "ウンザー・ビアの公式サイト「Unser Bier India Pale Ale」",
         "url": "https://www.unserbier.ch/product-page/unser-bier-india-pale-ale-schweizer-craft-bier-i-33-cl",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-ch-unser-bier-pale-ale",
@@ -467,6 +475,7 @@
     "breweryId": "brewery-ch-unser-bier",
     "styleId": "style-american-pale-ale",
     "abv": { "value": 5.5, "market": "CH", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽(ドイツ産)", "ホップ(スイス産)", "酵母"], "basis": "label", "asOf": null, "market": "CH", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "アメリカの型のペールエールを、バーゼル流に造ったもの。一度だけの仕込み。果物のような香りがあり、苦味はほどよい。",
     "availability": "unknown",
@@ -475,11 +484,11 @@
         "sourceId": "official-site",
         "name": "ウンザー・ビアの公式サイト「Unser Pale Ale」",
         "url": "https://www.unserbier.ch/product-page/unser-pale-ale-schweizer-craft-bier-i-33-cl",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   }
 ]

@@ -62,6 +62,7 @@ const SCHEMA = {
     breweryId: ref('brewery', { must }),
     styleId: ref('style'),
     abv: ['abvPoint', { lo: 0, hi: 70 }],
+    ingredients: ['ingredients', {}], // わかるときだけ書く(OPTIONAL)
     flavor: ['flavor', { keys: ['bitter', 'sweet', 'sour', 'body', 'aroma'] }],
     descriptionJa: ['text', {}],
     availability: oneOf(['year_round', 'seasonal', 'discontinued', 'unknown'], { must }),
@@ -133,6 +134,7 @@ const CATEGORIES = {
   'coffee.products': { type: 'coffee', has: () => true, byCountry: true },
 };
 const NO_EVIDENCE_NEEDED = new Set(['id', 'kind', 'aliases', 'sources', 'confidence', 'updatedAt']);
+const OPTIONAL = ['ingredients']; // 不明なら、項目ごと書かなくてよい
 const LIST_TYPES = new Set(['texts', 'countries', 'refs', 'harvest', 'roast']);
 const LEVELS = ['original', 'secondary', 'wikidata', 'check_only'];
 const STATUS = { verified: '登録済み', needs_check: '要確認', unconfirmed: '未確認' };
@@ -237,6 +239,16 @@ function checkValue(w, key, v, [type, o], links) {
       if (v.market !== null && !isCountry(v.market)) bad('の market が国コードではない');
       if (!isDate(v.checkedAt) || v.checkedAt > TODAY) bad('の確認日がおかしい');
       break;
+    case 'ingredients': // basis は、label が表示の全文、partial が造り手の発表にある主な原料だけ。asOf は古い発表から取ったときの年月
+      if (!isObj(v)) return bad('は { "itemsJa": […], "basis": …, "asOf": …, "market": …, "checkedAt": … } の形にする');
+      checkKeys(`${w}「${key}」`, v, ['itemsJa', 'basis', 'asOf', 'market', 'checkedAt']);
+      if (!Array.isArray(v.itemsJa) || v.itemsJa.length === 0 || !v.itemsJa.every((x) => isText(x) && x === x.trim())) bad('の itemsJa は、空でない文字の一覧にする');
+      else if (new Set(v.itemsJa).size !== v.itemsJa.length) bad('に同じ原材料が2回ある');
+      if (!['label', 'partial'].includes(v.basis)) bad('の basis は label か partial にする');
+      if (v.asOf !== null && !(/^\d{4}-(0[1-9]|1[0-2])$/.test(v.asOf) && v.asOf <= TODAY.slice(0, 7))) bad('の asOf は年月(YYYY-MM)か null にする');
+      if (!isCountry(v.market)) bad('の market が国コードではない');
+      if (!isDate(v.checkedAt) || v.checkedAt > TODAY) bad('の確認日がおかしい');
+      break;
     case 'flavor':
       if (!isObj(v)) return bad('の形が違う');
       checkKeys(`${w}「${key}」`, v, o.keys);
@@ -310,7 +322,7 @@ for (const file of allFiles) {
   list.forEach((item, i) => {
     const w = `${file} ${item?.id ?? `${i + 1}番目`}`;
     if (!isObj(item)) return err(w, '形が違う');
-    checkKeys(w, item, Object.keys(schema));
+    checkKeys(w, item, Object.keys(schema).filter((k) => !OPTIONAL.includes(k)), OPTIONAL.filter((k) => k in schema));
     for (const [k, rule] of Object.entries(schema)) if (k in item) checkValue(w, k, item[k], rule, links);
     if (!isText(item.id) || !ID_RE[def.type].test(item.id)) err(w, `識別名の形が違う(${def.type} の決まり:${ID_RE[def.type].source})`);
     if (items.has(item.id)) err(w, `識別名が重複(${items.get(item.id).file} にもある)`);

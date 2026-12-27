@@ -7,6 +7,7 @@
     "breweryId": "brewery-no-aass",
     "styleId": "style-pilsner",
     "abv": { "value": 4.7, "market": "NO", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "NO", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "1890年代から造り続けている、麦わら色のピルスナー。ザーツのホップで苦味を付け、地元の水と、醸造所が受け継いできた酵母で仕込む。",
     "availability": "unknown",
@@ -15,12 +16,12 @@
         "sourceId": "official-site",
         "name": "オース醸造所の公式サイト「Aass Pilsner」",
         "url": "https://www.aass.no/produkter/aass-pilsner/",
-        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-no-aass-bayer",
@@ -30,6 +31,7 @@
     "breweryId": "brewery-no-aass",
     "styleId": "style-dunkel",
     "abv": { "value": 4.7, "market": "NO", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "NO", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "木の実のような茶色のラガー。「バイエル」はバイエルンにちなむノルウェー独特の呼び名で、本場ではドゥンケルと呼ばれる型だと醸造所は説明している。焙煎した麦芽の甘い香りがある。",
     "availability": "unknown",
@@ -38,12 +40,12 @@
         "sourceId": "official-site",
         "name": "オース醸造所の公式サイト「Aass Bayer」",
         "url": "https://www.aass.no/produkter/aass-bayer/",
-        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-no-aass-bock",
@@ -53,6 +55,7 @@
     "breweryId": "brewery-no-aass",
     "styleId": "style-bock",
     "abv": { "value": 6.5, "market": "NO", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "NO", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "栗のような色をした、濃い色のラガー。焙煎した穀物と果物の香りが強く、甘みがはっきりしている。12度くらいの、少し高めの温度で飲むことをすすめている。",
     "availability": "unknown",
@@ -61,12 +64,12 @@
         "sourceId": "official-site",
         "name": "オース醸造所の公式サイト「Aass Bock」",
         "url": "https://www.aass.no/produkter/aass-bock/",
-        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-no-aass-halling",
@@ -76,6 +79,7 @@
     "breweryId": "brewery-no-aass",
     "styleId": "style-pale-lager",
     "abv": { "value": 4.7, "market": "NO", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "小麦麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "NO", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "1998年に、ハリングダール地方に向けて生まれた淡い色のラガー。今はもっと広い地域で飲まれている。大麦に加えて小麦の麦芽も使い、麦芽の甘みがよく出ている。",
     "availability": "unknown",
@@ -84,12 +88,12 @@
         "sourceId": "official-site",
         "name": "オース醸造所の公式サイト「Aass Halling」",
         "url": "https://www.aass.no/produkter/aass-halling/",
-        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-no-aass-juleoel",
@@ -99,6 +103,7 @@
     "breweryId": "brewery-no-aass",
     "styleId": "style-christmas-beer",
     "abv": { "value": 4.7, "market": "NO", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "NO", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "名前は「クリスマスのビール」。茶色のラガーで、焙煎した麦芽の甘い香りがある。公式サイトは、中世の農家にはクリスマスのビールを仕込む決まりがあった、と紹介している。昔の度数で造る6.5%の「プレミアム」もある。",
     "availability": "unknown",
@@ -107,7 +112,7 @@
         "sourceId": "official-site",
         "name": "オース醸造所の公式サイト「Aass Juleøl」",
         "url": "https://www.aass.no/produkter/aass-juleoel/",
-        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       },
       {
@@ -119,7 +124,7 @@
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-no-nogne-o-india-pale-ale",
@@ -129,6 +134,7 @@
     "breweryId": "brewery-no-nogne-o",
     "styleId": "style-american-ipa",
     "abv": { "value": 7.5, "market": "NO", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "小麦麦芽", "ホップ", "酵母"], "basis": "label", "asOf": null, "market": "NO", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "2003年6月6日に初めて仕込み、今もそのときのレシピのまま造っている。アメリカ流のIPAで、大麦のほかに小麦の麦芽も使う。苦味の数値(IBU)は60。",
     "availability": "unknown",
@@ -137,12 +143,12 @@
         "sourceId": "official-site",
         "name": "ヌグネ・エウの公式サイト「India Pale Ale」",
         "url": "https://en.nogne-o.no/vare-ol/india-pale-ale",
-        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-no-nogne-o-porter",
@@ -152,6 +158,7 @@
     "breweryId": "brewery-no-nogne-o",
     "styleId": "style-porter",
     "abv": { "value": 7, "market": "NO", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "酵母"], "basis": "label", "asOf": null, "market": "NO", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "イギリスで生まれた伝統の型を、自分たちなりに造ったポーター。口当たりはなめらかで、コーヒーとチョコレートの両方の風味がある。羊や鹿の肉、デザートに合わせるとよいという。",
     "availability": "unknown",
@@ -160,12 +167,12 @@
         "sourceId": "official-site",
         "name": "ヌグネ・エウの公式サイト「Porter」",
         "url": "https://en.nogne-o.no/vare-ol/porter",
-        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-no-nogne-o-god-jul",
@@ -175,6 +182,7 @@
     "breweryId": "brewery-no-nogne-o",
     "styleId": "style-christmas-beer",
     "abv": { "value": 8.5, "market": "NO", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "小麦麦芽", "ホップ", "酵母"], "basis": "label", "asOf": null, "market": "NO", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "名前はノルウェー語の「メリークリスマス」。クリスマスのために造る濃い色のエールで、カラメルの風味に厚みがあり、やや甘い。豚のあばら肉や七面鳥など、祝いの料理に合わせる。",
     "availability": "seasonal",
@@ -183,12 +191,12 @@
         "sourceId": "official-site",
         "name": "ヌグネ・エウの公式サイト「God Jul」",
         "url": "https://en.nogne-o.no/vare-ol/godjul",
-        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "availability"],
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-no-nogne-o-imperial-stout",
@@ -198,6 +206,7 @@
     "breweryId": "brewery-no-nogne-o",
     "styleId": "style-imperial-stout",
     "abv": { "value": 10, "market": "NO", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "小麦麦芽", "オート麦麦芽", "ホップ", "酵母"], "basis": "label", "asOf": null, "market": "NO", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "黒く、飲みごたえの重いスタウト。コーヒーやチョコレートに加えて、革や濃い色の果物を思わせる風味がある。大麦、小麦、オーツ麦の3種の麦芽を使う。IBUは75。",
     "availability": "unknown",
@@ -206,12 +215,12 @@
         "sourceId": "official-site",
         "name": "ヌグネ・エウの公式サイト「Imperial Stout」",
         "url": "https://en.nogne-o.no/vare-ol/imperial-stoutf",
-        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-no-mack-isbjorn",
@@ -221,6 +230,7 @@
     "breweryId": "brewery-no-mack",
     "styleId": "style-pilsner",
     "abv": { "value": 4.7, "market": "NO", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "NO", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "「シロクマ」という名の、明るい色のピルスナー。北極圏の冷たい水で造る。北欧の多くのピルスナーより、ホップの香りを強くしている。",
     "availability": "unknown",
@@ -229,12 +239,12 @@
         "sourceId": "official-site",
         "name": "マックの公式サイト「Isbjørn Original」",
         "url": "https://mack.no/product/isbjorn/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-no-mack-pilsner",
@@ -244,6 +254,7 @@
     "breweryId": "brewery-no-mack",
     "styleId": "style-pilsner",
     "abv": { "value": 4.5, "market": "NO", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "NO", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "麦芽の味がはっきりした、飲みごたえのあるピルスナー。ホップは控えめで、苦味はおだやか。",
     "availability": "unknown",
@@ -252,12 +263,12 @@
         "sourceId": "official-site",
         "name": "マックの公式サイト「Mack Pilsner」",
         "url": "https://mack.no/product/mack-pilsner/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-no-mack-gullmack",
@@ -267,6 +278,7 @@
     "breweryId": "brewery-no-mack",
     "styleId": null,
     "abv": { "value": 6.5, "market": "NO", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "NO", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "低い温度で発酵させる、度数6.5%のビール。甘みのある麦芽の味と、ほどよい苦味を持つ。",
     "availability": "unknown",
@@ -275,12 +287,12 @@
         "sourceId": "official-site",
         "name": "マックの公式サイト「GullMack」",
         "url": "https://mack.no/product/gullmack/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-no-mack-isbjorn-sommerol",
@@ -290,6 +302,7 @@
     "breweryId": "brewery-no-mack",
     "styleId": "style-pilsner",
     "abv": { "value": 4.5, "market": "NO", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "NO", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "夏に向けた、軽くて飲みやすい明るい色のピルスナー。",
     "availability": "seasonal",
@@ -298,12 +311,12 @@
         "sourceId": "official-site",
         "name": "マックの公式サイト「Isbjørn Sommerøl」",
         "url": "https://mack.no/product/isbjorn-sommerol/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-no-ringnes-pilsner",

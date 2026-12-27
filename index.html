@@ -268,7 +268,7 @@ const VARIETY_KIND = { species: '種', variety: '品種', group: '系統の総�
 const TASTE = { acidity: '酸味', bitter: '苦味', sweet: '甘味', sour: '酸味', body: 'コク', aroma: '香り' };
 // 出典が、どの項目の根拠かを示すときの名前
 const FIELD = {
-  nameJa: '日本語名', nameOriginal: '原語名', family: '大分類', originCountries: '発祥国', originJa: '発祥の地域', abv: '度数', ibu: '苦味の数値', color: '色',
+  nameJa: '日本語名', nameOriginal: '原語名', family: '大分類', originCountries: '発祥国', originJa: '発祥の地域', abv: '度数', ingredients: '原材料', ibu: '苦味の数値', color: '色',
   aromaJa: '香り', tasteJa: '味', mouthfeelJa: '口当たり', historyJa: '背景', pairingJa: '合う料理', country: '国', altitudeM: '標高', harvest: '収穫期',
   varietyIds: '品種', processIds: '精製方法', gradingJa: '等級', flavorJa: '風味', speciesId: '種', parentIds: '親の品種', lineageJa: '系統',
   stepsJa: '工程', effectJa: '味への影響', regionJa: '地域', type: '種別', foundedYear: '設立年', officialUrl: '公式サイト', descriptionJa: '説明',
@@ -360,7 +360,7 @@ function countriesOf(x) {
   if (x.country) return [x.country];
   return [...new Set([...(x.originCountries ?? []), ...(DB.rel.origins.get(x.id) ?? []).map((o) => o.country)])];
 }
-const textsOf = (x) => ['tasteJa', 'aromaJa', 'mouthfeelJa', 'flavorJa', 'effectJa', 'stepsJa', 'originJa', 'regionJa', 'lineageJa', 'gradingJa', 'gradeJa', 'descriptionJa', 'historyJa'].map((k) => x[k]).filter(Boolean).concat(x.pairingJa ?? []);
+const textsOf = (x) => ['tasteJa', 'aromaJa', 'mouthfeelJa', 'flavorJa', 'effectJa', 'stepsJa', 'originJa', 'regionJa', 'lineageJa', 'gradingJa', 'gradeJa', 'descriptionJa', 'historyJa'].map((k) => x[k]).filter(Boolean).concat(x.pairingJa ?? [], x.ingredients ? x.ingredients.itemsJa.join('、') : []);
 const summary = (x) => first(x.tasteJa ?? x.aromaJa ?? x.flavorJa ?? x.effectJa ?? x.descriptionJa ?? x.historyJa ?? x.stepsJa);
 
 // ───────── 値の見せ方 ─────────
@@ -638,6 +638,8 @@ function bar(r, unit, top) {
 const inHarvest = (h, m) => (h.from <= h.to ? m >= h.from && m <= h.to : m >= h.from || m <= h.to);
 const harvest = (list) => list.map((h) => `<dd>${value(h.from === h.to ? `${h.from}月` : `${h.from}〜${h.to}月`)}${h.noteJa ? ` <span class="small muted">${esc(h.noteJa)}</span>` : ''}<div class="months" aria-hidden="true">${Array.from({ length: 12 }, (_, i) => `<i class="${inHarvest(h, i + 1) ? 'on' : ''}">${i + 1}</i>`).join('')}</div></dd>`).join('');
 const taste = (f, order) => (f && order.some((k) => f[k] !== null) ? `<div class="taste">${order.map((k) => `<b class="small">${TASTE[k]}</b><span aria-hidden="true">${[1, 2, 3, 4, 5].map((n) => `<i class="${f[k] !== null && n <= f[k] ? 'on' : ''}"></i>`).join('')}</span><span class="small muted" style="display:block">${f[k] === null ? '不明' : `${f[k]}/5`}</span>`).join('')}</div>` : '');
+// 原材料。partial は、造り手の発表にある主な原料だけで、表示の全文は確かめていないもの
+const ingredients = (g) => (g ? `${value(g.itemsJa.join('、'))}<p class="small muted">${g.basis === 'partial' ? '造り手が発表している主な原料です。表示の全文は確かめていません' : `${esc(countryName(g.market))}で売られているもの`}(${g.asOf ? `${g.asOf.slice(0, 4)}年${Number(g.asOf.slice(5))}月の発表。今は変わっていることがあります` : `${esc(g.checkedAt)}に確認`})</p>` : '');
 const NONE_YET = '<span class="unknown">まだ載せていません</span>';
 
 const DETAIL = {
@@ -658,6 +660,7 @@ const DETAIL = {
   beer: (x) => [
     row('醸造所', linkList(items([x.breweryId]))), row('スタイル', linkList(items([x.styleId]))),
     row('アルコール度数', x.abv ? `${value(`${num(x.abv.value)}%`)} <span class="small muted">${esc(countryName(x.abv.market))}で売られているもの(${esc(x.abv.checkedAt)}に確認)</span>` : ''),
+    row('原材料', ingredients(x.ingredients)),
     row('風味の図', taste(x.flavor, ['bitter', 'sweet', 'sour', 'body', 'aroma'])), row('説明と背景', text(x.descriptionJa)), row('販売状況', text(ONSALE[x.availability])),
   ],
   origin: (x) => [
