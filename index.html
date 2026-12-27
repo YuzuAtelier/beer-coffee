@@ -528,6 +528,7 @@ addEventListener('hashchange', (e) => {
   const back = !clicked; clicked = false;
   // このアプリの中で何回移動したかを履歴に残す(「戻る」ボタンの行き先を決めるため)
   if (back) depth = history.state?.depth ?? 0; else history.replaceState({ depth: ++depth }, '');
+  if (!DB.coverage) return; // 図鑑を読み終わる前なら、読み終わったときに今の行き先を出す(先に「見つかりません」と出さない)
   route(true);
   scrollTo(0, back ? scrolls.get(location.hash) ?? 0 : 0); // 戻ったときは、前に見ていた位置に合わせる
 });
