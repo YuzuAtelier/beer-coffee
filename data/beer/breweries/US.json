@@ -21,5 +21,557 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-us-anheuser-busch",
+    "nameJa": "アンハイザー・ブッシュ",
+    "nameOriginal": "Anheuser-Busch",
+    "aliases": [],
+    "country": "US",
+    "regionJa": "ミズーリ州セントルイス",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「ANHEUSER-BUSCH LLC」(Saint Louis)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=120134627",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-us-molson-coors",
+    "nameJa": "モルソン・クアーズ",
+    "nameOriginal": "Molson Coors",
+    "aliases": [],
+    "country": "US",
+    "regionJa": "コロラド州ゴールデンなど",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「MOLSON COORS BEVERAGE COMPANY USA LLC」(Golden)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=121770864",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-us-pabst",
+    "nameJa": "パブスト",
+    "nameOriginal": "Pabst Brewing Company",
+    "aliases": [],
+    "country": "US",
+    "regionJa": null,
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「PABST BREWING COMPANY」(Trenton)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=121188162",
+        "fields": ["nameOriginal", "country"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-us-boston-beer",
+    "nameJa": "ボストンビール",
+    "nameOriginal": "The Boston Beer Company",
+    "aliases": [],
+    "country": "US",
+    "regionJa": "マサチューセッツ州ボストン",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「THE BOSTON BEER COMPANY」(Boston)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=123802475",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-us-sierra-nevada",
+    "nameJa": "シエラネバダ",
+    "nameOriginal": "Sierra Nevada Brewing Co.",
+    "aliases": [],
+    "country": "US",
+    "regionJa": "カリフォルニア州チコ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「SIERRA NEVADA BREWING CO.」(Chico)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=120141444",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-us-anchor",
+    "nameJa": "アンカー・ブルーイング",
+    "nameOriginal": "Anchor Brewing Company",
+    "aliases": [],
+    "country": "US",
+    "regionJa": "カリフォルニア州サンフランシスコ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「ANCHOR BREWING COMPANY」(San Francisco)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=122719535",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-us-brooklyn",
+    "nameJa": "ブルックリン・ブルワリー",
+    "nameOriginal": "Brooklyn Brewery",
+    "aliases": [],
+    "country": "US",
+    "regionJa": "ニューヨーク市ブルックリン",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「THE BROOKLYN BREWERY」(Brooklyn)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=121700145",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-us-lagunitas",
+    "nameJa": "ラグニタス",
+    "nameOriginal": "Lagunitas Brewing Company",
+    "aliases": [],
+    "country": "US",
+    "regionJa": "カリフォルニア州ペタルマ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「THE LAGUNITAS BREWING COMPANY」(Petaluma)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=120188773",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-us-goose-island",
+    "nameJa": "グースアイランド",
+    "nameOriginal": "Goose Island Beer Company",
+    "aliases": [],
+    "country": "US",
+    "regionJa": "イリノイ州シカゴ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「GOOSE ISLAND BEER COMPANY」(Chicago)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=103942309",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-us-stone",
+    "nameJa": "ストーン・ブルーイング",
+    "nameOriginal": "Stone Brewing",
+    "aliases": [],
+    "country": "US",
+    "regionJa": "カリフォルニア州エスコンディード",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「STONE BREWING CO.」(Escondido)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=120181560",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-us-kona",
+    "nameJa": "コナ・ブルーイング",
+    "nameOriginal": "Kona Brewing Co.",
+    "aliases": [],
+    "country": "US",
+    "regionJa": "ハワイ州カイルア・コナ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「KONA BREWING CO.」(Kailua Kona)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=123509377",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-us-new-belgium",
+    "nameJa": "ニューベルジャン",
+    "nameOriginal": "New Belgium Brewing",
+    "aliases": [],
+    "country": "US",
+    "regionJa": "コロラド州フォートコリンズ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「NEW BELGIUM BREWING CO. INC.」(Fort Collins)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=120177442",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-us-spoetzl",
+    "nameJa": "スペッツル醸造所",
+    "nameOriginal": "Spoetzl Brewery",
+    "aliases": [],
+    "country": "US",
+    "regionJa": "テキサス州シャイナー",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Spoetzl Brewery」(Q7578805)",
+        "url": "https://www.wikidata.org/wiki/Q7578805",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-us-ballast-point",
+    "nameJa": "バラストポイント",
+    "nameOriginal": "Ballast Point Brewing",
+    "aliases": [],
+    "country": "US",
+    "regionJa": "カリフォルニア州サンディエゴ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「KINGS & CONVICTS BP LLC」(San Diego)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=126737920",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-us-bells",
+    "nameJa": "ベルズ・ブルワリー",
+    "nameOriginal": "Bell's Brewery",
+    "aliases": [],
+    "country": "US",
+    "regionJa": "ミシガン州カラマズー",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「BELL'S BREWERY INC.」(Kalamazoo)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=124813378",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-us-dogfish-head",
+    "nameJa": "ドッグフィッシュ・ヘッド",
+    "nameOriginal": "Dogfish Head Craft Brewery",
+    "aliases": [],
+    "country": "US",
+    "regionJa": "デラウェア州ミルトン",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「DOGFISH HEAD CRAFT BREWERY」(Milton)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=120135311",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-us-founders",
+    "nameJa": "ファウンダーズ",
+    "nameOriginal": "Founders Brewing Co.",
+    "aliases": [],
+    "country": "US",
+    "regionJa": "ミシガン州グランドラピッズ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「Founders Brewing Co」(Grand Rapids)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=200194306",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-us-oskar-blues",
+    "nameJa": "オスカー・ブルース",
+    "nameOriginal": "Oskar Blues Brewery",
+    "aliases": [],
+    "country": "US",
+    "regionJa": "コロラド州ロングモント",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「OSKAR BLUES BREWERY」(Longmont)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=122623363",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-us-deschutes",
+    "nameJa": "デシューツ",
+    "nameOriginal": "Deschutes Brewery",
+    "aliases": [],
+    "country": "US",
+    "regionJa": "オレゴン州ベンド",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「DESCHUTES BREWERY INC.」(Bend)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=121574554",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-us-rogue",
+    "nameJa": "ローグ・エールズ",
+    "nameOriginal": "Rogue Ales",
+    "aliases": [],
+    "country": "US",
+    "regionJa": "オレゴン州ニューポート",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「ROGUE ALES」(Newport)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=120193463",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-us-elysian",
+    "nameJa": "エリジアン",
+    "nameOriginal": "Elysian Brewing Company",
+    "aliases": [],
+    "country": "US",
+    "regionJa": "ワシントン州シアトル",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「ELYSIAN BREWING COMPANY INC.」(Seattle)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=125680497",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-us-victory",
+    "nameJa": "ヴィクトリー・ブルーイング",
+    "nameOriginal": "Victory Brewing Company",
+    "aliases": [],
+    "country": "US",
+    "regionJa": "ペンシルベニア州ダウニングタウン",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「VICTORY BREWING COMPANY」(Downingtown)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=101234734",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-us-ommegang",
+    "nameJa": "オメガング",
+    "nameOriginal": "Brewery Ommegang",
+    "aliases": [],
+    "country": "US",
+    "regionJa": "ニューヨーク州クーパーズタウン",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「BREWERY OMMEGANG」(Cooperstown)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=121284418",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-us-avery",
+    "nameJa": "エイブリー・ブルーイング",
+    "nameOriginal": "Avery Brewing Company",
+    "aliases": [],
+    "country": "US",
+    "regionJa": "コロラド州ボルダー",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「AVERY BREWING COMPANY」(Boulder)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=120128262",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
   }
 ]

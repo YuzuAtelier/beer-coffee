@@ -81,5 +81,28 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-no-ringnes",
+    "nameJa": "リングネス",
+    "nameOriginal": "Ringnes",
+    "aliases": [],
+    "country": "NO",
+    "regionJa": "オスロ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Ringnes」(Q1334431)",
+        "url": "https://www.wikidata.org/wiki/Q1334431",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
   }
 ]

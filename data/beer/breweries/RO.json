@@ -1,0 +1,25 @@
+[
+  {
+    "id": "brewery-ro-timisoara",
+    "nameJa": "ティミショアラ醸造所",
+    "nameOriginal": "Fabrica de Bere Timișoreana",
+    "aliases": [],
+    "country": "RO",
+    "regionJa": "ティミショアラ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Timișoara Brewery」(Q857829)",
+        "url": "https://www.wikidata.org/wiki/Q857829",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  }
+]

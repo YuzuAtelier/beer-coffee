@@ -8,7 +8,7 @@
     "usage": "data",
     "allowedIn": null,
     "needsName": false,
-    "scopeJa": "ビールのスタイルの対象一覧と日本語名、コーヒーの種の一部の名前",
+    "scopeJa": "ビールのスタイルの対象一覧と日本語名、「要確認」の銘柄と醸造所の名前、コーヒーの種の一部の名前",
     "noticeJa": "一部のデータは Wikidata(https://www.wikidata.org/)から取得しています。ライセンス:CC0 1.0",
     "checkedAt": "2026-12-25"
   },
@@ -19,7 +19,9 @@
     "license": "CC BY 4.0(追加条件あり)",
     "licenseUrl": "https://www.fao.org/contact-us/terms/db-terms-of-use/en/",
     "usage": "data",
-    "allowedIn": ["data/coffee/origins.json"],
+    "allowedIn": [
+      "data/coffee/origins.json"
+    ],
     "needsName": false,
     "scopeJa": "コーヒーの生産国の一覧",
     "noticeJa": "FAO. 2025. FAOSTAT: Crops and livestock products. Accessed on 25 December 2026. https://www.fao.org/faostat/en/#data/QCL Licence: CC-BY-4.0. 上記のデータを加工して作成しています。FAOがこのアプリを推薦しているものではありません。",
@@ -40,7 +42,7 @@
   },
   {
     "id": "official-site",
-    "nameJa": "醸造所、コーヒー農園、コーヒー機関、公的機関などの公式サイト",
+    "nameJa": "醸造所、輸入会社、コーヒー農園、コーヒー機関、公的機関などの公式サイト",
     "url": null,
     "license": "facts-only",
     "licenseUrl": null,
@@ -52,13 +54,45 @@
     "checkedAt": "2026-12-25"
   },
   {
+    "id": "tabc",
+    "nameJa": "アメリカ・テキサス州酒類委員会(TABC)の公開記録",
+    "url": "https://www.tabc.texas.gov/public-information/approved-labels-search/",
+    "license": "facts-only",
+    "licenseUrl": null,
+    "usage": "facts",
+    "allowedIn": [
+      "data/beer/"
+    ],
+    "needsName": true,
+    "scopeJa": "主要なビールの名前、度数、造り手、造り手の町",
+    "noticeJa": "事実の確認だけに使っています。ラベルの記録は2021年9月より前に承認されたもので、それより新しい変更は入っていません。テキサス州が、このアプリを推薦しているものではありません。",
+    "checkedAt": "2026-12-27"
+  },
+  {
+    "id": "bc-liquor",
+    "nameJa": "カナダ・ブリティッシュコロンビア州の州営酒店の商品一覧",
+    "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+    "license": "Open Government Licence – British Columbia",
+    "licenseUrl": "https://www2.gov.bc.ca/gov/content/data/policy-standards/data-policies/open-data/open-government-licence-bc",
+    "usage": "data",
+    "allowedIn": [
+      "data/beer/"
+    ],
+    "needsName": true,
+    "scopeJa": "主要なビールの名前と度数",
+    "noticeJa": "Contains information licensed under the Open Government Licence – British Columbia. 名前と度数を選び、日本語の表記を加えています。",
+    "checkedAt": "2026-12-27"
+  },
+  {
     "id": "ebcu",
     "nameJa": "EBCU(欧州のビール消費者団体の連合)「The Beer Styles of Europe and Beyond」",
     "url": "https://beer-styles.ebcu.org/",
     "license": "CC BY-NC-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ja",
     "usage": "facts",
-    "allowedIn": ["data/beer/styles.json"],
+    "allowedIn": [
+      "data/beer/styles.json"
+    ],
     "needsName": true,
     "scopeJa": "ビールのスタイルの、生まれた国、分類、度数、歴史の事実の確認",
     "noticeJa": "事実の確認だけに使い、文章と画像は載せていません。それぞれのページは、項目ごとの出典に示しています。",
@@ -154,5 +188,18 @@
     "scopeJa": "ビールの銘柄、スタイル、醸造所の写真",
     "noticeJa": "撮影者と利用の条件は、写真ごとに示しています。撮影者とウィキメディア財団が、このアプリを推薦しているものではありません。",
     "checkedAt": "2026-12-26"
+  },
+  {
+    "id": "open-food-facts",
+    "nameJa": "Open Food Facts",
+    "url": "https://world.openfoodfacts.org/",
+    "license": "CC BY-SA 3.0(写真)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "usage": "photo",
+    "allowedIn": null,
+    "needsName": false,
+    "scopeJa": "ビールの銘柄の写真(商品のデータは使っていない)",
+    "noticeJa": "世界の人が商品を撮って持ち寄っている、非営利の取り組みです。使ったのは写真だけで、投稿した人の名前と商品のページは、写真ごとに示しています。Open Food Facts が、このアプリを推薦しているものではありません。",
+    "checkedAt": "2026-12-27"
   }
 ]

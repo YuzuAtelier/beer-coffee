@@ -1,0 +1,25 @@
+[
+  {
+    "id": "beer-tt-carib-lager",
+    "nameJa": "カリブ・ラガー",
+    "nameOriginal": "Carib Lager",
+    "aliases": [],
+    "breweryId": "brewery-tt-carib",
+    "styleId": null,
+    "abv": { "value": 5.2, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "カナダの州の商品一覧には「ラガー」の名で載っている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「CARIB LAGER」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  }
+]

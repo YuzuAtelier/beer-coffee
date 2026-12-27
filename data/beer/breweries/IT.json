@@ -35,5 +35,97 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-it-peroni",
+    "nameJa": "ペローニ",
+    "nameOriginal": "Birra Peroni",
+    "aliases": [],
+    "country": "IT",
+    "regionJa": "ローマ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「BIRRA PERONI S.R.L.」(Rome)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=100213348",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-it-moretti",
+    "nameJa": "モレッティ(ハイネケン・イタリア)",
+    "nameOriginal": "Birra Moretti",
+    "aliases": [],
+    "country": "IT",
+    "regionJa": "北部のコムン・ヌオーヴォ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「HEINEKEN ITALIA S.P.A.」(Comun Nuovo)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=125682783",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-it-menabrea",
+    "nameJa": "メナブレア",
+    "nameOriginal": "Birra Menabrea",
+    "aliases": [],
+    "country": "IT",
+    "regionJa": "北部の町ビエッラ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「BIRRA MENABREA SPA」(Biella)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=105503820",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-it-ichnusa",
+    "nameJa": "イクヌーザ",
+    "nameOriginal": "Birra Ichnusa",
+    "aliases": [],
+    "country": "IT",
+    "regionJa": "サルデーニャ島のアッセーミニ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Birra Ichnusa」(Q2099630)",
+        "url": "https://www.wikidata.org/wiki/Q2099630",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
   }
 ]

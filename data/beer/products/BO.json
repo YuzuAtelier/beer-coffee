@@ -1,0 +1,25 @@
+[
+  {
+    "id": "beer-bo-pacena",
+    "nameJa": "パセーニャ",
+    "nameOriginal": "Paceña",
+    "aliases": [],
+    "breweryId": "brewery-bo-cbn",
+    "styleId": null,
+    "abv": { "value": 4.8, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「PACENA BEER」(2013年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=835755",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  }
+]

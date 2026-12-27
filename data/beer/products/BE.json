@@ -348,5 +348,1260 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-be-stella-artois",
+    "nameJa": "ステラ・アルトワ",
+    "nameOriginal": "Stella Artois",
+    "aliases": ["ステラ"],
+    "breweryId": "brewery-be-stella-artois",
+    "styleId": null,
+    "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「STELLA ARTOIS」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1132882",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-leffe-blonde",
+    "nameJa": "レフ・ブロンド",
+    "nameOriginal": "Leffe Blonde",
+    "aliases": [],
+    "breweryId": "brewery-be-leffe",
+    "styleId": "style-abbey-beer",
+    "abv": { "value": 6.6, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「LEFFE BLONDE」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「LEFFE BLONDE BELGIAN ABBEY ALE」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1073101",
+        "fields": ["nameOriginal", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-leffe-brune",
+    "nameJa": "レフ・ブラウン",
+    "nameOriginal": "Leffe Brune",
+    "aliases": [],
+    "breweryId": "brewery-be-leffe",
+    "styleId": "style-brown-ale",
+    "abv": { "value": 6.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "度数は2011年の登録のもので、今は違うかもしれない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「LEFFE BROWN (BRUNE) ALE」(2011年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=776130",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-hoegaarden-white",
+    "nameJa": "ヒューガルデン・ホワイト",
+    "nameOriginal": "Hoegaarden Wit-Blanche",
+    "aliases": ["ヒューガルデン", "ヒューガルデンホワイト"],
+    "breweryId": "brewery-be-hoegaarden",
+    "styleId": "style-witbier",
+    "abv": { "value": 4.9, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「HOEGAARDEN BLANCHE WITBIER」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1003918",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-hoegaarden-grand-cru",
+    "nameJa": "ヒューガルデン・グランクリュ",
+    "nameOriginal": "Hoegaarden Grand Cru",
+    "aliases": [],
+    "breweryId": "brewery-be-hoegaarden",
+    "styleId": null,
+    "abv": { "value": 8.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "色は明るい茶色で、度数は8.5%。白ビールで知られる醸造所の、強いほうのビール。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "日本ビール(輸入会社)の商品ページ「ヒューガルデン・グランクリュ」",
+        "url": "https://www.nipponbeer.jp/lineup/hoegaarden-grand-cru/",
+        "fields": ["nameOriginal", "nameJa", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-duvel",
+    "nameJa": "デュベル",
+    "nameOriginal": "Duvel",
+    "aliases": ["デュヴェル"],
+    "breweryId": "brewery-be-moortgat",
+    "styleId": "style-belgian-golden-strong-ale",
+    "abv": { "value": 8.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "金色で、度数が8.5%と高い。日本でもアメリカでも同じ度数で売られている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "日本ビール(輸入会社)の商品ページ「デュベル」",
+        "url": "https://www.nipponbeer.jp/lineup/duvel/",
+        "fields": ["nameOriginal", "nameJa", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「DUVEL BELGIAN STRONG BLOND」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1131555",
+        "fields": ["nameOriginal", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-duvel-tripel-hop",
+    "nameJa": "デュベル・トリプルホップ",
+    "nameOriginal": "Duvel Tripel Hop",
+    "aliases": [],
+    "breweryId": "brewery-be-moortgat",
+    "styleId": "style-belgian-golden-strong-ale",
+    "abv": { "value": 9.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "ふつうのデュベルより度数が1ポイント高い。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「DUVEL TRIPEL HOP BELGIAN GOLDEN ALE」(2015年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=896847",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-maredsous-8",
+    "nameJa": "マレッツ 8 ブリューヌ",
+    "nameOriginal": "Maredsous 8 Brune",
+    "aliases": [],
+    "breweryId": "brewery-be-moortgat",
+    "styleId": "style-brown-ale",
+    "abv": { "value": 8, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "度数は2008年の登録のもので、今は違うかもしれない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「MAREDSOUS BRUNE, BELGIAN BROWN ALE」(2008年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=705039",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-maredsous-10",
+    "nameJa": "マレッツ 10 トリプル",
+    "nameOriginal": "Maredsous 10 Triple",
+    "aliases": [],
+    "breweryId": "brewery-be-moortgat",
+    "styleId": "style-tripel",
+    "abv": { "value": 10, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "度数は2008年の登録のもので、今は違うかもしれない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「MAREDSOUS TRIPLE, BELGIAN ALE」(2008年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=705088",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-chimay-bleue",
+    "nameJa": "シメイ・ブルー",
+    "nameOriginal": "Chimay Bleue",
+    "aliases": [],
+    "breweryId": "brewery-be-chimay",
+    "styleId": "style-trappist-beer",
+    "abv": { "value": 9, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "こげ茶色で、度数は9%。大きな瓶は「グランド・レゼルブ」という名になる。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "日本ビール(輸入会社)の商品ページ「シメイ・ブルー」",
+        "url": "https://www.nipponbeer.jp/lineup/chimay-blue/",
+        "fields": ["nameOriginal", "nameJa", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「CHIMAY GRAND RESERVE ALE」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1112917",
+        "fields": ["nameOriginal", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-chimay-rouge",
+    "nameJa": "シメイ・レッド",
+    "nameOriginal": "Chimay Rouge",
+    "aliases": [],
+    "breweryId": "brewery-be-chimay",
+    "styleId": "style-trappist-beer",
+    "abv": { "value": 7, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "濃い茶色で、度数は7%。大きな瓶は「プルミエール」という名になる。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "日本ビール(輸入会社)の商品ページ「シメイ・レッド」",
+        "url": "https://www.nipponbeer.jp/lineup/chimay-red/",
+        "fields": ["nameOriginal", "nameJa", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「CHIMAY PREMIERE ALE」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1032913",
+        "fields": ["nameOriginal", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-chimay-blanche",
+    "nameJa": "シメイ・ホワイト",
+    "nameOriginal": "Chimay Blanche",
+    "aliases": [],
+    "breweryId": "brewery-be-chimay",
+    "styleId": "style-trappist-beer",
+    "abv": { "value": 8, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "度数は8%。大きな瓶は「サン・サン」という名になる。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "日本ビール(輸入会社)の商品ページ「シメイ・ホワイト」",
+        "url": "https://www.nipponbeer.jp/lineup/chimay-white/",
+        "fields": ["nameOriginal", "nameJa", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「CHIMAY CINQ CENTS ALE」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1032918",
+        "fields": ["nameOriginal", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-chimay-doree",
+    "nameJa": "シメイ・ゴールド",
+    "nameOriginal": "Chimay Dorée",
+    "aliases": [],
+    "breweryId": "brewery-be-chimay",
+    "styleId": "style-trappist-beer",
+    "abv": { "value": 4.8, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "香辛料を使った、明るい茶色のビール。シメイの中では度数がいちばん低い。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "日本ビール(輸入会社)の商品ページ「シメイ・ゴールド」",
+        "url": "https://www.nipponbeer.jp/lineup/chimay-gold/",
+        "fields": ["nameOriginal", "nameJa", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「CHIMAY DOREE ALE BREWED WITH SPICES」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1032911",
+        "fields": ["nameOriginal", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-chimay-verte",
+    "nameJa": "シメイ・グリーン",
+    "nameOriginal": "Chimay Verte",
+    "aliases": [],
+    "breweryId": "brewery-be-chimay",
+    "styleId": "style-trappist-beer",
+    "abv": { "value": 10, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "醸造所の150周年を記念して生まれた、度数10%の金色のビール。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "日本ビール(輸入会社)の商品ページ「シメイ・グリーン」",
+        "url": "https://www.nipponbeer.jp/lineup/chimay-green/",
+        "fields": ["nameOriginal", "nameJa", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「CHIMAY CINQ CINQUANTE STRONG BLOND ALE」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1124121",
+        "fields": ["nameOriginal", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-westmalle-dubbel",
+    "nameJa": "ウェストマール・ドゥベル",
+    "nameOriginal": "Westmalle Dubbel",
+    "aliases": [],
+    "breweryId": "brewery-be-westmalle",
+    "styleId": "style-dubbel",
+    "abv": { "value": 7, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「WESTMALLE DUBBEL BELGIAN TRAPPIST ALE」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1041782",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-westmalle-tripel",
+    "nameJa": "ウェストマール・トリペル",
+    "nameOriginal": "Westmalle Tripel",
+    "aliases": [],
+    "breweryId": "brewery-be-westmalle",
+    "styleId": "style-tripel",
+    "abv": { "value": 9.5, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「WESTMALLE - TRIPEL」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「WESTMALLE TRIPEL TRAPPIST ALE」(2007年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=659737",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-rochefort-8",
+    "nameJa": "ロシュフォール8",
+    "nameOriginal": "Rochefort 8",
+    "aliases": [],
+    "breweryId": "brewery-be-rochefort",
+    "styleId": "style-trappist-beer",
+    "abv": { "value": 9.2, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "こげ茶色で、度数は9.2%。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "日本ビール(輸入会社)の商品ページ「ロシュフォール8」",
+        "url": "https://www.nipponbeer.jp/lineup/rochefort-8/",
+        "fields": ["nameOriginal", "nameJa", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-delirium-tremens",
+    "nameJa": "デリリウム・トレメンス",
+    "nameOriginal": "Delirium Tremens",
+    "aliases": [],
+    "breweryId": "brewery-be-huyghe",
+    "styleId": null,
+    "abv": { "value": 8.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「エール」の名で登録されている。金色で、度数は8.5%。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "日本ビール(輸入会社)の商品ページ「デリリウム・トレメンス」",
+        "url": "https://www.nipponbeer.jp/lineup/delirium/",
+        "fields": ["nameOriginal", "nameJa", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「L. HUYGHE DELIRIUM TREMENS BELGIAN ALE」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1038688",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-delirium-nocturnum",
+    "nameJa": "デリリウム・ノクトルム",
+    "nameOriginal": "Delirium Nocturnum",
+    "aliases": [],
+    "breweryId": "brewery-be-huyghe",
+    "styleId": null,
+    "abv": { "value": 8.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「エール」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「L. HUYGHE DELIRIUM NOCTURNUM BELGIAN ALE」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1093900",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-delirium-red",
+    "nameJa": "デリリウム・レッド",
+    "nameOriginal": "Delirium Red",
+    "aliases": [],
+    "breweryId": "brewery-be-huyghe",
+    "styleId": null,
+    "abv": { "value": 8, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「エール」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「DELIRIUM RED BELGIAN ALE」(2015年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=905126",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-kwak",
+    "nameJa": "パウエル・クワック",
+    "nameOriginal": "Pauwel Kwak",
+    "aliases": [],
+    "breweryId": "brewery-be-bosteels",
+    "styleId": null,
+    "abv": { "value": 8.4, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BOSTEELS PAUWEL KWAK BELGIAN SPECIALTY A」(2016年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=959393",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-tripel-karmeliet",
+    "nameJa": "トリペル・カルメリート",
+    "nameOriginal": "Tripel Karmeliet",
+    "aliases": [],
+    "breweryId": "brewery-be-bosteels",
+    "styleId": "style-tripel",
+    "abv": { "value": 8.4, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BOSTEELS TRIPEL KARMELIET BELGIAN STYLE TRIPLE」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1075364",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-lindemans-framboise",
+    "nameJa": "リンデマンス・フランボワーズ",
+    "nameOriginal": "Lindemans Framboise",
+    "aliases": [],
+    "breweryId": "brewery-be-lindemans",
+    "styleId": "style-framboise",
+    "abv": { "value": 2.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "木いちごを使った、濃い赤色のランビック。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "日本ビール(輸入会社)の商品ページ「リンデマンス・フランボワーズ」",
+        "url": "https://www.nipponbeer.jp/lineup/lindemans-framboise-mini/",
+        "fields": ["nameOriginal", "nameJa", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「LINDEMANS FRAMBOISE LAMBIC BEER」(2017年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=996178",
+        "fields": ["nameOriginal", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-lindemans-kriek",
+    "nameJa": "リンデマンス・クリーク",
+    "nameOriginal": "Lindemans Kriek",
+    "aliases": [],
+    "breweryId": "brewery-be-lindemans",
+    "styleId": "style-kriek",
+    "abv": { "value": 3.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "さくらんぼを使った、濃い赤色のランビック。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "日本ビール(輸入会社)の商品ページ「リンデマンス・クリーク」",
+        "url": "https://www.nipponbeer.jp/lineup/lindemans-kriek-mini/",
+        "fields": ["nameOriginal", "nameJa", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-lindemans-peche",
+    "nameJa": "リンデマンス・ピーチ",
+    "nameOriginal": "Lindemans Pêche",
+    "aliases": [],
+    "breweryId": "brewery-be-lindemans",
+    "styleId": "style-lambic",
+    "abv": { "value": 2.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "桃を使った、濃い金色のランビック。度数は2.5%と低い。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "日本ビール(輸入会社)の商品ページ「リンデマンス・ピーチ」",
+        "url": "https://www.nipponbeer.jp/lineup/lindemans-peches-mini/",
+        "fields": ["nameOriginal", "nameJa", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「LINDEMANS PECHE LAMBIC BEER」(2017年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=996179",
+        "fields": ["nameOriginal", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-lindemans-cassis",
+    "nameJa": "リンデマンス・カシス",
+    "nameOriginal": "Lindemans Cassis",
+    "aliases": [],
+    "breweryId": "brewery-be-lindemans",
+    "styleId": "style-lambic",
+    "abv": { "value": 3.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "カシスを使った、赤紫色のランビック。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "日本ビール(輸入会社)の商品ページ「リンデマンス・カシス」",
+        "url": "https://www.nipponbeer.jp/lineup/lindemans-cassis-mini/",
+        "fields": ["nameOriginal", "nameJa", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-liefmans-goudenband",
+    "nameJa": "リーフマンス・グーデンバンド",
+    "nameOriginal": "Liefmans Goudenband",
+    "aliases": [],
+    "breweryId": "brewery-be-liefmans",
+    "styleId": null,
+    "abv": { "value": 8, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「エール」の名で登録されている。度数は2012年の登録のもので、今は違うかもしれない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「LIEFMANS GOUDENBAND PROVISION ALE」(2012年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=803348",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-liefmans-fruitesse",
+    "nameJa": "リーフマンス・フルーテッセ",
+    "nameOriginal": "Liefmans Fruitesse",
+    "aliases": [],
+    "breweryId": "brewery-be-liefmans",
+    "styleId": "style-fruit-beer",
+    "abv": { "value": 4.2, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "度数は2011年の登録のもので、今は違うかもしれない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「LIEFMANS FRUITESSE - FRUIT BEER」(2011年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=769658",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-la-chouffe",
+    "nameJa": "ラ・シュフ",
+    "nameOriginal": "La Chouffe",
+    "aliases": [],
+    "breweryId": "brewery-be-achouffe",
+    "styleId": "style-blond",
+    "abv": { "value": 8, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「LA CHOUFFE BELGIAN GOLDEN ALE」(2013年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=844308",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-mc-chouffe",
+    "nameJa": "マック・シュフ",
+    "nameOriginal": "Mc Chouffe",
+    "aliases": [],
+    "breweryId": "brewery-be-achouffe",
+    "styleId": "style-brown-ale",
+    "abv": { "value": 8, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "度数は2007年の登録のもので、今は違うかもしれない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「MC CHOUFFE BELGIAN BROWN ALE」(2007年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=669745",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-affligem-blond",
+    "nameJa": "アフリゲム・ブロンド",
+    "nameOriginal": "Affligem Blond",
+    "aliases": [],
+    "breweryId": "brewery-be-alken-maes",
+    "styleId": "style-blond",
+    "abv": { "value": 6.7, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「AFFLIGEM BLONDE ALE」(2017年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=996810",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-st-bernardus-abt-12",
+    "nameJa": "シント・ベルナルデュス アブト12",
+    "nameOriginal": "St.Bernardus Abt 12",
+    "aliases": [],
+    "breweryId": "brewery-be-st-bernardus",
+    "styleId": null,
+    "abv": { "value": 10.5, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "度数は、アメリカの登録では10%、カナダの州の一覧では10.5%と違っている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ST. BERNARDUS ABT 12 BELGIAN ABBEY ALE」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1034884",
+        "fields": ["nameOriginal", "breweryId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「ST BERNARDUS ABT 12」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-st-bernardus-wit",
+    "nameJa": "シント・ベルナルデュス ウィット",
+    "nameOriginal": "St.Bernardus Wit",
+    "aliases": [],
+    "breweryId": "brewery-be-st-bernardus",
+    "styleId": "style-witbier",
+    "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ST. BERNARDUS WIT」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1129929",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-saison-dupont",
+    "nameJa": "セゾン・デュポン",
+    "nameOriginal": "Saison Dupont",
+    "aliases": [],
+    "breweryId": "brewery-be-dupont",
+    "styleId": "style-saison",
+    "abv": { "value": 6.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BRASSERIE DUPONT SAISON DUPONT BELGIAN F」(2016年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=943906",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-gulden-draak",
+    "nameJa": "グーデン・ドラーク",
+    "nameOriginal": "Gulden Draak",
+    "aliases": [],
+    "breweryId": "brewery-be-van-steenberge",
+    "styleId": null,
+    "abv": { "value": 10.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「エール」の名で登録されている。こげ茶色で、度数は10.5%。白い瓶に金色の竜が描かれている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "日本ビール(輸入会社)の商品ページ「グーデン・ドラーク」",
+        "url": "https://www.nipponbeer.jp/lineup/gulden-draak/",
+        "fields": ["nameOriginal", "nameJa", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「GULDEN DRAAK ALE」(2013年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=842768",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-gulden-draak-9000",
+    "nameJa": "グーデン・ドラーク9000",
+    "nameOriginal": "Gulden Draak 9000 Quadruple",
+    "aliases": [],
+    "breweryId": "brewery-be-van-steenberge",
+    "styleId": "style-quadrupel",
+    "abv": { "value": 10.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "日本で売られるものは度数10.5%。アメリカの2012年の登録では11%だった。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "日本ビール(輸入会社)の商品ページ「グーデン・ドラーク9000」",
+        "url": "https://www.nipponbeer.jp/lineup/gulden-draak-9000-quadruple/",
+        "fields": ["nameOriginal", "nameJa", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「GULDEN DRAAK 9000 QUADRUPLE ALE」(2012年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=802082",
+        "fields": ["nameOriginal", "breweryId", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-piraat",
+    "nameJa": "ピラート",
+    "nameOriginal": "Piraat",
+    "aliases": [],
+    "breweryId": "brewery-be-van-steenberge",
+    "styleId": null,
+    "abv": { "value": 10.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「エール」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「VAN STEENBERGE PIRAAT BELGIAN ALE」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1060877",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-monks-cafe",
+    "nameJa": "モンクスカフェ",
+    "nameOriginal": "Monk's Café Flemish Sour Ale",
+    "aliases": [],
+    "breweryId": "brewery-be-van-steenberge",
+    "styleId": "style-flanders-red-ale",
+    "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "明るい赤茶色の、酸味のあるフランダース地方のビール。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "日本ビール(輸入会社)の商品ページ「モンクスカフェ」",
+        "url": "https://www.nipponbeer.jp/lineup/monks-cafe-flemish-sour-ale/",
+        "fields": ["nameOriginal", "nameJa", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「VAN STEENBERGE MONK'S CAFE FLEMISH SOUR」(2016年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=945539",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-kasteel-rouge",
+    "nameJa": "カスティール・ルージュ",
+    "nameOriginal": "Kasteel Rouge",
+    "aliases": [],
+    "breweryId": "brewery-be-van-honsebrouck",
+    "styleId": null,
+    "abv": { "value": 8, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「VAN HONSEBROUCK KASTEEL ROUGE」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1016660",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-kasteel-donker",
+    "nameJa": "カスティール・ドンケル",
+    "nameOriginal": "Kasteel Donker",
+    "aliases": [],
+    "breweryId": "brewery-be-van-honsebrouck",
+    "styleId": null,
+    "abv": { "value": 11, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「エール」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「KASTEEL DONKER BELGIAN ALE」(2014年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=887645",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-rodenbach-classic",
+    "nameJa": "ローデンバッハ・クラシック",
+    "nameOriginal": "Rodenbach Classic",
+    "aliases": [],
+    "breweryId": "brewery-be-rodenbach",
+    "styleId": null,
+    "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「エール」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「RODENBACH CLASSIC BELGIAN SOUR ALE」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1095749",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-rodenbach-grand-cru",
+    "nameJa": "ローデンバッハ・グラン・クリュ",
+    "nameOriginal": "Rodenbach Grand Cru",
+    "aliases": [],
+    "breweryId": "brewery-be-rodenbach",
+    "styleId": "style-flanders-red-ale",
+    "abv": { "value": 6, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "オークの樽で寝かせた、赤い色の酸っぱいエール。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「RODENBACH GRAND CRU FLANDERS RED ALE AGE」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1056923",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-duchesse-de-bourgogne",
+    "nameJa": "ドゥシャス・デ・ブルゴーニュ",
+    "nameOriginal": "Duchesse de Bourgogne",
+    "aliases": [],
+    "breweryId": "brewery-be-verhaeghe",
+    "styleId": null,
+    "abv": { "value": 6.2, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「VERHAEGHE DUCHESSE DE BOURGOGNE BELGIAN BEER」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1129904",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-houblon-chouffe",
+    "nameJa": "ウーブロン・シュフ",
+    "nameOriginal": "Houblon Chouffe",
+    "aliases": [],
+    "breweryId": "brewery-be-achouffe",
+    "styleId": "style-tripel",
+    "abv": { "value": 9, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "「ウーブロン」はフランス語でホップのこと。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「HOUBLON CHOUFFE BELGIAN TRIPEL ALE」(2013年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=844305",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-rochefort-10",
+    "nameJa": "ロシュフォール10",
+    "nameOriginal": "Rochefort 10",
+    "aliases": [],
+    "breweryId": "brewery-be-rochefort",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": "アメリカには「エール」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「TRAPPISTES ROCHEFORT 10 BELGIAN ALE」(2006年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=617511",
+        "fields": ["nameOriginal", "breweryId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-rochefort-6",
+    "nameJa": "ロシュフォール6",
+    "nameOriginal": "Rochefort 6",
+    "aliases": [],
+    "breweryId": "brewery-be-rochefort",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": "アメリカには「エール」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ROCHEFORT 6 BELGIAN ALE」(2006年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=623516",
+        "fields": ["nameOriginal", "breweryId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-orval",
+    "nameJa": "オルヴァル",
+    "nameOriginal": "Orval",
+    "aliases": [],
+    "breweryId": "brewery-be-orval",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": "修道院の醸造所で造る。仕込んだ麦汁は、最初の4、5日の発酵で度数6.2%まで進み、そのあと別のタンクで寝かせる。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "オルヴァル修道院の公式サイト「How Orval beer is made」",
+        "url": "https://www.orval.be/en/page/485-how-orval-beer-is-made",
+        "fields": ["nameOriginal", "breweryId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-jupiler",
+    "nameJa": "ジュピラー",
+    "nameOriginal": "Jupiler",
+    "aliases": [],
+    "breweryId": "brewery-be-piedboeuf",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Jupiler」(Q153960)",
+        "url": "https://www.wikidata.org/wiki/Q153960",
+        "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-vedett",
+    "nameJa": "ヴェデット",
+    "nameOriginal": "Vedett",
+    "aliases": [],
+    "breweryId": "brewery-be-moortgat",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Vedett」(Q14907301)",
+        "url": "https://www.wikidata.org/wiki/Q14907301",
+        "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-be-grimbergen",
+    "nameJa": "グリムベルゲン",
+    "nameOriginal": "Grimbergen",
+    "aliases": [],
+    "breweryId": "brewery-be-alken-maes",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Grimbergen」(Q1546845)",
+        "url": "https://www.wikidata.org/wiki/Q1546845",
+        "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
   }
 ]

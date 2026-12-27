@@ -21,5 +21,74 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-vn-sabeco",
+    "nameJa": "サベコ(サイゴンビール)",
+    "nameOriginal": "SABECO",
+    "aliases": [],
+    "country": "VN",
+    "regionJa": "ホーチミン市",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「SAIGON BEER ALCOHOL BEVERAGE CORPORATION」(Ho Chi Minh City)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=106356848",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-vn-habeco",
+    "nameJa": "ハベコ(ハノイビール)",
+    "nameOriginal": "HABECO",
+    "aliases": [],
+    "country": "VN",
+    "regionJa": "ハノイ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「HABECO」(Hanoi)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=200187341",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-vn-carlsberg-vietnam",
+    "nameJa": "カールスバーグ・ベトナム",
+    "nameOriginal": "Carlsberg Vietnam",
+    "aliases": [],
+    "country": "VN",
+    "regionJa": null,
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "news-article",
+        "name": "The Investor「Carlsberg remains 4th biggest beer seller in Vietnam」",
+        "url": "https://theinvestor.vn/carlsberg-remains-4th-biggest-beer-seller-in-vietnam-with-8-market-share-d8613.html",
+        "fields": ["nameOriginal", "country"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
   }
 ]

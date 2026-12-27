@@ -51,5 +51,28 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-hr-zagrebacka",
+    "nameJa": "ザグレブ醸造所",
+    "nameOriginal": "Zagrebačka pivovara",
+    "aliases": [],
+    "country": "HR",
+    "regionJa": "ザグレブ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Zagrebačka pivovara」(Q4183744)",
+        "url": "https://www.wikidata.org/wiki/Q4183744",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
   }
 ]

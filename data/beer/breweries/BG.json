@@ -1,0 +1,48 @@
+[
+  {
+    "id": "brewery-bg-kamenitza",
+    "nameJa": "カメニツァ",
+    "nameOriginal": "Kamenitza",
+    "aliases": [],
+    "country": "BG",
+    "regionJa": "プロヴディフ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Kamenitza」(Q12282497)",
+        "url": "https://www.wikidata.org/wiki/Q12282497",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-bg-zagorka",
+    "nameJa": "ザゴルカ",
+    "nameOriginal": "Zagorka",
+    "aliases": [],
+    "country": "BG",
+    "regionJa": "スタラ・ザゴラ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Zagorka」(Q2354423)",
+        "url": "https://www.wikidata.org/wiki/Q2354423",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  }
+]

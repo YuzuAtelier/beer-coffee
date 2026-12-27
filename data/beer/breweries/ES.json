@@ -1,0 +1,94 @@
+[
+  {
+    "id": "brewery-es-damm",
+    "nameJa": "ダム",
+    "nameOriginal": "Damm",
+    "aliases": [],
+    "country": "ES",
+    "regionJa": "バルセロナ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「SA Damm」(Barcelona)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=200163005",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-es-rivera",
+    "nameJa": "イホス・デ・リベラ",
+    "nameOriginal": "Hijos de Rivera",
+    "aliases": [],
+    "country": "ES",
+    "regionJa": "ア・コルーニャ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「HIJOS DE RIVERA S.A.U.」(A Coruna)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=106186124",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-es-alhambra",
+    "nameJa": "アルハンブラ",
+    "nameOriginal": "Cervezas Alhambra",
+    "aliases": [],
+    "country": "ES",
+    "regionJa": "グラナダ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Cervezas Alhambra」(Q949447)",
+        "url": "https://www.wikidata.org/wiki/Q949447",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-es-cruzcampo",
+    "nameJa": "クルスカンポ",
+    "nameOriginal": "Cruzcampo",
+    "aliases": [],
+    "country": "ES",
+    "regionJa": "セビリア",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Cruzcampo」(Q1142160)",
+        "url": "https://www.wikidata.org/wiki/Q1142160",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  }
+]

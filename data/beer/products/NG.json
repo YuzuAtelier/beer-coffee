@@ -1,0 +1,25 @@
+[
+  {
+    "id": "beer-ng-star",
+    "nameJa": "スター・ラガー",
+    "nameOriginal": "Star Lager",
+    "aliases": [],
+    "breweryId": "brewery-ng-nigerian-breweries",
+    "styleId": null,
+    "abv": { "value": 5.2, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「ラガー」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「NIGERIA STAR FINEST LAGER BEER」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1072838",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "id": "brewery-ni-ccn",
+    "nameJa": "ニカラグア醸造会社",
+    "nameOriginal": "Compañía Cervecera de Nicaragua",
+    "aliases": [],
+    "country": "NI",
+    "regionJa": "マナグア",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「COMPANIA CERVECERA DE NICARAGUA SOCIEDAD ANONIMA」(Managua)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=106002571",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  }
+]

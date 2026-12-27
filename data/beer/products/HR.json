@@ -596,5 +596,28 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-hr-ozujsko",
+    "nameJa": "オジュイスコ",
+    "nameOriginal": "Ožujsko",
+    "aliases": [],
+    "breweryId": "brewery-hr-zagrebacka",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Ožujsko」(Q2028046)",
+        "url": "https://www.wikidata.org/wiki/Q2028046",
+        "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
   }
 ]

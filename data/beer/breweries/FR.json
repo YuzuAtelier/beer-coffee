@@ -28,5 +28,51 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-fr-kronenbourg",
+    "nameJa": "クローネンブルグ",
+    "nameOriginal": "Kronenbourg",
+    "aliases": [],
+    "country": "FR",
+    "regionJa": "アルザス地方のオベルネ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「KRONENBOURG SUPPLY COMPANY」(Obernai)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=103353046",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-fr-licorne",
+    "nameJa": "リコルヌ",
+    "nameOriginal": "Brasserie Licorne",
+    "aliases": [],
+    "country": "FR",
+    "regionJa": "アルザス地方のサヴェルヌ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「BRASSERIE LICORNE SAS」(Saverne)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=106478817",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
   }
 ]

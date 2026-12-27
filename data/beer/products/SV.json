@@ -1,0 +1,25 @@
+[
+  {
+    "id": "beer-sv-suprema",
+    "nameJa": "スプレマ",
+    "nameOriginal": "Suprema",
+    "aliases": [],
+    "breweryId": "brewery-sv-la-constancia",
+    "styleId": null,
+    "abv": { "value": 4.7, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「SUPREMA」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1098395",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  }
+]

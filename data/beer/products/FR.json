@@ -392,5 +392,74 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-fr-1664",
+    "nameJa": "クローネンブルグ1664",
+    "nameOriginal": "Kronenbourg 1664",
+    "aliases": [],
+    "breweryId": "brewery-fr-kronenbourg",
+    "styleId": null,
+    "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「ラガー」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「KRONENBOURG 1664 LAGER BEER」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1054543",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-fr-1664-blanc",
+    "nameJa": "クローネンブルグ1664 ブラン",
+    "nameOriginal": "Kronenbourg 1664 Blanc",
+    "aliases": [],
+    "breweryId": "brewery-fr-kronenbourg",
+    "styleId": "style-wheat-beer",
+    "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「KRONENBOURG BLANC」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1061310",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-fr-licorne-elsass",
+    "nameJa": "リコルヌ・エルザス",
+    "nameOriginal": "Licorne Elsass",
+    "aliases": [],
+    "breweryId": "brewery-fr-licorne",
+    "styleId": null,
+    "abv": { "value": 5.3, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「LICORNE ELSASS BEER」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1079439",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
   }
 ]

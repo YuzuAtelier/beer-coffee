@@ -1,0 +1,46 @@
+[
+  {
+    "id": "beer-sg-tiger",
+    "nameJa": "タイガー",
+    "nameOriginal": "Tiger",
+    "aliases": ["タイガービール", "Tiger Beer", "タイガー・ゴールドメダル"],
+    "breweryId": "brewery-sg-apb",
+    "styleId": "style-pilsner",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "淡い金色のラガー。日本には瓶と缶の両方が輸入されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "日本ビール(輸入会社)の商品ページ「タイガー」",
+        "url": "https://www.nipponbeer.jp/lineup/tiger-gold-medal/",
+        "fields": ["nameOriginal", "nameJa", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「TIGER TALL CAN」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「TIGER ASIAN LAGER」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1082376",
+        "fields": ["nameOriginal", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「TIGER ASIAN LAGER」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1045375",
+        "fields": ["breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  }
+]

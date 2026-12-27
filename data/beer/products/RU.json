@@ -1,0 +1,163 @@
+[
+  {
+    "id": "beer-ru-baltika-3",
+    "nameJa": "バルティカ No.3 クラシック",
+    "nameOriginal": "Baltika No. 3 Classic",
+    "aliases": [],
+    "breweryId": "brewery-ru-baltika",
+    "styleId": null,
+    "abv": { "value": 4.8, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「ラガー」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BALTIKA NO. 3 CLASSIC LAGER BEER」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1079585",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ru-baltika-4",
+    "nameJa": "バルティカ No.4 ダーク",
+    "nameOriginal": "Baltika No. 4 Dark",
+    "aliases": [],
+    "breweryId": "brewery-ru-baltika",
+    "styleId": "style-dark-lager",
+    "abv": { "value": 5.6, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BALTIKA NO. 4 DARK LAGER」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1079570",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ru-baltika-5",
+    "nameJa": "バルティカ No.5 ゴールデン",
+    "nameOriginal": "Baltika No. 5 Golden",
+    "aliases": [],
+    "breweryId": "brewery-ru-baltika",
+    "styleId": "style-pale-lager",
+    "abv": { "value": 5.3, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BALTIKA NO. 5 GOLDEN PALE LAGER」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1079572",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ru-baltika-6",
+    "nameJa": "バルティカ No.6 ポーター",
+    "nameOriginal": "Baltika No. 6 Porter",
+    "aliases": [],
+    "breweryId": "brewery-ru-baltika",
+    "styleId": "style-porter",
+    "abv": { "value": 7, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BALTIKA NO. 6 PORTER」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1079575",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ru-baltika-7",
+    "nameJa": "バルティカ No.7 エクスポート",
+    "nameOriginal": "Baltika No. 7 Export",
+    "aliases": [],
+    "breweryId": "brewery-ru-baltika",
+    "styleId": null,
+    "abv": { "value": 5.4, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「ラガー」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BALTIKA NO. 7 PREMIUM EXPORT LAGER」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1079541",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ru-baltika-8",
+    "nameJa": "バルティカ No.8 小麦",
+    "nameOriginal": "Baltika No. 8 Wheat",
+    "aliases": [],
+    "breweryId": "brewery-ru-baltika",
+    "styleId": "style-wheat-beer",
+    "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BALTIKA NO. 8 WHEAT BEER」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1079579",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ru-baltika-9",
+    "nameJa": "バルティカ No.9 エクストラ",
+    "nameOriginal": "Baltika No. 9 Extra",
+    "aliases": [],
+    "breweryId": "brewery-ru-baltika",
+    "styleId": null,
+    "abv": { "value": 8, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「ラガー」の名で登録されている。番号が付いたバルティカの定番の中で、いちばん度数が高い。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BALTIKA GRADE 9 EXTRA LAGER」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1079552",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  }
+]

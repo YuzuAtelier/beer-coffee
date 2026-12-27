@@ -1,0 +1,25 @@
+[
+  {
+    "id": "brewery-tw-ttl",
+    "nameJa": "台湾菸酒",
+    "nameOriginal": "Taiwan Tobacco & Liquor Corporation",
+    "aliases": [],
+    "country": "TW",
+    "regionJa": "台北",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「TAIWAN TOBACCO & LIQUOR CORPORATION」(Taipei)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=106112345",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  }
+]

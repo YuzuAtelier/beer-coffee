@@ -28,5 +28,97 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-pl-kompania-piwowarska",
+    "nameJa": "コンパニア・ピヴォヴァルスカ",
+    "nameOriginal": "Kompania Piwowarska",
+    "aliases": [],
+    "country": "PL",
+    "regionJa": "ポズナン",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「KOMPANIA PIWOWARSKA SA」(Poznan)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=124046588",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-pl-zywiec",
+    "nameJa": "ジヴィエツ醸造所",
+    "nameOriginal": "Browar Żywiec",
+    "aliases": [],
+    "country": "PL",
+    "regionJa": "南部の町ジヴィエツ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Żywiec Brewery」(Q75438)",
+        "url": "https://www.wikidata.org/wiki/Q75438",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-pl-okocim",
+    "nameJa": "オコチム醸造所",
+    "nameOriginal": "Browar Okocim",
+    "aliases": [],
+    "country": "PL",
+    "regionJa": "南部の町ブジェスコ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Okocim Brewery」(Q3536948)",
+        "url": "https://www.wikidata.org/wiki/Q3536948",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-pl-warka",
+    "nameJa": "ヴァルカ醸造所",
+    "nameOriginal": "Browar Warka",
+    "aliases": [],
+    "country": "PL",
+    "regionJa": "ヴァルカ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Browar Warka」(Q11688910)",
+        "url": "https://www.wikidata.org/wiki/Q11688910",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
   }
 ]

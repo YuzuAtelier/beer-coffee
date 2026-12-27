@@ -113,5 +113,28 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-lv-aldaris",
+    "nameJa": "アルダリス",
+    "nameOriginal": "Aldaris",
+    "aliases": [],
+    "breweryId": "brewery-lv-aldaris",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Aldaris」(Q4033686)",
+        "url": "https://www.wikidata.org/wiki/Q4033686",
+        "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
   }
 ]

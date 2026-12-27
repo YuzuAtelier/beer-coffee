@@ -1,0 +1,25 @@
+[
+  {
+    "id": "brewery-is-einstok",
+    "nameJa": "エインシュトク(ヴァイキング醸造所)",
+    "nameOriginal": "Einstök Ölgerð",
+    "aliases": [],
+    "country": "IS",
+    "regionJa": "北部の町アークレイリ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「EINSTOK OLGERD EHF」(Akureyri)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=124174030",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  }
+]

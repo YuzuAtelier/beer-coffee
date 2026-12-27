@@ -1,0 +1,78 @@
+[
+  {
+    "id": "beer-id-bali-hai",
+    "nameJa": "バリハイ",
+    "nameOriginal": "Bali Hai",
+    "aliases": [],
+    "breweryId": "brewery-id-bali-hai",
+    "styleId": "style-pilsner",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "明るい金色のピルスナー。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "日本ビール(輸入会社)の商品ページ「バリハイ」",
+        "url": "https://www.nipponbeer.jp/lineup/bali-hai/",
+        "fields": ["nameOriginal", "nameJa", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-id-bali-hai-day-lager",
+    "nameJa": "バリハイ・ロマンチックラガー",
+    "nameOriginal": "Bali Hai Romantic Day Lager",
+    "aliases": [],
+    "breweryId": "brewery-id-bali-hai",
+    "styleId": "style-pilsner",
+    "abv": { "value": 4.9, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "度数を4.9%にした、バリハイの仲間。色は明るい金色。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "日本ビール(輸入会社)の商品ページ「バリハイ・ロマンチックラガー」",
+        "url": "https://www.nipponbeer.jp/lineup/bali-hai-romantic-day-lager/",
+        "fields": ["nameOriginal", "nameJa", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-id-bintang",
+    "nameJa": "ビンタン",
+    "nameOriginal": "Bintang",
+    "aliases": ["ビンタンビール"],
+    "breweryId": "brewery-id-multi-bintang",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Bintang Beer」(Q971751)",
+        "url": "https://www.wikidata.org/wiki/Q971751",
+        "fields": ["nameOriginal"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "news-article",
+        "name": "ジャカルタ・ポスト「Bintang acquires right for Tiger Beer production, sales」(2023年)",
+        "url": "https://www.thejakartapost.com/business/2023/07/05/bintang-acquires-right-for-tiger-beer-production-sales",
+        "fields": ["breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  }
+]

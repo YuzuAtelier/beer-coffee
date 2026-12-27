@@ -1,0 +1,25 @@
+[
+  {
+    "id": "beer-np-gorkha",
+    "nameJa": "ゴルカビール",
+    "nameOriginal": "Gorkha",
+    "aliases": [],
+    "breweryId": "brewery-np-gorkha",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Gorkha Beer」(Q256557)",
+        "url": "https://www.wikidata.org/wiki/Q256557",
+        "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  }
+]

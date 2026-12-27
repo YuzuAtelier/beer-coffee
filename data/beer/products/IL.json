@@ -1,0 +1,48 @@
+[
+  {
+    "id": "beer-il-goldstar",
+    "nameJa": "ゴールドスター",
+    "nameOriginal": "Goldstar",
+    "aliases": [],
+    "breweryId": "brewery-il-tempo",
+    "styleId": "style-dark-lager",
+    "abv": { "value": 4.9, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "度数は2012年の登録のもので、今は違うかもしれない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「GOLDSTAR DARK LAGER BEER」(2012年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=823827",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-il-maccabee",
+    "nameJa": "マカビー",
+    "nameOriginal": "Maccabee",
+    "aliases": [],
+    "breweryId": "brewery-il-tempo",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Maccabee Beer」(Q18191397)",
+        "url": "https://www.wikidata.org/wiki/Q18191397",
+        "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  }
+]

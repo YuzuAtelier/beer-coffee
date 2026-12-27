@@ -1,0 +1,25 @@
+[
+  {
+    "id": "beer-gt-famosa",
+    "nameJa": "ファモーサ(ガジョ)",
+    "nameOriginal": "Famosa",
+    "aliases": [],
+    "breweryId": "brewery-gt-centroamericana",
+    "styleId": null,
+    "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「ラガー」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「FAMOSA LAGER BEER」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1114369",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  }
+]

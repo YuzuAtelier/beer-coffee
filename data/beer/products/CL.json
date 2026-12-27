@@ -1,0 +1,25 @@
+[
+  {
+    "id": "beer-cl-cristal",
+    "nameJa": "クリスタル(チリ)",
+    "nameOriginal": "Cristal",
+    "aliases": [],
+    "breweryId": "brewery-cl-ccu",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Cristal」(Q8344306)",
+        "url": "https://www.wikidata.org/wiki/Q8344306",
+        "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  }
+]

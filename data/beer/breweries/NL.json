@@ -21,5 +21,143 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-nl-heineken",
+    "nameJa": "ハイネケン",
+    "nameOriginal": "Heineken",
+    "aliases": [],
+    "country": "NL",
+    "regionJa": "アムステルダム",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「HEINEKEN BROUWERIJEN B.V.」(Amsterdam)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=120212396",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-nl-amstel",
+    "nameJa": "アムステル",
+    "nameOriginal": "Amstel",
+    "aliases": [],
+    "country": "NL",
+    "regionJa": "アムステルダム",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「AMSTEL BROUWERIJ B.V.」(Amsterdam)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=100212395",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-nl-grolsch",
+    "nameJa": "グロールシュ",
+    "nameOriginal": "Grolsch",
+    "aliases": [],
+    "country": "NL",
+    "regionJa": "東部の町エンスヘデ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「GROLSCHE BIERBROUWERIJ NEDERLAND B.V.」(Enschede)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=124796762",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-nl-bavaria",
+    "nameJa": "ババリア(スウィンケルス)",
+    "nameOriginal": "Bavaria",
+    "aliases": [],
+    "country": "NL",
+    "regionJa": "南部の村リースハウト",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「BAVARIA N.V./H-WEST B.V.」(Lieshout)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=105085600",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-nl-koningshoeven",
+    "nameJa": "コニングスホーヴェン修道院醸造所",
+    "nameOriginal": "Bierbrouwerij de Koningshoeven",
+    "aliases": [],
+    "country": "NL",
+    "regionJa": "南部のベルケル=エンスホット",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「BIERBROUWERIJ DE KONINGSHOEVEN B.V.」(Berkel Enschot)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=101877313",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-nl-kievit",
+    "nameJa": "デ・キーヴィット修道院醸造所",
+    "nameOriginal": "Trappistenbrouwerij de Kievit",
+    "aliases": [],
+    "country": "NL",
+    "regionJa": "南部のクライン=ズンデルト",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「TRAPPIST BREWERY DE KIEVIT」(Klein Zundert)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=106269991",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
   }
 ]

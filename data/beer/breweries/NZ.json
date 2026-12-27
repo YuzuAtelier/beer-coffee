@@ -1,0 +1,25 @@
+[
+  {
+    "id": "brewery-nz-new-zealand-breweries",
+    "nameJa": "ニュージーランド・ブルワリーズ",
+    "nameOriginal": "New Zealand Breweries",
+    "aliases": [],
+    "country": "NZ",
+    "regionJa": null,
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「New Zealand Breweries Ltd」(Q104628014)",
+        "url": "https://www.wikidata.org/wiki/Q104628014",
+        "fields": ["nameOriginal", "country"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  }
+]

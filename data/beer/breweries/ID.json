@@ -1,0 +1,48 @@
+[
+  {
+    "id": "brewery-id-bali-hai",
+    "nameJa": "バリハイ醸造所",
+    "nameOriginal": "Bali Hai Brewery",
+    "aliases": [],
+    "country": "ID",
+    "regionJa": null,
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Bali Hai Beer」(Q22236204)",
+        "url": "https://www.wikidata.org/wiki/Q22236204",
+        "fields": ["nameOriginal", "country"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-id-multi-bintang",
+    "nameJa": "ムルティ・ビンタン・インドネシア",
+    "nameOriginal": "Multi Bintang Indonesia",
+    "aliases": [],
+    "country": "ID",
+    "regionJa": null,
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Multi Bintang Indonesia」(Q1952314)",
+        "url": "https://www.wikidata.org/wiki/Q1952314",
+        "fields": ["nameOriginal", "country"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  }
+]

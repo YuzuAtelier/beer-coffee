@@ -1,0 +1,94 @@
+[
+  {
+    "id": "beer-is-einstok-white-ale",
+    "nameJa": "エインシュトク ホワイトエール",
+    "nameOriginal": "Einstök Icelandic White Ale",
+    "aliases": [],
+    "breweryId": "brewery-is-einstok",
+    "styleId": "style-witbier",
+    "abv": { "value": 5.2, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「EINSTOK ICELANDIC WHITE ALE」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1033748",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-is-einstok-pale-ale",
+    "nameJa": "エインシュトク アークティック・ペールエール",
+    "nameOriginal": "Einstök Icelandic Arctic Pale Ale",
+    "aliases": [],
+    "breweryId": "brewery-is-einstok",
+    "styleId": "style-pale-ale",
+    "abv": { "value": 5.6, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「EINSTOK ICELANDIC ARCTIC PALE ALE」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1033747",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-is-einstok-toasted-porter",
+    "nameJa": "エインシュトク トーステッド・ポーター",
+    "nameOriginal": "Einstök Icelandic Toasted Porter",
+    "aliases": [],
+    "breweryId": "brewery-is-einstok",
+    "styleId": "style-porter",
+    "abv": { "value": 6, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「EINSTOK ICELANDIC TOASTED PORTER」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1033749",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-is-einstok-doppelbock",
+    "nameJa": "エインシュトク ドッペルボック",
+    "nameOriginal": "Einstök Icelandic Doppelbock",
+    "aliases": [],
+    "breweryId": "brewery-is-einstok",
+    "styleId": "style-doppelbock",
+    "abv": { "value": 6.7, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「EINSTOK ICELANDIC DOPPELBOCK」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1096194",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  }
+]

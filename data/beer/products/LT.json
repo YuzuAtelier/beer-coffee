@@ -1,0 +1,25 @@
+[
+  {
+    "id": "beer-lt-svyturys-ekstra",
+    "nameJa": "シュヴィトゥリス エクストラ",
+    "nameOriginal": "Švyturys Ekstra",
+    "aliases": [],
+    "breweryId": "brewery-lt-svyturys",
+    "styleId": null,
+    "abv": { "value": 5.2, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「エール」の名で登録されている。度数は2010年の登録のもので、今は違うかもしれない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「SVYTURYS EKSTRA ALE」(2010年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=760847",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  }
+]

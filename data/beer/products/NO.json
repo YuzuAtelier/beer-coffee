@@ -304,5 +304,28 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-no-ringnes-pilsner",
+    "nameJa": "リングネス・ピルスナー",
+    "nameOriginal": "Ringnes Pilsner",
+    "aliases": [],
+    "breweryId": "brewery-no-ringnes",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Ringnes」(Q1334431)",
+        "url": "https://www.wikidata.org/wiki/Q1334431",
+        "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
   }
 ]

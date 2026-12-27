@@ -1,0 +1,25 @@
+[
+  {
+    "id": "brewery-il-tempo",
+    "nameJa": "テンポ",
+    "nameOriginal": "Tempo Beer Industries",
+    "aliases": [],
+    "country": "IL",
+    "regionJa": "ネタニヤ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Tempo Beverages Ltd」(Q1856260)",
+        "url": "https://www.wikidata.org/wiki/Q1856260",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  }
+]

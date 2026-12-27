@@ -1,0 +1,140 @@
+[
+  {
+    "id": "brewery-ca-moosehead",
+    "nameJa": "ムースヘッド",
+    "nameOriginal": "Moosehead Breweries",
+    "aliases": [],
+    "country": "CA",
+    "regionJa": "ニューブランズウィック州セントジョン",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「MOOSEHEAD BREWERIES LIMITED AND GUINNESS BREWING COMPANY」(Saint John)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=100217922",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-ca-labatt",
+    "nameJa": "ラバット",
+    "nameOriginal": "Labatt Brewing Company",
+    "aliases": [],
+    "country": "CA",
+    "regionJa": "ケベック州ラサールなど",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「LA BRASSERIE LABATT LTD. / LABATT BREWING COMPANY LIMITED」(Lasalle)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=125439241",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-ca-molson",
+    "nameJa": "モルソン",
+    "nameOriginal": "Molson",
+    "aliases": [],
+    "country": "CA",
+    "regionJa": "モントリオールなど",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「MOLSON CANADA 2005」(Montreal)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=120145804",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-ca-sleeman",
+    "nameJa": "スリーマン",
+    "nameOriginal": "Sleeman Breweries",
+    "aliases": [],
+    "country": "CA",
+    "regionJa": "オンタリオ州グエルフ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「SLEEMAN BREWERIES LTD.」(Guelph)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=101978272",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-ca-unibroue",
+    "nameJa": "ユニブルー",
+    "nameOriginal": "Unibroue",
+    "aliases": [],
+    "country": "CA",
+    "regionJa": "ケベック州シャンブリー",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「SLEEMAN BREWERIES LTD.」(Chambly)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=121065930",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-ca-alexander-keiths",
+    "nameJa": "アレキサンダー・キース醸造所",
+    "nameOriginal": "Alexander Keith's Brewery",
+    "aliases": [],
+    "country": "CA",
+    "regionJa": "ノバスコシア州ハリファックス",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Alexander Keith's Brewery」(Q1422369)",
+        "url": "https://www.wikidata.org/wiki/Q1422369",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  }
+]

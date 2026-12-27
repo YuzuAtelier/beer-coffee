@@ -95,5 +95,488 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-be-stella-artois",
+    "nameJa": "ステラ・アルトワ醸造所",
+    "nameOriginal": "Stella Artois",
+    "aliases": [],
+    "country": "BE",
+    "regionJa": "ルーヴェン",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「THE STELLA ARTOIS BREWERY」(Leuven)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=121709014",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-be-leffe",
+    "nameJa": "レフ",
+    "nameOriginal": "Leffe",
+    "aliases": [],
+    "country": "BE",
+    "regionJa": "ディナン",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「S.A. BRASSERIE DE L'ABBAYE DE LEFFE」(Dinant)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=121284687",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-be-hoegaarden",
+    "nameJa": "ヒューガルデン醸造所",
+    "nameOriginal": "Brouwerij van Hoegaarden",
+    "aliases": [],
+    "country": "BE",
+    "regionJa": "フラームス・ブラバント州ヒューガルデン",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「INBEV BELGIUM BVBA/SPRL」(Hoegaarden)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=121283456",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-be-moortgat",
+    "nameJa": "デュベル・モルトガット",
+    "nameOriginal": "Duvel Moortgat",
+    "aliases": [],
+    "country": "BE",
+    "regionJa": "アントウェルペン州ピュールス",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「BRASSERIE MOORTGAT S.A.」(2870 Puurs)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=100133359",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-be-chimay",
+    "nameJa": "シメイ",
+    "nameOriginal": "Chimay",
+    "aliases": [],
+    "country": "BE",
+    "regionJa": "エノー州シメイ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「BIERES DE CHIMAY」(Chimay)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=120198083",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-be-westmalle",
+    "nameJa": "ウェストマール修道院醸造所",
+    "nameOriginal": "Brouwerij der Trappisten van Westmalle",
+    "aliases": [],
+    "country": "BE",
+    "regionJa": "アントウェルペン州マレ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「BROUWERIJ TRAPPISTEN WESTMALLE」(Malle)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=100128207",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-be-rochefort",
+    "nameJa": "ロシュフォール修道院醸造所",
+    "nameOriginal": "Trappistes Rochefort",
+    "aliases": [],
+    "country": "BE",
+    "regionJa": "ナミュール州ロシュフォール",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「TRAPPISTES ROCHEFORT」(Rochefor)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=102863909",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-be-orval",
+    "nameJa": "オルヴァル修道院醸造所",
+    "nameOriginal": "Brasserie d'Orval",
+    "aliases": [],
+    "country": "BE",
+    "regionJa": null,
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "オルヴァル修道院の公式サイト「The brewery in the history of Orval」",
+        "url": "https://www.orval.be/en/page/481-the-brewery-in-the-history-of-orval",
+        "fields": ["nameOriginal", "country"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-be-huyghe",
+    "nameJa": "ヒューグ醸造所",
+    "nameOriginal": "Brouwerij Huyghe",
+    "aliases": [],
+    "country": "BE",
+    "regionJa": "東フランダース州メレ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「L. HUYGHE」(Melle)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=125459520",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-be-bosteels",
+    "nameJa": "ボステールス醸造所",
+    "nameOriginal": "Brouwerij Bosteels",
+    "aliases": [],
+    "country": "BE",
+    "regionJa": "東フランダース州ブッゲンハウト",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「BREWERY BOSTEELS N.V.」(Buggenhout)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=101426197",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-be-lindemans",
+    "nameJa": "リンデマンス醸造所",
+    "nameOriginal": "Brouwerij Lindemans",
+    "aliases": [],
+    "country": "BE",
+    "regionJa": "フラームス・ブラバント州フレーゼンベーク",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「BROUWERIJ LINDEMANS」(Vlezenbeek)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=103955405",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-be-liefmans",
+    "nameJa": "リーフマンス醸造所",
+    "nameOriginal": "Brouwerij Liefmans",
+    "aliases": [],
+    "country": "BE",
+    "regionJa": "東フランダース州アウデナールデ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「LIEFMANS BROUWERIJ」(Oudenaarde)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=122727336",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-be-achouffe",
+    "nameJa": "アシュフ醸造所",
+    "nameOriginal": "Brasserie d'Achouffe",
+    "aliases": [],
+    "country": "BE",
+    "regionJa": "リュクサンブール州ウッファリーズ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「BRASSERIE DACHOUFFE S.A.」(Houffalize)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=102574197",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-be-alken-maes",
+    "nameJa": "アルケン・マース",
+    "nameOriginal": "Alken-Maes",
+    "aliases": [],
+    "country": "BE",
+    "regionJa": "オプワイク",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「BROUWERIJEN ALKEN-MAES N.V.」(Opwijk)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=104384277",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-be-st-bernardus",
+    "nameJa": "シント・ベルナルデュス醸造所",
+    "nameOriginal": "Brouwerij St.Bernardus",
+    "aliases": [],
+    "country": "BE",
+    "regionJa": "西フランダース州ワトウ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「St. Bernardus Brewery」(Q2497996)",
+        "url": "https://www.wikidata.org/wiki/Q2497996",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-be-dupont",
+    "nameJa": "デュポン醸造所",
+    "nameOriginal": "Brasserie Dupont",
+    "aliases": [],
+    "country": "BE",
+    "regionJa": "エノー州トゥルプ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「BRASSERIE DUPONT」(Tourpes)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=104811422",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-be-van-steenberge",
+    "nameJa": "ファン・ステーンベルヘ醸造所",
+    "nameOriginal": "Brouwerij Van Steenberge",
+    "aliases": [],
+    "country": "BE",
+    "regionJa": "東フランダース州エルトフェルデ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「BROUWERIJ VAN STEENBERGE」(Ertvelde)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=200208570",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-be-van-honsebrouck",
+    "nameJa": "ヴァン・ホンスブルーク醸造所",
+    "nameOriginal": "Brouwerij Van Honsebrouck",
+    "aliases": [],
+    "country": "BE",
+    "regionJa": "西フランダース州イゼゲム",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「VAN HONSEBROUCK BROUWERIJ BVBA」(Izegem)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=104004620",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-be-rodenbach",
+    "nameJa": "ローデンバッハ醸造所",
+    "nameOriginal": "Brouwerij Rodenbach",
+    "aliases": [],
+    "country": "BE",
+    "regionJa": "西フランダース州ルーセラーレ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「PALM NV/BREWERY RODENBACH」(Roeselare)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=125830447",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-be-verhaeghe",
+    "nameJa": "ヴェルハーゲ醸造所",
+    "nameOriginal": "Brouwerij Verhaeghe",
+    "aliases": [],
+    "country": "BE",
+    "regionJa": "西フランダース州フィフテ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「BROUWERIJ VERHAEGHE VICHTE N. V.」(8570 Vichte)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=101419012",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-be-piedboeuf",
+    "nameJa": "ピードブフ醸造所(ジュピラー)",
+    "nameOriginal": "Brasserie Piedbœuf",
+    "aliases": [],
+    "country": "BE",
+    "regionJa": "リエージュ州ジュピーユ=シュル=ムーズ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Piedboeuf Brewery」(Q2206530)",
+        "url": "https://www.wikidata.org/wiki/Q2206530",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
   }
 ]

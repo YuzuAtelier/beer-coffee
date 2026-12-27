@@ -1,0 +1,147 @@
+[
+  {
+    "id": "beer-cn-tsingtao",
+    "nameJa": "青島ビール",
+    "nameOriginal": "Tsingtao",
+    "aliases": ["チンタオ", "チンタオビール", "青島啤酒"],
+    "breweryId": "brewery-cn-tsingtao",
+    "styleId": null,
+    "abv": { "value": 4.5, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「ラガー」の名で登録されている。度数は売られる国で少し違い、カナダでは4.5%、アメリカでは4.7%。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「TSINGTAO」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「TSINGTAO PREMIUM LAGER」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1125166",
+        "fields": ["nameOriginal", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-cn-tsingtao-pure-draft",
+    "nameJa": "青島ビール 純生",
+    "nameOriginal": "Tsingtao Pure Draft",
+    "aliases": [],
+    "breweryId": "brewery-cn-tsingtao",
+    "styleId": null,
+    "abv": { "value": 4.28, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「TSINGTAO PURE DRAFT BEER」(2015年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=913072",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-cn-lucky-buddha",
+    "nameJa": "ラッキー・ブッダ",
+    "nameOriginal": "Lucky Buddha",
+    "aliases": [],
+    "breweryId": "brewery-cn-lucky",
+    "styleId": null,
+    "abv": { "value": 4.8, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "度数は2011年の登録のもので、今は違うかもしれない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「LUCKY BUDDHA BEER」(2011年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=769461",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-cn-snow",
+    "nameJa": "雪花ビール",
+    "nameOriginal": "Snow",
+    "aliases": ["スノービール", "雪花啤酒"],
+    "breweryId": "brewery-cn-cr-beer",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Snow beer」(Q3065045)",
+        "url": "https://www.wikidata.org/wiki/Q3065045",
+        "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-cn-yanjing",
+    "nameJa": "燕京ビール",
+    "nameOriginal": "Yanjing",
+    "aliases": ["燕京啤酒"],
+    "breweryId": "brewery-cn-yanjing",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Beijing Yanjing Brewery」(Q2060769)",
+        "url": "https://www.wikidata.org/wiki/Q2060769",
+        "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-cn-harbin",
+    "nameJa": "ハルビンビール",
+    "nameOriginal": "Harbin",
+    "aliases": ["哈爾濱啤酒", "ハルピンビール"],
+    "breweryId": "brewery-cn-harbin",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Harbin」(Q34488894)",
+        "url": "https://www.wikidata.org/wiki/Q34488894",
+        "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  }
+]

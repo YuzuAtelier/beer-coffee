@@ -251,5 +251,378 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-nl-heineken",
+    "nameJa": "ハイネケン",
+    "nameOriginal": "Heineken",
+    "aliases": ["ハイネケンビール", "ハイネケン・ラガー"],
+    "breweryId": "brewery-nl-heineken",
+    "styleId": null,
+    "abv": { "value": 5, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「ラガー」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「HEINEKEN」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「HEINEKEN LAGER」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1095224",
+        "fields": ["nameOriginal", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-nl-heineken-silver",
+    "nameJa": "ハイネケン・シルバー",
+    "nameOriginal": "Heineken Silver",
+    "aliases": [],
+    "breweryId": "brewery-nl-heineken",
+    "styleId": null,
+    "abv": { "value": 4, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "ふつうのハイネケンより度数を1ポイント低くしたもの。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「HEINEKEN SILVER」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-nl-heineken-light",
+    "nameJa": "ハイネケン・ライト",
+    "nameOriginal": "Heineken Light",
+    "aliases": [],
+    "breweryId": "brewery-nl-heineken",
+    "styleId": "style-light-beer",
+    "abv": { "value": 3.3, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「HEINEKEN LIGHT」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1055601",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-nl-desperados",
+    "nameJa": "デスペラードス",
+    "nameOriginal": "Desperados",
+    "aliases": [],
+    "breweryId": "brewery-nl-heineken",
+    "styleId": null,
+    "abv": { "value": 6, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「DESPERADOS」(2014年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=864420",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-nl-amstel-light",
+    "nameJa": "アムステル・ライト",
+    "nameOriginal": "Amstel Light",
+    "aliases": [],
+    "breweryId": "brewery-nl-amstel",
+    "styleId": "style-light-beer",
+    "abv": { "value": 3.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「AMSTEL LIGHT」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1084318",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-nl-amstel-radler",
+    "nameJa": "アムステル・ラドラー",
+    "nameOriginal": "Amstel Radler",
+    "aliases": [],
+    "breweryId": "brewery-nl-amstel",
+    "styleId": null,
+    "abv": { "value": 2, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「AMSTEL RADLER」(2014年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=865672",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-nl-grolsch",
+    "nameJa": "グロールシュ・プレミアムラガー",
+    "nameOriginal": "Grolsch Premium Lager",
+    "aliases": ["グロールシュ"],
+    "breweryId": "brewery-nl-grolsch",
+    "styleId": null,
+    "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「ラガー」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「GROLSCH PREMIUM LAGER BEER」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1003914",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-nl-bavaria",
+    "nameJa": "ババリア・オリジナル",
+    "nameOriginal": "Bavaria Original Brew",
+    "aliases": ["バヴァリア"],
+    "breweryId": "brewery-nl-bavaria",
+    "styleId": null,
+    "abv": { "value": 5, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「BAVARIA ORIGINAL BREW」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-nl-hollandia",
+    "nameJa": "ホランディア・プレミアムラガー",
+    "nameOriginal": "Hollandia Premium Lager",
+    "aliases": [],
+    "breweryId": "brewery-nl-bavaria",
+    "styleId": null,
+    "abv": { "value": 5, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "カナダの州の商品一覧には「ラガー」の名で載っている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「HOLLANDIA PREMIUM LAGER CANS」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「HOLLANDIA PREMIUM LAGER BEER」(2008年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=701801",
+        "fields": ["breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-nl-la-trappe-blond",
+    "nameJa": "ラ・トラップ ブロンド",
+    "nameOriginal": "La Trappe Blond",
+    "aliases": [],
+    "breweryId": "brewery-nl-koningshoeven",
+    "styleId": "style-blond",
+    "abv": { "value": 6.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「KONINGSHOEVEN LA TRAPPE BLONDE ALE」(2016年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=961089",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-nl-la-trappe-dubbel",
+    "nameJa": "ラ・トラップ ドゥッベル",
+    "nameOriginal": "La Trappe Dubbel",
+    "aliases": [],
+    "breweryId": "brewery-nl-koningshoeven",
+    "styleId": "style-dubbel",
+    "abv": { "value": 7, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「LA TRAPPE DUBBEL TRAPPIST ALE」(2013年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=832884",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-nl-la-trappe-tripel",
+    "nameJa": "ラ・トラップ トリペル",
+    "nameOriginal": "La Trappe Tripel",
+    "aliases": [],
+    "breweryId": "brewery-nl-koningshoeven",
+    "styleId": "style-tripel",
+    "abv": { "value": 8, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「KONINGSHOEVEN LA TRAPPE TRIPEL TRAPPIST」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1039870",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-nl-la-trappe-quadrupel",
+    "nameJa": "ラ・トラップ クアドルペル",
+    "nameOriginal": "La Trappe Quadrupel",
+    "aliases": [],
+    "breweryId": "brewery-nl-koningshoeven",
+    "styleId": "style-quadrupel",
+    "abv": { "value": 10, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "度数は2010年の登録のもので、今は違うかもしれない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「KONINGSHOEVEN LA TRAPPE QUADRUPEL TRAPPI」(2010年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=743504",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-nl-zundert-8",
+    "nameJa": "ズンデルト 8",
+    "nameOriginal": "Zundert 8 Tripel Trappist",
+    "aliases": [],
+    "breweryId": "brewery-nl-kievit",
+    "styleId": "style-trappist-beer",
+    "abv": { "value": 8, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "日本ビール(輸入会社)の商品ページ「ズンデルト 8」",
+        "url": "https://www.nipponbeer.jp/lineup/zundert-8-tripel-trappist/",
+        "fields": ["nameOriginal", "nameJa", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ZUNDERT TRAPPIST 8 ALE」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1065998",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-nl-zundert-10",
+    "nameJa": "ズンデルト 10",
+    "nameOriginal": "Zundert 10 Quadrupel Trappist",
+    "aliases": [],
+    "breweryId": "brewery-nl-kievit",
+    "styleId": "style-trappist-beer",
+    "abv": { "value": 10, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "日本ビール(輸入会社)の商品ページ「ズンデルト 10」",
+        "url": "https://www.nipponbeer.jp/lineup/zundert-10-quadrupel-trappist/",
+        "fields": ["nameOriginal", "nameJa", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ZUNDERT TRAPPIST 8 ALE」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1065998",
+        "fields": ["breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
   }
 ]

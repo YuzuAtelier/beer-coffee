@@ -1,0 +1,78 @@
+[
+  {
+    "id": "beer-br-xingu-black",
+    "nameJa": "シングー・ブラック",
+    "nameOriginal": "Xingu Black Beer",
+    "aliases": [],
+    "breweryId": "brewery-br-kaiser",
+    "styleId": null,
+    "abv": { "value": 4.7, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「XINGU BLACK BEER」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1092008",
+        "fields": ["nameOriginal", "abv"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「XINGU BLACK BEER」(2017年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=971820",
+        "fields": ["breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-br-itaipava",
+    "nameJa": "イタイパヴァ・ピルセン",
+    "nameOriginal": "Itaipava Pilsen",
+    "aliases": [],
+    "breweryId": "brewery-br-petropolis",
+    "styleId": "style-pilsner",
+    "abv": { "value": 4.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「PETROPOLIS ITAIPAVA PILSEN STYLE BEER」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1091566",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-br-cerpa-export",
+    "nameJa": "セルパ・エクスポート",
+    "nameOriginal": "Cerpa Export Pilsen",
+    "aliases": [],
+    "breweryId": "brewery-br-cerpa",
+    "styleId": "style-pilsner",
+    "abv": { "value": 5.3, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「CERPA EXPORT PILSEN BEER」(2017年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=982013",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  }
+]

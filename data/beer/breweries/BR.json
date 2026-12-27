@@ -1,0 +1,71 @@
+[
+  {
+    "id": "brewery-br-kaiser",
+    "nameJa": "カイザー醸造所(ブラジル)",
+    "nameOriginal": "Cervejarias Kaiser Brasil",
+    "aliases": [],
+    "country": "BR",
+    "regionJa": "サンパウロ州ジャカレイ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「CERVEJARIAS KAISER BRASIL S. A.」(Jacarei)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=103979850",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-br-petropolis",
+    "nameJa": "ペトロポリス醸造所",
+    "nameOriginal": "Cervejaria Petrópolis",
+    "aliases": [],
+    "country": "BR",
+    "regionJa": "サンパウロ州ボイトゥーヴァ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「CERVEJARIA PETROPOLIS S.A.」(Boituva)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=106748394",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-br-cerpa",
+    "nameJa": "セルパ(パラー醸造所)",
+    "nameOriginal": "Cerpa Cervejaria Paraense",
+    "aliases": [],
+    "country": "BR",
+    "regionJa": "パラー州ベレン",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「CERPA Cervejaria」(Belem)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=200110146",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "id": "beer-cr-imperial",
+    "nameJa": "インペリアル",
+    "nameOriginal": "Imperial",
+    "aliases": [],
+    "breweryId": "brewery-cr-florida",
+    "styleId": null,
+    "abv": { "value": 4.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「IMPERIAL BEER」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1073154",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  }
+]

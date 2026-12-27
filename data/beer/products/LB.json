@@ -1,0 +1,48 @@
+[
+  {
+    "id": "beer-lb-beirut",
+    "nameJa": "ベイルート・ビール",
+    "nameOriginal": "Beirut Beer",
+    "aliases": [],
+    "breweryId": "brewery-lb-kassatly",
+    "styleId": "style-pilsner",
+    "abv": { "value": 4.6, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BEIRUT PILSNER BEER」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1028174",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-lb-almaza",
+    "nameJa": "アルマザ",
+    "nameOriginal": "Almaza",
+    "aliases": [],
+    "breweryId": "brewery-lb-almaza",
+    "styleId": "style-pilsner",
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ALMAZA PILSNER BEER」(2009年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=737610",
+        "fields": ["nameOriginal", "breweryId", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "id": "beer-za-castle-lager",
+    "nameJa": "キャッスル・ラガー",
+    "nameOriginal": "Castle Lager",
+    "aliases": ["カースル・ラガー"],
+    "breweryId": "brewery-za-sab",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Castle Lager」(Q23461394)",
+        "url": "https://www.wikidata.org/wiki/Q23461394",
+        "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "id": "brewery-mu-phoenix",
+    "nameJa": "フェニックス・ビバレッジズ",
+    "nameOriginal": "Phoenix Beverages",
+    "aliases": [],
+    "country": "MU",
+    "regionJa": "フェニックス",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「PHOENIX BEVERAGES  LIMITED」(Phoenix)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=124739635",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  }
+]

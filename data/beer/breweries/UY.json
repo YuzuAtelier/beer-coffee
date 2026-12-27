@@ -1,0 +1,25 @@
+[
+  {
+    "id": "brewery-uy-fnc",
+    "nameJa": "ウルグアイ国営醸造会社",
+    "nameOriginal": "Fábricas Nacionales de Cerveza",
+    "aliases": [],
+    "country": "UY",
+    "regionJa": "モンテビデオ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Fábricas Nacionales de Cerveza」(Q118485348)",
+        "url": "https://www.wikidata.org/wiki/Q118485348",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  }
+]

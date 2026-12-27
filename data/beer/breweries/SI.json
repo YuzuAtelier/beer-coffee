@@ -1,0 +1,25 @@
+[
+  {
+    "id": "brewery-si-lasko",
+    "nameJa": "ラシュコ醸造所",
+    "nameOriginal": "Pivovarna Laško",
+    "aliases": [],
+    "country": "SI",
+    "regionJa": "ラシュコ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Laško Brewery」(Q2448461)",
+        "url": "https://www.wikidata.org/wiki/Q2448461",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  }
+]

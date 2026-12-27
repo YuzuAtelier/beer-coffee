@@ -21,5 +21,74 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-mx-modelo",
+    "nameJa": "グルポ・モデロ",
+    "nameOriginal": "Grupo Modelo",
+    "aliases": [],
+    "country": "MX",
+    "regionJa": "コアウイラ州ナバなど",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「COMPANIA CERVECERIA DE COAHUILA S. DE R.L DE C.V. CERVECERIA…」(Nava)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=123385653",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-mx-cuauhtemoc",
+    "nameJa": "クアウテモック・モクテスマ",
+    "nameOriginal": "Cervecería Cuauhtémoc Moctezuma",
+    "aliases": [],
+    "country": "MX",
+    "regionJa": "ヌエボ・レオン州モンテレイ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「CERVECERIA CUAUHTEMOC MOCTEZUMA S.A. DE C.V.」(Monterrey)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=103840369",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-mx-zacatecas",
+    "nameJa": "サカテカス醸造所",
+    "nameOriginal": "Compañía Cervecera de Zacatecas",
+    "aliases": [],
+    "country": "MX",
+    "regionJa": "サカテカス州カレラ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「COMPANIA CERVECERA DE ZACATECAS S. DE R.L. DE C.V.」(Calera De V.R.)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=123786081",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
   }
 ]

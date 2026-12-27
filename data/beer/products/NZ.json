@@ -1,0 +1,48 @@
+[
+  {
+    "id": "beer-nz-steinlager-classic",
+    "nameJa": "スタインラガー・クラシック",
+    "nameOriginal": "Steinlager Classic",
+    "aliases": [],
+    "breweryId": "brewery-nz-new-zealand-breweries",
+    "styleId": null,
+    "abv": { "value": 4.8, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「ラガー」の名で登録されている。度数は2012年の登録のもので、今は違うかもしれない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「STEINLAGER CLASSIC LAGER BEER」(2012年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=818535",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-nz-steinlager-pure",
+    "nameJa": "スタインラガー・ピュア",
+    "nameOriginal": "Steinlager Pure",
+    "aliases": [],
+    "breweryId": "brewery-nz-new-zealand-breweries",
+    "styleId": null,
+    "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「ラガー」の名で登録されている。度数は2011年の登録のもので、今は違うかもしれない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「STEINLAGER PURE LAGER BEER」(2011年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=767496",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  }
+]

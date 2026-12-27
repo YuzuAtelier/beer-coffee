@@ -1,0 +1,117 @@
+[
+  {
+    "id": "brewery-cn-tsingtao",
+    "nameJa": "青島ビール",
+    "nameOriginal": "Tsingtao Brewery",
+    "aliases": [],
+    "country": "CN",
+    "regionJa": "山東省青島市",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「TSINGTAO BREWERY CO. LTD.」(Qingdao)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=107170109",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-cn-lucky",
+    "nameJa": "ラッキー・ドリンク",
+    "nameOriginal": "Lucky Drink",
+    "aliases": [],
+    "country": "CN",
+    "regionJa": "山東省濰坊市",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「LUCKY DRINK P/L」(Weifang City)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=102733525",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-cn-yanjing",
+    "nameJa": "燕京ビール",
+    "nameOriginal": "Beijing Yanjing Brewery",
+    "aliases": [],
+    "country": "CN",
+    "regionJa": "北京市順義区",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Beijing Yanjing Brewery」(Q2060769)",
+        "url": "https://www.wikidata.org/wiki/Q2060769",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-cn-harbin",
+    "nameJa": "ハルビンビール",
+    "nameOriginal": "Harbin Brewery",
+    "aliases": [],
+    "country": "CN",
+    "regionJa": "黒竜江省ハルビン市",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Harbin Brewery」(Q1584923)",
+        "url": "https://www.wikidata.org/wiki/Q1584923",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-cn-cr-beer",
+    "nameJa": "華潤ビール",
+    "nameOriginal": "China Resources Beer",
+    "aliases": [],
+    "country": "CN",
+    "regionJa": null,
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「China Resources Beer」(Q21158111)",
+        "url": "https://www.wikidata.org/wiki/Q21158111",
+        "fields": ["nameOriginal", "country"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  }
+]

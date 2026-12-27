@@ -449,7 +449,10 @@ if (photos !== null) for (const [i, p] of objects('data/photos.json', photos, '�
   }
   const rule = FREE.find(([name]) => name.test(p.license ?? ''));
   if (!rule) err(w, `使えない利用条件(${p.license})`); else if (!rule[1].test(p.licenseUrl ?? '')) err(w, '利用条件のリンクが、条件の名前と合わない');
-  if (!/^https:\/\/commons\.wikimedia\.org\/wiki\/File:\S+$/.test(p.pageUrl ?? '')) err(w, '元の写真のページがない');
+  const off = /^https:\/\/world\.openfoodfacts\.org\/product\/\d{8,14}$/.test(p.pageUrl ?? '');
+  if (!off && !/^https:\/\/commons\.wikimedia\.org\/wiki\/File:\S+$/.test(p.pageUrl ?? '')) err(w, '元の写真のページがない');
+  if (off && p.license !== 'CC BY-SA 3.0') err(w, 'Open Food Facts の写真の利用条件は「CC BY-SA 3.0」');
+  usedSources.add(off ? 'open-food-facts' : 'wikimedia-commons');
   if (!isDate(p.checkedAt) || p.checkedAt > TODAY) err(w, '確認日がおかしい');
   if (!/^photos\/[a-z0-9-]+\.webp$/.test(p.file ?? '')) { err(w, '写真のファイル名の形が違う'); continue; }
   if (photoFiles.has(p.file)) err(w, '同じ写真のファイルが2回出てくる'); photoFiles.add(p.file);
@@ -462,7 +465,6 @@ if (photos !== null) for (const [i, p] of objects('data/photos.json', photos, '�
   if (!(p.width > 0 && p.height > 0 && Math.max(p.width, p.height) <= 640)) err(w, '写真の大きさがおかしい');
 }
 for (const f of listJson('photos')) if (!photoFiles.has(f)) err(f, 'どこにも使っていない写真');
-if (photoFiles.size) usedSources.add('wikimedia-commons');
 
 for (const id of srcMap.keys()) if (!usedSources.has(id)) err(`data/sources.json ${id}`, 'どこにも使われていない(「情報源と権利」には、使ったものだけを載せる)');
 

@@ -1,0 +1,48 @@
+[
+  {
+    "id": "brewery-lb-kassatly",
+    "nameJa": "カッサトリ・ベイルート",
+    "nameOriginal": "Kassatly Beirut",
+    "aliases": [],
+    "country": "LB",
+    "regionJa": "ベカー高原",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「KASSATLY BEIRUT S.A.L.」(Beqaa)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=105806391",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-lb-almaza",
+    "nameJa": "アルマザ醸造所",
+    "nameOriginal": "Brasserie Almaza",
+    "aliases": [],
+    "country": "LB",
+    "regionJa": null,
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ALMAZA PILSNER BEER」(2009年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=737610",
+        "fields": ["nameOriginal", "country"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  }
+]

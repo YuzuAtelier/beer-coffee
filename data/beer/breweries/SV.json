@@ -1,0 +1,25 @@
+[
+  {
+    "id": "brewery-sv-la-constancia",
+    "nameJa": "ラ・コンスタンシア",
+    "nameOriginal": "Cervecería La Constancia",
+    "aliases": [],
+    "country": "SV",
+    "regionJa": "サンサルバドル",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「CERVECERIA LA CONSTANCIA」(San Salvador)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=101139258",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  }
+]

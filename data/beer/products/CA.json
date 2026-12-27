@@ -1,0 +1,223 @@
+[
+  {
+    "id": "beer-ca-moosehead-lager",
+    "nameJa": "ムースヘッド・ラガー",
+    "nameOriginal": "Moosehead Lager",
+    "aliases": [],
+    "breweryId": "brewery-ca-moosehead",
+    "styleId": null,
+    "abv": { "value": 5, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "カナダの州の商品一覧には「ラガー」の名で載っている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「MOOSEHEAD LAGER CAN」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「MOOSEHEAD LAGER」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1005528",
+        "fields": ["nameOriginal", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ca-labatt-blue",
+    "nameJa": "ラバット・ブルー",
+    "nameOriginal": "Labatt Blue",
+    "aliases": [],
+    "breweryId": "brewery-ca-labatt",
+    "styleId": null,
+    "abv": { "value": 5, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「LABATT - BLUE CAN」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ca-kokanee",
+    "nameJa": "コカニー",
+    "nameOriginal": "Kokanee",
+    "aliases": [],
+    "breweryId": "brewery-ca-labatt",
+    "styleId": null,
+    "abv": { "value": 5, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「LABATT - KOKANEE CAN」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ca-alexander-keiths-ipa",
+    "nameJa": "アレキサンダー・キース IPA",
+    "nameOriginal": "Alexander Keith's India Pale Ale",
+    "aliases": [],
+    "breweryId": "brewery-ca-alexander-keiths",
+    "styleId": "style-india-pale-ale",
+    "abv": { "value": 5, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「ALEXANDER KEITH'S - INDIA PALE ALE CAN」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ca-molson-canadian",
+    "nameJa": "モルソン・カナディアン",
+    "nameOriginal": "Molson Canadian",
+    "aliases": [],
+    "breweryId": "brewery-ca-molson",
+    "styleId": null,
+    "abv": { "value": 5, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「ラガー」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「MOLSON CANADIAN」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「MOLSON CANADIAN LAGER BEER」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1074835",
+        "fields": ["nameOriginal", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ca-sleeman-honey-brown",
+    "nameJa": "スリーマン・ハニーブラウン",
+    "nameOriginal": "Sleeman Honey Brown Lager",
+    "aliases": [],
+    "breweryId": "brewery-ca-sleeman",
+    "styleId": "style-amber-lager",
+    "abv": { "value": 5, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "缶と瓶で度数が違い、瓶は5%、缶には5.3%と5.5%のものがある。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「SLEEMAN - HONEY BROWN LAGER」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ca-la-fin-du-monde",
+    "nameJa": "ラ・ファン・デュ・モンド",
+    "nameOriginal": "La Fin du Monde",
+    "aliases": [],
+    "breweryId": "brewery-ca-unibroue",
+    "styleId": "style-tripel",
+    "abv": { "value": 9, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "「世界の終わり」という名のビール。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「UNIBROUE LA FIN DU MONDE TRIPLE - GOLDEN」(2014年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=865245",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ca-blanche-de-chambly",
+    "nameJa": "ブランシュ・ド・シャンブリー",
+    "nameOriginal": "Blanche de Chambly",
+    "aliases": [],
+    "breweryId": "brewery-ca-unibroue",
+    "styleId": "style-witbier",
+    "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「UNIBROUE BLANCHE DE CHAMBLY CAN 5 ALC/VO」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1050695",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ca-maudite",
+    "nameJa": "モーディット",
+    "nameOriginal": "Maudite",
+    "aliases": [],
+    "breweryId": "brewery-ca-unibroue",
+    "styleId": null,
+    "abv": { "value": 8, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "瓶は度数8%。樽に詰めたものは7.5%で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「UNIBROUE MAUDITE BOTTLE 8 ALC/VOL」(2016年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=942128",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  }
+]

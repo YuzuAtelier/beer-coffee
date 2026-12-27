@@ -1,0 +1,25 @@
+[
+  {
+    "id": "beer-si-lasko",
+    "nameJa": "ラシュコ",
+    "nameOriginal": "Laško",
+    "aliases": [],
+    "breweryId": "brewery-si-lasko",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Laško」(Q12794668)",
+        "url": "https://www.wikidata.org/wiki/Q12794668",
+        "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  }
+]

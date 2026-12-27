@@ -1,0 +1,71 @@
+[
+  {
+    "id": "brewery-fi-sinebrychoff",
+    "nameJa": "シネブリュコフ",
+    "nameOriginal": "Sinebrychoff",
+    "aliases": [],
+    "country": "FI",
+    "regionJa": "ケラヴァ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Sinebrychoff」(Q2601227)",
+        "url": "https://www.wikidata.org/wiki/Q2601227",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-fi-hartwall",
+    "nameJa": "ハルトヴァル",
+    "nameOriginal": "Hartwall",
+    "aliases": [],
+    "country": "FI",
+    "regionJa": "ヘルシンキ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Hartwall」(Q1587723)",
+        "url": "https://www.wikidata.org/wiki/Q1587723",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-fi-olvi",
+    "nameJa": "オルヴィ",
+    "nameOriginal": "Olvi",
+    "aliases": [],
+    "country": "FI",
+    "regionJa": "イーサルミ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Olvi」(Q4045735)",
+        "url": "https://www.wikidata.org/wiki/Q4045735",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  }
+]

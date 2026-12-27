@@ -42,5 +42,97 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-ie-guinness",
+    "nameJa": "ギネス",
+    "nameOriginal": "Guinness",
+    "aliases": [],
+    "country": "IE",
+    "regionJa": "ダブリン",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「Guinness & Co」(Dublin)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=200188527",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-ie-carlow",
+    "nameJa": "カーロウ・ブルーイング(オハラズ)",
+    "nameOriginal": "Carlow Brewing Company",
+    "aliases": [],
+    "country": "IE",
+    "regionJa": "カーロウ県バグナルズタウン",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「CARLOW BREWING CO.」(Bagenalstown)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=123843834",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-ie-murphys",
+    "nameJa": "マーフィーズ醸造所",
+    "nameOriginal": "Murphy's Brewery",
+    "aliases": [],
+    "country": "IE",
+    "regionJa": "コーク",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Murphy's Brewery」(Q17091005)",
+        "url": "https://www.wikidata.org/wiki/Q17091005",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-ie-beamish",
+    "nameJa": "ビーミッシュ・アンド・クロフォード",
+    "nameOriginal": "Beamish and Crawford",
+    "aliases": [],
+    "country": "IE",
+    "regionJa": "コーク",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Beamish and Crawford」(Q812942)",
+        "url": "https://www.wikidata.org/wiki/Q812942",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
   }
 ]

@@ -28,5 +28,51 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-in-bombay",
+    "nameJa": "ボンベイ・ブルワリーズ",
+    "nameOriginal": "Bombay Breweries",
+    "aliases": [],
+    "country": "IN",
+    "regionJa": "ムンバイ近郊のタロジャ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「BOMBAY BREWERIES」(Taloja)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=105154829",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-in-united-breweries",
+    "nameJa": "ユナイテッド・ブルワリーズ",
+    "nameOriginal": "United Breweries",
+    "aliases": [],
+    "country": "IN",
+    "regionJa": "ベンガルール",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「United Breweries Group」(Q3088553)",
+        "url": "https://www.wikidata.org/wiki/Q3088553",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
   }
 ]

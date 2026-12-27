@@ -277,5 +277,580 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-de-beck",
+    "nameJa": "ベックス",
+    "nameOriginal": "Brauerei Beck",
+    "aliases": [],
+    "country": "DE",
+    "regionJa": "ブレーメン",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Beck's」(Q106854)",
+        "url": "https://www.wikidata.org/wiki/Q106854",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-de-warsteiner",
+    "nameJa": "ヴァルシュタイナー",
+    "nameOriginal": "Warsteiner",
+    "aliases": [],
+    "country": "DE",
+    "regionJa": "ノルトライン=ヴェストファーレン州ヴァルシュタイン",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「WARSTEINER BRAUEREI HAUS CRAMER KG」(Warstein)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=124346916",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-de-krombacher",
+    "nameJa": "クロムバッハー",
+    "nameOriginal": "Krombacher",
+    "aliases": [],
+    "country": "DE",
+    "regionJa": "ノルトライン=ヴェストファーレン州クロイツタール",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「Krombacher International GmbH」(Kreuztal)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=200196919",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-de-bitburger",
+    "nameJa": "ビットブルガー",
+    "nameOriginal": "Bitburger",
+    "aliases": [],
+    "country": "DE",
+    "regionJa": "ラインラント=プファルツ州ビットブルク",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「BITBURGER BRAUGRUPPE GMBH」(Bitburg)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=124785709",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-de-koestritzer",
+    "nameJa": "ケストリッツァー",
+    "nameOriginal": "Köstritzer",
+    "aliases": [],
+    "country": "DE",
+    "regionJa": "テューリンゲン州バート・ケストリッツ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「KOSTRITZER SCHWARZBIERBRAUEREI GMBH」(Bad Kostritz)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=124785705",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-de-erdinger",
+    "nameJa": "エルディンガー",
+    "nameOriginal": "Erdinger Weißbräu",
+    "aliases": [],
+    "country": "DE",
+    "regionJa": "バイエルン州エルディング",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「PRIVATBRAUEREI ERDINGER WEISSBRAU WERNER BROMBACH GMBH」(Erding)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=126507206",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-de-paulaner",
+    "nameJa": "パウラーナー",
+    "nameOriginal": "Paulaner",
+    "aliases": [],
+    "country": "DE",
+    "regionJa": "ミュンヘン",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「PAULANER BRAUEREI GRUPPE GMBH & CO. KGAA」(Munich)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=125780961",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-de-spaten-franziskaner",
+    "nameJa": "シュパーテン=フランツィスカーナー",
+    "nameOriginal": "Spaten-Franziskaner-Bräu",
+    "aliases": [],
+    "country": "DE",
+    "regionJa": "ミュンヘン",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「SPATEN-FRANZISKANER-BRAU GMBH」(Munich)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=123500942",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-de-loewenbraeu",
+    "nameJa": "レーヴェンブロイ",
+    "nameOriginal": "Löwenbräu",
+    "aliases": [],
+    "country": "DE",
+    "regionJa": "ミュンヘン",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Löwenbräu Brewery」(Q256392)",
+        "url": "https://www.wikidata.org/wiki/Q256392",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-de-hacker-pschorr",
+    "nameJa": "ハッカー・プショール",
+    "nameOriginal": "Hacker-Pschorr",
+    "aliases": [],
+    "country": "DE",
+    "regionJa": "ミュンヘン",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「HACKER-PSCHORR BRAU GMBH」(Munich)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=105780969",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-de-hofbraeu",
+    "nameJa": "ホフブロイ",
+    "nameOriginal": "Staatliches Hofbräuhaus in München",
+    "aliases": [],
+    "country": "DE",
+    "regionJa": "ミュンヘン",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「STAATLICHES HOFBRAUHAUS IN MUNCHEN」(Munich)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=125934307",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-de-weihenstephan",
+    "nameJa": "ヴァイエンシュテファン",
+    "nameOriginal": "Bayerische Staatsbrauerei Weihenstephan",
+    "aliases": [],
+    "country": "DE",
+    "regionJa": "バイエルン州フライジング",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「BAYERISCHE STAATSBRAUEREI WEIHENSTEPHAN」(Freising)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=121647838",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-de-radeberger",
+    "nameJa": "ラーデベルガー",
+    "nameOriginal": "Radeberger",
+    "aliases": [],
+    "country": "DE",
+    "regionJa": "ザクセン州ラーデベルク",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「RADEBERGER EXPORTBIERBRAUEREI GMBH」(Radeberg)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=103372496",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-de-radeberger-gruppe",
+    "nameJa": "ラーデベルガー・グループ",
+    "nameOriginal": "Radeberger Gruppe",
+    "aliases": [],
+    "country": "DE",
+    "regionJa": "フランクフルト・アム・マイン",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「RADEBERGER GRUPPE KG」(Frankfurt/Main)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=124723949",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-de-veltins",
+    "nameJa": "フェルティンス",
+    "nameOriginal": "Veltins",
+    "aliases": [],
+    "country": "DE",
+    "regionJa": "ノルトライン=ヴェストファーレン州メシェデ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「BRAUEREI C. & A. VELTINS GMBH & CO. KG」(Meschede-Grevenstein)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=125565145",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-de-dab",
+    "nameJa": "ドルトムンダー・アクツィエン醸造所(DAB)",
+    "nameOriginal": "Dortmunder Actien-Brauerei",
+    "aliases": [],
+    "country": "DE",
+    "regionJa": "ドルトムント",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「DORTMUNDER ACTIEN BRAUEREI GMBH」(Dortmund)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=106202412",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-de-st-pauli",
+    "nameJa": "セント・パウリ醸造所",
+    "nameOriginal": "St. Pauli Brauerei",
+    "aliases": [],
+    "country": "DE",
+    "regionJa": "ブレーメン",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「ST. PAULI BRAUEREI C.L. WILH BRANDT GMBH & CO.」(Bremen)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=124017908",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-de-flensburger",
+    "nameJa": "フレンスブルガー",
+    "nameOriginal": "Flensburger Brauerei",
+    "aliases": [],
+    "country": "DE",
+    "regionJa": "デンマークに近い町フレンスブルク",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「FLENSBURGER BRAUEREI EMIL PETERSEN GMBH」(Flensburg)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=125998326",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-de-frueh",
+    "nameJa": "フリュー",
+    "nameOriginal": "Cölner Hofbräu Früh",
+    "aliases": [],
+    "country": "DE",
+    "regionJa": "ケルン",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「COLNER HOFBRAU P JOSEF FRUH KG」(Cologen)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=104378232",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-de-reissdorf",
+    "nameJa": "ライスドルフ",
+    "nameOriginal": "Reissdorf",
+    "aliases": [],
+    "country": "DE",
+    "regionJa": "ケルン",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「PRIVAT-BRAUEREI HEINRICH REISSDORF GMBH & CO.KG」(Cologne)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=103605065",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-de-schneider",
+    "nameJa": "シュナイダー・ヴァイセ",
+    "nameOriginal": "Schneider Weisse",
+    "aliases": [],
+    "country": "DE",
+    "regionJa": "バイエルン州ケールハイム",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「SCHNEIDER WEISSE G. SCHNEIDER & SOHN GMBH」(Kelheim)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=126944123",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-de-kulmbacher",
+    "nameJa": "クルムバッハー",
+    "nameOriginal": "Kulmbacher Brauerei",
+    "aliases": [],
+    "country": "DE",
+    "regionJa": "バイエルン州クルムバッハ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「KULMBACHER BRAUEREI AG」(Kulmbach)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=123076758",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-de-oettinger",
+    "nameJa": "エッティンガー",
+    "nameOriginal": "Oettinger",
+    "aliases": [],
+    "country": "DE",
+    "regionJa": "バイエルン州エッティンゲン",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Oettinger Brewery」(Q562552)",
+        "url": "https://www.wikidata.org/wiki/Q562552",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-de-augustiner",
+    "nameJa": "アウグスティナー・ブロイ",
+    "nameOriginal": "Augustiner-Bräu",
+    "aliases": [],
+    "country": "DE",
+    "regionJa": "ミュンヘン",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Augustiner Bräu」(Q153546)",
+        "url": "https://www.wikidata.org/wiki/Q153546",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-de-koenig",
+    "nameJa": "ケーニヒ醸造所",
+    "nameOriginal": "König-Brauerei",
+    "aliases": [],
+    "country": "DE",
+    "regionJa": "ドゥイスブルク",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「KONIG BRAUEREI」(Duisberg Beeck)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=101649425",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
   }
 ]

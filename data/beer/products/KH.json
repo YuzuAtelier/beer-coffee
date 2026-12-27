@@ -1,0 +1,25 @@
+[
+  {
+    "id": "beer-kh-angkor",
+    "nameJa": "アンコール",
+    "nameOriginal": "Angkor",
+    "aliases": ["アンコールビール"],
+    "breweryId": "brewery-kh-cambrew",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Angkor Beer」(Q4763317)",
+        "url": "https://www.wikidata.org/wiki/Q4763317",
+        "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "id": "brewery-bs-commonwealth",
+    "nameJa": "コモンウェルス醸造所",
+    "nameOriginal": "Commonwealth Brewery",
+    "aliases": [],
+    "country": "BS",
+    "regionJa": "ナッソー",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「COMMONWEALTH BREWERY LIMITED」(Nassau)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=104466224",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  }
+]

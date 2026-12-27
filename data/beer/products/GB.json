@@ -1427,5 +1427,567 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-gb-fullers-london-pride",
+    "nameJa": "フラーズ・ロンドン・プライド",
+    "nameOriginal": "Fuller's London Pride",
+    "aliases": [],
+    "breweryId": "brewery-gb-fullers",
+    "styleId": null,
+    "abv": { "value": 4.7, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「FULLER'S LONDON PRIDE BEER」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1029483",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-gb-fullers-esb",
+    "nameJa": "フラーズ ESB",
+    "nameOriginal": "Fuller's ESB",
+    "aliases": [],
+    "breweryId": "brewery-gb-fullers",
+    "styleId": "style-bitter",
+    "abv": { "value": 5.9, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「FULLER'S ESB」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1029468",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-gb-fullers-london-porter",
+    "nameJa": "フラーズ・ロンドンポーター",
+    "nameOriginal": "Fuller's London Porter",
+    "aliases": [],
+    "breweryId": "brewery-gb-fullers",
+    "styleId": "style-porter",
+    "abv": { "value": 5.4, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「FULLER'S LONDON PORTER」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1021850",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-gb-old-speckled-hen",
+    "nameJa": "オールド・スペックルド・ヘン",
+    "nameOriginal": "Old Speckled Hen",
+    "aliases": [],
+    "breweryId": "brewery-gb-morland",
+    "styleId": null,
+    "abv": { "value": 5.2, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「エール」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「MORLAND OLD SPECKLED HEN ENGLISH ALE」(2013年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=850397",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-gb-newcastle-brown-ale",
+    "nameJa": "ニューカッスル・ブラウンエール",
+    "nameOriginal": "Newcastle Brown Ale",
+    "aliases": [],
+    "breweryId": "brewery-gb-newcastle",
+    "styleId": "style-brown-ale",
+    "abv": { "value": 4.7, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「NEWCASTLE BROWN ALE, BEER IN TX」(2014年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=864857",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「NEWCASTLE BROWN ALE」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1045840",
+        "fields": ["nameOriginal", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-gb-tennents-export",
+    "nameJa": "テネンツ・エクスポートラガー",
+    "nameOriginal": "Tennent's Original Export Lager",
+    "aliases": [],
+    "breweryId": "brewery-gb-tennent",
+    "styleId": null,
+    "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「ラガー」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「TENNENT'S ORIGINAL EXPORT LAGER BEER」(2015年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=900094",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-gb-innis-gunn-original",
+    "nameJa": "イニス&ガン・オリジナル",
+    "nameOriginal": "Innis & Gunn The Original",
+    "aliases": [],
+    "breweryId": "brewery-gb-innis-gunn",
+    "styleId": "style-barrel-aged-beer",
+    "abv": { "value": 6.6, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "バーボンの樽で寝かせたエール。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「INNIS AND GUNN - THE ORIGINAL」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「INNIS GUNN THE ORIGINAL BOURBON BARREL」(2017年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=994951",
+        "fields": ["nameOriginal", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-gb-cobra",
+    "nameJa": "コブラ・プレミアム",
+    "nameOriginal": "Cobra Premium Lager",
+    "aliases": [],
+    "breweryId": "brewery-gb-cobra",
+    "styleId": null,
+    "abv": { "value": 4.5, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "カナダの州の商品一覧には「ラガー」の名で載っている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「COBRA - PREMIUM LAGER」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-gb-samuel-smith-nut-brown-ale",
+    "nameJa": "サミエルスミス・ナッツブラウンエール",
+    "nameOriginal": "Samuel Smith's Nut Brown Ale",
+    "aliases": [],
+    "breweryId": "brewery-gb-samuel-smith",
+    "styleId": "style-brown-ale",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "濃い茶色のエール。日本でもアメリカでも、度数は5%。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "日本ビール(輸入会社)の商品ページ「サミエルスミス・ナッツブラウンエール」",
+        "url": "https://www.nipponbeer.jp/lineup/samuel-smiths-nut-brown-ale/",
+        "fields": ["nameOriginal", "nameJa", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「SAMUEL SMITH NUT BROWN ALE」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1010971",
+        "fields": ["nameOriginal", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-gb-samuel-smith-taddy-porter",
+    "nameJa": "サミエルスミス・タディポーター",
+    "nameOriginal": "Samuel Smith's Taddy Porter",
+    "aliases": [],
+    "breweryId": "brewery-gb-samuel-smith",
+    "styleId": "style-porter",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "こげ茶色のポーター。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "日本ビール(輸入会社)の商品ページ「サミエルスミス・タディポーター」",
+        "url": "https://www.nipponbeer.jp/lineup/samuel-smiths-taddy-porter/",
+        "fields": ["nameOriginal", "nameJa", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-gb-samuel-smith-oatmeal-stout",
+    "nameJa": "サミエルスミス・オートミールスタウト",
+    "nameOriginal": "Samuel Smith's Oatmeal Stout",
+    "aliases": [],
+    "breweryId": "brewery-gb-samuel-smith",
+    "styleId": "style-oatmeal-stout",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "からす麦を使った黒いスタウト。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "日本ビール(輸入会社)の商品ページ「サミエルスミス・オートミールスタウト」",
+        "url": "https://www.nipponbeer.jp/lineup/samuel-smiths-oatmeal-stout/",
+        "fields": ["nameOriginal", "nameJa", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「SAMUEL SMITH THE CELEBRATED OATMEAL STOU」(2017年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=996609",
+        "fields": ["nameOriginal", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-gb-samuel-smith-imperial-stout",
+    "nameJa": "サミエルスミス・インペリアルスタウト",
+    "nameOriginal": "Samuel Smith's Imperial Stout",
+    "aliases": [],
+    "breweryId": "brewery-gb-samuel-smith",
+    "styleId": "style-imperial-stout",
+    "abv": { "value": 7, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "ロシア帝国まで長い距離を運べるように造られたスタウトの流れをくむ、度数7%の黒いビール。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "日本ビール(輸入会社)の商品ページ「サミエルスミス・インペリアルスタウト」",
+        "url": "https://www.nipponbeer.jp/lineup/samuel-smiths-imperial-stout/",
+        "fields": ["nameOriginal", "nameJa", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-gb-samuel-smith-organic-chocolate-stout",
+    "nameJa": "サミエルスミス・オーガニックチョコレートスタウト",
+    "nameOriginal": "Samuel Smith's Organic Chocolate Stout",
+    "aliases": [],
+    "breweryId": "brewery-gb-samuel-smith",
+    "styleId": "style-stout",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "有機のカカオを使った黒いスタウト。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "日本ビール(輸入会社)の商品ページ「サミエルスミス・オーガニックチョコレートスタウト」",
+        "url": "https://www.nipponbeer.jp/lineup/samuel-smiths-organic-chocolate-stout/",
+        "fields": ["nameOriginal", "nameJa", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「SAMUEL SMITH ORGANIC CHOCOLATE STOUT」(2013年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=827775",
+        "fields": ["nameOriginal", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-gb-samuel-smith-organic-lager",
+    "nameJa": "サミエルスミス・オーガニックラガー",
+    "nameOriginal": "Samuel Smith's Organic Lager",
+    "aliases": [],
+    "breweryId": "brewery-gb-samuel-smith",
+    "styleId": null,
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "有機の原料で造る、金色のラガー。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "日本ビール(輸入会社)の商品ページ「サミエルスミス・オーガニックラガー」",
+        "url": "https://www.nipponbeer.jp/lineup/samuel-smiths-organic-lager/",
+        "fields": ["nameOriginal", "nameJa", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「SAMUEL SMITH PURE BREWED ORGANIC LAGER B」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1010972",
+        "fields": ["nameOriginal", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-gb-samuel-smith-organic-pale-ale",
+    "nameJa": "サミエルスミス・オーガニックペールエール",
+    "nameOriginal": "Samuel Smith's Organic Pale Ale",
+    "aliases": [],
+    "breweryId": "brewery-gb-samuel-smith",
+    "styleId": "style-pale-ale",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "有機の原料で造る、茶色のエール。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "日本ビール(輸入会社)の商品ページ「サミエルスミス・オーガニックペールエール」",
+        "url": "https://www.nipponbeer.jp/lineup/samuel-smiths-organic-pale-ale/",
+        "fields": ["nameOriginal", "nameJa", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「SAMUEL SMITH ORGANIC PALE ALE」(2013年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=828221",
+        "fields": ["nameOriginal", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-gb-tynt-meadow",
+    "nameJa": "ティント・メドウ",
+    "nameOriginal": "Tynt Meadow Trappist Ale",
+    "aliases": [],
+    "breweryId": "brewery-gb-mount-st-bernard",
+    "styleId": "style-trappist-beer",
+    "abv": { "value": 7.4, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "2018年に認められた、イギリスでただ一つのトラピストビール。黒に近いこげ茶色をしている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "日本ビール(輸入会社)の商品ページ「ティント・メドウ」",
+        "url": "https://www.nipponbeer.jp/lineup/tynt-meadow-trappist-ale/",
+        "fields": ["nameOriginal", "nameJa", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-gb-traquair-house-ale",
+    "nameJa": "トラクエア・ハウスエール",
+    "nameOriginal": "Traquair House Ale",
+    "aliases": [],
+    "breweryId": "brewery-gb-traquair",
+    "styleId": null,
+    "abv": { "value": 7.2, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「エール」の名で登録されている。度数は2006年の登録のもので、今は違うかもしれない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「TRAQUAIR HOUSE ALE」(2006年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=617043",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-gb-skull-splitter",
+    "nameJa": "スカル・スプリッター",
+    "nameOriginal": "Skull Splitter",
+    "aliases": [],
+    "breweryId": "brewery-gb-orkney",
+    "styleId": null,
+    "abv": { "value": 8.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「エール」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ORKNEY SKULL SPLITTER ALE」(2016年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=965062",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-gb-bass-ale",
+    "nameJa": "バス・ペールエール",
+    "nameOriginal": "Bass Pale Ale",
+    "aliases": [],
+    "breweryId": "brewery-gb-bass",
+    "styleId": "style-pale-ale",
+    "abv": { "value": 5.1, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BASS PALE ALE」(2015年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=897714",
+        "fields": ["nameOriginal", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BASS PALE ALE」(2009年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=732955",
+        "fields": ["breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-gb-theakston-old-peculier",
+    "nameJa": "シークストン・オールド・ペキュリア",
+    "nameOriginal": "Theakston Old Peculier",
+    "aliases": [],
+    "breweryId": "brewery-gb-theakston",
+    "styleId": null,
+    "abv": { "value": 5.83, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「エール」の名で登録されている。度数は2012年の登録のもので、今は違うかもしれない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「THEAKSTON OLD PECULIER - THE LEGEND, ALE」(2012年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=808404",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-gb-punk-ipa",
+    "nameJa": "パンク IPA",
+    "nameOriginal": "BrewDog Punk IPA",
+    "aliases": [],
+    "breweryId": "brewery-gb-brewdog",
+    "styleId": "style-india-pale-ale",
+    "abv": { "value": 6, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "2010年のアメリカの登録では度数6%。今とは違うかもしれない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BREWDOG PUNK IPA - POST MODERN CLASSIC P」(2010年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=744030",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-gb-greene-king-ipa",
+    "nameJa": "グリーン・キング IPA",
+    "nameOriginal": "Greene King IPA",
+    "aliases": [],
+    "breweryId": "brewery-gb-greene-king",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Greene King IPA」(Q16993351)",
+        "url": "https://www.wikidata.org/wiki/Q16993351",
+        "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
   }
 ]

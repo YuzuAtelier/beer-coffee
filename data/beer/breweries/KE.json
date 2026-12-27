@@ -1,0 +1,25 @@
+[
+  {
+    "id": "brewery-ke-kenya-breweries",
+    "nameJa": "ケニア・ブルワリーズ",
+    "nameOriginal": "Kenya Breweries",
+    "aliases": [],
+    "country": "KE",
+    "regionJa": "ナイロビ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「Kenya Breweries Limited」(Nairobi)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=200199541",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  }
+]

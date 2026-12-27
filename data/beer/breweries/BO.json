@@ -1,0 +1,25 @@
+[
+  {
+    "id": "brewery-bo-cbn",
+    "nameJa": "ボリビア国営醸造会社",
+    "nameOriginal": "Cervecería Boliviana Nacional",
+    "aliases": [],
+    "country": "BO",
+    "regionJa": null,
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Cervecería Boliviana Nacional」(Q2946943)",
+        "url": "https://www.wikidata.org/wiki/Q2946943",
+        "fields": ["nameOriginal", "country"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  }
+]

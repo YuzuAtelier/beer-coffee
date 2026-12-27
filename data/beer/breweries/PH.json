@@ -1,0 +1,25 @@
+[
+  {
+    "id": "brewery-ph-san-miguel",
+    "nameJa": "サンミゲール醸造所",
+    "nameOriginal": "San Miguel Brewery",
+    "aliases": [],
+    "country": "PH",
+    "regionJa": null,
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「San Miguel Brewery」(Q25302580)",
+        "url": "https://www.wikidata.org/wiki/Q25302580",
+        "fields": ["nameOriginal", "country"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  }
+]

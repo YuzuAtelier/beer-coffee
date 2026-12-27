@@ -1,0 +1,48 @@
+[
+  {
+    "id": "brewery-th-pathumthani",
+    "nameJa": "パトゥムターニー醸造所(シンハー)",
+    "nameOriginal": "Pathumthani Brewery",
+    "aliases": [],
+    "country": "TH",
+    "regionJa": "パトゥムターニー",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「PATHUMTHANI BREWERY CO. LTD.」(Pathumthani)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=106173730",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-th-cosmos",
+    "nameJa": "コスモス醸造所(チャーン)",
+    "nameOriginal": "Cosmos Brewery",
+    "aliases": [],
+    "country": "TH",
+    "regionJa": "ワンノーイ郡",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「COSMOS BREWERY (THAILAND) COMPANY LIMITED」(Amphur Wang Noi)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=106817723",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  }
+]

@@ -74,5 +74,97 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-at-stiegl",
+    "nameJa": "シュティーグル",
+    "nameOriginal": "Stiegl",
+    "aliases": [],
+    "country": "AT",
+    "regionJa": "ザルツブルク",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「STIEGLBRAUEREI ZU SALZBURG GMBH」(Salzburg)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=126289797",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-at-eggenberg",
+    "nameJa": "シュロス・エッゲンベルク醸造所",
+    "nameOriginal": "Brauerei Schloss Eggenberg",
+    "aliases": [],
+    "country": "AT",
+    "regionJa": "オーバーエスターライヒ州フォルヒドルフ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「EGGENBERGER INTERNATIONAL」(Vorchdorf)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=126734060",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-at-goess",
+    "nameJa": "ゲッサー",
+    "nameOriginal": "Gösser",
+    "aliases": [],
+    "country": "AT",
+    "regionJa": "シュタイアーマルク州レオーベン",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Gösser」(Q696650)",
+        "url": "https://www.wikidata.org/wiki/Q696650",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-at-brau-union",
+    "nameJa": "ブラウ・ウニオン",
+    "nameOriginal": "Brau Union Österreich",
+    "aliases": [],
+    "country": "AT",
+    "regionJa": "リンツ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「BRAU UNION OSTERREICH AG」(Linz)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=105734515",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
   }
 ]

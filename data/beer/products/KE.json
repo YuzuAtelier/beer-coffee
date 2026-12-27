@@ -1,0 +1,25 @@
+[
+  {
+    "id": "beer-ke-tusker",
+    "nameJa": "タスカー",
+    "nameOriginal": "Tusker Lager",
+    "aliases": ["タスカー・ラガー"],
+    "breweryId": "brewery-ke-kenya-breweries",
+    "styleId": null,
+    "abv": { "value": 4.2, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「ラガー」の名で登録されている。度数は2006年の登録のもので、今は違うかもしれない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「TUSKER LAGER BEER」(2006年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=619268",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  }
+]

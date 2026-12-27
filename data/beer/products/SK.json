@@ -1,0 +1,48 @@
+[
+  {
+    "id": "beer-sk-urpiner-premium-12",
+    "nameJa": "ウルピネル・プレミアム12",
+    "nameOriginal": "Urpiner Premium 12",
+    "aliases": [],
+    "breweryId": "brewery-sk-urpiner",
+    "styleId": null,
+    "abv": { "value": 5, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「URPINER - PREMIUM 12 CRAFT TALL CAN」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-sk-zlaty-bazant",
+    "nameJa": "ズラティー・バジャント",
+    "nameOriginal": "Zlatý Bažant",
+    "aliases": [],
+    "breweryId": "brewery-sk-zlaty-bazant",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Zlatý Bažant」(Q2986930)",
+        "url": "https://www.wikidata.org/wiki/Q2986930",
+        "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "id": "beer-cy-keo",
+    "nameJa": "ケオ",
+    "nameOriginal": "KEO",
+    "aliases": [],
+    "breweryId": "brewery-cy-keo",
+    "styleId": "style-pilsner",
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": "1951年に造り始めた、キプロスのピルスナー。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ケオの公式サイト",
+        "url": "https://keogroup.com/",
+        "fields": ["nameOriginal", "breweryId", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  }
+]

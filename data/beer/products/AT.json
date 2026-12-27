@@ -295,5 +295,164 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-at-stiegl-hell",
+    "nameJa": "シュティーグル・ヘル",
+    "nameOriginal": "Stiegl Hell",
+    "aliases": [],
+    "breweryId": "brewery-at-stiegl",
+    "styleId": "style-helles",
+    "abv": { "value": 4.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「STIEGL HELL HELLES LAGER」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1130607",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-at-stiegl-radler-grapefruit",
+    "nameJa": "シュティーグル・ラドラー グレープフルーツ",
+    "nameOriginal": "Stiegl Radler Grapefruit",
+    "aliases": [],
+    "breweryId": "brewery-at-stiegl",
+    "styleId": "style-fruit-beer",
+    "abv": { "value": 2.4, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "鮮やかなピンク色の、グレープフルーツのラドラー。日本では税金の区分で「リキュール」になる。度数は売られる国で少し違い、日本では2.4%、カナダでは2.5%、アメリカでは2.25%。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "日本ビール(輸入会社)の商品ページ「シュティーグル・ラドラー グレープフルーツ」",
+        "url": "https://www.nipponbeer.jp/lineup/radler-grapefruit/",
+        "fields": ["nameOriginal", "nameJa", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「STIEGL - GRAPEFRUIT RADLER TALL CAN」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「STIEGL RADLER GRAPEFRUIT」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1112919",
+        "fields": ["nameOriginal", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-at-samichlaus",
+    "nameJa": "サミクラウス",
+    "nameOriginal": "Samichlaus Classic",
+    "aliases": [],
+    "breweryId": "brewery-at-eggenberg",
+    "styleId": null,
+    "abv": { "value": 14, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "長く寝かせて造る、度数14%の強いビール。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "日本ビール(輸入会社)の商品ページ「サミクラウス」",
+        "url": "https://www.nipponbeer.jp/lineup/samichlaus-bier/",
+        "fields": ["nameOriginal", "nameJa", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「EGGENBERG SAMICHLAUS CLASSIC」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1124491",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-at-urbock-23",
+    "nameJa": "エッゲンベルク・ウアボック23",
+    "nameOriginal": "Eggenberg Urbock 23",
+    "aliases": [],
+    "breweryId": "brewery-at-eggenberg",
+    "styleId": "style-doppelbock",
+    "abv": { "value": 10.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「EGGENBERG URBOCK 23 GOLDEN DOPPLEBOCK AUSTRIAN PALE LAGER」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1101192",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-at-goesser",
+    "nameJa": "ゲッサー",
+    "nameOriginal": "Gösser",
+    "aliases": [],
+    "breweryId": "brewery-at-goess",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Gösser」(Q696650)",
+        "url": "https://www.wikidata.org/wiki/Q696650",
+        "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-at-edelweiss",
+    "nameJa": "エーデルワイス",
+    "nameOriginal": "Edelweiss",
+    "aliases": [],
+    "breweryId": "brewery-at-brau-union",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Edelweiss」(Q2061096)",
+        "url": "https://www.wikidata.org/wiki/Q2061096",
+        "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
   }
 ]

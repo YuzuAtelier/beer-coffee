@@ -274,5 +274,392 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-mx-corona-extra",
+    "nameJa": "コロナ・エキストラ",
+    "nameOriginal": "Corona Extra",
+    "aliases": ["コロナ", "コロナビール", "コロナ・エクストラ"],
+    "breweryId": "brewery-mx-modelo",
+    "styleId": null,
+    "abv": { "value": 4.6, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「CORONA EXTRA」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1104425",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-mx-corona-light",
+    "nameJa": "コロナ・ライト",
+    "nameOriginal": "Corona Light",
+    "aliases": [],
+    "breweryId": "brewery-mx-modelo",
+    "styleId": "style-light-beer",
+    "abv": { "value": 4, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「CORONA LIGHT」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1098426",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-mx-modelo-especial",
+    "nameJa": "モデロ・エスペシアル",
+    "nameOriginal": "Modelo Especial",
+    "aliases": [],
+    "breweryId": "brewery-mx-modelo",
+    "styleId": null,
+    "abv": { "value": 4.4, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「MODELO ESPECIAL」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「MODELO ESPECIAL」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1098529",
+        "fields": ["nameOriginal", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-mx-negra-modelo",
+    "nameJa": "ネグラ・モデロ",
+    "nameOriginal": "Negra Modelo",
+    "aliases": [],
+    "breweryId": "brewery-mx-modelo",
+    "styleId": null,
+    "abv": { "value": 5.3, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "「ネグラ」はスペイン語で黒のこと。度数は売られる国で少し違い、カナダでは5.3%、アメリカでは5.4%。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「NEGRA MODELO」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「NEGRA MODELO」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1098607",
+        "fields": ["nameOriginal", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-mx-pacifico",
+    "nameJa": "パシフィコ・クララ",
+    "nameOriginal": "Pacífico Clara",
+    "aliases": [],
+    "breweryId": "brewery-mx-modelo",
+    "styleId": null,
+    "abv": { "value": 4.6, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "度数は売られる国で少し違い、カナダでは4.6%、アメリカでは4.4%。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「PACIFICO CLARA」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「PACIFICO CLARA」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1101530",
+        "fields": ["nameOriginal", "breweryId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-mx-victoria",
+    "nameJa": "ビクトリア",
+    "nameOriginal": "Victoria",
+    "aliases": [],
+    "breweryId": "brewery-mx-modelo",
+    "styleId": null,
+    "abv": { "value": 4, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「VICTORIA」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1101524",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-mx-sol",
+    "nameJa": "ソル",
+    "nameOriginal": "Sol",
+    "aliases": ["ソルビール"],
+    "breweryId": "brewery-mx-cuauhtemoc",
+    "styleId": null,
+    "abv": { "value": 4.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「SOL CERVEZA」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1109067",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-mx-dos-equis-lager",
+    "nameJa": "ドスエキス・ラガー",
+    "nameOriginal": "Dos Equis Lager Especial",
+    "aliases": [],
+    "breweryId": "brewery-mx-cuauhtemoc",
+    "styleId": null,
+    "abv": { "value": 4.6, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "カナダの州の商品一覧には「ラガー」の名で載っている。「ドスエキス」はスペイン語で「2つのX」のこと。度数は売られる国で少し違い、カナダでは4.6%、アメリカでは4.2%。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「DOS EQUIS - LAGER」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「DOS EQUIS LAGER ESPECIAL BEER」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1040442",
+        "fields": ["nameOriginal", "breweryId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-mx-dos-equis-ambar",
+    "nameJa": "ドスエキス・アンバー",
+    "nameOriginal": "Dos Equis Ámbar",
+    "aliases": [],
+    "breweryId": "brewery-mx-cuauhtemoc",
+    "styleId": "style-amber-lager",
+    "abv": { "value": 4.7, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「DOS EQUIS AMBAR」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1091292",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-mx-tecate",
+    "nameJa": "テカテ",
+    "nameOriginal": "Tecate",
+    "aliases": [],
+    "breweryId": "brewery-mx-cuauhtemoc",
+    "styleId": null,
+    "abv": { "value": 4.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「TECATE」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1090183",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-mx-bohemia-pilsner",
+    "nameJa": "ボヘミア・ピルスナー",
+    "nameOriginal": "Bohemia Pilsner",
+    "aliases": [],
+    "breweryId": "brewery-mx-cuauhtemoc",
+    "styleId": "style-pilsner",
+    "abv": { "value": 4.7, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BOHEMIA PILSNER」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1073850",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-mx-carta-blanca",
+    "nameJa": "カルタ・ブランカ",
+    "nameOriginal": "Carta Blanca",
+    "aliases": [],
+    "breweryId": "brewery-mx-cuauhtemoc",
+    "styleId": null,
+    "abv": { "value": 4.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「CARTA BLANCA」(2017年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=989971",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-mx-estrella-jalisco",
+    "nameJa": "エストレージャ・ハリスコ",
+    "nameOriginal": "Estrella Jalisco",
+    "aliases": [],
+    "breweryId": "brewery-mx-zacatecas",
+    "styleId": null,
+    "abv": { "value": 4.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ESTRELLA JALISCO」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1105932",
+        "fields": ["nameOriginal", "abv"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ESTRELLA JALISCO」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1103751",
+        "fields": ["breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-mx-indio",
+    "nameJa": "インディオ",
+    "nameOriginal": "Indio",
+    "aliases": [],
+    "breweryId": "brewery-mx-cuauhtemoc",
+    "styleId": null,
+    "abv": { "value": 4.1, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "度数は2012年の登録のもので、今は違うかもしれない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「CERVEZA INDIO BEER」(2012年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=801157",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-mx-montejo",
+    "nameJa": "モンテホ",
+    "nameOriginal": "Montejo",
+    "aliases": [],
+    "breweryId": "brewery-mx-modelo",
+    "styleId": null,
+    "abv": { "value": 4.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「MONTEJO」(2015年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=895488",
+        "fields": ["nameOriginal", "abv"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「MONTEJO BEER」(2014年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=882432",
+        "fields": ["breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
   }
 ]

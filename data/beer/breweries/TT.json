@@ -1,0 +1,25 @@
+[
+  {
+    "id": "brewery-tt-carib",
+    "nameJa": "カリブ醸造所",
+    "nameOriginal": "Carib Brewery",
+    "aliases": [],
+    "country": "TT",
+    "regionJa": "シャンプ・フルール",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「CARIBBEAN DEVELOPMENT COMPANY LIMITED」(Champs Fleur)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=105416131",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  }
+]

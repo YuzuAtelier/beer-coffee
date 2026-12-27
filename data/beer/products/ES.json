@@ -1,0 +1,147 @@
+[
+  {
+    "id": "beer-es-estrella-damm",
+    "nameJa": "エストレージャ・ダム",
+    "nameOriginal": "Estrella Damm",
+    "aliases": [],
+    "breweryId": "brewery-es-damm",
+    "styleId": null,
+    "abv": { "value": 5.4, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「ESTRELLA DAMM TALL CAN」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ESTRELLA DAMM BARCELONA」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1117527",
+        "fields": ["nameOriginal", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-es-inedit",
+    "nameJa": "イネディット",
+    "nameOriginal": "Estrella Damm Inedit",
+    "aliases": [],
+    "breweryId": "brewery-es-damm",
+    "styleId": null,
+    "abv": { "value": 4.8, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ESTRELLA DAMM INEDIT」(2015年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=895948",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-es-daura",
+    "nameJa": "ダウラ",
+    "nameOriginal": "Estrella Damm Daura",
+    "aliases": [],
+    "breweryId": "brewery-es-damm",
+    "styleId": null,
+    "abv": { "value": 5.4, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「ラガー」の名で登録されている。度数は2012年の登録のもので、今は違うかもしれない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ESTRELLA DAMM DAURA LAGER」(2012年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=819617",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-es-estrella-galicia",
+    "nameJa": "エストレーリャ・ガリシア",
+    "nameOriginal": "Estrella Galicia Especial",
+    "aliases": [],
+    "breweryId": "brewery-es-rivera",
+    "styleId": null,
+    "abv": { "value": 5.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ESTRELLA GALICIA ESPECIAL BEER」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1129405",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-es-alhambra-reserva-1925",
+    "nameJa": "アルハンブラ・レセルバ1925",
+    "nameOriginal": "Alhambra Reserva 1925",
+    "aliases": [],
+    "breweryId": "brewery-es-alhambra",
+    "styleId": null,
+    "abv": { "value": 6.4, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「ALHAMBRA RESERVA 1925」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-es-cruzcampo",
+    "nameJa": "クルスカンポ",
+    "nameOriginal": "Cruzcampo",
+    "aliases": [],
+    "breweryId": "brewery-es-cruzcampo",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Cruzcampo」(Q1142160)",
+        "url": "https://www.wikidata.org/wiki/Q1142160",
+        "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  }
+]

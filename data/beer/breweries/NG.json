@@ -1,0 +1,25 @@
+[
+  {
+    "id": "brewery-ng-nigerian-breweries",
+    "nameJa": "ナイジェリアン・ブルワリーズ",
+    "nameOriginal": "Nigerian Breweries",
+    "aliases": [],
+    "country": "NG",
+    "regionJa": "ラゴス",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「Nigerian Breweries Plc」(Lagos)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=200044574",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  }
+]

@@ -67,5 +67,173 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-au-coopers-sparkling-ale",
+    "nameJa": "クーパーズ・スパークリングエール",
+    "nameOriginal": "Coopers Sparkling Ale",
+    "aliases": [],
+    "breweryId": "brewery-au-coopers",
+    "styleId": "style-australian-sparkling-ale",
+    "abv": { "value": 5.7, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「COOPERS SPARKLING ALE」(2013年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=849497",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-au-coopers-original-pale-ale",
+    "nameJa": "クーパーズ・オリジナルペールエール",
+    "nameOriginal": "Coopers Original Pale Ale",
+    "aliases": [],
+    "breweryId": "brewery-au-coopers",
+    "styleId": "style-pale-ale",
+    "abv": { "value": 4.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「COOPERS ORIGINAL PALE ALE」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1042665",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-au-fosters",
+    "nameJa": "フォスターズ・ラガー",
+    "nameOriginal": "Foster's Lager",
+    "aliases": ["フォスター", "フォスターズ"],
+    "breweryId": "brewery-au-cub",
+    "styleId": null,
+    "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「ラガー」の名で登録されている。オーストラリア生まれの銘柄。アメリカで売られる分は、アメリカの会社の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「FOSTER'S LAGER」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1116775",
+        "fields": ["nameOriginal", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Foster's Lager」(Q140367164)",
+        "url": "https://www.wikidata.org/wiki/Q140367164",
+        "fields": ["breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-au-boags-premium",
+    "nameJa": "ジェームズ・ボーグズ・プレミアムラガー",
+    "nameOriginal": "James Boag's Premium Lager",
+    "aliases": [],
+    "breweryId": "brewery-au-boag",
+    "styleId": null,
+    "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「ラガー」の名で登録されている。度数は2006年の登録のもので、今は違うかもしれない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「JAMES BOAG'S PREMIUM LAGER」(2006年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=634195",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-au-victoria-bitter",
+    "nameJa": "ビクトリア・ビター",
+    "nameOriginal": "Victoria Bitter",
+    "aliases": ["VB"],
+    "breweryId": "brewery-au-cub",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Victoria Bitter」(Q2538109)",
+        "url": "https://www.wikidata.org/wiki/Q2538109",
+        "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-au-carlton-draught",
+    "nameJa": "カールトン・ドラフト",
+    "nameOriginal": "Carlton Draught",
+    "aliases": [],
+    "breweryId": "brewery-au-cub",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Carlton Draught」(Q140367167)",
+        "url": "https://www.wikidata.org/wiki/Q140367167",
+        "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-au-little-creatures-pale-ale",
+    "nameJa": "リトル・クリーチャーズ・ペールエール",
+    "nameOriginal": "Little Creatures Pale Ale",
+    "aliases": [],
+    "breweryId": "brewery-au-little-creatures",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Little Creatures Pale Ale」(Q63993001)",
+        "url": "https://www.wikidata.org/wiki/Q63993001",
+        "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
   }
 ]

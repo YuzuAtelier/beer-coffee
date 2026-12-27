@@ -1,0 +1,25 @@
+[
+  {
+    "id": "beer-uy-patricia",
+    "nameJa": "パトリシア",
+    "nameOriginal": "Patricia",
+    "aliases": [],
+    "breweryId": "brewery-uy-fnc",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Cerveza Patricia」(Q18643989)",
+        "url": "https://www.wikidata.org/wiki/Q18643989",
+        "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  }
+]

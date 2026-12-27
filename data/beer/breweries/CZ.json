@@ -44,5 +44,143 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-cz-prazdroj",
+    "nameJa": "プルゼニュスキー・プラズドロイ",
+    "nameOriginal": "Plzeňský Prazdroj",
+    "aliases": [],
+    "country": "CZ",
+    "regionJa": "プルゼニ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「PILSNER URQUELL A.S.」(Plzen)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=105821707",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-cz-budvar",
+    "nameJa": "ブドヴァイザー・ブドヴァル醸造所",
+    "nameOriginal": "Budějovický Budvar",
+    "aliases": [],
+    "country": "CZ",
+    "regionJa": "チェスケー・ブジェヨヴィツェ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「BUDEJOVICKY BUDVAR N.P.」(Ceske Budejovice)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=105156614",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-cz-krusovice",
+    "nameJa": "クルショヴィツェ王立醸造所",
+    "nameOriginal": "Královský pivovar Krušovice",
+    "aliases": [],
+    "country": "CZ",
+    "regionJa": "中部のクルショヴィツェ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「HEINEKEN CESKA REPUBLIKA A.S.」(Krusovice)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=105798896",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-cz-samson",
+    "nameJa": "サムソン醸造所",
+    "nameOriginal": "Pivovar Samson",
+    "aliases": [],
+    "country": "CZ",
+    "regionJa": "チェスケー・ブジェヨヴィツェ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「PRAGA BREWING CO.」(Ceske Budejovice)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=103297314",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-cz-staropramen",
+    "nameJa": "スタロプラメン醸造所",
+    "nameOriginal": "Pivovary Staropramen",
+    "aliases": [],
+    "country": "CZ",
+    "regionJa": "プラハ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Pivovary Staropramen」(Q12045462)",
+        "url": "https://www.wikidata.org/wiki/Q12045462",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-cz-velke-popovice",
+    "nameJa": "ヴェルケー・ポポヴィツェ醸造所",
+    "nameOriginal": "Pivovar Velké Popovice",
+    "aliases": [],
+    "country": "CZ",
+    "regionJa": "ヴェルケー・ポポヴィツェ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Velké Popovice Brewery」(Q12045442)",
+        "url": "https://www.wikidata.org/wiki/Q12045442",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
   }
 ]

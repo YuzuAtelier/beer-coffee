@@ -1,0 +1,25 @@
+[
+  {
+    "id": "brewery-bb-banks",
+    "nameJa": "バンクス醸造所",
+    "nameOriginal": "Banks (Barbados) Breweries",
+    "aliases": [],
+    "country": "BB",
+    "regionJa": "ニュートン",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「BANKS (BARBADOS) BREWERIES LTD.」(Newton)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=106401478",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  }
+]

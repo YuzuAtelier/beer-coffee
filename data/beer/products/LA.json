@@ -1,0 +1,48 @@
+[
+  {
+    "id": "beer-la-beerlao-lager",
+    "nameJa": "ビアラオ・ラガー",
+    "nameOriginal": "Beerlao Lager",
+    "aliases": ["ビアラオ", "ビアラーオ"],
+    "breweryId": "brewery-la-lao-brewery",
+    "styleId": null,
+    "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「ラガー」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BEERLAO LAGER」(2015年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=898896",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-la-beerlao-dark-lager",
+    "nameJa": "ビアラオ・ダークラガー",
+    "nameOriginal": "Beerlao Dark Lager",
+    "aliases": [],
+    "breweryId": "brewery-la-lao-brewery",
+    "styleId": "style-dark-lager",
+    "abv": { "value": 6.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BEERLAO - DARK LAGER」(2013年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=842543",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  }
+]

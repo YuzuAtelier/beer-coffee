@@ -454,5 +454,968 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-de-becks",
+    "nameJa": "ベックス",
+    "nameOriginal": "Beck's",
+    "aliases": [],
+    "breweryId": "brewery-de-beck",
+    "styleId": null,
+    "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカの登録では、2013年は4.9%、2017年は5%。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BECK'S BEER」(2017年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=970319",
+        "fields": ["nameOriginal", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BECK'S BEER」(2011年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=781232",
+        "fields": ["breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-warsteiner",
+    "nameJa": "ヴァルシュタイナー・プレミアムピルスナー",
+    "nameOriginal": "Warsteiner Premium Pilsener",
+    "aliases": [],
+    "breweryId": "brewery-de-warsteiner",
+    "styleId": "style-pilsner",
+    "abv": { "value": 4.8, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「WARSTEINER PREMIUM PILSNER TALL CAN」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「WARSTEINER PREMIUM VERUM GERMAN PILSENER」(2015年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=917387",
+        "fields": ["nameOriginal", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-warsteiner-dunkel",
+    "nameJa": "ヴァルシュタイナー・プレミアムドゥンケル",
+    "nameOriginal": "Warsteiner Premium Dunkel",
+    "aliases": [],
+    "breweryId": "brewery-de-warsteiner",
+    "styleId": "style-dunkel",
+    "abv": { "value": 4.8, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「WARSTEINER - PREMIUM DUNKEL TALL CAN」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「WARSTEINER PREMIUM DUNKEL」(2017年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=987643",
+        "fields": ["nameOriginal", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-krombacher-pils",
+    "nameJa": "クロムバッハー・ピルス",
+    "nameOriginal": "Krombacher Pils",
+    "aliases": [],
+    "breweryId": "brewery-de-krombacher",
+    "styleId": "style-pilsner",
+    "abv": { "value": 4.8, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「KROMBACHER - PILS TALL CAN」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「KROMBACHER PILS BEER」(2012年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=802870",
+        "fields": ["nameOriginal", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-bitburger-premium-pils",
+    "nameJa": "ビットブルガー・プレミアム・ピルス",
+    "nameOriginal": "Bitburger Premium Pils",
+    "aliases": [],
+    "breweryId": "brewery-de-bitburger",
+    "styleId": "style-pilsner",
+    "abv": { "value": 4.8, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「BITBURGER PREMIUM TALL CAN」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BITBURGER PREMIUM PILS」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1109853",
+        "fields": ["nameOriginal", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-koestritzer-schwarzbier",
+    "nameJa": "ケストリッツァー・シュヴァルツビア",
+    "nameOriginal": "Köstritzer Schwarzbier",
+    "aliases": [],
+    "breweryId": "brewery-de-koestritzer",
+    "styleId": "style-schwarzbier",
+    "abv": { "value": 4.8, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「KOSTRITZER SCHWARZBIER BLACK LAGER BEER」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1083101",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-erdinger-weissbier",
+    "nameJa": "エルディンガー・ヴァイスビア",
+    "nameOriginal": "Erdinger Weißbier",
+    "aliases": [],
+    "breweryId": "brewery-de-erdinger",
+    "styleId": "style-weissbier",
+    "abv": { "value": 5.3, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「ERDINGER - WEISSBIER TALL CAN」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ERDINGER WEISSBIER」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1077396",
+        "fields": ["nameOriginal", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-erdinger-dunkel",
+    "nameJa": "エルディンガー・ドゥンケル",
+    "nameOriginal": "Erdinger Weißbier Dunkel",
+    "aliases": [],
+    "breweryId": "brewery-de-erdinger",
+    "styleId": "style-dunkelweizen",
+    "abv": { "value": 5.3, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ERDINGER WEISSBIER DUNKEL」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1078667",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-erdinger-kristall",
+    "nameJa": "エルディンガー・クリスタル",
+    "nameOriginal": "Erdinger Weißbier Kristall",
+    "aliases": [],
+    "breweryId": "brewery-de-erdinger",
+    "styleId": "style-kristallweizen",
+    "abv": { "value": 5.3, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ERDINGER WEISSBIER KRISTALL」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1077402",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-paulaner-hefe-weissbier",
+    "nameJa": "パウラーナー・ヘーフェヴァイスビア",
+    "nameOriginal": "Paulaner Hefe-Weißbier",
+    "aliases": [],
+    "breweryId": "brewery-de-paulaner",
+    "styleId": "style-weissbier",
+    "abv": { "value": 5.5, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「PAULANER - HEFE WEISSEBIER TALL CAN」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「PAULANER HEFE-WEIZEN」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1082034",
+        "fields": ["nameOriginal", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-paulaner-salvator",
+    "nameJa": "パウラーナー・ザルヴァトール",
+    "nameOriginal": "Paulaner Salvator",
+    "aliases": [],
+    "breweryId": "brewery-de-paulaner",
+    "styleId": "style-doppelbock",
+    "abv": { "value": 7.9, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「PAULANER SALVATOR DOUBLE BOCK」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1033718",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-paulaner-oktoberfest",
+    "nameJa": "パウラーナー・オクトーバーフェストビア",
+    "nameOriginal": "Paulaner Oktoberfest Bier",
+    "aliases": [],
+    "breweryId": "brewery-de-paulaner",
+    "styleId": "style-festbier",
+    "abv": { "value": 6, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「PAULANER - OKTOBERFEST BIER TALL CAN」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「PAULANER OKTOBERFEST BIER」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1124251",
+        "fields": ["nameOriginal", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-franziskaner-weissbier",
+    "nameJa": "フランツィスカーナー・ヴァイスビア",
+    "nameOriginal": "Franziskaner Weissbier Naturtrüb",
+    "aliases": [],
+    "breweryId": "brewery-de-spaten-franziskaner",
+    "styleId": "style-weissbier",
+    "abv": { "value": 5.2, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「FRANZISKANER NATURTRUB WEISSBIER」(2013年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=835920",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-spaten",
+    "nameJa": "シュパーテン・プレミアムラガー",
+    "nameOriginal": "Spaten Premium Lager",
+    "aliases": [],
+    "breweryId": "brewery-de-spaten-franziskaner",
+    "styleId": null,
+    "abv": { "value": 5.2, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「ラガー」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「SPATEN PREMIUM LAGER」(2015年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=904190",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-spaten-optimator",
+    "nameJa": "シュパーテン・オプティマトール",
+    "nameOriginal": "Spaten Optimator",
+    "aliases": [],
+    "breweryId": "brewery-de-spaten-franziskaner",
+    "styleId": "style-doppelbock",
+    "abv": { "value": 7.6, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「SPATEN OPTIMATOR DOPPELBOCK」(2015年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=904180",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-hacker-pschorr-gold",
+    "nameJa": "ハッカー・プショール・ミュンヘナーゴールト",
+    "nameOriginal": "Hacker-Pschorr Münchner Gold",
+    "aliases": [],
+    "breweryId": "brewery-de-hacker-pschorr",
+    "styleId": null,
+    "abv": { "value": 5.5, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「ラガー」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「HACKER PSCHORR MUNICH GOLD TALL CAN」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「HACKER-PSCHORR MUNCHNER GOLD LAGER」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1082028",
+        "fields": ["nameOriginal", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-hacker-pschorr-weisse",
+    "nameJa": "ハッカー・プショール・ヴァイセ",
+    "nameOriginal": "Hacker-Pschorr Weisse",
+    "aliases": [],
+    "breweryId": "brewery-de-hacker-pschorr",
+    "styleId": "style-weissbier",
+    "abv": { "value": 5.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「HACKER-PSCHORR WEISSE」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1033723",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-hofbraeu-original",
+    "nameJa": "ホフブロイ・オリジナル",
+    "nameOriginal": "Hofbräu Original",
+    "aliases": [],
+    "breweryId": "brewery-de-hofbraeu",
+    "styleId": null,
+    "abv": { "value": 5.1, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「ラガー」の名で登録されている。金色で、度数は5.1%。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "日本ビール(輸入会社)の商品ページ「ホフブロイ・オリジナル」",
+        "url": "https://www.nipponbeer.jp/lineup/hofbrau-original/",
+        "fields": ["nameOriginal", "nameJa", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「HOFBRAUHAUS ORIGINAL LAGER BEER」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1041252",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-hofbraeu-dunkel",
+    "nameJa": "ホフブロイ・ドゥンケル",
+    "nameOriginal": "Hofbräu Dunkel",
+    "aliases": [],
+    "breweryId": "brewery-de-hofbraeu",
+    "styleId": "style-dunkel",
+    "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "濃い茶色で、度数は5.5%。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "日本ビール(輸入会社)の商品ページ「ホフブロイ・ドゥンケル」",
+        "url": "https://www.nipponbeer.jp/lineup/hofbrau-dunkel/",
+        "fields": ["nameOriginal", "nameJa", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「HOFBRAUHAUS MUNCHEN HOFBRAU DUNKEL」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1022999",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-hofbraeu-weisse",
+    "nameJa": "ホフブロイ・ヘーフェヴァイツェン",
+    "nameOriginal": "Hofbräu Hefe Weizen",
+    "aliases": [],
+    "breweryId": "brewery-de-hofbraeu",
+    "styleId": "style-weissbier",
+    "abv": { "value": 5.1, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "白くにごった金色の小麦のビール。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "日本ビール(輸入会社)の商品ページ「ホフブロイ・ヘーフェヴァイツェン」",
+        "url": "https://www.nipponbeer.jp/lineup/hofbrau-hefe-weizen/",
+        "fields": ["nameOriginal", "nameJa", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「HOFBRAUHAUS MUNCHEN HOFBRAU HEFE WEIZEN」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1041979",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-weihenstephaner-hefeweissbier",
+    "nameJa": "ヴァイエンシュテファーナー・ヘーフェヴァイスビア",
+    "nameOriginal": "Weihenstephaner Hefeweissbier",
+    "aliases": [],
+    "breweryId": "brewery-de-weihenstephan",
+    "styleId": "style-weissbier",
+    "abv": { "value": 5.4, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "白くにごった金色の小麦のビール。日本でもアメリカでも、度数は5.4%。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "日本ビール(輸入会社)の商品ページ「ヴァイエンシュテファーナー・ヘーフェヴァイスビア」",
+        "url": "https://www.nipponbeer.jp/lineup/weihenstephaner-hefe-weiss-330ml/",
+        "fields": ["nameOriginal", "nameJa", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「WEIHENSTEPHANER HEFE WEISSBIER」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1108152",
+        "fields": ["nameOriginal", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-weihenstephaner-vitus",
+    "nameJa": "ヴァイエンシュテファーナー・ヴィトゥス",
+    "nameOriginal": "Weihenstephaner Vitus",
+    "aliases": [],
+    "breweryId": "brewery-de-weihenstephan",
+    "styleId": "style-weizenbock",
+    "abv": { "value": 7.7, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "度数7.7%の、強い小麦のビール。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "日本ビール(輸入会社)の商品ページ「ヴァイエンシュテファーナー・ヴィトゥス」",
+        "url": "https://www.nipponbeer.jp/lineup/weihenstephaner-vitus-500ml/",
+        "fields": ["nameOriginal", "nameJa", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「WEIHENSTEPHAN VITUS WEIZENBOCK」(2015年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=907698",
+        "fields": ["nameOriginal", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-radeberger-pilsner",
+    "nameJa": "ラーデベルガー・ピルスナー",
+    "nameOriginal": "Radeberger Pilsner",
+    "aliases": [],
+    "breweryId": "brewery-de-radeberger",
+    "styleId": "style-pilsner",
+    "abv": { "value": 4.8, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "度数は売られる国で少し違い、カナダでは4.8%、アメリカでは4.84%。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「RADEBERGER - PILSNER CAN」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「RADEBERGER PILSNER BEER」(2013年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=828091",
+        "fields": ["nameOriginal", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-schoefferhofer-grapefruit",
+    "nameJa": "シェッファーホッファー・グレープフルーツ",
+    "nameOriginal": "Schöfferhofer Grapefruit",
+    "aliases": [],
+    "breweryId": "brewery-de-radeberger-gruppe",
+    "styleId": "style-fruit-beer",
+    "abv": { "value": 2.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「SCHOFFERHOFER GRAPEFRUIT」(2014年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=880642",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-veltins-pilsner",
+    "nameJa": "フェルティンス・ピルスナー",
+    "nameOriginal": "Veltins Pilsener",
+    "aliases": [],
+    "breweryId": "brewery-de-veltins",
+    "styleId": "style-pilsner",
+    "abv": { "value": 4.8, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「VELTINS PILSNER」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1021370",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-dab-original",
+    "nameJa": "DAB オリジナル",
+    "nameOriginal": "DAB Original",
+    "aliases": [],
+    "breweryId": "brewery-de-dab",
+    "styleId": null,
+    "abv": { "value": 5, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「DAB - ORIGINAL」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "abv"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「DAB RADLER UNFILTERED BEER W/ LEMON」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1055730",
+        "fields": ["breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-st-pauli-girl",
+    "nameJa": "セント・パウリ・ガール",
+    "nameOriginal": "St. Pauli Girl",
+    "aliases": [],
+    "breweryId": "brewery-de-st-pauli",
+    "styleId": null,
+    "abv": { "value": 4.9, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「ラガー」の名で登録されている。度数は2012年の登録のもので、今は違うかもしれない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「ST. PAULI GIRL LAGER BEER」(2012年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=827332",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-flensburger-pilsener",
+    "nameJa": "フレンスブルガー・ピルスナー",
+    "nameOriginal": "Flensburger Pilsener",
+    "aliases": [],
+    "breweryId": "brewery-de-flensburger",
+    "styleId": "style-pilsner",
+    "abv": { "value": 4.8, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「FLENSBURGER PILSENER, LAGER BEER」(2014年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=865824",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-frueh-koelsch",
+    "nameJa": "フリュー・ケルシュ",
+    "nameOriginal": "Früh Kölsch",
+    "aliases": [],
+    "breweryId": "brewery-de-frueh",
+    "styleId": "style-kolsch",
+    "abv": { "value": 4.8, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「FRUH KOLSCH」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1100623",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-reissdorf-koelsch",
+    "nameJa": "ライスドルフ・ケルシュ",
+    "nameOriginal": "Reissdorf Kölsch",
+    "aliases": [],
+    "breweryId": "brewery-de-reissdorf",
+    "styleId": "style-kolsch",
+    "abv": { "value": 5.2, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「REISSDORF KOLSCH ALE」(2013年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=852105",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-schneider-aventinus",
+    "nameJa": "シュナイダー・アヴェンティヌス",
+    "nameOriginal": "Schneider Aventinus",
+    "aliases": [],
+    "breweryId": "brewery-de-schneider",
+    "styleId": "style-weizenbock",
+    "abv": { "value": 8.2, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「SCHNEIDER AVENTINUS WEIZEN-DOPPELBOCK ALE」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1130791",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-schneider-aventinus-eisbock",
+    "nameJa": "シュナイダー・アヴェンティヌス・アイスボック",
+    "nameOriginal": "Schneider Aventinus Eisbock",
+    "aliases": [],
+    "breweryId": "brewery-de-schneider",
+    "styleId": "style-eisbock",
+    "abv": { "value": 12, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「SCHNEIDER AVENTINUS EISBOCK」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1130543",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-loewenbraeu-original",
+    "nameJa": "レーヴェンブロイ・オリジナル",
+    "nameOriginal": "Löwenbräu Original",
+    "aliases": [],
+    "breweryId": "brewery-de-loewenbraeu",
+    "styleId": null,
+    "abv": { "value": 5.2, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "度数は2007年の登録のもので、今は違うかもしれない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「LOWENBRAU ORIGINAL MALT LIQUOR」(2007年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=659176",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-eku-28",
+    "nameJa": "EKU 28",
+    "nameOriginal": "EKU 28",
+    "aliases": [],
+    "breweryId": "brewery-de-kulmbacher",
+    "styleId": null,
+    "abv": { "value": 11, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "度数11%の、とても強いビール。度数は2009年の登録のもので、今は違うかもしれない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「EKU 28 MALT LIQUOR」(2009年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=732738",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-koenig-pilsener",
+    "nameJa": "ケーニヒ・ピルスナー",
+    "nameOriginal": "König Pilsener",
+    "aliases": [],
+    "breweryId": "brewery-de-koenig",
+    "styleId": "style-pilsner",
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「KONIG PILSENER」(2017年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=973797",
+        "fields": ["nameOriginal", "breweryId", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-oettinger",
+    "nameJa": "エッティンガー",
+    "nameOriginal": "Oettinger",
+    "aliases": [],
+    "breweryId": "brewery-de-oettinger",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Oettinger (beer)」(Q20871046)",
+        "url": "https://www.wikidata.org/wiki/Q20871046",
+        "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-de-augustiner-helles",
+    "nameJa": "アウグスティナー・ヘレス",
+    "nameOriginal": "Augustiner Helles",
+    "aliases": [],
+    "breweryId": "brewery-de-augustiner",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Augustiner」(Q20871342)",
+        "url": "https://www.wikidata.org/wiki/Q20871342",
+        "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
   }
 ]

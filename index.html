@@ -891,7 +891,8 @@ function shotOf(itemId) {
   const style = DB.byId.get(DB.byId.get(itemId)?.styleId), p = style && DB.photos.get(style.id);
   return p ? { p, sample: true, note: `この銘柄の写真ではありません。「${style.nameJa}」の例です。` } : null;
 }
-const creditOf = (p) => `写真:${esc(p.author)} / ${outside(p.licenseUrl, p.license)} / ${outside(p.pageUrl, 'ウィキメディア・コモンズ')}(${esc(p.changesJa)})`;
+const photoSource = (p) => p.pageUrl.startsWith('https://world.openfoodfacts.org/') ? 'open-food-facts' : 'wikimedia-commons';
+const creditOf = (p) => `写真:${esc(p.author)} / ${outside(p.licenseUrl, p.license)} / ${outside(p.pageUrl, photoSource(p) === 'open-food-facts' ? 'Open Food Facts' : 'ウィキメディア・コモンズ')}(${esc(p.changesJa)})`;
 function shotFigure(itemId, nameJa) {
   const s = shotOf(itemId);
   return s ? `<figure><img src="${esc(s.p.file)}" width="${s.p.width}" height="${s.p.height}" alt="${esc(s.sample ? s.note : `${nameJa}:${s.p.captionJa}`)}"><figcaption>${s.sample ? `<b>${esc(s.note)}</b>` : `${esc(s.p.captionJa)}${s.note ? `<br>${s.note}` : ''}`}<br>${creditOf(s.p)}</figcaption></figure>` : '';
@@ -1169,7 +1170,7 @@ function renderSources() {
   // 図鑑の出典と対象一覧の根拠から数え、実際に使った情報源だけを出す
   const count = new Map(), pages = new Map(), used = new Set();
   for (const x of DB.items) for (const s of x.sources) { used.add(s.sourceId); if (!count.has(s.sourceId)) count.set(s.sourceId, new Set()); count.get(s.sourceId).add(x.id); if (s.name) pages.set(s.url, [s.name, s.sourceId]); }
-  if (DB.photos.size) { used.add('wikimedia-commons'); count.set('wikimedia-commons', DB.photos); }
+  for (const [id, p] of DB.photos) { const s = photoSource(p); used.add(s); if (!count.has(s)) count.set(s, new Set()); count.get(s).add(id); }
   let checkOnly = 0;
   for (const c of Object.values(DB.coverage.categories)) { for (const g of c.groups) for (const e of g.evidence) used.add(e.sourceId); for (const t of c.targets) { if (t.basis.level === 'wikidata') used.add('wikidata'); if (t.basis.level === 'check_only' && !DB.byId.has(t.id)) checkOnly++; } }
   const terms = (s) => s.license === 'facts-only' ? '事実だけを参考にし、文章は使っていません' : s.license;
@@ -1177,7 +1178,7 @@ function renderSources() {
     <p class="small">利用の条件:${s.licenseUrl ? outside(s.licenseUrl, terms(s)) : esc(terms(s))}<br>使った範囲:${esc(s.scopeJa)}${count.has(s.id) ? `(図鑑の${num(count.get(s.id).size)}件)` : ''}</p><p class="small muted">${esc(s.noticeJa)}</p></li>`;
   const list = [...pages].sort((a, b) => byName(a[1][0], b[1][0]));
   view.innerHTML = `${BACK}<h1 class="brand" tabindex="-1">情報源と権利</h1>
-    <div class="notice"><p>このアプリは個人が作成した非公式の図鑑です。掲載している会社や団体とは関係ありません。</p><p>会社名、銘柄名、商品名は、それぞれの権利者の商標または登録商標です。書名と資料の権利も、それぞれの権利者にあります。</p><p>説明文は作成者が独自に書いたものです。</p><p>ビールの写真は、撮影した人が自由な利用を認めているものだけを、ウィキメディア・コモンズから選んで載せています。写真に写っているラベルやロゴの権利は、それぞれの会社にあります。</p><p>利用者が自分で登録した画像は、その端末の中だけに保存され、公開されません。</p><p>度数や販売状況は、国や時期によって異なることがあります。最新の情報は各公式サイトで確認してください。</p></div>
+    <div class="notice"><p>このアプリは個人が作成した非公式の図鑑です。掲載している会社や団体とは関係ありません。</p><p>会社名、銘柄名、商品名は、それぞれの権利者の商標または登録商標です。書名と資料の権利も、それぞれの権利者にあります。</p><p>説明文は作成者が独自に書いたものです。</p><p>ビールの写真は、撮影した人が自由な利用を認めているものだけを、ウィキメディア・コモンズと Open Food Facts から選んで載せています。写真に写っているラベルやロゴの権利は、それぞれの会社にあります。</p><p>利用者が自分で登録した画像は、その端末の中だけに保存され、公開されません。</p><p>度数や販売状況は、国や時期によって異なることがあります。最新の情報は各公式サイトで確認してください。</p></div>
     ${USAGE.map(([usage, title, note]) => { const ss = [...DB.sources.values()].filter((s) => s.usage === usage && used.has(s.id)); return ss.length ? `<section><h2>${title}</h2>${usage === 'check' ? `<p class="small muted">${checkOnly ? `照合でだけ見つかった${num(checkOnly)}件は、名前だけを「未確認」として載せています。` : ''}</p>` : note ? `<p class="small muted">${note}</p>` : ''}<ul class="block sources">${ss.map(block).join('')}</ul></section>` : ''; }).join('')}
     <section><h2>写真の撮影者と条件</h2>${fold('photos', `<b>一覧</b> <span class="small muted">${num(new Set(DB.photos.values()).size)}枚</span>`, `<ul class="list">${[...new Set(DB.photos.values())].map((p) => `<li class="small">${p.itemIds.map((id) => `<a href="${itemLink(DB.byId.get(id))}">${esc(DB.byId.get(id).nameJa)}</a>`).join('、')}<br>${creditOf(p)}</li>`).join('')}</ul>`)}<p class="small muted" style="margin-top:.5rem">大きさを縮めたほかは、手を加えていません。変えた所があるときは、写真ごとに書いています。</p></section>
     <section><h2>確認に使ったページ</h2>${fold('pages', `<b>一覧</b> <span class="small muted">${num(list.length)}件</span>`, `<ul class="list">${list.map(([url, [name]]) => `<li class="small">${outside(url, name)}</li>`).join('')}</ul>`)}<p class="small muted" style="margin-top:.5rem">どの項目の根拠にしたかは、それぞれの項目の「出典」に書いています。相手のサイトの決まりに合わせて、UCC、ワドワース醸造所、プルゼニュスキー・プラズドロイ、共同通信PRワイヤーのページは名前だけを載せ、ドトールコーヒーはトップページにつないでいます。</p></section>`;

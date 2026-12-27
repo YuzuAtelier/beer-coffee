@@ -21,5 +21,51 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-se-pripps",
+    "nameJa": "プリップス",
+    "nameOriginal": "Pripps",
+    "aliases": [],
+    "country": "SE",
+    "regionJa": "ヨーテボリ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Pripps」(Q17190954)",
+        "url": "https://www.wikidata.org/wiki/Q17190954",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-se-spendrups",
+    "nameJa": "スペンドルプス",
+    "nameOriginal": "Spendrups",
+    "aliases": [],
+    "country": "SE",
+    "regionJa": null,
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Spendrups」(Q3335289)",
+        "url": "https://www.wikidata.org/wiki/Q3335289",
+        "fields": ["nameOriginal", "country"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
   }
 ]

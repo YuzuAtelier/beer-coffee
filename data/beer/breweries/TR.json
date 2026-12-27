@@ -1,0 +1,25 @@
+[
+  {
+    "id": "brewery-tr-efes",
+    "nameJa": "アナドル・エフェス",
+    "nameOriginal": "Anadolu Efes",
+    "aliases": [],
+    "country": "TR",
+    "regionJa": "イスタンブール",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「ANADOLU EFES BIRACILIK VE MALT SAN. A.S.」(Istanbul)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=101162241",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  }
+]

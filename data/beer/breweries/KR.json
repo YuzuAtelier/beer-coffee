@@ -1,0 +1,48 @@
+[
+  {
+    "id": "brewery-kr-hitejinro",
+    "nameJa": "ハイト眞露",
+    "nameOriginal": "HiteJinro",
+    "aliases": [],
+    "country": "KR",
+    "regionJa": "全羅北道",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「HITEJINRO CO LTD」(Jeollabuk Do)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=124558347",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-kr-oriental",
+    "nameJa": "OBビール(東洋麦酒)",
+    "nameOriginal": "Oriental Brewery",
+    "aliases": [],
+    "country": "KR",
+    "regionJa": "ソウル",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「Oriental Brewery Co Ltd」(Seoul)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=200195286",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  }
+]

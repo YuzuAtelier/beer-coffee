@@ -1,0 +1,25 @@
+[
+  {
+    "id": "brewery-za-sab",
+    "nameJa": "南アフリカ醸造所(SAB)",
+    "nameOriginal": "South African Breweries",
+    "aliases": [],
+    "country": "ZA",
+    "regionJa": "ヨハネスブルク",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「South African Breweries」(Q7565435)",
+        "url": "https://www.wikidata.org/wiki/Q7565435",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  }
+]

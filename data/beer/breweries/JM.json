@@ -1,0 +1,25 @@
+[
+  {
+    "id": "brewery-jm-desnoes-geddes",
+    "nameJa": "デズノス&ゲデス(レッドストライプ)",
+    "nameOriginal": "Desnoes & Geddes",
+    "aliases": [],
+    "country": "JM",
+    "regionJa": "キングストン",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「DESNOES & GEDDES LIMITED」(Kingston)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=100208780",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  }
+]

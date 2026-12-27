@@ -21,5 +21,28 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-lv-aldaris",
+    "nameJa": "アルダリス",
+    "nameOriginal": "Aldaris",
+    "aliases": [],
+    "country": "LV",
+    "regionJa": "リガ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Aldaris」(Q4033686)",
+        "url": "https://www.wikidata.org/wiki/Q4033686",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
   }
 ]

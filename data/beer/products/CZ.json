@@ -274,5 +274,187 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-cz-pilsner-urquell",
+    "nameJa": "ピルスナー・ウルケル",
+    "nameOriginal": "Pilsner Urquell",
+    "aliases": ["ピルスナーウルケル"],
+    "breweryId": "brewery-cz-prazdroj",
+    "styleId": "style-pilsner",
+    "abv": { "value": 4.4, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「PILSNER URQUELL」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「PILSNER URQUELL THE ORIGINAL PILSNER」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1122744",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-cz-kozel",
+    "nameJa": "コゼル・プレミアム",
+    "nameOriginal": "Velkopopovický Kozel Premium",
+    "aliases": [],
+    "breweryId": "brewery-cz-velke-popovice",
+    "styleId": null,
+    "abv": { "value": 4.9, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「KOZEL PREMIUM TALL CAN」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "abv"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Velkopopovický Kozel」(Q1071385)",
+        "url": "https://www.wikidata.org/wiki/Q1071385",
+        "fields": ["breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-cz-budweiser-budvar",
+    "nameJa": "ブドヴァイザー・ブドヴァル",
+    "nameOriginal": "Budweiser Budvar",
+    "aliases": [],
+    "breweryId": "brewery-cz-budvar",
+    "styleId": "style-czech-pale-lager",
+    "abv": { "value": 5, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "北アメリカでは「チェコヴァル(Czechvar)」の名で売られている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「CZECHVAR LAGER」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BBNP CZECHVAR ORIGINAL CZECH LAGER」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1117523",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-cz-budvar-dark",
+    "nameJa": "ブドヴァル・ダーク",
+    "nameOriginal": "Budweiser Budvar Dark Lager",
+    "aliases": [],
+    "breweryId": "brewery-cz-budvar",
+    "styleId": "style-czech-dark-lager",
+    "abv": { "value": 4.7, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "北アメリカでは「チェコヴァル」の名で売られている濃色のラガー。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「CZECHVAR DARK LAGER」(2013年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=832318",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-cz-krusovice-imperial",
+    "nameJa": "クルショヴィツェ・インペリアル",
+    "nameOriginal": "Krušovice Imperial",
+    "aliases": [],
+    "breweryId": "brewery-cz-krusovice",
+    "styleId": "style-czech-pale-lager",
+    "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「KRUSOVICE IMPERIAL PREMIUM CZECH LAGER」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1035053",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-cz-praga",
+    "nameJa": "プラガ・プレミアムピルス",
+    "nameOriginal": "Praga Premium Pils",
+    "aliases": [],
+    "breweryId": "brewery-cz-samson",
+    "styleId": "style-pilsner",
+    "abv": { "value": 4.7, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「SAMSON PRAGA PREMIUM PILS BEER」(2017年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=982332",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-cz-staropramen",
+    "nameJa": "スタロプラメン",
+    "nameOriginal": "Staropramen",
+    "aliases": [],
+    "breweryId": "brewery-cz-staropramen",
+    "styleId": null,
+    "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "度数は2007年の登録のもので、今は違うかもしれない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「STAROPRAMEN BEER」(2007年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=661169",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
   }
 ]

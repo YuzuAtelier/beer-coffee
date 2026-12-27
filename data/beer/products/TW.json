@@ -1,0 +1,71 @@
+[
+  {
+    "id": "beer-tw-taiwan-beer-classic",
+    "nameJa": "台湾ビール クラシック",
+    "nameOriginal": "Taiwan Beer Classic",
+    "aliases": [],
+    "breweryId": "brewery-tw-ttl",
+    "styleId": null,
+    "abv": { "value": 4.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「TAIWAN BEER CLASSIC」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1118272",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-tw-taiwan-beer-gold-medal",
+    "nameJa": "台湾ビール 金牌",
+    "nameOriginal": "Taiwan Beer Gold Medal",
+    "aliases": ["台湾ビール", "台湾啤酒", "金牌台湾啤酒"],
+    "breweryId": "brewery-tw-ttl",
+    "styleId": null,
+    "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「TAIWAN BEER GOLD MEDAL」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1089458",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-tw-taiwan-beer-mango",
+    "nameJa": "台湾ビール マンゴー",
+    "nameOriginal": "Taiwan Beer Mango",
+    "aliases": [],
+    "breweryId": "brewery-tw-ttl",
+    "styleId": "style-fruit-beer",
+    "abv": { "value": 2.8, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「TAIWAN BEER MANGO FRUIT」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1098662",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  }
+]

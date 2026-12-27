@@ -1,0 +1,25 @@
+[
+  {
+    "id": "brewery-pe-backus",
+    "nameJa": "バックス&ジョンストン",
+    "nameOriginal": "Backus y Johnston",
+    "aliases": [],
+    "country": "PE",
+    "regionJa": "リマ近郊のアテ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「Backus」(Ate)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=200118123",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  }
+]

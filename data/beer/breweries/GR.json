@@ -21,5 +21,51 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-gr-olympic",
+    "nameJa": "オリンピック醸造所",
+    "nameOriginal": "Olympic Brewery",
+    "aliases": [],
+    "country": "GR",
+    "regionJa": "テッサロニキ近郊のシンドス",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「OLYMPIC BREWERY」(Sindos)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=105503465",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-gr-athenian",
+    "nameJa": "アテネ醸造所",
+    "nameOriginal": "Athenian Brewery",
+    "aliases": [],
+    "country": "GR",
+    "regionJa": "アテネ近郊のエガレオ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「ATHENIAN BREWERY S.A.」(Egaleo)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=105998323",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
   }
 ]

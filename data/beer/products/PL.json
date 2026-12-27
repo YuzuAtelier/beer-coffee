@@ -251,5 +251,127 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-pl-tyskie",
+    "nameJa": "ティスキエ",
+    "nameOriginal": "Tyskie",
+    "aliases": [],
+    "breweryId": "brewery-pl-kompania-piwowarska",
+    "styleId": null,
+    "abv": { "value": 5, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "度数は売られる国で少し違い、カナダでは5%、アメリカでは5.3%。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「TYSKIE TALL CAN」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「PIWOWARSKA TYSKIE GRONIE」(2016年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=962677",
+        "fields": ["nameOriginal", "breweryId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-pl-zywiec",
+    "nameJa": "ジヴィエツ",
+    "nameOriginal": "Żywiec",
+    "aliases": [],
+    "breweryId": "brewery-pl-zywiec",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Żywiec」(Q3503168)",
+        "url": "https://www.wikidata.org/wiki/Q3503168",
+        "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-pl-okocim",
+    "nameJa": "オコチム",
+    "nameOriginal": "Okocim",
+    "aliases": [],
+    "breweryId": "brewery-pl-okocim",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Okocim beer」(Q11797012)",
+        "url": "https://www.wikidata.org/wiki/Q11797012",
+        "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-pl-warka",
+    "nameJa": "ヴァルカ",
+    "nameOriginal": "Warka",
+    "aliases": [],
+    "breweryId": "brewery-pl-warka",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Warka」(Q1322813)",
+        "url": "https://www.wikidata.org/wiki/Q1322813",
+        "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-pl-zubr",
+    "nameJa": "ジュブル",
+    "nameOriginal": "Żubr",
+    "aliases": [],
+    "breweryId": "brewery-pl-kompania-piwowarska",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Żubr」(Q9397571)",
+        "url": "https://www.wikidata.org/wiki/Q9397571",
+        "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
   }
 ]

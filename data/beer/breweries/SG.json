@@ -1,0 +1,25 @@
+[
+  {
+    "id": "brewery-sg-apb",
+    "nameJa": "アジア・パシフィック・ブルワリーズ",
+    "nameOriginal": "Asia Pacific Breweries",
+    "aliases": [],
+    "country": "SG",
+    "regionJa": "シンガポール",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「ASIA PACIFIC BREWERIES (S) PTE. LTD.」(Singapore)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=102337884",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  }
+]

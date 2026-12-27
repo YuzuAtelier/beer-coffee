@@ -1,0 +1,122 @@
+[
+  {
+    "id": "beer-ph-san-miguel",
+    "nameJa": "サンミゲール",
+    "nameOriginal": "San Miguel Pale Pilsen",
+    "aliases": ["サンミゲル", "サンミゲールビール"],
+    "breweryId": "brewery-ph-san-miguel",
+    "styleId": "style-pilsner",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "明るい金色のピルスナー。日本には瓶と缶の両方が輸入されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "日本ビール(輸入会社)の商品ページ「サンミゲール」",
+        "url": "https://www.nipponbeer.jp/lineup/san-miguel/",
+        "fields": ["nameOriginal", "nameJa", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「SAN MIGUEL PALE PILSEN BEER」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1033376",
+        "fields": ["nameOriginal", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ph-san-mig-light",
+    "nameJa": "サンミゲール・ライト",
+    "nameOriginal": "San Mig Light",
+    "aliases": [],
+    "breweryId": "brewery-ph-san-miguel",
+    "styleId": "style-pilsner",
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "「ライト」という名だが、日本でもアメリカでも度数は5%で、ふつうのサンミゲールと変わらない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "日本ビール(輸入会社)の商品ページ「サンミゲール・ライト」",
+        "url": "https://www.nipponbeer.jp/lineup/san-mig-light/",
+        "fields": ["nameOriginal", "nameJa", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「SAN MIG LIGHT」(2007年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=650321",
+        "fields": ["nameOriginal", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ph-red-horse",
+    "nameJa": "レッドホース",
+    "nameOriginal": "Red Horse",
+    "aliases": [],
+    "breweryId": "brewery-ph-san-miguel",
+    "styleId": null,
+    "abv": { "value": 8, "market": "JP", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "度数8%の強いラガー。日本では、税金の区分で発泡酒として売られている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "日本ビール(輸入会社)の商品ページ「レッドホース」",
+        "url": "https://www.nipponbeer.jp/lineup/red-horse/",
+        "fields": ["nameOriginal", "nameJa", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「SAN MIGUEL - RED HORSE STRONG BEER TALL CAN」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「SAN MIGUEL RED HORSE BEER」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1033375",
+        "fields": ["nameOriginal", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ph-cerveza-negra",
+    "nameJa": "サンミゲール・セルベッサ・ネグラ",
+    "nameOriginal": "San Miguel Cerveza Negra",
+    "aliases": [],
+    "breweryId": "brewery-ph-san-miguel",
+    "styleId": "style-dark-lager",
+    "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "度数は2012年の登録のもので、今は違うかもしれない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「SAN MIGUEL CERVEZA NEGRA DARK LAGER」(2012年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=799055",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  }
+]

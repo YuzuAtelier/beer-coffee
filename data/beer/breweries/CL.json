@@ -1,0 +1,25 @@
+[
+  {
+    "id": "brewery-cl-ccu",
+    "nameJa": "CCU(連合醸造会社)",
+    "nameOriginal": "Compañía Cervecerías Unidas",
+    "aliases": [],
+    "country": "CL",
+    "regionJa": "サンティアゴ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「CCU」(Q2990393)",
+        "url": "https://www.wikidata.org/wiki/Q2990393",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  }
+]

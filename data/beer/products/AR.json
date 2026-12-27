@@ -1,0 +1,25 @@
+[
+  {
+    "id": "beer-ar-quilmes",
+    "nameJa": "キルメス",
+    "nameOriginal": "Quilmes",
+    "aliases": [],
+    "breweryId": "brewery-ar-quilmes",
+    "styleId": null,
+    "abv": { "value": 4.9, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "度数は2010年の登録のもので、今は違うかもしれない。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「QUILMES BEER」(2010年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=764042",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  }
+]

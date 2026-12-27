@@ -1,0 +1,25 @@
+[
+  {
+    "id": "brewery-na-namibia-breweries",
+    "nameJa": "ナミビア・ブルワリーズ",
+    "nameOriginal": "Namibia Breweries",
+    "aliases": [],
+    "country": "NA",
+    "regionJa": "ウィントフック",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「Namibia Breweries Ltd」(Windhoek)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=200080048",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  }
+]

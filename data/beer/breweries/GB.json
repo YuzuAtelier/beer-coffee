@@ -279,5 +279,327 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "brewery-gb-fullers",
+    "nameJa": "フラーズ",
+    "nameOriginal": "Fuller's",
+    "aliases": [],
+    "country": "GB",
+    "regionJa": "ロンドン",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「FULLER SMITH & TURNER PLC」(London)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=120200215",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-gb-morland",
+    "nameJa": "モーランド",
+    "nameOriginal": "Morland",
+    "aliases": [],
+    "country": "GB",
+    "regionJa": "サフォーク州ベリー・セント・エドマンズ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「MORLAND BREWING」(Bury Saint Edmunds)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=123058871",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-gb-newcastle",
+    "nameJa": "ニューカッスル・フェデレーション醸造所",
+    "nameOriginal": "Newcastle Federation Breweries",
+    "aliases": [],
+    "country": "GB",
+    "regionJa": null,
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「NEWCASTLE BROWN ALE, BEER IN TX」(2014年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=864857",
+        "fields": ["nameOriginal", "country"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-gb-tennent",
+    "nameJa": "テネンツ",
+    "nameOriginal": "Tennent's",
+    "aliases": [],
+    "country": "GB",
+    "regionJa": "グラスゴー",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「TENNENT CALEDONIAN BREWERIES」(Glasgow)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=104240426",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-gb-innis-gunn",
+    "nameJa": "イニス&ガン",
+    "nameOriginal": "Innis & Gunn",
+    "aliases": [],
+    "country": "GB",
+    "regionJa": "スコットランドのパース",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「THE INNIS & GUNN BREWING COMPANY LTD.」(Perth)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=104846829",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-gb-cobra",
+    "nameJa": "コブラ・ビール",
+    "nameOriginal": "Cobra Beer",
+    "aliases": [],
+    "country": "GB",
+    "regionJa": "ロンドン",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Cobra Beer」(Q1104762)",
+        "url": "https://www.wikidata.org/wiki/Q1104762",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-gb-samuel-smith",
+    "nameJa": "サミエルスミス",
+    "nameOriginal": "Samuel Smith Old Brewery",
+    "aliases": [],
+    "country": "GB",
+    "regionJa": "ノースヨークシャーのタドカスター",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「SAMUEL SMITH OLD BREWERY (TADCASTER)」(North Yorkshire)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=120158411",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-gb-mount-st-bernard",
+    "nameJa": "マウント・セント・バーナード修道院醸造所",
+    "nameOriginal": "Mount St Bernard Abbey Brewery",
+    "aliases": [],
+    "country": "GB",
+    "regionJa": "レスターシャーのコールビル",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「Mount Saint Bernard Abbey Brewery」(Coalville)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=200057647",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-gb-traquair",
+    "nameJa": "トラクエア・ハウス醸造所",
+    "nameOriginal": "Traquair House Brewery",
+    "aliases": [],
+    "country": "GB",
+    "regionJa": "スコットランド南部のインナーレイセン",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「TRAQUAIR HOUSE BREWERY LTD.」(Innerleithen)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=105457288",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-gb-orkney",
+    "nameJa": "オークニー醸造所",
+    "nameOriginal": "Orkney Brewery",
+    "aliases": [],
+    "country": "GB",
+    "regionJa": "スコットランド北部のオークニー諸島",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「THE ORKNEY BREWERY」(Orkney)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=124850418",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-gb-theakston",
+    "nameJa": "シークストン",
+    "nameOriginal": "T&R Theakston",
+    "aliases": [],
+    "country": "GB",
+    "regionJa": "ノースヨークシャーのリポン",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "免許の記録「T&R Theakston Ltd」(Ripon)",
+        "url": "https://data.texas.gov/resource/7hf9-qc9f.json?license_id=200186994",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-gb-bass",
+    "nameJa": "バス",
+    "nameOriginal": "Bass",
+    "aliases": [],
+    "country": "GB",
+    "regionJa": "バートン・アポン・トレント",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Bass Brewery」(Q532084)",
+        "url": "https://www.wikidata.org/wiki/Q532084",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-gb-brewdog",
+    "nameJa": "ブリュードッグ",
+    "nameOriginal": "BrewDog",
+    "aliases": [],
+    "country": "GB",
+    "regionJa": "スコットランドのエロン",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「BrewDog」(Q911367)",
+        "url": "https://www.wikidata.org/wiki/Q911367",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "brewery-gb-greene-king",
+    "nameJa": "グリーン・キング",
+    "nameOriginal": "Greene King",
+    "aliases": [],
+    "country": "GB",
+    "regionJa": "サフォーク州ベリー・セント・エドマンズ",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Greene King」(Q5564162)",
+        "url": "https://www.wikidata.org/wiki/Q5564162",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
   }
 ]

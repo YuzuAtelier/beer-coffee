@@ -297,5 +297,74 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-se-pripps-bla",
+    "nameJa": "プリップス・ブロー",
+    "nameOriginal": "Pripps Blå",
+    "aliases": [],
+    "breweryId": "brewery-se-pripps",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Pripps Blå」(Q1277388)",
+        "url": "https://www.wikidata.org/wiki/Q1277388",
+        "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-se-mariestads",
+    "nameJa": "マリエスタード",
+    "nameOriginal": "Mariestads",
+    "aliases": [],
+    "breweryId": "brewery-se-spendrups",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Mariestads」(Q10577358)",
+        "url": "https://www.wikidata.org/wiki/Q10577358",
+        "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-se-norrlands-guld",
+    "nameJa": "ノールランズ・グルド",
+    "nameOriginal": "Norrlands Guld",
+    "aliases": [],
+    "breweryId": "brewery-se-spendrups",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Norrlands Guld」(Q2080900)",
+        "url": "https://www.wikidata.org/wiki/Q2080900",
+        "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
   }
 ]

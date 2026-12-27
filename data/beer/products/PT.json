@@ -1,0 +1,55 @@
+[
+  {
+    "id": "beer-pt-super-bock",
+    "nameJa": "スーパーボック",
+    "nameOriginal": "Super Bock",
+    "aliases": [],
+    "breweryId": "brewery-pt-super-bock",
+    "styleId": null,
+    "abv": { "value": 5.2, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "「ボック」と名が付くが、度数は5.2%と、ふつうのラガーと同じくらい。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「SUPER BOCK - CAN 4-PACK」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「SUPER BOCK SABOR AUTENTICO BEER」(2013年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=828197",
+        "fields": ["nameOriginal", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-pt-sagres",
+    "nameJa": "サグレス",
+    "nameOriginal": "Sagres",
+    "aliases": [],
+    "breweryId": "brewery-pt-centralcer",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Sagres beer」(Q134454567)",
+        "url": "https://www.wikidata.org/wiki/Q134454567",
+        "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  }
+]

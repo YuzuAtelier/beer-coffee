@@ -159,5 +159,118 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-vn-saigon-export",
+    "nameJa": "サイゴン・エクスポート",
+    "nameOriginal": "Saigon Export",
+    "aliases": [],
+    "breweryId": "brewery-vn-sabeco",
+    "styleId": null,
+    "abv": { "value": 4.7, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「SAIGON EXPORT BEER」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1076577",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-vn-hanoi",
+    "nameJa": "ハノイビール",
+    "nameOriginal": "Bia Hà Nội",
+    "aliases": ["ハノイ・ビール", "Hanoi Beer"],
+    "breweryId": "brewery-vn-habeco",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Hanoi Beer」(Q129330)",
+        "url": "https://www.wikidata.org/wiki/Q129330",
+        "fields": ["nameOriginal"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "news-article",
+        "name": "ダンチー「Carlsberg、Habeco」(2016年)",
+        "url": "https://dtinews.dantri.com.vn/print/20160830111205120.htm",
+        "fields": ["breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-vn-huda",
+    "nameJa": "フダビール",
+    "nameOriginal": "Huda",
+    "aliases": ["フーダ"],
+    "breweryId": "brewery-vn-carlsberg-vietnam",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Huda Beer」(Q19840216)",
+        "url": "https://www.wikidata.org/wiki/Q19840216",
+        "fields": ["nameOriginal"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "news-article",
+        "name": "The Investor「Carlsberg remains 4th biggest beer seller in Vietnam」",
+        "url": "https://theinvestor.vn/carlsberg-remains-4th-biggest-beer-seller-in-vietnam-with-8-market-share-d8613.html",
+        "fields": ["breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-vn-333",
+    "nameJa": "333(バーバーバー)",
+    "nameOriginal": "333 Premium Export Beer",
+    "aliases": ["バーバーバー", "333ビール", "ba ba ba"],
+    "breweryId": "brewery-vn-sabeco",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": "造り手のサベコが、昔からの代表銘柄としているビール。度数は、見つけた資料どうしで食い違うため「不明」としている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「333 Premium Export Beer」(Q24648499)",
+        "url": "https://www.wikidata.org/wiki/Q24648499",
+        "fields": ["nameOriginal"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "news-article",
+        "name": "ベトナム投資レビュー「SABECO 333 Pilsner: legend after legend」(2024年)",
+        "url": "https://vir.com.vn/sabeco-launches-333-pilsner-an-extra-smooth-version-of-a-vietnamese-classic-113386.html",
+        "fields": ["breweryId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
   }
 ]

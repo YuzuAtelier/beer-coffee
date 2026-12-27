@@ -1,0 +1,25 @@
+[
+  {
+    "id": "brewery-cy-keo",
+    "nameJa": "ケオ",
+    "nameOriginal": "KEO",
+    "aliases": [],
+    "country": "CY",
+    "regionJa": "リマソール",
+    "type": null,
+    "foundedYear": null,
+    "officialUrl": null,
+    "descriptionJa": null,
+    "sources": [
+      {
+        "sourceId": "official-site",
+        "name": "ケオの公式サイト",
+        "url": "https://keogroup.com/",
+        "fields": ["nameOriginal", "country", "regionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  }
+]

@@ -113,5 +113,157 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-it-nastro-azzurro",
+    "nameJa": "ペローニ・ナストロ・アズーロ",
+    "nameOriginal": "Peroni Nastro Azzurro",
+    "aliases": ["ペローニ"],
+    "breweryId": "brewery-it-peroni",
+    "styleId": null,
+    "abv": { "value": 5, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "度数は売られる国で少し違い、カナダでは5%、アメリカでは5.1%。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「PERONI NASTRO AZZURRO」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「PERONI NASTRO AZZURRO」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1037844",
+        "fields": ["nameOriginal", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-it-moretti",
+    "nameJa": "モレッティ",
+    "nameOriginal": "Birra Moretti",
+    "aliases": ["ビッラ・モレッティ", "モレッティビール"],
+    "breweryId": "brewery-it-moretti",
+    "styleId": null,
+    "abv": { "value": 4.6, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「BIRRA MORETTI」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BIRRA MORETTI L'AUTENTICA」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1066387",
+        "fields": ["nameOriginal", "abv"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-it-moretti-la-rossa",
+    "nameJa": "モレッティ・ラ・ロッサ",
+    "nameOriginal": "Birra Moretti La Rossa",
+    "aliases": [],
+    "breweryId": "brewery-it-moretti",
+    "styleId": "style-doppelbock",
+    "abv": { "value": 7.2, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BIRRA MORETTI LA ROSSA DOPPLEBOCK BEER」(2017年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=983806",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-it-menabrea-bionda",
+    "nameJa": "メナブレア・ビオンダ",
+    "nameOriginal": "Menabrea Bionda",
+    "aliases": [],
+    "breweryId": "brewery-it-menabrea",
+    "styleId": null,
+    "abv": { "value": 4.8, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "「ビオンダ」はイタリア語で金髪、つまり淡い色のこと。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BIRRA MENABREA LA 150 BIONDA」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1009108",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-it-menabrea-ambrata",
+    "nameJa": "メナブレア・アンブラータ",
+    "nameOriginal": "Menabrea Ambrata",
+    "aliases": [],
+    "breweryId": "brewery-it-menabrea",
+    "styleId": "style-amber-lager",
+    "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "「アンブラータ」はイタリア語で琥珀色のこと。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「BIRRA MENABREA LA 150 AMBRATA」(2018年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1009111",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-it-ichnusa",
+    "nameJa": "イクヌーザ",
+    "nameOriginal": "Ichnusa",
+    "aliases": [],
+    "breweryId": "brewery-it-ichnusa",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Birra Ichnusa」(Q2099630)",
+        "url": "https://www.wikidata.org/wiki/Q2099630",
+        "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
   }
 ]

@@ -297,5 +297,249 @@
     ],
     "confidence": "verified",
     "updatedAt": "2026-12-26"
+  },
+  {
+    "id": "beer-ie-guinness-draught",
+    "nameJa": "ギネス・ドラフト",
+    "nameOriginal": "Guinness Draught",
+    "aliases": ["ギネス", "ギネスビール"],
+    "breweryId": "brewery-ie-guinness",
+    "styleId": "style-irish-stout",
+    "abv": { "value": 4.2, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "度数は売られる国で少し違い、カナダでは4.2%、アメリカでは4.1%。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「GUINNESS - PUB DRAUGHT CAN」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「GUINNESS DRAUGHT STOUT」(2021年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1118529",
+        "fields": ["nameOriginal", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ie-guinness-extra-stout",
+    "nameJa": "ギネス・エクストラスタウト",
+    "nameOriginal": "Guinness Extra Stout",
+    "aliases": [],
+    "breweryId": "brewery-ie-guinness",
+    "styleId": "style-stout",
+    "abv": { "value": 5.6, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「GUINNESS EXTRA STOUT」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1044548",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ie-guinness-foreign-extra",
+    "nameJa": "ギネス・フォーリンエクストラ",
+    "nameOriginal": "Guinness Foreign Extra Stout",
+    "aliases": [],
+    "breweryId": "brewery-ie-guinness",
+    "styleId": "style-foreign-extra-stout",
+    "abv": { "value": 7.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "ドラフトよりずっと度数が高い、7.5%のスタウト。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「GUINNESS FOREIGN EXTRA STOUT」(2019年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1042905",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ie-kilkenny",
+    "nameJa": "キルケニー",
+    "nameOriginal": "Kilkenny Irish Cream Ale",
+    "aliases": [],
+    "breweryId": "brewery-ie-guinness",
+    "styleId": null,
+    "abv": { "value": 4.3, "market": "CA", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "カナダの州の商品一覧には「エール」の名で載っている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "bc-liquor",
+        "name": "州営酒店の商品一覧(2026年9月)「KILKENNY IRISH CREAM ALE DRAUGHT TALL CAN」",
+        "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
+        "fields": ["nameOriginal", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「KILKENNY IRISH CREAM ALE」(2014年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=877444",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ie-smithwicks",
+    "nameJa": "スミディックス",
+    "nameOriginal": "Smithwick's Red Ale",
+    "aliases": [],
+    "breweryId": "brewery-ie-guinness",
+    "styleId": "style-irish-red-ale",
+    "abv": { "value": 4.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「SMITHWICK'S RED ALE」(2017年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=989329",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ie-harp",
+    "nameJa": "ハープ・ラガー",
+    "nameOriginal": "Harp Lager",
+    "aliases": [],
+    "breweryId": "brewery-ie-guinness",
+    "styleId": null,
+    "abv": { "value": 4.5, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": "アメリカには「ラガー」の名で登録されている。",
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「HARP LAGER BEER」(2013年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=853549",
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ie-oharas-irish-stout",
+    "nameJa": "オハラズ・アイリッシュスタウト",
+    "nameOriginal": "O'Hara's Irish Stout",
+    "aliases": [],
+    "breweryId": "brewery-ie-carlow",
+    "styleId": "style-irish-stout",
+    "abv": { "value": 4.3, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「CARLOW O'HARA'S IRISH STOUT」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1077373",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ie-oharas-irish-red",
+    "nameJa": "オハラズ・アイリッシュレッド",
+    "nameOriginal": "O'Hara's Irish Red",
+    "aliases": [],
+    "breweryId": "brewery-ie-carlow",
+    "styleId": "style-irish-red-ale",
+    "abv": { "value": 4.2, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「CARLOW O'HARA'S IRISH RED」(2020年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1077374",
+        "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "verified",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ie-murphys-irish-stout",
+    "nameJa": "マーフィーズ・アイリッシュスタウト",
+    "nameOriginal": "Murphy's Irish Stout",
+    "aliases": [],
+    "breweryId": "brewery-ie-murphys",
+    "styleId": "style-stout",
+    "abv": { "value": 4, "market": "US", "checkedAt": "2026-12-27" },
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "tabc",
+        "name": "承認済みラベルの記録「MURPHY'S STOUT」(2017年に承認)",
+        "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=982031",
+        "fields": ["nameOriginal", "abv", "styleId", "breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "beer-ie-beamish",
+    "nameJa": "ビーミッシュ・スタウト",
+    "nameOriginal": "Beamish",
+    "aliases": [],
+    "breweryId": "brewery-ie-beamish",
+    "styleId": null,
+    "abv": null,
+    "flavor": null,
+    "descriptionJa": null,
+    "availability": "unknown",
+    "sources": [
+      {
+        "sourceId": "wikidata",
+        "name": "Wikidata「Beamish」(Q26974604)",
+        "url": "https://www.wikidata.org/wiki/Q26974604",
+        "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "confidence": "needs_check",
+    "updatedAt": "2026-12-27"
   }
 ]
