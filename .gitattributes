@@ -1,3 +1,4 @@
 # 改行の形をそろえる。オフライン用の一覧(sw.js)は中身で照合するため、公開したときに変わらないようにする
 * text=auto eol=lf
 *.png binary
+*.webp binary

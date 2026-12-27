@@ -141,5 +141,18 @@
     "scopeJa": "コーヒーの品種の名前に漏れがないかの照合",
     "noticeJa": "名前の漏れを見るために参照しました。文章、数値、分類は掲載していません。",
     "checkedAt": "2026-12-25"
+  },
+  {
+    "id": "wikimedia-commons",
+    "nameJa": "ウィキメディア・コモンズ(Wikimedia Commons)",
+    "url": "https://commons.wikimedia.org/",
+    "license": "写真ごとに違う(CC BY、CC BY-SA、CC0、パブリックドメイン)",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia",
+    "usage": "photo",
+    "allowedIn": null,
+    "needsName": false,
+    "scopeJa": "ビールの銘柄、スタイル、醸造所の写真",
+    "noticeJa": "撮影者と利用の条件は、写真ごとに示しています。撮影者とウィキメディア財団が、このアプリを推薦しているものではありません。",
+    "checkedAt": "2026-12-26"
   }
 ]

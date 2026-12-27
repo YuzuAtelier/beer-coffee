@@ -115,6 +115,7 @@ a.row:hover, .menu a:hover, .today:hover { background: color-mix(in srgb, var(--
 .tile.beer { border: 1px solid var(--line); }
 .tile.photo { background: #fff; border: 1px solid var(--line); }
 .tile.photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+.tile.photo img.shot { object-fit: cover; }
 .tile i { position: absolute; left: 0; right: 0; background: var(--accent); }
 
 /* 詳細 */
@@ -175,11 +176,15 @@ section > h4 { font-size: .875rem; line-height: 1.4; margin: .9rem 0 .35rem; dis
 .table tbody a { display: block; padding: .2rem 0; }
 .prose p + p { margin-top: .6rem; }
 
-/* 自分で登録した画像 */
+/* 図鑑の写真と、自分で登録した画像 */
 #photo { margin-top: .85rem; }
 #photo [role="status"] { margin-top: .4rem; }
-#photo figure { margin: 0 0 .5rem; background: #fff; border: 1px solid var(--line); border-radius: 1rem; padding: .75rem; }
+#photo figure { margin: 0 0 .5rem; background: #fff; color: #4c544d; border: 1px solid var(--line); border-radius: 1rem; padding: .75rem; }
 #photo img { display: block; width: 100%; height: 18rem; object-fit: contain; }
+#photo figcaption { margin-top: .6rem; padding-top: .6rem; border-top: 1px solid #d9ddd6; color: #4c544d; font-size: .8125rem; line-height: 1.6; overflow-wrap: anywhere; }
+#photo figcaption a { color: #2f5d3a; }
+#photo details { margin-top: .25rem; }
+#photo summary { min-height: 2.75rem; display: inline-flex; align-items: center; color: var(--accent); font-size: .875rem; cursor: pointer; }
 
 /* お気に入りと自分の記録 */
 .fav { display: inline-flex; align-items: center; gap: .5rem; margin-top: .85rem; background: var(--surface); }
@@ -299,7 +304,7 @@ const hard = (s) => kata(soft(s)).normalize('NFD').replace(/[\u0300-\u036f]/g, '
   .replace(/[ァィゥェォャュョッヮ]/g, (c) => SMALL[c]).replace(/[\s・·ー\-‐–—_.,、'’"&/()「」]/g, '');
 
 // ───────── データの読み込み ─────────
-const DB = { items: [], byId: new Map(), sources: new Map(), pending: [], targets: {}, coverage: null, countryItem: new Map(), countryTarget: new Map(), rel: {} };
+const DB = { items: [], byId: new Map(), sources: new Map(), photos: new Map(), pending: [], targets: {}, coverage: null, countryItem: new Map(), countryTarget: new Map(), rel: {} };
 const getJson = async (path) => {
   const r = await fetch(path, { cache: 'no-cache' });
   if (!r.ok) throw new Error(`${path} を読めませんでした(${r.status})`);
@@ -310,9 +315,10 @@ const sideOf = (x) => KINDS[kindOf(x)].side;
 const kindLabel = (x) => (x.type === 'style' && x.kind === 'term' ? '用語' : x.type === 'variety' ? VARIETY_KIND[x.kind] : KINDS[kindOf(x)].label);
 
 async function load() {
-  const [coverage, sources] = await Promise.all([getJson('data/coverage.json'), getJson('data/sources.json')]);
+  const [coverage, sources, photos] = await Promise.all([getJson('data/coverage.json'), getJson('data/sources.json'), getJson('data/photos.json')]);
   const lists = await Promise.all(coverage.files.map(getJson));
   DB.sources = new Map(sources.map((s) => [s.id, s]));
+  DB.photos = new Map(photos.flatMap((p) => p.itemIds.map((id) => [id, p])));
   DB.coverage = coverage;
   DB.countryTarget = new Map(coverage.categories['coffee.countries'].targets.map((t) => [t.country, t]));
   coverage.files.forEach((file, i) => {
@@ -380,6 +386,8 @@ const ICONS = {
 function tile(x) {
   const mine = PIC.thumbs.get(x.id);
   if (mine) return `<span class="tile photo"><img src="${mine.thumb}" alt=""></span>`;
+  const shot = DB.photos.get(x.id);
+  if (shot) return `<span class="tile photo"><img class="shot" src="${esc(shot.file)}" alt="" loading="lazy" decoding="async"></span>`;
   if (x.type === 'style' || x.type === 'beer') {
     const c = (x.type === 'beer' ? DB.byId.get(x.styleId) : x)?.color;
     return c ? `<span class="tile beer" style="background:${colorBand(c, '180deg')}"></span>` : '<span class="tile none"></span>';
@@ -548,10 +556,12 @@ function renderHome() {
   const all = Object.values(DB.targets).reduce((a, b) => a + b, 0);
   view.innerHTML = `<h1 class="brand" tabindex="-1">${esc(APP)}</h1>${switcher('')}
     <form class="find" role="search"><input type="search" name="q" aria-label="${SIDES[side]}を検索" placeholder="${hint()}" enterkeyhint="search" autocomplete="off"><button aria-label="検索する">${FIND_ICON}</button></form>
+    <div id="install-home"></div>
     ${x ? `<section><h2>今日の1件</h2><a class="today" href="${itemLink(x)}">${tile(x)}<span><span class="small muted">${esc(facts(x))}</span><strong>${esc(x.nameJa)}</strong><span class="small muted">${original(x)}</span><span class="text">${esc(summary(x))}</span></span></a></section>` : ''}
     <section><h2>分野から探す</h2><ul class="menu">${rows}</ul></section>
     <section><p class="small muted">調べる対象 ${num(all)}件のうち、${num(DB.items.length)}件を載せています。資料で確かめられない項目は「不明」と表示します。<a href="#/coverage">収録状況を見る</a></p></section>`;
   view.querySelector('.find').addEventListener('submit', (e) => { e.preventDefault(); clicked = true; location.hash = link('search', { side, q: e.target.q.value.trim() }); });
+  drawInstall();
   return '';
 }
 
@@ -592,7 +602,7 @@ function renderSearch(params) {
     const row = (x) => itemRow(x, ws.length ? hitText(x, ws) : '');
     const other = s.side === 'beer' ? 'coffee' : 'beer';
     const others = ws.length && !items.length ? search({ side: other, q: s.q, kind: '' }).items.length : 0;
-    const shown = items.slice(0, limit), legend = shown.some((x) => x.type === 'style' || x.type === 'beer') ? '左の見本は、ビールの色の目安です。斜線は不明です。' : shown.some((x) => x.type === 'origin') ? `産地の左の図は、標高(下が0m、上が${num(ALT_TOP)}m)です。斜線は不明です。` : '';
+    const shown = items.slice(0, limit), legend = shown.some((x) => x.type === 'style' || x.type === 'beer') ? '左は写真です。写真がないものは、ビールの色の目安を出しています。斜線は不明です。' : shown.some((x) => x.type === 'origin') ? `産地の左の図は、標高(下が0m、上が${num(ALT_TOP)}m)です。斜線は不明です。` : '';
     $('#results').innerHTML = `${notes.length ? `<p class="small muted">${notes.join('<br>')}</p>` : ''}
       ${items.length ? `<p class="small muted">${legend}</p><ul class="rows">${shown.map(row).join('')}</ul>` : `<div class="notice"><p>${pending.length ? 'くわしい情報は、まだ載せていません。' : '見つかりませんでした。言葉を短くするか、絞り込みを減らしてください。'}</p>${others ? `<p><a href="${esc(link('search', { side: other, q: s.q.trim() }))}">${SIDES[other]}では、${num(others)}件見つかりました</a></p>` : ''}</div>`}
       ${items.length > limit ? `<button type="button" class="plain more">次の${Math.min(PAGE, items.length - limit)}件を表示</button>` : ''}
@@ -714,7 +724,7 @@ function renderItem(x, id) {
     <header class="head"><p class="small muted">${esc(kindLabel(x))}</p><h1 tabindex="-1">${esc(x.nameJa)}</h1>${original(x) ? `<p class="muted">${original(x)}</p>` : ''}</header>
     <p class="chips"><span class="tag${x.confidence === 'verified' ? '' : ' warn'}">${x.confidence === 'verified' ? '出典で確認済み' : '要確認:出典が足りません'}</span>${provisional ? '<span class="tag warn">日本語名は仮の読み</span>' : ''}</p>
     ${x.aliases.length ? `<p class="small muted" style="margin-top:.5rem">別の呼び方:${x.aliases.map(esc).join('、')}</p>` : ''}
-    ${favButton}${canPhoto(x.id) ? photoBox : ''}
+    ${favButton}${canPhoto(x.id) || DB.photos.has(x.id) ? photoBox : ''}
     <dl class="block">${DETAIL[x.type](x).join('')}</dl>
     ${mineSection}
     <section><h2>出典</h2><ul class="block sources">${x.sources.map(sourceRow).join('')}</ul><p class="small muted" style="margin-top:.5rem">説明文は、出典で確かめた事実をもとに自分の言葉で書いています。最終更新 ${esc(x.updatedAt)}<br><a href="#/sources">情報源と権利</a></p></section>`;
@@ -874,14 +884,28 @@ async function shrink(src) {
   return { data: draw(1000), thumb: draw(256) };
 }
 const photoBox = '<div id="photo"></div>';
+// 図鑑に入れてある写真(data/photos.json)。その銘柄の写真がないときは、同じスタイルの写真を「例」として出す
+function shotOf(itemId) {
+  const own = DB.photos.get(itemId);
+  if (own) return { p: own, note: /^beer-/.test(itemId) ? '撮影された時のものです。今のデザインとは違うことがあります。' : '' };
+  const style = DB.byId.get(DB.byId.get(itemId)?.styleId), p = style && DB.photos.get(style.id);
+  return p ? { p, sample: true, note: `この銘柄の写真ではありません。「${style.nameJa}」の例です。` } : null;
+}
+const creditOf = (p) => `写真:${esc(p.author)} / ${outside(p.licenseUrl, p.license)} / ${outside(p.pageUrl, 'ウィキメディア・コモンズ')}(${esc(p.changesJa)})`;
+function shotFigure(itemId, nameJa) {
+  const s = shotOf(itemId);
+  return s ? `<figure><img src="${esc(s.p.file)}" width="${s.p.width}" height="${s.p.height}" alt="${esc(s.sample ? s.note : `${nameJa}:${s.p.captionJa}`)}"><figcaption>${s.sample ? `<b>${esc(s.note)}</b>` : `${esc(s.p.captionJa)}${s.note ? `<br>${s.note}` : ''}`}<br>${creditOf(s.p)}</figcaption></figure>` : '';
+}
 function drawPhoto(itemId, nameJa, message = '', focus = '') {
   const box = $('#photo');
   if (!box) return;
   const now = PIC.thumbs.get(itemId), again = (m, f) => { if (box.isConnected) drawPhoto(itemId, nameJa, m, f); }, say = (m) => { box.querySelector('[role="status"]').textContent = m; };
-  if (PIC.failed) { box.innerHTML = '<p class="small muted">このブラウザでは、画像を保存できません。</p>'; return; }
-  box.innerHTML = `${now ? `<figure><img src="${now.thumb}" alt="${esc(nameJa)}(自分で登録した画像)"></figure>` : ''}
-    <div class="actions"><label class="${now ? 'quiet' : 'plain'} filepick"><span>${now ? '画像を替える' : '画像を選ぶ'}</span><input type="file" accept="image/*" aria-label="${now ? '画像を替える' : '画像を選ぶ'}"></label>${now ? '<button type="button" class="quiet" data-do="ask">画像を消す</button>' : '<span class="small muted">この端末の中だけに保存します</span>'}</div>
-    <p class="small" role="status">${esc(message)}</p>`;
+  const shot = now ? '' : shotFigure(itemId, nameJa);
+  if (!canPhoto(itemId)) { box.innerHTML = shot; return; }
+  if (PIC.failed) { box.innerHTML = `${shot}<p class="small muted">このブラウザでは、画像を保存できません。</p>`; return; }
+  box.innerHTML = `${now ? `<figure><img src="${now.thumb}" alt="${esc(nameJa)}(自分で登録した画像)"></figure>` : shot}
+    ${shot ? `<details${message ? ' open' : ''}><summary>自分の画像に替える</summary>` : ''}<div class="actions"><label class="${now ? 'quiet' : 'plain'} filepick"><span>${now ? '画像を替える' : '画像を選ぶ'}</span><input type="file" accept="image/*" aria-label="${now ? '画像を替える' : '画像を選ぶ'}"></label>${now ? '<button type="button" class="quiet" data-do="ask">画像を消す</button>' : '<span class="small muted">この端末の中だけに保存します</span>'}</div>
+    <p class="small" role="status">${esc(message)}</p>${shot ? '</details>' : ''}`;
   if (now) photoOf(itemId).then((data) => { const img = box.querySelector('img'); if (data && img && PIC.thumbs.get(itemId)?.updatedAt === now.updatedAt) img.src = data; }).catch(() => {}); // 先に小さな画像を出し、読めたら大きなものに替える
   box.querySelector('input').addEventListener('change', async (e) => {
     const file = e.target.files[0];
@@ -962,7 +986,7 @@ function renderSettings() {
     <section style="margin-top:1rem"><h2>書き出し</h2><div class="notice"><p id="mine-count"></p><p class="small muted">お気に入り、記録、登録した画像を、1つのファイルに保存します。機種を変えるときや、もしものときの控えに使えます。</p><p id="pics-line"><label class="check"><input type="checkbox" id="with-pics" checked><span>画像も含める<span class="small muted" id="pics-size"></span></span></label></p><p><button type="button" class="solid" id="export">ファイルに書き出す</button></p><p class="small" id="export-note" role="status"></p></div></section>
     <section><h2>読み込み</h2><div class="notice"><p class="small muted">書き出したファイルを読み込み、今の記録と画像に加えます。今あるものは消えません。読み込む前に、件数を確かめられます。</p><p><label class="plain filepick"><span>ファイルを選ぶ</span><input type="file" id="import" accept=".json,application/json" aria-label="書き出したファイルを選ぶ"></label></p><div id="plan" role="status"></div></div></section>
     <section><h2>オフライン</h2><div class="notice"><p id="offline" role="status"></p><p><button type="button" class="plain" id="recheck">新しい図鑑があるか確かめる</button></p><p class="small" id="recheck-note" role="status"></p></div></section>
-    ${matchMedia('(display-mode: standalone)').matches || navigator.standalone ? '' : `<section><h2>ホーム画面に追加</h2><div class="notice small"><p><b>Android(Chrome)</b> 右上のメニューから「ホーム画面に追加」を選びます。</p><p><b>iPhone(Safari)</b> 共有ボタンから「ホーム画面に追加」を選びます。Safariで付けた記録は、追加したアプリに引き継がれないことがあります。そのときは、書き出しと読み込みで移してください。</p></div></section>`}
+    <div id="install"></div>
     <section><h2>記録の置き場所</h2><div class="notice small"><p>お気に入り、記録、登録した画像は、この端末のブラウザの中だけに保存し、外には送りません。</p><p>ブラウザの閲覧データ(サイトのデータ)を消すと、記録も画像も消えます。iPhoneでは、長く開かないと消えることがあります。ときどき書き出しておくと安心です。</p><p id="persist" class="muted"></p></div></section>`;
   const withPics = () => PIC.thumbs.size > 0 && $('#with-pics').checked;
   const count = () => {
@@ -970,7 +994,7 @@ function renderSettings() {
     $('#pics-line').hidden = !PIC.thumbs.size; $('#pics-size').textContent = `(約${num(Math.max(.1, Math.round([...PIC.thumbs.values()].reduce((n, p) => n + p.size, 0) / 1e5) / 10))}MB)`;
     $('#export').disabled = !MY.favorites.size && !MY.logs.size && !withPics();
   };
-  count(); $('#with-pics').addEventListener('change', count); showOffline();
+  count(); $('#with-pics').addEventListener('change', count); showOffline(); drawInstall();
   $('#recheck').addEventListener('click', recheck);
   bindBack('#/menu');
   navigator.storage?.persisted?.().then((yes) => { if ($('#persist')) $('#persist').textContent = yes ? 'このブラウザは、空き容量が減っても記録を残す設定になっています。' : '端末の空き容量がとても少なくなると、ブラウザが記録を消すことがあります。'; }).catch(() => {});
@@ -1140,11 +1164,12 @@ function renderCoverageCountries() {
 }
 
 // ───────── 情報源と権利 ─────────
-const USAGE = [['data', 'データを使った情報源', ''], ['facts', '事実の確認に使った資料', '文章、写真、図表は載せていません。'], ['lead', '手がかりにした資料', 'これだけを根拠に「確認済み」にはしていません。'], ['check', '名前の照合に使った参考資料', '']];
+const USAGE = [['data', 'データを使った情報源', ''], ['photo', '写真を使った情報源', ''], ['facts', '事実の確認に使った資料', '文章、写真、図表は載せていません。'], ['lead', '手がかりにした資料', 'これだけを根拠に「確認済み」にはしていません。'], ['check', '名前の照合に使った参考資料', '']];
 function renderSources() {
   // 図鑑の出典と対象一覧の根拠から数え、実際に使った情報源だけを出す
   const count = new Map(), pages = new Map(), used = new Set();
   for (const x of DB.items) for (const s of x.sources) { used.add(s.sourceId); if (!count.has(s.sourceId)) count.set(s.sourceId, new Set()); count.get(s.sourceId).add(x.id); if (s.name) pages.set(s.url, [s.name, s.sourceId]); }
+  if (DB.photos.size) { used.add('wikimedia-commons'); count.set('wikimedia-commons', DB.photos); }
   let checkOnly = 0;
   for (const c of Object.values(DB.coverage.categories)) { for (const g of c.groups) for (const e of g.evidence) used.add(e.sourceId); for (const t of c.targets) { if (t.basis.level === 'wikidata') used.add('wikidata'); if (t.basis.level === 'check_only' && !DB.byId.has(t.id)) checkOnly++; } }
   const terms = (s) => s.license === 'facts-only' ? '事実だけを参考にし、文章は使っていません' : s.license;
@@ -1152,12 +1177,39 @@ function renderSources() {
     <p class="small">利用の条件:${s.licenseUrl ? outside(s.licenseUrl, terms(s)) : esc(terms(s))}<br>使った範囲:${esc(s.scopeJa)}${count.has(s.id) ? `(図鑑の${num(count.get(s.id).size)}件)` : ''}</p><p class="small muted">${esc(s.noticeJa)}</p></li>`;
   const list = [...pages].sort((a, b) => byName(a[1][0], b[1][0]));
   view.innerHTML = `${BACK}<h1 class="brand" tabindex="-1">情報源と権利</h1>
-    <div class="notice"><p>このアプリは個人が作成した非公式の図鑑です。掲載している会社や団体とは関係ありません。</p><p>会社名、銘柄名、商品名は、それぞれの権利者の商標または登録商標です。書名と資料の権利も、それぞれの権利者にあります。</p><p>説明文は作成者が独自に書いたものです。</p><p>図鑑に、商品の画像は載せていません。利用者が自分で登録した画像は、その端末の中だけに保存され、公開されません。</p><p>度数や販売状況は、国や時期によって異なることがあります。最新の情報は各公式サイトで確認してください。</p></div>
+    <div class="notice"><p>このアプリは個人が作成した非公式の図鑑です。掲載している会社や団体とは関係ありません。</p><p>会社名、銘柄名、商品名は、それぞれの権利者の商標または登録商標です。書名と資料の権利も、それぞれの権利者にあります。</p><p>説明文は作成者が独自に書いたものです。</p><p>ビールの写真は、撮影した人が自由な利用を認めているものだけを、ウィキメディア・コモンズから選んで載せています。写真に写っているラベルやロゴの権利は、それぞれの会社にあります。</p><p>利用者が自分で登録した画像は、その端末の中だけに保存され、公開されません。</p><p>度数や販売状況は、国や時期によって異なることがあります。最新の情報は各公式サイトで確認してください。</p></div>
     ${USAGE.map(([usage, title, note]) => { const ss = [...DB.sources.values()].filter((s) => s.usage === usage && used.has(s.id)); return ss.length ? `<section><h2>${title}</h2>${usage === 'check' ? `<p class="small muted">${checkOnly ? `照合でだけ見つかった${num(checkOnly)}件は、名前だけを「未確認」として載せています。` : ''}</p>` : note ? `<p class="small muted">${note}</p>` : ''}<ul class="block sources">${ss.map(block).join('')}</ul></section>` : ''; }).join('')}
+    <section><h2>写真の撮影者と条件</h2>${fold('photos', `<b>一覧</b> <span class="small muted">${num(new Set(DB.photos.values()).size)}枚</span>`, `<ul class="list">${[...new Set(DB.photos.values())].map((p) => `<li class="small">${p.itemIds.map((id) => `<a href="${itemLink(DB.byId.get(id))}">${esc(DB.byId.get(id).nameJa)}</a>`).join('、')}<br>${creditOf(p)}</li>`).join('')}</ul>`)}<p class="small muted" style="margin-top:.5rem">大きさを縮めたほかは、手を加えていません。変えた所があるときは、写真ごとに書いています。</p></section>
     <section><h2>確認に使ったページ</h2>${fold('pages', `<b>一覧</b> <span class="small muted">${num(list.length)}件</span>`, `<ul class="list">${list.map(([url, [name]]) => `<li class="small">${outside(url, name)}</li>`).join('')}</ul>`)}<p class="small muted" style="margin-top:.5rem">どの項目の根拠にしたかは、それぞれの項目の「出典」に書いています。相手のサイトの決まりに合わせて、UCC、ワドワース醸造所、プルゼニュスキー・プラズドロイ、共同通信PRワイヤーのページは名前だけを載せ、ドトールコーヒーはトップページにつないでいます。</p></section>`;
   bindBack('#/menu');
   return '情報源と権利';
 }
+
+// ───────── アプリとして入れる ─────────
+// ホーム画面に入れると、ほかのアプリと同じように開ける。Chromeでは、押すと入れられるボタンを出す。
+// ボタンを出せないとき(iPhoneなど)は、手順を出す。ホームの案内は、閉じたら次から出さない
+const INSTALL = { event: null, done: false, closed: false, key: 'beer-coffee-zukan-install-closed' };
+try { INSTALL.closed = localStorage.getItem(INSTALL.key) === '1'; } catch { /* 使えないときは、毎回出す */ }
+const isApp = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+const isApple = () => /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+const INSTALL_STEPS = {
+  apple: '<p><b>iPhone(Safari)</b> 共有ボタン(四角から矢印が出た形)を押し、「ホーム画面に追加」を選びます。</p>',
+  android: '<p><b>Android(Chrome)</b> 右上のメニュー(縦に並んだ3つの点)から「ホーム画面に追加」か「アプリをインストール」を選びます。</p>',
+};
+function drawInstall() {
+  const home = $('#install-home'), box = home ?? $('#install');
+  if (!box) return;
+  if (isApp() || (home && INSTALL.closed)) { box.innerHTML = ''; return; }
+  const steps = INSTALL.event ? '<p><button type="button" class="solid" data-install="go">アプリを入れる</button></p>' : isApple() ? INSTALL_STEPS.apple : /Android/.test(navigator.userAgent) ? INSTALL_STEPS.android : INSTALL_STEPS.android + INSTALL_STEPS.apple;
+  box.innerHTML = `<section><h2>アプリとして使う</h2><div class="notice small">${INSTALL.done ? '<p>ホーム画面に入れました。次からは、ホーム画面のアイコンで開けます。</p>' : `<p>ホーム画面に入れると、ほかのアプリと同じように開けます。電波がなくても使えます。</p>${steps}${home ? '' : '<p>iPhoneでは、Safariで付けた記録が、追加したアプリに引き継がれないことがあります。そのときは、書き出しと読み込みで移してください。</p>'}`}${home ? '<p><button type="button" class="quiet" data-install="close">この案内を閉じる</button><span class="muted">(メニューの「設定」でも見られます)</span></p>' : ''}</div></section>`;
+  box.onclick = async (e) => {
+    const act = e.target.closest('[data-install]')?.dataset.install;
+    if (act === 'close') { INSTALL.closed = true; try { localStorage.setItem(INSTALL.key, '1'); } catch { /* 次も出る */ } drawInstall(); view.querySelector('h1')?.focus({ preventScroll: true }); }
+    if (act === 'go') { const ask = INSTALL.event; INSTALL.event = null; await ask.prompt(); await ask.userChoice; drawInstall(); } // 1つの合図で尋ねられるのは1回だけ
+  };
+}
+window.addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); INSTALL.event = e; drawInstall(); });
+window.addEventListener('appinstalled', () => { Object.assign(INSTALL, { event: null, done: true }); drawInstall(); });
 
 // ───────── オフライン ─────────
 // 図鑑のファイル一式は、sw.js が端末の中に保存する。

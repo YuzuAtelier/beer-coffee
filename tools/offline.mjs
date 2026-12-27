@@ -9,18 +9,18 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const FIXED = ['index.html', 'manifest.webmanifest', 'icons/apple-touch-icon.png', 'icons/icon-192.png', 'icons/icon-512.png', 'data/coverage.json', 'data/sources.json'];
+const FIXED = ['index.html', 'manifest.webmanifest', 'icons/apple-touch-icon.png', 'icons/icon-192.png', 'icons/icon-512.png', 'data/coverage.json', 'data/sources.json', 'data/photos.json'];
 const BLOCK = /const FILES = \{\n([\s\S]*?)\};/;
 
 // 今のファイルから作った一覧
 export function makeList(root) {
   const read = (f) => fs.readFileSync(path.join(root, f));
-  const names = [...FIXED, ...JSON.parse(read('data/coverage.json')).files].sort();
+  const names = [...FIXED, ...JSON.parse(read('data/coverage.json')).files, ...JSON.parse(read('data/photos.json')).map((p) => p.file)].sort();
   let bytes = 0;
   const lines = names.map((f) => {
     const body = read(f);
     // Gitに入れると改行の形が変わり、番号が合わなくなる
-    if (!f.endsWith('.png') && body.includes('\r')) throw new Error(`${f} の改行がWindowsの形(CRLF)になっている。LFに直す`);
+    if (!/\.(png|webp)$/.test(f) && body.includes('\r')) throw new Error(`${f} の改行がWindowsの形(CRLF)になっている。LFに直す`);
     bytes += body.length;
     return `  '${f}': '${crypto.createHash('sha256').update(body).digest('hex').slice(0, 16)}',\n`;
   });

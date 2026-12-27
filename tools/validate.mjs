@@ -116,7 +116,7 @@ const FILES = [
   { type: 'process', re: /^data\/coffee\/processes\.json$/ },
   { type: 'coffee', re: /^data\/coffee\/products\/([A-Z]{2})\.json$/ },
 ];
-const REQUIRED_FILES = ['data/beer/styles.json', 'data/coffee/origins.json', 'data/coffee/varieties.json', 'data/coffee/processes.json'];
+const REQUIRED_FILES = ['data/photos.json', 'data/beer/styles.json', 'data/coffee/origins.json', 'data/coffee/varieties.json', 'data/coffee/processes.json'];
 const ID_RE = {
   style: /^style-[a-z0-9-]+$/, brewery: /^brewery-[a-z]{2}-[a-z0-9-]+$/, beer: /^beer-[a-z]{2}-[a-z0-9-]+$/,
   origin: /^origin-[a-z]{2}(-[a-z0-9-]+)?$/, variety: /^(variety|species)-[a-z0-9-]+$/, process: /^process-[a-z0-9-]+$/,
@@ -185,7 +185,7 @@ function checkSourceList(list) {
     checkKeys(w, s, keys);
     for (const k of ['id', 'nameJa', 'license', 'scopeJa', 'noticeJa']) if (!isText(s[k])) err(w, `「${k}」が空`);
     for (const k of ['url', 'licenseUrl']) if (s[k] !== null && !isUrl(s[k])) err(w, `「${k}」がURLではない`);
-    if (!['data', 'facts', 'lead', 'check'].includes(s.usage)) err(w, `「usage」の値が違う(${s.usage})`);
+    if (!['data', 'photo', 'facts', 'lead', 'check'].includes(s.usage)) err(w, `「usage」の値が違う(${s.usage})`);
     if (s.license !== 'facts-only' && (s.url === null || s.licenseUrl === null)) err(w, 'リンクかライセンスのリンクがない');
     if (s.allowedIn !== null && !(Array.isArray(s.allowedIn) && s.allowedIn.every(isText))) err(w, '「allowedIn」は null か、場所の一覧にする');
     if (typeof s.needsName !== 'boolean') err(w, '「needsName」は true か false にする');
@@ -264,6 +264,7 @@ function checkItemSources(w, item, schema, file, srcMap, usedSources) {
     const def = srcMap.get(s.sourceId);
     if (!def) return err(sw, `情報源「${s.sourceId}」が data/sources.json にない`);
     usedSources.add(s.sourceId);
+    if (def.usage === 'photo') err(sw, `「${def.nameJa}」は写真だけに使う決まり。データの根拠にできない`);
     if (def.usage === 'check') err(sw, `「${def.nameJa}」は照合だけに使う決まり。データの根拠にできない`);
     else if (def.allowedIn && !def.allowedIn.some((p) => file.startsWith(p))) err(sw, `「${def.nameJa}」のデータは、このファイルに入れられない(${def.allowedIn.join('、')} だけ)`);
     if (def.needsName && !isText(s.name)) err(sw, 'サイト名や資料名(name)がない');
@@ -298,7 +299,7 @@ const links = [], usedSources = new Set(), dataFiles = [];
 
 for (const f of REQUIRED_FILES) if (!allFiles.includes(f)) err(f, 'ファイルがない');
 for (const file of allFiles) {
-  if (file === 'data/sources.json' || file === 'data/coverage.json') continue;
+  if (['data/sources.json', 'data/coverage.json', 'data/photos.json'].includes(file)) continue;
   const def = FILES.find((d) => d.re.test(file));
   if (!def) { err(file, '決まりにない場所か名前のファイル'); continue; }
   dataFiles.push(file);
@@ -433,15 +434,45 @@ if (isObj(coverage)) {
   }
   countriesWithoutRegion = producing.filter((t) => !regionCountries.has(t.country)).length;
 }
+// ───────── 5. 写真 ─────────
+// 自由に使える条件がはっきりしているものだけを載せる(「非営利だけ」「改変は禁止」の条件は使わない)
+const FREE = [[/^CC BY(-SA)? (1\.0|2\.0|2\.5|3\.0|4\.0)( [A-Z]{2})?$/, /^https:\/\/creativecommons\.org\/licenses\/by(-sa)?\//], [/^CC0 1\.0$/, /^https:\/\/creativecommons\.org\/publicdomain\/zero\//], [/^パブリックドメイン$/, /^https:\/\/(creativecommons\.org\/publicdomain\/mark|commons\.wikimedia\.org\/wiki\/File:)/]];
+const photos = readJson('data/photos.json'), shown = new Map(), photoFiles = new Set();
+if (photos !== null) for (const [i, p] of objects('data/photos.json', photos, '写真').entries()) {
+  const w = `data/photos.json ${p.file ?? `${i + 1}番目`}`;
+  checkKeys(w, p, ['itemIds', 'file', 'width', 'height', 'captionJa', 'author', 'license', 'licenseUrl', 'pageUrl', 'changesJa', 'checkedAt']);
+  for (const k of ['captionJa', 'author', 'license', 'changesJa']) if (!isText(p[k])) err(w, `「${k}」が空`);
+  if (!Array.isArray(p.itemIds) || !p.itemIds.length) err(w, '「itemIds」に、写真を出す項目がない');
+  else for (const id of p.itemIds) {
+    if (!['beer', 'style', 'brewery'].includes(items.get(id)?.type)) err(w, `「${id}」というビールの項目がない`);
+    if (shown.has(id)) err(w, `「${id}」の写真が2枚ある(${shown.get(id)})`); else shown.set(id, p.file);
+  }
+  const rule = FREE.find(([name]) => name.test(p.license ?? ''));
+  if (!rule) err(w, `使えない利用条件(${p.license})`); else if (!rule[1].test(p.licenseUrl ?? '')) err(w, '利用条件のリンクが、条件の名前と合わない');
+  if (!/^https:\/\/commons\.wikimedia\.org\/wiki\/File:\S+$/.test(p.pageUrl ?? '')) err(w, '元の写真のページがない');
+  if (!isDate(p.checkedAt) || p.checkedAt > TODAY) err(w, '確認日がおかしい');
+  if (!/^photos\/[a-z0-9-]+\.webp$/.test(p.file ?? '')) { err(w, '写真のファイル名の形が違う'); continue; }
+  if (photoFiles.has(p.file)) err(w, '同じ写真のファイルが2回出てくる'); photoFiles.add(p.file);
+  const full = path.join(ROOT, p.file);
+  if (!fs.existsSync(full)) { err(w, '写真のファイルがない'); continue; }
+  const body = fs.readFileSync(full);
+  if (body.toString('latin1', 0, 4) !== 'RIFF' || body.toString('latin1', 8, 12) !== 'WEBP') err(w, 'WebPの写真ではない');
+  if (body.length > 150e3) err(w, `写真が大きすぎる(${Math.round(body.length / 1024)}KB。150KBまで)`);
+  for (let at = 12; at + 8 <= body.length; at += 8 + body.readUInt32LE(at + 4) + (body.readUInt32LE(at + 4) % 2)) if (['EXIF', 'XMP '].includes(body.toString('latin1', at, at + 4))) err(w, '撮影場所などの情報が残っている');
+  if (!(p.width > 0 && p.height > 0 && Math.max(p.width, p.height) <= 640)) err(w, '写真の大きさがおかしい');
+}
+for (const f of listJson('photos')) if (!photoFiles.has(f)) err(f, 'どこにも使っていない写真');
+if (photoFiles.size) usedSources.add('wikimedia-commons');
+
 for (const id of srcMap.keys()) if (!usedSources.has(id)) err(`data/sources.json ${id}`, 'どこにも使われていない(「情報源と権利」には、使ったものだけを載せる)');
 
-// ───────── 5. オフライン用の一覧 ─────────
+// ───────── 6. オフライン用の一覧 ─────────
 if (fs.existsSync(path.join(ROOT, 'sw.js'))) {
   try { if (makeList(ROOT).text !== readList(ROOT)) err('sw.js', 'オフライン用の一覧が、今のファイルと合っていない。node tools/offline.mjs を実行する'); }
   catch (e) { err('sw.js', `オフライン用の一覧を確かめられない(${e.message})`); }
 }
 
-// ───────── 6. 結果 ─────────
+// ───────── 7. 結果 ─────────
 const show = (title, list) => {
   console.log(`\n${title}:${list.length}件`);
   list.slice(0, 100).forEach((x) => console.log(`  - ${x}`));
@@ -463,6 +494,7 @@ line(['合計', sum.total, sum.verified, sum.needs_check, sum.unconfirmed, pct(s
 console.log('※収録率=(登録済み+要確認)÷対象');
 if (countriesWithoutRegion !== null) console.log(`産地の対象がまだない生産国:${countriesWithoutRegion}`);
 console.log(`醸造所:${byType.brewery.length}件/ビールの銘柄:${byType.beer.length}件/コーヒーの農園:${byType.coffee.length}件`);
+console.log(`写真:${photoFiles.size}枚(銘柄 ${byType.beer.filter(({ item }) => shown.has(item.id)).length}件、スタイル ${byType.style.filter(({ item }) => shown.has(item.id)).length}件、醸造所 ${byType.brewery.filter(({ item }) => shown.has(item.id)).length}件)`);
 console.log(`日本語名に出典がない項目(仮の読み):${provisionalNames.length}件`);
 show('エラー', errors);
 show('注意', warnings);
