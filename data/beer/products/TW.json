@@ -30,6 +30,7 @@
     "breweryId": "brewery-tw-ttl",
     "styleId": null,
     "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["大麦麦芽", "蓬莱米", "ホップ"], "basis": "photo", "asOf": null, "market": "TW", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -39,6 +40,13 @@
         "name": "承認済みラベルの記録「TAIWAN BEER GOLD MEDAL」(2020年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1089458",
         "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Taiwan Beer Gold Medal」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4711588311025",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],

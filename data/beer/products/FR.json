@@ -7,6 +7,7 @@
     "breweryId": "brewery-fr-page-24",
     "styleId": null,
     "abv": { "value": 6.9, "market": "FR", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "「ビエール・ド・ギャルド」という、北フランスの寝かせて造るビールの型。大会でいくつもの賞を取っている看板のビール。",
     "availability": "year_round",
@@ -17,10 +18,17 @@
         "url": "https://www.page24.fr/categorie-produit/les-permanentes/",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Blonde Hildegarde」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/3760090978333",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-fr-page-24-ambree",
@@ -30,6 +38,7 @@
     "breweryId": "brewery-fr-page-24",
     "styleId": null,
     "abv": { "value": 6.9, "market": "FR", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "「ブロンド」と同じビエール・ド・ギャルドで、琥珀色のもの。",
     "availability": "year_round",
@@ -40,10 +49,17 @@
         "url": "https://www.page24.fr/categorie-produit/les-permanentes/",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Ambrée Hildegarde」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/3760090979750",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-fr-page-24-triple",
@@ -53,6 +69,7 @@
     "breweryId": "brewery-fr-page-24",
     "styleId": "style-tripel",
     "abv": { "value": 7.9, "market": "FR", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "小麦麦芽", "小麦", "ホップ", "香辛料", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "ベルギーの「トリペル」の型。度数は7.9%。",
     "availability": "year_round",
@@ -63,10 +80,17 @@
         "url": "https://www.page24.fr/categorie-produit/les-permanentes/",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Triple Hildegarde」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/3760090970016",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-fr-page-24-ipa",
@@ -182,6 +206,7 @@
     "breweryId": "brewery-fr-page-24",
     "styleId": "style-fruit-beer",
     "abv": { "value": 7.9, "market": "FR", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "アーモンド", "酵母", "砂糖", "赤い果実の香料"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "赤い果物を使った、度数7.9%のビール。",
     "availability": "year_round",
@@ -192,10 +217,17 @@
         "url": "https://www.page24.fr/categorie-produit/les-permanentes/",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Rouge Hildegarde」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/3760090970139",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-fr-page-24-hellfest-triple",
@@ -401,6 +433,7 @@
     "breweryId": "brewery-fr-kronenbourg",
     "styleId": null,
     "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ブドウ糖シロップ", "小麦麦芽", "小麦", "ホップエキス"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "アメリカには「ラガー」の名で登録されている。",
     "availability": "unknown",
@@ -410,6 +443,13 @@
         "name": "承認済みラベルの記録「KRONENBOURG 1664 LAGER BEER」(2019年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1054543",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Kronenbourg 1664」(度数5.5%のラベル)",
+        "url": "https://world.openfoodfacts.org/product/3080210003319",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -424,6 +464,7 @@
     "breweryId": "brewery-fr-kronenbourg",
     "styleId": "style-wheat-beer",
     "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "小麦", "ブドウ糖シロップ", "カラメル(香味用)", "香料", "ホップエキス", "スイートオレンジの皮", "コリアンダー"], "basis": "photo", "asOf": null, "market": "CA", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -433,6 +474,13 @@
         "name": "承認済みラベルの記録「KRONENBOURG BLANC」(2019年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1061310",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Kronenbourg 1664 Blanc」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/0851621000043",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -493,6 +541,7 @@
     "breweryId": "brewery-fr-gayant",
     "styleId": null,
     "abv": { "value": 8, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ブドウ糖", "白オート麦", "小麦", "ライ麦", "ホップ", "オレンジの皮", "酵母", "酸化防止剤(アスコルビン酸)"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "アメリカには「エール」の名で登録されている。",
     "availability": "unknown",
@@ -502,6 +551,13 @@
         "name": "承認済みラベルの記録「BELZEBUTH GOLDEN ALE」(2015年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=899796",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Belzebuth」(度数8.5%のラベル)",
+        "url": "https://world.openfoodfacts.org/product/3347970011061",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],

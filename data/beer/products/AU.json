@@ -122,6 +122,7 @@
     "breweryId": "brewery-au-cub",
     "styleId": null,
     "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ブドウ糖シロップ", "大麦", "ホップ", "ホップエキス"], "basis": "photo", "asOf": null, "market": "GB", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "アメリカには「ラガー」の名で登録されている。オーストラリア生まれの銘柄。アメリカで売られる分は、アメリカの会社の名で登録されている。",
     "availability": "unknown",
@@ -138,6 +139,13 @@
         "name": "Wikidata「Foster's Lager」(Q140367164)",
         "url": "https://www.wikidata.org/wiki/Q140367164",
         "fields": ["breweryId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Foster's Lager」(度数3.7%のラベル)",
+        "url": "https://world.openfoodfacts.org/product/5035766185239",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],

@@ -283,6 +283,7 @@
     "breweryId": "brewery-mx-modelo",
     "styleId": null,
     "abv": { "value": 4.6, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "とうもろこし", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -292,6 +293,13 @@
         "name": "承認済みラベルの記録「CORONA EXTRA」(2020年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1104425",
         "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Corona Extra」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/75041670",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -329,6 +337,7 @@
     "breweryId": "brewery-mx-modelo",
     "styleId": null,
     "abv": { "value": 4.4, "market": "CA", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "とうもろこし", "ホップ"], "basis": "photo", "asOf": null, "market": "GB", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -345,6 +354,13 @@
         "name": "承認済みラベルの記録「MODELO ESPECIAL」(2020年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1098529",
         "fields": ["nameOriginal", "abv"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Modelo Especial」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5014379033908",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],

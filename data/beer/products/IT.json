@@ -122,6 +122,7 @@
     "breweryId": "brewery-it-peroni",
     "styleId": null,
     "abv": { "value": 5, "market": "CA", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "とうもろこし(イタリア産)", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "度数は売られる国で少し違い、カナダでは5%、アメリカでは5.1%。",
     "availability": "unknown",
@@ -139,6 +140,13 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1037844",
         "fields": ["nameOriginal", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Peroni Nastro Azzurro」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/8008440222008",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
@@ -152,6 +160,7 @@
     "breweryId": "brewery-it-moretti",
     "styleId": null,
     "abv": { "value": 4.6, "market": "CA", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "とうもろこし", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -168,6 +177,13 @@
         "name": "承認済みラベルの記録「BIRRA MORETTI L'AUTENTICA」(2019年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1066387",
         "fields": ["nameOriginal", "abv"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Birra Moretti」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/8001435310018",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -205,6 +221,7 @@
     "breweryId": "brewery-it-menabrea",
     "styleId": null,
     "abv": { "value": 4.8, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "とうもろこし", "ホップ"], "basis": "photo", "asOf": null, "market": "GB", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "「ビオンダ」はイタリア語で金髪、つまり淡い色のこと。",
     "availability": "unknown",
@@ -214,6 +231,13 @@
         "name": "承認済みラベルの記録「BIRRA MENABREA LA 150 BIONDA」(2018年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1009108",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Menabrea Bionda」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/8009076000251",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -228,6 +252,7 @@
     "breweryId": "brewery-it-menabrea",
     "styleId": "style-amber-lager",
     "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "とうもろこし", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "「アンブラータ」はイタリア語で琥珀色のこと。",
     "availability": "unknown",
@@ -237,6 +262,13 @@
         "name": "承認済みラベルの記録「BIRRA MENABREA LA 150 AMBRATA」(2018年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1009111",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Menabrea Ambrata」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/8009076000305",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -251,6 +283,7 @@
     "breweryId": "brewery-it-ichnusa",
     "styleId": null,
     "abv": null,
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "とうもろこし", "ホップ"], "basis": "photo", "asOf": null, "market": "IT", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -260,6 +293,13 @@
         "name": "Wikidata「Birra Ichnusa」(Q2099630)",
         "url": "https://www.wikidata.org/wiki/Q2099630",
         "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Ichnusa」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/8006890768305",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -297,6 +337,7 @@
     "breweryId": "brewery-it-baladin",
     "styleId": null,
     "abv": { "value": 7.1, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽(イタリア産)", "ホップ(イタリア産)", "香辛料", "かんきつの皮", "砂糖", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "香辛料を使うビール。",
     "availability": "unknown",
@@ -306,6 +347,13 @@
         "name": "承認済みラベルの記録「BALADIN BIRRA NAZIONALE WITH SPICES」(2018年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1020177",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Baladin Nazionale」(度数6.5%のラベル)",
+        "url": "https://world.openfoodfacts.org/product/8032942299336",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -343,6 +391,7 @@
     "breweryId": "brewery-it-peroni",
     "styleId": null,
     "abv": { "value": 4.2, "market": "CA", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "とうもろこし", "レモンエキス(0.01%)", "ホップ", "オリーブの葉のエキス(0.01%)", "天然香料"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "ペローニ・ナストロアズーロより、度数の低い銘柄。",
     "availability": "unknown",
@@ -352,6 +401,13 @@
         "name": "州営酒店の商品一覧(2026年9月)「PERONI NASTRO AZZURRO STILE CAPRI」",
         "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Peroni Nastro Azzurro Stile Capri」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/8008440249135",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],

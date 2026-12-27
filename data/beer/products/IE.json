@@ -76,6 +76,7 @@
     "breweryId": "brewery-ie-wicklow-wolf",
     "styleId": "style-new-england-ipa",
     "abv": { "value": 5.6, "market": "IE", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦", "オート麦", "小麦", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "グレープフルーツ、パイナップル、マンゴーのような香りがする、ニューイングランドの型のIPA。口当たりはクリームのよう。",
     "availability": "year_round",
@@ -86,10 +87,17 @@
         "url": "https://wicklowwolf.com/beers/alpha-pack/",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Tundra Tropical IPA」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5391529772154",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-ie-wicklow-wolf-arcadia",
@@ -306,6 +314,7 @@
     "breweryId": "brewery-ie-guinness",
     "styleId": "style-irish-stout",
     "abv": { "value": 4.2, "market": "CA", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "大麦", "ロースト大麦", "ホップエキス", "酵母", "窒素"], "basis": "photo", "asOf": null, "market": "DE", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "度数は売られる国で少し違い、カナダでは4.2%、アメリカでは4.1%。",
     "availability": "unknown",
@@ -323,6 +332,13 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1118529",
         "fields": ["nameOriginal", "styleId", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Guinness Draught」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5000213009437",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
@@ -336,6 +352,7 @@
     "breweryId": "brewery-ie-guinness",
     "styleId": "style-stout",
     "abv": { "value": 5.6, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "大麦", "ロースト大麦", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": "DE", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -345,6 +362,13 @@
         "name": "承認済みラベルの記録「GUINNESS EXTRA STOUT」(2019年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1044548",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Guinness Extra Stout」(度数4.1%のラベル)",
+        "url": "https://world.openfoodfacts.org/product/4053400211428",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -359,6 +383,7 @@
     "breweryId": "brewery-ie-guinness",
     "styleId": "style-foreign-extra-stout",
     "abv": { "value": 7.5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "麦芽", "大麦", "ロースト大麦", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "ドラフトよりずっと度数が高い、7.5%のスタウト。",
     "availability": "unknown",
@@ -368,6 +393,13 @@
         "name": "承認済みラベルの記録「GUINNESS FOREIGN EXTRA STOUT」(2019年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1042905",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Guinness Foreign Extra Stout」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/0083820125559",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -382,6 +414,7 @@
     "breweryId": "brewery-ie-guinness",
     "styleId": null,
     "abv": { "value": 4.3, "market": "CA", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "麦芽", "大麦", "ロースト大麦", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "カナダの州の商品一覧には「エール」の名で載っている。",
     "availability": "unknown",
@@ -398,6 +431,13 @@
         "name": "承認済みラベルの記録「KILKENNY IRISH CREAM ALE」(2014年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=877444",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Kilkenny Irish Cream Ale」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5000213000564",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -481,6 +521,7 @@
     "breweryId": "brewery-ie-carlow",
     "styleId": "style-irish-red-ale",
     "abv": { "value": 4.2, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "小麦", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -490,6 +531,13 @@
         "name": "承認済みラベルの記録「CARLOW O'HARA'S IRISH RED」(2020年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1077374",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「O'Hara's Irish Red」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5391500600094",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -504,6 +552,7 @@
     "breweryId": "brewery-ie-murphys",
     "styleId": "style-stout",
     "abv": { "value": 4, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "大麦", "ホップ", "ホップエキス", "窒素"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -513,6 +562,13 @@
         "name": "承認済みラベルの記録「MURPHY'S STOUT」(2017年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=982031",
         "fields": ["nameOriginal", "abv", "styleId", "breweryId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Murphy's Irish Stout」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5035766060253",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -527,6 +583,7 @@
     "breweryId": "brewery-ie-beamish",
     "styleId": null,
     "abv": null,
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "大麦", "小麦", "ホップ", "ホップエキス", "窒素"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -536,6 +593,13 @@
         "name": "Wikidata「Beamish」(Q26974604)",
         "url": "https://www.wikidata.org/wiki/Q26974604",
         "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Beamish」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5390761000001",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],

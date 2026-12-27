@@ -122,6 +122,7 @@
     "breweryId": "brewery-gr-olympic",
     "styleId": null,
     "abv": { "value": 4.7, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "麦芽糖", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -131,6 +132,13 @@
         "name": "承認済みラベルの記録「OLYMPIC MYTHOS HELLENIC BEER」(2018年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1008916",
         "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Mythos」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5201309608071",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],

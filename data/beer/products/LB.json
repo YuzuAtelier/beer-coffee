@@ -30,6 +30,7 @@
     "breweryId": "brewery-lb-almaza",
     "styleId": "style-pilsner",
     "abv": null,
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "とうもろこし", "ホップ"], "basis": "photo", "asOf": null, "market": "LB", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -39,6 +40,13 @@
         "name": "承認済みラベルの記録「ALMAZA PILSNER BEER」(2009年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=737610",
         "fields": ["nameOriginal", "breweryId", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Almaza」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5281012000140",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],

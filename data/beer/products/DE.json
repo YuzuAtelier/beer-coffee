@@ -303,6 +303,7 @@
     "breweryId": "brewery-de-ayinger",
     "styleId": "style-dunkel",
     "abv": { "value": 5, "market": "DE", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "バイエルンの昔ながらのやり方を受け継ぐ、濃い色の下面発酵のビール。5種類の麦芽だけで、赤みのある深い茶色を出す。うち2種類は、濃い色に乾かした特別な麦芽。ナッツのような香りで口当たりはなめらか、後味にカカオやコーヒーを思わせる風味が少し残る。",
     "availability": "unknown",
@@ -313,10 +314,17 @@
         "url": "https://www.brauerei-ayinger.de/ayinger-bierspezialitaeten/ayinger-altbairisch-dunkel/",
         "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Ayinger Altbairisch Dunkel」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4104170020700",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-de-ayinger-celebrator",
@@ -349,6 +357,7 @@
     "breweryId": "brewery-de-ayinger",
     "styleId": "style-weissbier",
     "abv": { "value": 5.1, "market": "DE", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "小麦麦芽", "大麦麦芽", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "酵母でにごった、明るい金色のヴァイスビア。バナナの香りがはっきりしていて、飲み終わりには柑橘のような風味がかすかに残る。炭酸は細かい。醸造所は、夏に合うビールだとしている。",
     "availability": "unknown",
@@ -359,10 +368,17 @@
         "url": "https://www.brauerei-ayinger.de/ayinger-bierspezialitaeten/ayinger-braeuweisse/",
         "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Ayinger Bräuweisse」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4104170030204",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-de-kuchlbauer-weisse",
@@ -468,6 +484,7 @@
     "breweryId": "brewery-de-beck",
     "styleId": null,
     "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "アメリカの登録では、2013年は4.9%、2017年は5%。",
     "availability": "unknown",
@@ -485,6 +502,13 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=781232",
         "fields": ["breweryId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Beck's」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/41001318",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
@@ -498,6 +522,7 @@
     "breweryId": "brewery-de-warsteiner",
     "styleId": "style-pilsner",
     "abv": { "value": 4.8, "market": "CA", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "ホップエキス"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -514,6 +539,13 @@
         "name": "承認済みラベルの記録「WARSTEINER PREMIUM VERUM GERMAN PILSENER」(2015年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=917387",
         "fields": ["nameOriginal", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Warsteiner Premium Pilsener」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4000856005309",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -558,6 +590,7 @@
     "breweryId": "brewery-de-krombacher",
     "styleId": "style-pilsner",
     "abv": { "value": 4.8, "market": "CA", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "ホップエキス"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -575,6 +608,13 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=802870",
         "fields": ["nameOriginal", "abv", "styleId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Krombacher Pils」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4008287050134",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
@@ -588,6 +628,7 @@
     "breweryId": "brewery-de-bitburger",
     "styleId": "style-pilsner",
     "abv": { "value": 4.8, "market": "CA", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "ホップエキス"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -605,6 +646,13 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1109853",
         "fields": ["nameOriginal", "abv", "styleId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Bitburger Premium Pils」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/41024300",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
@@ -618,6 +666,7 @@
     "breweryId": "brewery-de-koestritzer",
     "styleId": "style-schwarzbier",
     "abv": { "value": 4.8, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "ホップエキス"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -627,6 +676,13 @@
         "name": "承認済みラベルの記録「KOSTRITZER SCHWARZBIER BLACK LAGER BEER」(2020年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1083101",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Köstritzer Schwarzbier」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4014964111524",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -641,6 +697,7 @@
     "breweryId": "brewery-de-erdinger",
     "styleId": "style-weissbier",
     "abv": { "value": 5.3, "market": "CA", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "小麦麦芽", "大麦麦芽", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -658,6 +715,13 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1077396",
         "fields": ["nameOriginal", "abv", "styleId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Erdinger Weißbier」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4002103257370",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
@@ -671,6 +735,7 @@
     "breweryId": "brewery-de-erdinger",
     "styleId": "style-dunkelweizen",
     "abv": { "value": 5.3, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "小麦麦芽", "大麦麦芽", "ロースト麦芽ビール", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -680,6 +745,13 @@
         "name": "承認済みラベルの記録「ERDINGER WEISSBIER DUNKEL」(2020年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1078667",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Erdinger Weißbier Dunkel」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4002103000037",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -717,6 +789,7 @@
     "breweryId": "brewery-de-paulaner",
     "styleId": "style-weissbier",
     "abv": { "value": 5.5, "market": "CA", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "小麦麦芽", "大麦麦芽", "酵母", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -734,6 +807,13 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1082034",
         "fields": ["nameOriginal", "abv", "styleId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Paulaner Hefe-Weißbier」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4066600201922",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
@@ -747,6 +827,7 @@
     "breweryId": "brewery-de-paulaner",
     "styleId": "style-doppelbock",
     "abv": { "value": 7.9, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "酵母", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -756,6 +837,13 @@
         "name": "承認済みラベルの記録「PAULANER SALVATOR DOUBLE BOCK」(2018年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1033718",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Paulaner Salvator」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4066600611349",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -770,6 +858,7 @@
     "breweryId": "brewery-de-paulaner",
     "styleId": "style-festbier",
     "abv": { "value": 6, "market": "CA", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -787,6 +876,13 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1124251",
         "fields": ["nameOriginal", "abv", "styleId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Paulaner Oktoberfest Bier」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4066600311683",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
@@ -800,6 +896,7 @@
     "breweryId": "brewery-de-spaten-franziskaner",
     "styleId": "style-weissbier",
     "abv": { "value": 5.2, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "小麦麦芽", "大麦麦芽", "酵母", "ホップエキス"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -809,6 +906,13 @@
         "name": "承認済みラベルの記録「FRANZISKANER NATURTRUB WEISSBIER」(2013年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=835920",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Franziskaner Weissbier Naturtrüb」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4072700001126",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -899,6 +1003,7 @@
     "breweryId": "brewery-de-hacker-pschorr",
     "styleId": "style-weissbier",
     "abv": { "value": 5.5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "小麦麦芽", "大麦麦芽", "酵母", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -908,6 +1013,13 @@
         "name": "承認済みラベルの記録「HACKER-PSCHORR WEISSE」(2018年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1033723",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Hacker-Pschorr Weisse」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4004866222237",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -922,6 +1034,7 @@
     "breweryId": "brewery-de-hofbraeu",
     "styleId": null,
     "abv": { "value": 5.1, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "アメリカには「ラガー」の名で登録されている。金色で、度数は5.1%。",
     "availability": "unknown",
@@ -938,6 +1051,13 @@
         "name": "承認済みラベルの記録「HOFBRAUHAUS ORIGINAL LAGER BEER」(2019年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1041252",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Hofbräu Original」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4005686001156",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1012,6 +1132,7 @@
     "breweryId": "brewery-de-weihenstephan",
     "styleId": "style-weissbier",
     "abv": { "value": 5.4, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "小麦麦芽", "大麦麦芽", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "白くにごった金色の小麦のビール。日本でもアメリカでも、度数は5.4%。",
     "availability": "unknown",
@@ -1028,6 +1149,13 @@
         "name": "承認済みラベルの記録「WEIHENSTEPHANER HEFE WEISSBIER」(2021年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1108152",
         "fields": ["nameOriginal", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Weihenstephaner Hefeweissbier」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4105120003903",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1102,6 +1230,7 @@
     "breweryId": "brewery-de-radeberger-gruppe",
     "styleId": "style-fruit-beer",
     "abv": { "value": 2.5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["小麦ビール(水、小麦麦芽、大麦麦芽、ホップエキス、酵母)", "グレープフルーツ清涼飲料(水、グレープフルーツ果汁5.5%、砂糖、レモン果汁、オレンジ果汁、炭酸、レモンエキス、オレンジエキス、クエン酸、アスコルビン酸、天然グレープフルーツ香料、ローカストビーンガム、β-カロテン)"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1111,6 +1240,13 @@
         "name": "承認済みラベルの記録「SCHOFFERHOFER GRAPEFRUIT」(2014年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=880642",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Schöfferhofer Grapefruit」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4053400271729",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1125,6 +1261,7 @@
     "breweryId": "brewery-de-veltins",
     "styleId": "style-pilsner",
     "abv": { "value": 4.8, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1134,6 +1271,13 @@
         "name": "承認済みラベルの記録「VELTINS PILSNER」(2018年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1021370",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Veltins Pilsener」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4005249005102",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1201,6 +1345,7 @@
     "breweryId": "brewery-de-flensburger",
     "styleId": "style-pilsner",
     "abv": { "value": 4.8, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップエキス"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1210,6 +1355,13 @@
         "name": "承認済みラベルの記録「FLENSBURGER PILSENER, LAGER BEER」(2014年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=865824",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Flensburger Pilsener」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4103080050517",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1224,6 +1376,7 @@
     "breweryId": "brewery-de-frueh",
     "styleId": "style-kolsch",
     "abv": { "value": 4.8, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1233,6 +1386,13 @@
         "name": "承認済みラベルの記録「FRUH KOLSCH」(2020年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1100623",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Früh Kölsch」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4003227020109",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1247,6 +1407,7 @@
     "breweryId": "brewery-de-reissdorf",
     "styleId": "style-kolsch",
     "abv": { "value": 5.2, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "ホップエキス"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1256,6 +1417,13 @@
         "name": "承認済みラベルの記録「REISSDORF KOLSCH ALE」(2013年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=852105",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Reissdorf Kölsch」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4013060003306",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1270,6 +1438,7 @@
     "breweryId": "brewery-de-schneider",
     "styleId": "style-weizenbock",
     "abv": { "value": 8.2, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "小麦麦芽", "大麦麦芽", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1279,6 +1448,13 @@
         "name": "承認済みラベルの記録「SCHNEIDER AVENTINUS WEIZEN-DOPPELBOCK ALE」(2021年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1130791",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Schneider Aventinus」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4003669018337",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1316,6 +1492,7 @@
     "breweryId": "brewery-de-loewenbraeu",
     "styleId": null,
     "abv": { "value": 5.2, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "ホップエキス"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "度数は2007年の登録のもので、今は違うかもしれない。",
     "availability": "unknown",
@@ -1325,6 +1502,13 @@
         "name": "承認済みラベルの記録「LOWENBRAU ORIGINAL MALT LIQUOR」(2007年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=659176",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Löwenbräu Original」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4078600012972",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1339,6 +1523,7 @@
     "breweryId": "brewery-de-kulmbacher",
     "styleId": null,
     "abv": { "value": 11, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "ホップエキス"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "度数11%の、とても強いビール。度数は2009年の登録のもので、今は違うかもしれない。",
     "availability": "unknown",
@@ -1348,6 +1533,13 @@
         "name": "承認済みラベルの記録「EKU 28 MALT LIQUOR」(2009年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=732738",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「EKU 28」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4003883594808",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1362,6 +1554,7 @@
     "breweryId": "brewery-de-koenig",
     "styleId": "style-pilsner",
     "abv": null,
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1371,6 +1564,13 @@
         "name": "承認済みラベルの記録「KONIG PILSENER」(2017年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=973797",
         "fields": ["nameOriginal", "breweryId", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「König Pilsener」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/41007723",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1385,6 +1585,7 @@
     "breweryId": "brewery-de-oettinger",
     "styleId": null,
     "abv": null,
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップエキス"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1394,6 +1595,13 @@
         "name": "Wikidata「Oettinger (beer)」(Q20871046)",
         "url": "https://www.wikidata.org/wiki/Q20871046",
         "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Oettinger」(ピルスのラベル)",
+        "url": "https://world.openfoodfacts.org/product/4014086010569",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1408,6 +1616,7 @@
     "breweryId": "brewery-de-augustiner",
     "styleId": null,
     "abv": null,
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1417,6 +1626,13 @@
         "name": "Wikidata「Augustiner」(Q20871342)",
         "url": "https://www.wikidata.org/wiki/Q20871342",
         "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Augustiner Helles」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4105250022331",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1431,6 +1647,7 @@
     "breweryId": "brewery-de-gaffel",
     "styleId": "style-kolsch",
     "abv": { "value": 4.8, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップエキス"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1440,6 +1657,13 @@
         "name": "承認済みラベルの記録「GAFFEL KOLSCH」(2021年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1132922",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Gaffel Kölsch」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4002208001038",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1454,6 +1678,7 @@
     "breweryId": "brewery-de-carlsberg-deutschland",
     "styleId": null,
     "abv": { "value": 4.9, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "ハンブルクにある、カールスバーグのドイツの会社の名で登録されている。",
     "availability": "unknown",
@@ -1463,6 +1688,13 @@
         "name": "承認済みラベルの記録「CARLSBERG ASTRA URTYP」(2021年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1131651",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Astra Urtyp」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/42278153",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1477,6 +1709,7 @@
     "breweryId": "brewery-de-benediktiner",
     "styleId": "style-weissbier",
     "abv": { "value": 5.4, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "小麦麦芽", "大麦麦芽", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1486,6 +1719,13 @@
         "name": "承認済みラベルの記録「BENEDIKTINER WEISSBIER」(2017年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=972973",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Benediktiner Weissbier」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4052197001281",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1500,6 +1740,7 @@
     "breweryId": "brewery-de-benediktiner",
     "styleId": "style-helles",
     "abv": { "value": 4.99, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1509,6 +1750,13 @@
         "name": "承認済みラベルの記録「BENEDIKTINER HELLES LAGERBIER」(2015年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=906833",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Benediktiner Hell」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4052197005203",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1523,6 +1771,7 @@
     "breweryId": "brewery-de-andechs",
     "styleId": "style-helles",
     "abv": { "value": 4.8, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "ホップエキス"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1532,6 +1781,13 @@
         "name": "承認済みラベルの記録「KLOSTERBRAUEREI ANDECHS VOLLBIER HELL」(2021年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1130058",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Andechser Hell」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4013024000013",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1546,6 +1802,7 @@
     "breweryId": "brewery-de-andechs",
     "styleId": "style-weissbier",
     "abv": { "value": 5.5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "小麦麦芽", "大麦麦芽", "ホップ", "ホップエキス", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1555,6 +1812,13 @@
         "name": "承認済みラベルの記録「KLOSTERBRAUEREI ANDECHS WEISSBIER HELL」(2021年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1130061",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Andechser Weissbier Hell」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4013024001317",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1615,6 +1879,7 @@
     "breweryId": "brewery-de-paulaner",
     "styleId": null,
     "abv": { "value": 4.9, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "アメリカには「ラガー」の名で登録されている。",
     "availability": "unknown",
@@ -1624,6 +1889,13 @@
         "name": "承認済みラベルの記録「PAULANER ORIGINAL MUNCHNER LAGER」(2020年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1082035",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Paulaner Original Münchner」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4066600301110",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1684,6 +1956,7 @@
     "breweryId": "brewery-de-weihenstephan",
     "styleId": "style-helles",
     "abv": { "value": 4.8, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1693,6 +1966,13 @@
         "name": "承認済みラベルの記録「WEIHENSTEPHANER HELLES」(2021年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1108149",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Weihenstephaner Helles」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4105120003057",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1799,6 +2079,7 @@
     "breweryId": "brewery-de-erdinger",
     "styleId": "style-weissbier",
     "abv": { "value": 4.9, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "小麦麦芽", "大麦麦芽", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1808,6 +2089,13 @@
         "name": "承認済みラベルの記録「ERDINGER URWEISSE」(2020年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1077398",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Erdinger Urweisse」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4002103236122",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1822,6 +2110,7 @@
     "breweryId": "brewery-de-erdinger",
     "styleId": "style-weizenbock",
     "abv": { "value": 7.3, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "小麦麦芽", "大麦麦芽", "ロースト麦芽ビール", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1831,6 +2120,13 @@
         "name": "承認済みラベルの記録「ERDINGER PIKANTUS WEIZEN-BOCK」(2020年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1077405",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Erdinger Pikantus」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4002103000044",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1868,6 +2164,7 @@
     "breweryId": "brewery-de-schneider",
     "styleId": "style-weissbier",
     "abv": { "value": 5.4, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "小麦麦芽", "大麦麦芽", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1877,6 +2174,13 @@
         "name": "承認済みラベルの記録「SCHNEIDER WEISSE ORIGINAL」(2018年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1034606",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Schneider Weisse Original」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4003669016258",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1914,6 +2218,7 @@
     "breweryId": "brewery-de-schneider",
     "styleId": null,
     "abv": { "value": 8.2, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "小麦麦芽", "大麦麦芽", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "名前に「ホップ」が付く、淡い色の小麦のビール。度数は2012年の登録のもので、今は違うかもしれない。",
     "availability": "unknown",
@@ -1923,6 +2228,13 @@
         "name": "承認済みラベルの記録「SCHNEIDER WEISSE - HOPFENWEISSE PALE WHE」(2012年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=811779",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Schneider Hopfenweisse」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4003669016104",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1983,6 +2295,7 @@
     "breweryId": "brewery-de-spaten-franziskaner",
     "styleId": "style-marzen",
     "abv": { "value": 5.9, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "ホップエキス"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1992,6 +2305,13 @@
         "name": "承認済みラベルの記録「SPATEN OKTOBERFEST UR-MARZEN」(2015年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=904184",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Spaten Oktoberfest」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4072700001089",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -2006,6 +2326,7 @@
     "breweryId": "brewery-de-spaten-franziskaner",
     "styleId": null,
     "abv": { "value": 5.2, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "小麦麦芽", "大麦麦芽", "酵母", "ホップエキス"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -2015,6 +2336,13 @@
         "name": "承認済みラベルの記録「FRANZISKANER DUNKEL ALE」(2013年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=835923",
         "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Franziskaner Dunkel」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4072700001188",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -2052,6 +2380,7 @@
     "breweryId": "brewery-de-koenig-ludwig",
     "styleId": "style-weissbier",
     "abv": { "value": 5.5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "小麦麦芽", "大麦麦芽", "ホップエキス", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -2061,6 +2390,13 @@
         "name": "承認済みラベルの記録「KONIG LUDWIG WEISSBIER HELL ALE」(2015年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=911877",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「König Ludwig Weissbier Hell」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4003304142205",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -2121,6 +2457,7 @@
     "breweryId": "brewery-de-bitburger",
     "styleId": null,
     "abv": { "value": 1.9, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["ビール(水、大麦麦芽、ホップ、ホップエキス)", "レモネード(水、砂糖、炭酸、クエン酸、天然レモン・ライム香料)"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -2130,6 +2467,13 @@
         "name": "承認済みラベルの記録「BITBURGER RADLER NATURTRUB」(2020年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1080002",
         "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Bitburger Radler」(度数2.5%のラベル)",
+        "url": "https://world.openfoodfacts.org/product/4102430023393",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -2144,6 +2488,7 @@
     "breweryId": "brewery-de-ayinger",
     "styleId": null,
     "abv": { "value": 5.5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -2153,6 +2498,13 @@
         "name": "承認済みラベルの記録「AYINGER JAHRHUNDERT BIER」(2014年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=863416",
         "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Ayinger Jahrhundert Bier」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4104170022209",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -2213,6 +2565,7 @@
     "breweryId": "brewery-de-einbecker",
     "styleId": "style-maibock",
     "abv": { "value": 6.5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -2222,6 +2575,13 @@
         "name": "承認済みラベルの記録「EINBECKER MAI-UR-BOCK」(2019年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1049439",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Einbecker Mai-Ur-Bock」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4004078004508",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],

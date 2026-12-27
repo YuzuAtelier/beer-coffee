@@ -357,6 +357,7 @@
     "breweryId": "brewery-be-stella-artois",
     "styleId": null,
     "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "とうもろこし", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -366,6 +367,13 @@
         "name": "承認済みラベルの記録「STELLA ARTOIS」(2021年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1132882",
         "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Stella Artois」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5410228141303",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -380,6 +388,7 @@
     "breweryId": "brewery-be-leffe",
     "styleId": "style-abbey-beer",
     "abv": { "value": 6.6, "market": "CA", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "とうもろこし", "大麦", "砂糖", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -397,6 +406,13 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1073101",
         "fields": ["nameOriginal", "abv", "styleId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Leffe Blonde」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5410228203582",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
@@ -410,6 +426,7 @@
     "breweryId": "brewery-be-leffe",
     "styleId": "style-brown-ale",
     "abv": { "value": 6.5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "とうもろこし", "大麦", "砂糖", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "度数は2011年の登録のもので、今は違うかもしれない。",
     "availability": "unknown",
@@ -419,6 +436,13 @@
         "name": "承認済みラベルの記録「LEFFE BROWN (BRUNE) ALE」(2011年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=776130",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Leffe Brune」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5410228142119",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -433,6 +457,7 @@
     "breweryId": "brewery-be-hoegaarden",
     "styleId": "style-witbier",
     "abv": { "value": 4.9, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "小麦", "ブドウ糖シロップ", "酵母", "ホップ", "香辛料(コリアンダー、天然のオレンジの皮)", "酸味料(クエン酸)"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -442,6 +467,13 @@
         "name": "承認済みラベルの記録「HOEGAARDEN BLANCHE WITBIER」(2018年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1003918",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Hoegaarden Wit-Blanche」(箱の表示)",
+        "url": "https://world.openfoodfacts.org/product/2956006482060",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -479,6 +511,7 @@
     "breweryId": "brewery-be-moortgat",
     "styleId": "style-belgian-golden-strong-ale",
     "abv": { "value": 8.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "酵母", "砂糖"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "金色で、度数が8.5%と高い。日本でもアメリカでも同じ度数で売られている。",
     "availability": "unknown",
@@ -495,6 +528,13 @@
         "name": "承認済みラベルの記録「DUVEL BELGIAN STRONG BLOND」(2021年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1131555",
         "fields": ["nameOriginal", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Duvel」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5411681014050",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -608,6 +648,7 @@
     "breweryId": "brewery-be-chimay",
     "styleId": "style-trappist-beer",
     "abv": { "value": 7, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "砂糖", "小麦でん粉", "ホップ", "香辛料", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "濃い茶色で、度数は7%。大きな瓶は「プルミエール」という名になる。",
     "availability": "unknown",
@@ -624,6 +665,13 @@
         "name": "承認済みラベルの記録「CHIMAY PREMIERE ALE」(2018年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1032913",
         "fields": ["nameOriginal", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Chimay Rouge」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5410908000012",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -668,6 +716,7 @@
     "breweryId": "brewery-be-chimay",
     "styleId": "style-trappist-beer",
     "abv": { "value": 4.8, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "砂糖", "ホップ", "酵母", "ビターオレンジの皮", "コリアンダー"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "香辛料を使った、明るい茶色のビール。シメイの中では度数がいちばん低い。",
     "availability": "unknown",
@@ -685,6 +734,13 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1032911",
         "fields": ["nameOriginal", "abv", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Chimay Dorée」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5410908000128",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
@@ -698,6 +754,7 @@
     "breweryId": "brewery-be-chimay",
     "styleId": "style-trappist-beer",
     "abv": { "value": 10, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "砂糖", "小麦でん粉", "ホップ", "香辛料", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "醸造所の150周年を記念して生まれた、度数10%の金色のビール。",
     "availability": "unknown",
@@ -715,6 +772,13 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1124121",
         "fields": ["nameOriginal", "abv", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Chimay Verte」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5410908100118",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
@@ -728,6 +792,7 @@
     "breweryId": "brewery-be-westmalle",
     "styleId": "style-dubbel",
     "abv": { "value": 7, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "砂糖", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -737,6 +802,13 @@
         "name": "承認済みラベルの記録「WESTMALLE DUBBEL BELGIAN TRAPPIST ALE」(2019年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1041782",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Westmalle Dubbel」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5412343152332",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -781,6 +853,7 @@
     "breweryId": "brewery-be-rochefort",
     "styleId": "style-trappist-beer",
     "abv": { "value": 9.2, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "麦芽にしていない穀物", "ホップ", "酵母", "糖類"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "こげ茶色で、度数は9.2%。",
     "availability": "unknown",
@@ -790,6 +863,13 @@
         "name": "日本ビール(輸入会社)の商品ページ「ロシュフォール8」",
         "url": "https://www.nipponbeer.jp/lineup/rochefort-8/",
         "fields": ["nameOriginal", "nameJa", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Rochefort 8」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5412858000081",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -804,6 +884,7 @@
     "breweryId": "brewery-be-huyghe",
     "styleId": null,
     "abv": { "value": 8.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "アメリカには「エール」の名で登録されている。金色で、度数は8.5%。",
     "availability": "unknown",
@@ -820,6 +901,13 @@
         "name": "承認済みラベルの記録「L. HUYGHE DELIRIUM TREMENS BELGIAN ALE」(2018年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1038688",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Delirium Tremens」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5412186000098",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -857,6 +945,7 @@
     "breweryId": "brewery-be-huyghe",
     "styleId": null,
     "abv": { "value": 8, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "小麦", "さくらんぼ", "さくらんぼ果汁", "エルダーベリー果汁", "砂糖", "ホップ", "酵母", "香料", "甘味料"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "アメリカには「エール」の名で登録されている。",
     "availability": "unknown",
@@ -866,6 +955,13 @@
         "name": "承認済みラベルの記録「DELIRIUM RED BELGIAN ALE」(2015年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=905126",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Delirium Red」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5412186002436",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -903,6 +999,7 @@
     "breweryId": "brewery-be-bosteels",
     "styleId": "style-tripel",
     "abv": { "value": 8.4, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "小麦麦芽", "小麦", "オート麦", "糖類", "ホップ", "香辛料", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -912,6 +1009,13 @@
         "name": "承認済みラベルの記録「BOSTEELS TRIPEL KARMELIET BELGIAN STYLE TRIPLE」(2019年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1075364",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Tripel Karmeliet」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5410693100492",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -926,6 +1030,7 @@
     "breweryId": "brewery-be-lindemans",
     "styleId": "style-framboise",
     "abv": { "value": 2.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "ラズベリーの濃縮物(20%)", "大麦麦芽", "砂糖", "小麦", "天然香料", "ホップ", "甘味料(ステビオール配糖体)", "酸化防止剤(アスコルビン酸)"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "木いちごを使った、濃い赤色のランビック。",
     "availability": "unknown",
@@ -943,6 +1048,13 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=996178",
         "fields": ["nameOriginal", "abv", "styleId", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Lindemans Framboise」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5411223030029",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
@@ -956,6 +1068,7 @@
     "breweryId": "brewery-be-lindemans",
     "styleId": "style-kriek",
     "abv": { "value": 3.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "さくらんぼ果汁(20%)", "大麦麦芽", "砂糖", "小麦", "天然香料", "ホップ", "甘味料(ステビオール配糖体)", "酸化防止剤(アスコルビン酸)"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "さくらんぼを使った、濃い赤色のランビック。",
     "availability": "unknown",
@@ -965,6 +1078,13 @@
         "name": "日本ビール(輸入会社)の商品ページ「リンデマンス・クリーク」",
         "url": "https://www.nipponbeer.jp/lineup/lindemans-kriek-mini/",
         "fields": ["nameOriginal", "nameJa", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Lindemans Kriek」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5411223030081",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -979,6 +1099,7 @@
     "breweryId": "brewery-be-lindemans",
     "styleId": "style-lambic",
     "abv": { "value": 2.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "桃の濃縮物(20%以上)", "大麦麦芽", "砂糖", "小麦", "天然香料", "ホップ", "甘味料(ステビオール配糖体)", "酸化防止剤(アスコルビン酸)"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "桃を使った、濃い金色のランビック。度数は2.5%と低い。",
     "availability": "unknown",
@@ -996,6 +1117,13 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=996179",
         "fields": ["nameOriginal", "abv", "styleId", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Lindemans Pêche」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5411223030043",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
@@ -1009,6 +1137,7 @@
     "breweryId": "brewery-be-lindemans",
     "styleId": "style-lambic",
     "abv": { "value": 3.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "カシスの果汁(20%以上)", "大麦麦芽", "砂糖", "小麦", "ホップ", "天然香料", "甘味料(ステビオール配糖体)", "酸化防止剤(アスコルビン酸)"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "カシスを使った、赤紫色のランビック。",
     "availability": "unknown",
@@ -1018,6 +1147,13 @@
         "name": "日本ビール(輸入会社)の商品ページ「リンデマンス・カシス」",
         "url": "https://www.nipponbeer.jp/lineup/lindemans-cassis-mini/",
         "fields": ["nameOriginal", "nameJa", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Lindemans Cassis」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5411223030098",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1078,6 +1214,7 @@
     "breweryId": "brewery-be-achouffe",
     "styleId": "style-blond",
     "abv": { "value": 8, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "転化糖シロップ", "ホップ", "酵母", "コリアンダーの種"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1087,6 +1224,13 @@
         "name": "承認済みラベルの記録「LA CHOUFFE BELGIAN GOLDEN ALE」(2013年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=844308",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「La Chouffe」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5410769133683",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1101,6 +1245,7 @@
     "breweryId": "brewery-be-achouffe",
     "styleId": "style-brown-ale",
     "abv": { "value": 8, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "酵母", "転化糖シロップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "度数は2007年の登録のもので、今は違うかもしれない。",
     "availability": "unknown",
@@ -1110,6 +1255,13 @@
         "name": "承認済みラベルの記録「MC CHOUFFE BELGIAN BROWN ALE」(2007年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=669745",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Mc Chouffe」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5410769200095",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1124,6 +1276,7 @@
     "breweryId": "brewery-be-alken-maes",
     "styleId": "style-blond",
     "abv": { "value": 6.7, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ブドウ糖シロップ", "ホップ", "ホップエキス"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1133,6 +1286,13 @@
         "name": "承認済みラベルの記録「AFFLIGEM BLONDE ALE」(2017年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=996810",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Affligem Blond」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5410263927436",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1147,6 +1307,7 @@
     "breweryId": "brewery-be-st-bernardus",
     "styleId": null,
     "abv": { "value": 10.5, "market": "CA", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "砂糖", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "度数は、アメリカの登録では10%、カナダの州の一覧では10.5%と違っている。",
     "availability": "unknown",
@@ -1163,6 +1324,13 @@
         "name": "州営酒店の商品一覧(2026年9月)「ST BERNARDUS ABT 12」",
         "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
         "fields": ["nameOriginal", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「St.Bernardus Abt 12」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/54079021",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1200,6 +1368,7 @@
     "breweryId": "brewery-be-dupont",
     "styleId": "style-saison",
     "abv": { "value": 6.5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "砂糖", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1209,6 +1378,13 @@
         "name": "承認済みラベルの記録「BRASSERIE DUPONT SAISON DUPONT BELGIAN F」(2016年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=943906",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Saison Dupont」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5410702000331",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1223,6 +1399,7 @@
     "breweryId": "brewery-be-van-steenberge",
     "styleId": null,
     "abv": { "value": 10.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "砂糖", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "アメリカには「エール」の名で登録されている。こげ茶色で、度数は10.5%。白い瓶に金色の竜が描かれている。",
     "availability": "unknown",
@@ -1239,6 +1416,13 @@
         "name": "承認済みラベルの記録「GULDEN DRAAK ALE」(2013年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=842768",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Gulden Draak」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5411663002716",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1283,6 +1467,7 @@
     "breweryId": "brewery-be-van-steenberge",
     "styleId": null,
     "abv": { "value": 10.5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "砂糖", "米", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "アメリカには「エール」の名で登録されている。",
     "availability": "unknown",
@@ -1292,6 +1477,13 @@
         "name": "承認済みラベルの記録「VAN STEENBERGE PIRAAT BELGIAN ALE」(2019年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1060877",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Piraat」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5411663002600",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1336,6 +1528,7 @@
     "breweryId": "brewery-be-van-honsebrouck",
     "styleId": null,
     "abv": { "value": 8, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "麦芽", "小麦", "さくらんぼ", "さくらんぼ果汁", "エルダーベリー果汁", "砂糖", "ホップ", "香料", "甘味料(ステビオール配糖体)", "酸化防止剤(アスコルビン酸)"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1345,6 +1538,13 @@
         "name": "承認済みラベルの記録「VAN HONSEBROUCK KASTEEL ROUGE」(2018年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1016660",
         "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Kasteel Rouge」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5411081003654",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1451,6 +1651,7 @@
     "breweryId": "brewery-be-achouffe",
     "styleId": "style-tripel",
     "abv": { "value": 9, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "転化糖シロップ", "酵母", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "「ウーブロン」はフランス語でホップのこと。",
     "availability": "unknown",
@@ -1460,6 +1661,13 @@
         "name": "承認済みラベルの記録「HOUBLON CHOUFFE BELGIAN TRIPEL ALE」(2013年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=844305",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Houblon Chouffe」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5410769300115",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1497,6 +1705,7 @@
     "breweryId": "brewery-be-rochefort",
     "styleId": null,
     "abv": null,
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "麦芽にしていない穀物", "ホップ", "酵母", "糖類"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "アメリカには「エール」の名で登録されている。",
     "availability": "unknown",
@@ -1506,6 +1715,13 @@
         "name": "承認済みラベルの記録「ROCHEFORT 6 BELGIAN ALE」(2006年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=623516",
         "fields": ["nameOriginal", "breweryId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Rochefort 6」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5412858000067",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1543,6 +1759,7 @@
     "breweryId": "brewery-be-piedboeuf",
     "styleId": null,
     "abv": null,
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "とうもろこし", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1552,6 +1769,13 @@
         "name": "Wikidata「Jupiler」(Q153960)",
         "url": "https://www.wikidata.org/wiki/Q153960",
         "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Jupiler」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5410228196662",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1566,6 +1790,7 @@
     "breweryId": "brewery-be-moortgat",
     "styleId": null,
     "abv": null,
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "米", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1575,6 +1800,13 @@
         "name": "Wikidata「Vedett」(Q14907301)",
         "url": "https://www.wikidata.org/wiki/Q14907301",
         "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Vedett」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5411681090009",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1635,6 +1867,7 @@
     "breweryId": "brewery-be-halve-maan",
     "styleId": "style-tripel",
     "abv": { "value": 9, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "砂糖", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1644,6 +1877,13 @@
         "name": "承認済みラベルの記録「HALVE MAAN STRAFFE HENDRIK BRUGES TRIPEL」(2018年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1007495",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Straffe Hendrik Brugs Tripel」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5425017240464",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1727,6 +1967,7 @@
     "breweryId": "brewery-be-st-feuillien",
     "styleId": "style-tripel",
     "abv": { "value": 8.5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "砂糖", "ホップ", "酵母", "ビタミンC"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "度数は2012年の登録のもので、今は違うかもしれない。",
     "availability": "unknown",
@@ -1736,6 +1977,13 @@
         "name": "承認済みラベルの記録「ST FEUILLIEN TRIPLE BELGIAN ABBEY ALE」(2012年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=796786",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「St-Feuillien Triple」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5412138403311",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1796,6 +2044,7 @@
     "breweryId": "brewery-be-st-feuillien",
     "styleId": "style-grisette",
     "abv": { "value": 5.2, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽(有機)", "小麦麦芽(有機)", "オート麦麦芽(有機)", "ホップ(有機)", "香辛料(有機)", "乳酸", "転化糖(サトウキビ・有機)", "酵母", "アスコルビン酸"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1805,6 +2054,13 @@
         "name": "承認済みラベルの記録「ST. FEUILLIEN GRISETTE BLANCHE BEER」(2017年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=980843",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Grisette Blanche」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5412138552514",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1980,6 +2236,7 @@
     "breweryId": "brewery-be-het-anker",
     "styleId": null,
     "abv": { "value": 8, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "砂糖", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "アメリカには「エール」の名で登録されている。",
     "availability": "unknown",
@@ -1989,6 +2246,13 @@
         "name": "承認済みラベルの記録「LUCIFER BELGIAN ALE」(2015年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=908066",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Lucifer」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5425006241687",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -2003,6 +2267,7 @@
     "breweryId": "brewery-be-dubuisson",
     "styleId": null,
     "abv": { "value": 7, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "砂糖", "ホップ", "酵母", "オレンジの皮(乾燥)"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "アメリカには「エール」の名で登録されている。",
     "availability": "unknown",
@@ -2012,6 +2277,13 @@
         "name": "承認済みラベルの記録「CUVEE DES TROLLS BELGIAN ALE」(2013年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=840143",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Cuvée des Trolls」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5411551180946",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -2171,6 +2443,7 @@
     "breweryId": "brewery-be-timmermans",
     "styleId": "style-kriek",
     "abv": { "value": 4, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "砂糖", "果汁(さくらんぼ2.2%、エルダーベリー2%)", "小麦", "香料", "ホップ", "酸化防止剤(E300、E330)"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "度数は2010年の登録のもので、今は違うかもしれない。",
     "availability": "unknown",
@@ -2180,6 +2453,13 @@
         "name": "承認済みラベルの記録「TIMMERMANS KRIEK BELGIAN LAMBIC BEER」(2010年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=756962",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Timmermans Kriek」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5411516150014",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -2217,6 +2497,7 @@
     "breweryId": "brewery-be-van-honsebrouck",
     "styleId": "style-tripel",
     "abv": { "value": 11, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "砂糖", "ホップ", "香辛料", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -2226,6 +2507,13 @@
         "name": "承認済みラベルの記録「KASTEEL TRIPEL BELGIAN ALE」(2014年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=887634",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Kasteel Tripel」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5411081000677",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -2240,6 +2528,7 @@
     "breweryId": "brewery-be-st-bernardus",
     "styleId": null,
     "abv": { "value": 6.7, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "砂糖", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "アメリカには「エール」の名で登録されている。",
     "availability": "unknown",
@@ -2249,6 +2538,13 @@
         "name": "承認済みラベルの記録「ST. BERNARDUS PATER 6 ABBEY ALE」(2017年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=993878",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「St. Bernardus Pater 6」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/54079007",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -2286,6 +2582,7 @@
     "breweryId": "brewery-be-st-bernardus",
     "styleId": null,
     "abv": { "value": 8, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "砂糖", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "アメリカには「エール」の名で登録されている。度数は2007年の登録のもので、今は違うかもしれない。",
     "availability": "unknown",
@@ -2295,6 +2592,13 @@
         "name": "承認済みラベルの記録「ST BERNARD PRIOR 8, ABBEY ALE」(2007年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=656731",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「St. Bernardus Prior 8」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/54079014",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],

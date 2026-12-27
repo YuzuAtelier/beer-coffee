@@ -283,6 +283,7 @@
     "breweryId": "brewery-us-anheuser-busch",
     "styleId": null,
     "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "米", "ホップ"], "basis": "photo", "asOf": null, "market": "ES", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -292,6 +293,13 @@
         "name": "承認済みラベルの記録「BUDWEISER」(2021年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1131278",
         "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Budweiser」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5014379003161",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -375,6 +383,7 @@
     "breweryId": "brewery-us-anheuser-busch",
     "styleId": "style-light-beer",
     "abv": { "value": 4.2, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "穀物", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": "US", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -384,6 +393,13 @@
         "name": "承認済みラベルの記録「NATURAL LIGHT BEER」(2021年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1106737",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Natural Light」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/01854422",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -444,6 +460,7 @@
     "breweryId": "brewery-us-molson-coors",
     "styleId": "style-light-beer",
     "abv": { "value": 4.2, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "小麦", "大麦", "ブドウ糖シロップ", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -453,6 +470,13 @@
         "name": "承認済みラベルの記録「COORS LIGHT」(2020年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1091953",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Coors Light」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5010038491553",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -490,6 +514,7 @@
     "breweryId": "brewery-us-molson-coors",
     "styleId": "style-light-beer",
     "abv": { "value": 4.2, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "コーンシロップ(ブドウ糖)", "酵母", "ホップ", "ホップエキス"], "basis": "photo", "asOf": null, "market": "US", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -499,6 +524,13 @@
         "name": "承認済みラベルの記録「MILLER LITE」(2019年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1076226",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Miller Lite」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/0034100003555",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -536,6 +568,7 @@
     "breweryId": "brewery-us-molson-coors",
     "styleId": null,
     "abv": { "value": 4.7, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "穀物(とうもろこし)", "ホップ製品"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -545,6 +578,13 @@
         "name": "承認済みラベルの記録「MILLER GENUINE DRAFT」(2021年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1106865",
         "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Miller Genuine Draft」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/50775309",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -559,6 +599,7 @@
     "breweryId": "brewery-us-molson-coors",
     "styleId": "style-witbier",
     "abv": { "value": 5.4, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "小麦麦芽", "オート麦", "オレンジの皮", "コリアンダーの種", "酵母", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -568,6 +609,13 @@
         "name": "承認済みラベルの記録「BLUE MOON BELGIAN WHITE WHEAT ALE」(2021年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1106876",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Blue Moon Belgian White」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/7793147572433",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -651,6 +699,7 @@
     "breweryId": "brewery-us-anchor",
     "styleId": "style-steam-beer",
     "abv": { "value": 4.9, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -668,6 +717,13 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1064278",
         "fields": ["breweryId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Anchor Steam Beer」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/0072783000058",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
@@ -681,6 +737,7 @@
     "breweryId": "brewery-us-brooklyn",
     "styleId": null,
     "abv": { "value": 5.2, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "ホップエキス"], "basis": "photo", "asOf": null, "market": "FR", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "アメリカには「ラガー」の名で登録されている。",
     "availability": "unknown",
@@ -690,6 +747,13 @@
         "name": "承認済みラベルの記録「BROOKLYN LAGER」(2020年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1102688",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Brooklyn Lager」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/7310070004222",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -704,6 +768,7 @@
     "breweryId": "brewery-us-lagunitas",
     "styleId": "style-india-pale-ale",
     "abv": { "value": 6.2, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "小麦麦芽", "ホップ", "ホップエキス"], "basis": "photo", "asOf": null, "market": "FR", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -713,6 +778,13 @@
         "name": "承認済みラベルの記録「LAGUNITAS IPA」(2019年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1064924",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Lagunitas IPA」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/0723830000100",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -727,6 +799,7 @@
     "breweryId": "brewery-us-goose-island",
     "styleId": "style-india-pale-ale",
     "abv": { "value": 5.9, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "小麦麦芽", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -736,6 +809,13 @@
         "name": "承認済みラベルの記録「GOOSE ISLAND IPA」(2019年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1044147",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Goose IPA」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/0736920111310",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -2084,6 +2164,7 @@
     "breweryId": "brewery-us-founders",
     "styleId": "style-india-pale-ale",
     "abv": { "value": 7.2, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -2093,6 +2174,13 @@
         "name": "承認済みラベルの記録「FOUNDERS CENTENNIAL IPA」(2020年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1091192",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Founders Centennial IPA」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/0642860300052",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -2153,6 +2241,7 @@
     "breweryId": "brewery-us-founders",
     "styleId": "style-scotch-ale",
     "abv": { "value": 8.5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -2162,6 +2251,13 @@
         "name": "承認済みラベルの記録「FOUNDERS DIRTY BASTARD SCOTCH STYLE ALE」(2015年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=920463",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Founders Dirty Bastard」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/0642860300076",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -2245,6 +2341,7 @@
     "breweryId": "brewery-us-boulevard",
     "styleId": "style-saison",
     "abv": { "value": 8.5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "小麦麦芽", "転化糖シロップ", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -2254,6 +2351,13 @@
         "name": "承認済みラベルの記録「BOULEVARD SMOKESTACK SERIES TANK 7 AMERICAN SAISON ALE」(2019年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1076236",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Boulevard Tank 7」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5411681403410",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -3096,6 +3200,7 @@
     "breweryId": "brewery-us-goose-island",
     "styleId": null,
     "abv": { "value": 4.3, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "小麦麦芽", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "アメリカには「エール」の名で登録されている。",
     "availability": "unknown",
@@ -3105,6 +3210,13 @@
         "name": "承認済みラベルの記録「GOOSE ISLAND HONKERS ALE」(2014年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=879320",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Goose Island Honker's Ale」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/0736920111136",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],

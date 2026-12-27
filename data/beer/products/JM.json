@@ -7,6 +7,7 @@
     "breweryId": "brewery-jm-desnoes-geddes",
     "styleId": "style-pilsner",
     "abv": { "value": 4.7, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "砂糖", "ホップエキス"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "明るい金色のラガー。日本、カナダ、アメリカのどこでも、度数は4.7%。",
     "availability": "unknown",
@@ -30,6 +31,13 @@
         "name": "承認済みラベルの記録「RED STRIPE JAMAICAN LAGER」(2020年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1086022",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Red Stripe」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/8712000051945",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],

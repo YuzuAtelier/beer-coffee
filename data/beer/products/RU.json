@@ -53,6 +53,7 @@
     "breweryId": "brewery-ru-baltika",
     "styleId": "style-pale-lager",
     "abv": { "value": 5.3, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽(淡色、カラメル)", "大麦", "ホップ製品"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -62,6 +63,13 @@
         "name": "承認済みラベルの記録「BALTIKA NO. 5 GOLDEN PALE LAGER」(2020年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1079572",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Baltika No. 5 Golden」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4600682191476",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -99,6 +107,7 @@
     "breweryId": "brewery-ru-baltika",
     "styleId": null,
     "abv": { "value": 5.4, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "ホップ製品"], "basis": "photo", "asOf": null, "market": "RU", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "アメリカには「ラガー」の名で登録されている。",
     "availability": "unknown",
@@ -108,6 +117,13 @@
         "name": "承認済みラベルの記録「BALTIKA NO. 7 PREMIUM EXPORT LAGER」(2020年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1079541",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Baltika No. 7 Export」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4600682007456",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -122,6 +138,7 @@
     "breweryId": "brewery-ru-baltika",
     "styleId": "style-wheat-beer",
     "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "小麦麦芽", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -131,6 +148,13 @@
         "name": "承認済みラベルの記録「BALTIKA NO. 8 WHEAT BEER」(2020年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1079579",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Baltika No. 8 Wheat」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4600682011804",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -145,6 +169,7 @@
     "breweryId": "brewery-ru-baltika",
     "styleId": null,
     "abv": { "value": 8, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "大麦", "ホップ", "麦芽エキス"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "アメリカには「ラガー」の名で登録されている。番号が付いたバルティカの定番の中で、いちばん度数が高い。",
     "availability": "unknown",
@@ -154,6 +179,13 @@
         "name": "承認済みラベルの記録「BALTIKA GRADE 9 EXTRA LAGER」(2020年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1079552",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Baltika No. 9 Extra」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4600682009450",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],

@@ -267,6 +267,7 @@
     "breweryId": "brewery-pl-kompania-piwowarska",
     "styleId": null,
     "abv": { "value": 5, "market": "CA", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽(ピルスナー、カラメル)", "ホップ", "ホップエキス"], "basis": "photo", "asOf": null, "market": "PL", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "度数は売られる国で少し違い、カナダでは5%、アメリカでは5.3%。",
     "availability": "unknown",
@@ -284,6 +285,13 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=962677",
         "fields": ["nameOriginal", "breweryId", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Tyskie」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5901359000312",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
@@ -297,6 +305,7 @@
     "breweryId": "brewery-pl-zywiec",
     "styleId": null,
     "abv": null,
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "ホップエキス"], "basis": "photo", "asOf": null, "market": "PL", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -306,6 +315,13 @@
         "name": "Wikidata「Żywiec」(Q3503168)",
         "url": "https://www.wikidata.org/wiki/Q3503168",
         "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Żywiec」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5901559140009",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -320,6 +336,7 @@
     "breweryId": "brewery-pl-okocim",
     "styleId": null,
     "abv": null,
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "photo", "asOf": null, "market": "PL", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -329,6 +346,13 @@
         "name": "Wikidata「Okocim beer」(Q11797012)",
         "url": "https://www.wikidata.org/wiki/Q11797012",
         "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Okocim」(「ヤスネ・オコチムスキェ」のラベル)",
+        "url": "https://world.openfoodfacts.org/product/5900014004412",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -343,6 +367,7 @@
     "breweryId": "brewery-pl-warka",
     "styleId": null,
     "abv": null,
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "とうもろこし", "大麦", "ホップエキス", "ホップ"], "basis": "photo", "asOf": null, "market": "PL", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -352,6 +377,13 @@
         "name": "Wikidata「Warka」(Q1322813)",
         "url": "https://www.wikidata.org/wiki/Q1322813",
         "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Warka」(クラシックのラベル)",
+        "url": "https://world.openfoodfacts.org/product/5902746320020",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -366,6 +398,7 @@
     "breweryId": "brewery-pl-kompania-piwowarska",
     "styleId": null,
     "abv": null,
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ブドウ糖シロップ", "ホップ", "ホップエキス"], "basis": "photo", "asOf": null, "market": "PL", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -375,6 +408,13 @@
         "name": "Wikidata「Żubr」(Q9397571)",
         "url": "https://www.wikidata.org/wiki/Q9397571",
         "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Żubr」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5901359024400",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],

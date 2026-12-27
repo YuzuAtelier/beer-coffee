@@ -352,6 +352,7 @@
     "breweryId": "brewery-se-spendrups",
     "styleId": null,
     "abv": null,
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "photo", "asOf": null, "market": "SE", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -361,6 +362,13 @@
         "name": "Wikidata「Norrlands Guld」(Q2080900)",
         "url": "https://www.wikidata.org/wiki/Q2080900",
         "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Norrlands Guld」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/7310401006925",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],

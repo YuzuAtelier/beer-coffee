@@ -30,6 +30,7 @@
     "breweryId": "brewery-sk-zlaty-bazant",
     "styleId": null,
     "abv": null,
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ製品"], "basis": "photo", "asOf": null, "market": "SK", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -39,6 +40,13 @@
         "name": "Wikidata「Zlatý Bažant」(Q2986930)",
         "url": "https://www.wikidata.org/wiki/Q2986930",
         "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Zlatý Bažant」(12度のラベル)",
+        "url": "https://world.openfoodfacts.org/product/8586000987517",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],

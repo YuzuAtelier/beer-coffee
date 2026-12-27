@@ -312,6 +312,7 @@
     "breweryId": "brewery-jp-suntory",
     "styleId": null,
     "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "ホップ"], "basis": "photo", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "深いコクと、長く続く余韻を目指した、サントリーの上級ビール。チェコやその周りの国で育てて加工した「ダイヤモンド麦芽」を一部に使い、天然水で仕込む。2025年12月から中味と見た目を改め、基本の色を金から紺に変えた。",
     "availability": "unknown",
@@ -322,10 +323,17 @@
         "url": "https://prtimes.jp/main/html/rd/p/000001438.000042435.html",
         "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「ザ・プレミアム・モルツ」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4901777302228",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-suntory-kaoru-ale",
@@ -1521,6 +1529,7 @@
     "breweryId": "brewery-jp-far-yeast",
     "styleId": null,
     "abv": { "value": 8, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "小麦麦芽", "砂糖", "ホップ", "ハーブ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "和食と一緒に楽しむことを考えた、度数の高い淡い色のエール。小麦も使っていて、華やかな香りに柚子のさわやかさが重なる。山椒とコリアンダーも入る。「馨和 KAGUA」は、2012年に売り出した、この会社で最初のブランド。この会社が考えたレシピで、ベルギーの醸造所が造っている。苦味の数値(IBU)は20。",
     "availability": "unknown",
@@ -1538,10 +1547,17 @@
         "url": "https://faryeast.com/pages/history",
         "fields": ["descriptionJa"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「馨和 KAGUA Blanc」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4560450660019",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-jp-kagua-rouge",
@@ -6686,6 +6702,7 @@
     "breweryId": "brewery-jp-kirin",
     "styleId": null,
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["麦芽(外国製造又は国内製造(5%未満))", "ホップ", "米", "コーン", "スターチ"], "basis": "photo", "asOf": null, "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "1888年に「キリンビール」の名で発売された、キリンの原点になったビール。1988年に今の名前になった。2020年7月に、10年ぶりに味を見直した。度数はそのときの値。",
     "availability": "unknown",
@@ -6702,6 +6719,13 @@
         "name": "キリン歴史ミュージアム「キリンビール」",
         "url": "https://museum.kirinholdings.com/brand/01.html",
         "fields": ["descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「キリンラガービール」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4901411110417",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -6977,6 +7001,7 @@
     "breweryId": "brewery-jp-kirin",
     "styleId": "style-happoshu",
     "abv": { "value": 4.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["麦芽", "ホップ", "大麦", "コーン", "糖類(国内製造)"], "basis": "label", "asOf": "2019-04", "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "2002年に発売された、糖質を70%減らした発泡酒。2026年4月の下旬の製造分から、大麦を増やした中味に変わった。",
     "availability": "unknown",
@@ -6986,6 +7011,13 @@
         "name": "キリンビールの発表「「淡麗グリーンラベル」を2年ぶりにリニューアル」(2026年4月)",
         "url": "https://prtimes.jp/main/html/rd/p/000001486.000073077.html",
         "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "press-release",
+        "name": "キリンビールの発表「新しくなった「淡麗グリーンラベル」」(2019年4月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000000011.000026341.html",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -7123,6 +7155,7 @@
     "breweryId": "brewery-jp-sapporo",
     "styleId": null,
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "海外向けに作られ、世界の60を超える国と地域で売られている。日本では2026年12月1日に、会社の150周年を記念した缶が、数を限って初めて発売された。中味はふだんのものと同じ。度数はその缶の値で、アメリカでは4.9%で登録されている(2020年)。",
     "availability": "unknown",
@@ -7139,6 +7172,13 @@
         "name": "承認済みラベルの記録「SAPPORO PREMIUM BEER」(2020年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1084876",
         "fields": ["nameOriginal", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「SAPPORO PREMIUM BEER」(ヨーロッパ向けのラベル)",
+        "url": "https://world.openfoodfacts.org/product/8720165108510",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -7262,6 +7302,7 @@
     "breweryId": "brewery-jp-sapporo",
     "styleId": "style-happoshu",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["麦芽", "ホップ", "大麦", "糖類", "苦味料", "カラメル色素", "スピリッツ", "水溶性食物繊維", "香料", "塩化カルシウム", "酸味料", "安定剤(アルギン酸エステル)"], "basis": "label", "asOf": "2016-07", "market": "JP", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "プリン体と糖質、人工甘味料をゼロとする発泡酒。2016年9月に中味を見直した。度数はそのときの値で、今は違うかもしれない。",
     "availability": "unknown",
@@ -7270,7 +7311,7 @@
         "sourceId": "press-release",
         "name": "サッポロビールの発表「「サッポロ 極ZERO」リニューアル発売」(2016年7月)",
         "url": "https://prtimes.jp/main/html/rd/p/000000379.000012361.html",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -7924,6 +7965,7 @@
     "breweryId": "brewery-jp-kiuchi",
     "styleId": "style-rice-beer",
     "abv": { "value": 6.5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "赤米"], "basis": "photo", "asOf": null, "market": "FR", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -7933,6 +7975,13 @@
         "name": "承認済みラベルの記録「KIUCHI HITACHINO NEST RED RICE ALE」(2020年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1091758",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Hitachino Nest Red Rice Ale」(度数7%のラベル)",
+        "url": "https://world.openfoodfacts.org/product/4934418001310",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -8016,6 +8065,7 @@
     "breweryId": "brewery-jp-kiuchi",
     "styleId": null,
     "abv": { "value": 8, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "しょうが"], "basis": "photo", "asOf": null, "market": "FR", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "アメリカには「エール」の名で登録されている。",
     "availability": "unknown",
@@ -8025,6 +8075,13 @@
         "name": "承認済みラベルの記録「KIUCHI HITACHINO NEST REAL GINGER ALE」(2020年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1096228",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Hitachino Nest Real Ginger Ale」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4934418001914",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],

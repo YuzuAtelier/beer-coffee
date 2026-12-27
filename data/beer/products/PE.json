@@ -30,6 +30,7 @@
     "breweryId": "brewery-pe-backus",
     "styleId": null,
     "abv": null,
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "photo", "asOf": null, "market": "CL", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -39,6 +40,13 @@
         "name": "承認済みラベルの記録「CUSQUENA BEER」(2007年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=670204",
         "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Cusqueña」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/7753749275767",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],

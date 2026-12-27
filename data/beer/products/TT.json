@@ -7,6 +7,7 @@
     "breweryId": "brewery-tt-carib",
     "styleId": null,
     "abv": { "value": 5.2, "market": "CA", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "砂糖", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "カナダの州の商品一覧には「ラガー」の名で載っている。",
     "availability": "unknown",
@@ -16,6 +17,13 @@
         "name": "州営酒店の商品一覧(2026年9月)「CARIB LAGER」",
         "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Carib Lager」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/0798713110078",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],

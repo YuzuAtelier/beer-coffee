@@ -152,6 +152,7 @@
     "breweryId": "brewery-dk-carlsberg",
     "styleId": "style-pilsner",
     "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -161,6 +162,13 @@
         "name": "承認済みラベルの記録「CARLSBERG DANISH STYLE PILSNER」(2020年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1095972",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Carlsberg Pilsner」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5740600020040",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -175,6 +183,7 @@
     "breweryId": "brewery-dk-carlsberg",
     "styleId": "style-pilsner",
     "abv": { "value": 7.2, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップエキス"], "basis": "photo", "asOf": null, "market": "DE", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "ふつうのカールスバーグより2ポイントほど度数が高い。",
     "availability": "unknown",
@@ -184,6 +193,13 @@
         "name": "承認済みラベルの記録「CARLSBERG ELEPHANT PREMIUM PILSNER」(2020年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1103736",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Carlsberg Elephant」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5740600510350",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -198,6 +214,7 @@
     "breweryId": "brewery-dk-tuborg",
     "styleId": null,
     "abv": null,
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "大麦", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -207,6 +224,13 @@
         "name": "Wikidata「Tuborg」(Q5280492)",
         "url": "https://www.wikidata.org/wiki/Q5280492",
         "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Grøn Tuborg」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5740700301544",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],

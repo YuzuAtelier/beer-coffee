@@ -30,6 +30,7 @@
     "breweryId": "brewery-hn-hondurena",
     "styleId": null,
     "abv": { "value": 4.9, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "麦芽", "麦芽糖", "ショ糖", "ホップ"], "basis": "photo", "asOf": null, "market": "HN", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -39,6 +40,13 @@
         "name": "承認済みラベルの記録「HONDURENA PORT ROYAL BEER」(2017年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=990100",
         "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Port Royal」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/0784562400040",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],

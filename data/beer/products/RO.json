@@ -7,6 +7,7 @@
     "breweryId": "brewery-ro-timisoara",
     "styleId": null,
     "abv": null,
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "とうもろこし", "大麦", "ホップ"], "basis": "photo", "asOf": null, "market": "RO", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -16,6 +17,13 @@
         "name": "Wikidata「Timișoreana」(Q7884687)",
         "url": "https://www.wikidata.org/wiki/Q7884687",
         "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Timișoreana」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/59491132",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],

@@ -7,6 +7,7 @@
     "breweryId": "brewery-at-zwettl",
     "styleId": "style-marzen",
     "abv": { "value": 5.1, "market": "AT", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "ホップエキス"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "醸造所に伝わるレシピで造る、濃い金色の下面発酵のビール。醸造所は「オーストリアのメルツェン」に分けている。ホップがよく香り、細かい泡が立つ。苦味の数値(IBU)は22。",
     "availability": "unknown",
@@ -17,10 +18,17 @@
         "url": "https://www.zwettler.at/sortiment/",
         "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Zwettler Original」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/90083150",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-at-zwettler-saphir",
@@ -53,6 +61,7 @@
     "breweryId": "brewery-at-zwettl",
     "styleId": "style-zwickelbier-kellerbier",
     "abv": { "value": 5.5, "market": "AT", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "小麦麦芽", "ホップ", "ホップエキス", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "こさずに詰める、にごりのあるビール。酵母の香りがはっきりしていて、軽い酸味とほろ苦さがあり、口当たりはやわらかい。色はアカシアの蜂蜜にたとえられる。醸造所の店では、2リットルの瓶や5リットルの樽でも売る。",
     "availability": "unknown",
@@ -63,10 +72,17 @@
         "url": "https://www.zwettler.at/sortiment/",
         "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Zwettler Zwickl」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/9008300000318",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-at-zwettler-dunkles",
@@ -306,6 +322,7 @@
     "breweryId": "brewery-at-stiegl",
     "styleId": "style-helles",
     "abv": { "value": 4.5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -315,6 +332,13 @@
         "name": "承認済みラベルの記録「STIEGL HELL HELLES LAGER」(2021年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1130607",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Stiegl Hell」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/9003400390437",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -366,6 +390,7 @@
     "breweryId": "brewery-at-eggenberg",
     "styleId": null,
     "abv": { "value": 14, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "ホップエキス"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "長く寝かせて造る、度数14%の強いビール。",
     "availability": "unknown",
@@ -382,6 +407,13 @@
         "name": "承認済みラベルの記録「EGGENBERG SAMICHLAUS CLASSIC」(2021年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1124491",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Samichlaus Classic」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/9009100000669",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -419,6 +451,7 @@
     "breweryId": "brewery-at-goess",
     "styleId": null,
     "abv": null,
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "ホップエキス"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -428,6 +461,13 @@
         "name": "Wikidata「Gösser」(Q696650)",
         "url": "https://www.wikidata.org/wiki/Q696650",
         "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Gösser」(メルツェンのラベル)",
+        "url": "https://world.openfoodfacts.org/product/90288050",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -442,6 +482,7 @@
     "breweryId": "brewery-at-brau-union",
     "styleId": null,
     "abv": null,
+    "ingredients": { "itemsJa": ["水", "小麦麦芽", "大麦麦芽", "麦芽エキス", "ホップエキス", "酵母"], "basis": "photo", "asOf": null, "market": "FR", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -451,6 +492,13 @@
         "name": "Wikidata「Edelweiss」(Q2061096)",
         "url": "https://www.wikidata.org/wiki/Q2061096",
         "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Edelweiss」(「ブランシュ」の箱の表示)",
+        "url": "https://world.openfoodfacts.org/product/3119780273515",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],

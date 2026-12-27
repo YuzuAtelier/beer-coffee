@@ -159,6 +159,7 @@
     "breweryId": "brewery-ca-unibroue",
     "styleId": "style-tripel",
     "abv": { "value": 9, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "砂糖", "小麦麦芽", "ホップ", "香辛料", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "「世界の終わり」という名のビール。",
     "availability": "unknown",
@@ -168,6 +169,13 @@
         "name": "承認済みラベルの記録「UNIBROUE LA FIN DU MONDE TRIPLE - GOLDEN」(2014年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=865245",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「La Fin du Monde」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/0007228505100",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],

@@ -7,6 +7,7 @@
     "breweryId": "brewery-hr-medvedgrad",
     "styleId": "style-pilsner",
     "abv": { "value": 4.4, "market": "HR", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "「金の熊」という名のピルスナー。オーロラ、ゴールディング、ザーツの3種のホップで香りを付けた、自然な仕上がりのラガー。",
     "availability": "year_round",
@@ -17,10 +18,17 @@
         "url": "https://pivovara-medvedgrad.hr/en/beer/",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Zlatni medvjed」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/3857500003256",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-hr-medvedgrad-gricka-vjestica",
@@ -30,6 +38,7 @@
     "breweryId": "brewery-hr-medvedgrad",
     "styleId": "style-dark-lager",
     "abv": { "value": 7.5, "market": "HR", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "「グリチュの魔女」という名の、強くて濃い色のラガー。クリームのようになめらかで、甘い香りと、豊かな麦芽の味がある。",
     "availability": "year_round",
@@ -40,10 +49,17 @@
         "url": "https://pivovara-medvedgrad.hr/en/beer/",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Grička vještica」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/3857500003218",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-hr-medvedgrad-baltazar",
@@ -53,6 +69,7 @@
     "breweryId": "brewery-hr-medvedgrad",
     "styleId": "style-pale-lager",
     "abv": { "value": 5, "market": "HR", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "ラガーのさわやかさに、エールのようなホップの香りを合わせたビール。果物を思わせる香りと、心地よい苦味が前に出る。",
     "availability": "year_round",
@@ -63,10 +80,17 @@
         "url": "https://pivovara-medvedgrad.hr/en/beer/",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Baltazar」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/3859893357275",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-hr-medvedgrad-fakin-ipa",
@@ -99,6 +123,7 @@
     "breweryId": "brewery-hr-medvedgrad",
     "styleId": "style-schwarzbier",
     "abv": { "value": 4.8, "market": "HR", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "「黒の女王」という名のシュヴァルツビア。焙煎した麦芽と大麦の風味が強いが、全体の釣り合いがよく、飲みやすい。",
     "availability": "year_round",
@@ -109,10 +134,17 @@
         "url": "https://pivovara-medvedgrad.hr/en/beer/",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Crna kraljica」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/3857500003294",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-hr-medvedgrad-dva-klasa",
@@ -122,6 +154,7 @@
     "breweryId": "brewery-hr-medvedgrad",
     "styleId": "style-weissbier",
     "abv": { "value": 4.6, "market": "HR", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["小麦麦芽", "大麦麦芽", "ホップ", "酵母", "水"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "「2本の麦の穂」という名の、にごった小麦のビール。小麦の麦芽と専用の酵母から、独特の香りが生まれる。",
     "availability": "year_round",
@@ -132,10 +165,17 @@
         "url": "https://pivovara-medvedgrad.hr/en/beer/",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Dva klasa」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/3857500003232",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-hr-medvedgrad-agram-stout",
@@ -214,6 +254,7 @@
     "breweryId": "brewery-hr-medvedgrad",
     "styleId": "style-session-ipa",
     "abv": { "value": 4.8, "market": "HR", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "「小さな悪魔」という名の、度数を抑えたIPA。4種類のホップから出る、果物のような香りがたっぷりある。8月の末に出る。",
     "availability": "seasonal",
@@ -224,10 +265,17 @@
         "url": "https://pivovara-medvedgrad.hr/en/beer/",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Vragec」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/3859893357251",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-hr-medvedgrad-crni-jack",
@@ -237,6 +285,7 @@
     "breweryId": "brewery-hr-medvedgrad",
     "styleId": "style-black-ipa",
     "abv": { "value": 6.3, "market": "HR", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "10月の初めに出る黒いIPA。コーヒーとチョコレートの風味に、ホップの強い香りをぶつけている。",
     "availability": "seasonal",
@@ -247,10 +296,17 @@
         "url": "https://pivovara-medvedgrad.hr/en/beer/",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Crni Jack」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/3859893357145",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-hr-medvedgrad-bozicno-pivo",
@@ -260,6 +316,7 @@
     "breweryId": "brewery-hr-medvedgrad",
     "styleId": "style-christmas-beer",
     "abv": { "value": 6.9, "market": "HR", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "クリスマスの時期に向けて、何種類もの麦芽で造る、強くて濃い色のラガー。11月の半ばから楽しめる。",
     "availability": "seasonal",
@@ -270,10 +327,17 @@
         "url": "https://pivovara-medvedgrad.hr/en/beer/",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Božićno pivo」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/3859893357138",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-hr-medvedgrad-gospons-martin",
@@ -306,6 +370,7 @@
     "breweryId": "brewery-hr-zmajska",
     "styleId": "style-pale-ale",
     "abv": { "value": 5.3, "market": "HR", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "アメリカの型の、明るい琥珀色のペールエール。マンゴーとグレープフルーツを思わせる香りがする。地元のクラフトビールの広まりを象徴する、醸造所の代表作。",
     "availability": "year_round",
@@ -316,10 +381,17 @@
         "url": "https://zmajskapivovara.hr/pivo/stalna-ponuda/?lang=en",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Pale Ale」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/3857500024114",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-hr-zmajska-pils",
@@ -329,6 +401,7 @@
     "breweryId": "brewery-hr-zmajska",
     "styleId": "style-pilsner",
     "abv": { "value": 4.8, "market": "HR", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "クロアチア東部、スラヴォニア産の大麦で造るピルスナー。40日寝かせ、花のようなホップの香りと、さわやかさ、苦味をそろえている。",
     "availability": "year_round",
@@ -339,10 +412,17 @@
         "url": "https://zmajskapivovara.hr/pivo/stalna-ponuda/?lang=en",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Pils」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/3859893414404",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-hr-zmajska-pozoj",
@@ -352,6 +432,7 @@
     "breweryId": "brewery-hr-zmajska",
     "styleId": "style-west-coast-ipa",
     "abv": { "value": 6.3, "market": "HR", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "伝説の怪物の名を付けた、ホップの多いIPA。強い苦味と、グレープフルーツやパイナップルのような香りがある。",
     "availability": "year_round",
@@ -362,10 +443,17 @@
         "url": "https://zmajskapivovara.hr/pivo/stalna-ponuda/?lang=en",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Pozoj」(度数7.3%のラベル)",
+        "url": "https://world.openfoodfacts.org/product/3857500024138",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-hr-zmajska-therapy",
@@ -375,6 +463,7 @@
     "breweryId": "brewery-hr-zmajska",
     "styleId": "style-session-ipa",
     "abv": { "value": 3.9, "market": "HR", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "小麦麦芽", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "度数を抑えたIPA。グレープフルーツ、オレンジ、松などの香りがし、一日のどんな場面にも合うようにしている。",
     "availability": "year_round",
@@ -385,10 +474,17 @@
         "url": "https://zmajskapivovara.hr/pivo/stalna-ponuda/?lang=en",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Therapy Session IPA」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/3859893414244",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-hr-zmajska-party-prophet",
@@ -536,6 +632,7 @@
     "breweryId": "brewery-hr-zmajska",
     "styleId": "style-fruit-beer",
     "abv": { "value": 4.9, "market": "HR", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "小麦麦芽", "パッションフルーツ濃縮果汁", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "パッションフルーツを使ったすっぱいビール。暑い日に向き、よく冷やして飲むことをすすめている。",
     "availability": "unknown",
@@ -546,10 +643,17 @@
         "url": "https://zmajskapivovara.hr/pivo/concoction/?lang=en",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Bunny Passion」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/3859893414459",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-hr-zmajska-dark-dozen",

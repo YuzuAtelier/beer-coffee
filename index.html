@@ -638,8 +638,8 @@ function bar(r, unit, top) {
 const inHarvest = (h, m) => (h.from <= h.to ? m >= h.from && m <= h.to : m >= h.from || m <= h.to);
 const harvest = (list) => list.map((h) => `<dd>${value(h.from === h.to ? `${h.from}月` : `${h.from}〜${h.to}月`)}${h.noteJa ? ` <span class="small muted">${esc(h.noteJa)}</span>` : ''}<div class="months" aria-hidden="true">${Array.from({ length: 12 }, (_, i) => `<i class="${inHarvest(h, i + 1) ? 'on' : ''}">${i + 1}</i>`).join('')}</div></dd>`).join('');
 const taste = (f, order) => (f && order.some((k) => f[k] !== null) ? `<div class="taste">${order.map((k) => `<b class="small">${TASTE[k]}</b><span aria-hidden="true">${[1, 2, 3, 4, 5].map((n) => `<i class="${f[k] !== null && n <= f[k] ? 'on' : ''}"></i>`).join('')}</span><span class="small muted" style="display:block">${f[k] === null ? '不明' : `${f[k]}/5`}</span>`).join('')}</div>` : '');
-// 原材料。partial は、造り手の発表にある主な原料だけで、表示の全文は確かめていないもの
-const ingredients = (g) => (g ? `${value(g.itemsJa.join('、'))}<p class="small muted">${g.basis === 'partial' ? '造り手が発表している主な原料です。表示の全文は確かめていません' : `${esc(countryName(g.market))}で売られているもの`}(${g.asOf ? `${g.asOf.slice(0, 4)}年${Number(g.asOf.slice(5))}月の発表。今は変わっていることがあります` : `${esc(g.checkedAt)}に確認`})</p>` : '');
+// 原材料。partial は、造り手の発表にある主な原料だけで、表示の全文は確かめていないもの。photo は、商品の写真に写ったラベルから読んだもの
+const ingredients = (g) => (g ? `${value(g.itemsJa.join('、'))}<p class="small muted">${g.basis === 'partial' ? '造り手が発表している主な原料です。表示の全文は確かめていません' : g.basis === 'photo' ? `${g.market ? `${esc(countryName(g.market))}で売られているものの` : ''}写真に写ったラベルから読み取りました。国や時期によって違うことがあります` : `${esc(countryName(g.market))}で売られているもの`}(${g.asOf ? `${g.asOf.slice(0, 4)}年${Number(g.asOf.slice(5))}月の発表。今は変わっていることがあります` : `${esc(g.checkedAt)}に確認`})</p>` : '');
 const NONE_YET = '<span class="unknown">まだ載せていません</span>';
 
 const DETAIL = {

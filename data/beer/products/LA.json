@@ -7,6 +7,7 @@
     "breweryId": "brewery-la-lao-brewery",
     "styleId": null,
     "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "米", "酵母", "ホップ"], "basis": "photo", "asOf": null, "market": "FR", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "アメリカには「ラガー」の名で登録されている。",
     "availability": "unknown",
@@ -16,6 +17,13 @@
         "name": "承認済みラベルの記録「BEERLAO LAGER」(2015年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=898896",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Beerlao Lager」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/3364699783840",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],

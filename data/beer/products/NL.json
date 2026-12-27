@@ -260,6 +260,7 @@
     "breweryId": "brewery-nl-heineken",
     "styleId": null,
     "abv": { "value": 5, "market": "CA", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "アメリカには「ラガー」の名で登録されている。",
     "availability": "unknown",
@@ -277,6 +278,13 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1095224",
         "fields": ["nameOriginal", "abv", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Heineken」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/81120703",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
@@ -290,6 +298,7 @@
     "breweryId": "brewery-nl-heineken",
     "styleId": null,
     "abv": { "value": 4, "market": "CA", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップエキス"], "basis": "photo", "asOf": null, "market": "IT", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "ふつうのハイネケンより度数を1ポイント低くしたもの。",
     "availability": "unknown",
@@ -299,6 +308,13 @@
         "name": "州営酒店の商品一覧(2026年9月)「HEINEKEN SILVER」",
         "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Heineken Silver」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/8712000058173",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -313,6 +329,7 @@
     "breweryId": "brewery-nl-heineken",
     "styleId": "style-light-beer",
     "abv": { "value": 3.3, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "砂糖", "ホップ", "ホップエキス"], "basis": "photo", "asOf": null, "market": "CH", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -322,6 +339,13 @@
         "name": "承認済みラベルの記録「HEINEKEN LIGHT」(2019年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1055601",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Heineken Light」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/8712000039141",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -336,6 +360,7 @@
     "breweryId": "brewery-nl-heineken",
     "styleId": null,
     "abv": { "value": 6, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "とうもろこし", "ブドウ糖シロップ", "砂糖", "ホップエキス", "香料(テキーラを含む)", "酸味料(クエン酸)"], "basis": "photo", "asOf": null, "market": "FR", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -345,6 +370,13 @@
         "name": "承認済みラベルの記録「DESPERADOS」(2014年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=864420",
         "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Desperados」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/11197833",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -382,6 +414,7 @@
     "breweryId": "brewery-nl-amstel",
     "styleId": null,
     "abv": { "value": 2, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "アムステルのビール40%(水、大麦麦芽、ホップエキス)", "砂糖", "濃縮還元果汁(レモン2.7%、オレンジ、ライム、アセロラ)", "濃縮レモンエキス", "天然かんきつ香料", "安定剤(E410)"], "basis": "photo", "asOf": null, "market": "ES", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -391,6 +424,13 @@
         "name": "承認済みラベルの記録「AMSTEL RADLER」(2014年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=865672",
         "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Amstel Radler」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5201261011148",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -405,6 +445,7 @@
     "breweryId": "brewery-nl-grolsch",
     "styleId": null,
     "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "アメリカには「ラガー」の名で登録されている。",
     "availability": "unknown",
@@ -414,6 +455,13 @@
         "name": "承認済みラベルの記録「GROLSCH PREMIUM LAGER BEER」(2018年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1003914",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Grolsch Premium Lager」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/0083741150012",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -428,6 +476,7 @@
     "breweryId": "brewery-nl-bavaria",
     "styleId": null,
     "abv": { "value": 5, "market": "CA", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水(ミネラルウォーター)", "大麦麦芽", "小麦", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -437,6 +486,13 @@
         "name": "州営酒店の商品一覧(2026年9月)「BAVARIA ORIGINAL BREW」",
         "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
         "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Bavaria Original Brew」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/8714800007191",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -451,6 +507,7 @@
     "breweryId": "brewery-nl-bavaria",
     "styleId": null,
     "abv": { "value": 5, "market": "CA", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "麦芽糖", "ホップエキス"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "カナダの州の商品一覧には「ラガー」の名で載っている。",
     "availability": "unknown",
@@ -468,6 +525,13 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=701801",
         "fields": ["breweryId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Hollandia Premium Lager」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/8714800014212",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
@@ -481,6 +545,7 @@
     "breweryId": "brewery-nl-koningshoeven",
     "styleId": "style-blond",
     "abv": { "value": 6.5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ブドウ糖シロップ", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -490,6 +555,13 @@
         "name": "承認済みラベルの記録「KONINGSHOEVEN LA TRAPPE BLONDE ALE」(2016年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=961089",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「La Trappe Blond」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/8711406032602",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -527,6 +599,7 @@
     "breweryId": "brewery-nl-koningshoeven",
     "styleId": "style-tripel",
     "abv": { "value": 8, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ブドウ糖シロップ", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -536,6 +609,13 @@
         "name": "承認済みラベルの記録「KONINGSHOEVEN LA TRAPPE TRIPEL TRAPPIST」(2018年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1039870",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「La Trappe Tripel」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/8711406000496",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -550,6 +630,7 @@
     "breweryId": "brewery-nl-koningshoeven",
     "styleId": "style-quadrupel",
     "abv": { "value": 10, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ブドウ糖シロップ", "ホップ", "酵母", "砂糖"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "度数は2010年の登録のもので、今は違うかもしれない。",
     "availability": "unknown",
@@ -559,6 +640,13 @@
         "name": "承認済みラベルの記録「KONINGSHOEVEN LA TRAPPE QUADRUPEL TRAPPI」(2010年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=743504",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「La Trappe Quadrupel」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/8711406135723",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -656,6 +744,7 @@
     "breweryId": "brewery-nl-koningshoeven",
     "styleId": null,
     "abv": { "value": 7.5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "小麦麦芽", "ブドウ糖シロップ", "ホップ", "酵母", "砂糖"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "アメリカには「エール」の名で登録されている。度数は2009年の登録のもので、今は違うかもしれない。",
     "availability": "unknown",
@@ -665,6 +754,13 @@
         "name": "承認済みラベルの記録「LA TRAPPE ISID'OR TRAPPIST ALE」(2009年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=726054",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「La Trappe Isid'or」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/8711406031681",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],

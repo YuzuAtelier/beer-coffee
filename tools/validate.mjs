@@ -239,14 +239,14 @@ function checkValue(w, key, v, [type, o], links) {
       if (v.market !== null && !isCountry(v.market)) bad('の market が国コードではない');
       if (!isDate(v.checkedAt) || v.checkedAt > TODAY) bad('の確認日がおかしい');
       break;
-    case 'ingredients': // basis は、label が表示の全文、partial が造り手の発表にある主な原料だけ。asOf は古い発表から取ったときの年月
+    case 'ingredients': // basis は、label が表示の全文、partial が造り手の発表にある主な原料だけ、photo が商品の写真に写ったラベルから読んだもの(売られている国がわからなければ market は null)。asOf は古い発表から取ったときの年月
       if (!isObj(v)) return bad('は { "itemsJa": […], "basis": …, "asOf": …, "market": …, "checkedAt": … } の形にする');
       checkKeys(`${w}「${key}」`, v, ['itemsJa', 'basis', 'asOf', 'market', 'checkedAt']);
       if (!Array.isArray(v.itemsJa) || v.itemsJa.length === 0 || !v.itemsJa.every((x) => isText(x) && x === x.trim())) bad('の itemsJa は、空でない文字の一覧にする');
       else if (new Set(v.itemsJa).size !== v.itemsJa.length) bad('に同じ原材料が2回ある');
-      if (!['label', 'partial'].includes(v.basis)) bad('の basis は label か partial にする');
+      if (!['label', 'partial', 'photo'].includes(v.basis)) bad('の basis は label か partial か photo にする');
       if (v.asOf !== null && !(/^\d{4}-(0[1-9]|1[0-2])$/.test(v.asOf) && v.asOf <= TODAY.slice(0, 7))) bad('の asOf は年月(YYYY-MM)か null にする');
-      if (!isCountry(v.market)) bad('の market が国コードではない');
+      if (!isCountry(v.market) && !(v.market === null && v.basis === 'photo')) bad('の market が国コードではない');
       if (!isDate(v.checkedAt) || v.checkedAt > TODAY) bad('の確認日がおかしい');
       break;
     case 'flavor':
@@ -265,6 +265,7 @@ function checkValue(w, key, v, [type, o], links) {
   }
 }
 
+const OFF_PAGE = /^https:\/\/world\.openfoodfacts\.org\/product\/\d{8,14}$/;
 function checkItemSources(w, item, schema, file, srcMap, usedSources) {
   if (!Array.isArray(item.sources)) return err(w, '「sources」は一覧([ ])にする');
   const covered = new Set(), solid = new Set(); // solid は、Wikidataと報道のほかに根拠がある項目
@@ -287,8 +288,10 @@ function checkItemSources(w, item, schema, file, srcMap, usedSources) {
       if (!(f in schema) || NO_EVIDENCE_NEEDED.has(f)) err(sw, `fields の「${f}」は根拠を付ける項目ではない`);
       else { covered.add(f); if (isEmpty(item[f] ?? null)) warn(sw, `「${f}」の根拠とあるが、値は不明のまま`); }
     }
+    if (s.sourceId === 'off-label' && !(s.fields.length === 1 && s.fields[0] === 'ingredients' && item.ingredients?.basis === 'photo' && OFF_PAGE.test(s.url))) err(sw, '写真のラベルは、原材料(basis が photo)の根拠にだけ使う。URLは商品のページにする');
     if (s.sourceId !== 'wikidata' && (def.usage === 'data' || def.usage === 'facts')) { nonWikidata = true; s.fields.forEach((f) => solid.add(f)); }
   });
+  if (item.ingredients?.basis === 'photo' && item.sources.filter((s) => s?.sourceId === 'off-label').length !== 1) err(w, '写真から読んだ原材料に、その写真の商品のページ(off-label)がない');
   const verified = item.confidence === 'verified';
   if (verified && item.sources.length === 0) err(w, '「確認済み」なのに出典がない');
   else if (verified && !nonWikidata) err(w, '「確認済み」なのに、根拠がWikidataか報道だけ');
@@ -461,7 +464,7 @@ if (photos !== null) for (const [i, p] of objects('data/photos.json', photos, '�
   }
   const rule = FREE.find(([name]) => name.test(p.license ?? ''));
   if (!rule) err(w, `使えない利用条件(${p.license})`); else if (!rule[1].test(p.licenseUrl ?? '')) err(w, '利用条件のリンクが、条件の名前と合わない');
-  const off = /^https:\/\/world\.openfoodfacts\.org\/product\/\d{8,14}$/.test(p.pageUrl ?? '');
+  const off = OFF_PAGE.test(p.pageUrl ?? '');
   if (!off && !/^https:\/\/commons\.wikimedia\.org\/wiki\/File:\S+$/.test(p.pageUrl ?? '')) err(w, '元の写真のページがない');
   if (off && p.license !== 'CC BY-SA 3.0') err(w, 'Open Food Facts の写真の利用条件は「CC BY-SA 3.0」');
   usedSources.add(off ? 'open-food-facts' : 'wikimedia-commons');

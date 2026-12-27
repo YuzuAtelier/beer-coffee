@@ -7,6 +7,7 @@
     "breweryId": "brewery-sg-apb",
     "styleId": "style-pilsner",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "砂糖", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "淡い金色のラガー。日本には瓶と缶の両方が輸入されている。",
     "availability": "unknown",
@@ -37,6 +38,13 @@
         "name": "承認済みラベルの記録「TIGER ASIAN LAGER」(2019年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1045375",
         "fields": ["breweryId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Tiger」(輸出用のラベル)",
+        "url": "https://world.openfoodfacts.org/product/0086428260332",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],

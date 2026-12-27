@@ -289,6 +289,7 @@
     "breweryId": "brewery-ch-docteur-gabs",
     "styleId": "style-witbier",
     "abv": { "value": 5, "market": "CH", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "小麦麦芽", "ホップ", "コリアンダー", "オレンジの皮", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "フランス語で「荒波の」という名の白ビール。定番の品ぞろえのひとつ。",
     "availability": "unknown",
@@ -299,10 +300,17 @@
         "url": "https://www.docteurgabs.ch/fr/shop/classiques-c69/",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Houleuse」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/7640159760016",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-ch-docteur-gabs-tempete",
@@ -312,6 +320,7 @@
     "breweryId": "brewery-ch-docteur-gabs",
     "styleId": "style-tripel",
     "abv": { "value": 8, "market": "CH", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "砂糖", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "フランス語で「嵐」という名の、度数8%の金色のトリペル。",
     "availability": "unknown",
@@ -322,10 +331,17 @@
         "url": "https://www.docteurgabs.ch/fr/shop/classiques-c69/",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Tempête」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/7640159760030",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-ch-docteur-gabs-ipanema",
@@ -335,6 +351,7 @@
     "breweryId": "brewery-ch-docteur-gabs",
     "styleId": "style-india-pale-ale",
     "abv": { "value": 6, "market": "CH", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "砂糖", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "度数6%のIPA。330ミリリットル入りと、500ミリリットル入りがある。",
     "availability": "unknown",
@@ -345,10 +362,17 @@
         "url": "https://www.docteurgabs.ch/fr/shop/classiques-c69/",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Ipanema」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/7640159760344",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-ch-docteur-gabs-chameau",
@@ -358,6 +382,7 @@
     "breweryId": "brewery-ch-docteur-gabs",
     "styleId": null,
     "abv": { "value": 7, "market": "CH", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "砂糖", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "フランス語で「らくだ」という名の、琥珀色のビール。度数は7%と高め。",
     "availability": "unknown",
@@ -368,10 +393,17 @@
         "url": "https://www.docteurgabs.ch/fr/shop/classiques-c69/",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Chameau」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/7640159760047",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-ch-docteur-gabs-pepite",

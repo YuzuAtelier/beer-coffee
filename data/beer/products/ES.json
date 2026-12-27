@@ -7,6 +7,7 @@
     "breweryId": "brewery-es-damm",
     "styleId": null,
     "abv": { "value": 5.4, "market": "CA", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "米", "ホップ"], "basis": "photo", "asOf": null, "market": "ES", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -24,6 +25,13 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1117527",
         "fields": ["nameOriginal", "abv"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Estrella Damm」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/8410793546135",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
@@ -37,6 +45,7 @@
     "breweryId": "brewery-es-damm",
     "styleId": null,
     "abv": { "value": 4.8, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "小麦", "香辛料", "ホップ", "アセロラ粉末", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -46,6 +55,13 @@
         "name": "承認済みラベルの記録「ESTRELLA DAMM INEDIT」(2015年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=895948",
         "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Estrella Damm Inedit」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/8410793331939",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -60,6 +76,7 @@
     "breweryId": "brewery-es-damm",
     "styleId": null,
     "abv": { "value": 5.4, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "米", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "アメリカには「ラガー」の名で登録されている。度数は2012年の登録のもので、今は違うかもしれない。",
     "availability": "unknown",
@@ -69,6 +86,13 @@
         "name": "承認済みラベルの記録「ESTRELLA DAMM DAURA LAGER」(2012年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=819617",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Estrella Damm Daura」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/8410793262936",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -83,6 +107,7 @@
     "breweryId": "brewery-es-rivera",
     "styleId": null,
     "abv": { "value": 5.5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "とうもろこし", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -92,6 +117,13 @@
         "name": "承認済みラベルの記録「ESTRELLA GALICIA ESPECIAL BEER」(2021年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1129405",
         "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Estrella Galicia Especial」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/8412598023170",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -106,6 +138,7 @@
     "breweryId": "brewery-es-alhambra",
     "styleId": null,
     "abv": { "value": 6.4, "market": "CA", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "とうもろこし", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -115,6 +148,13 @@
         "name": "州営酒店の商品一覧(2026年9月)「ALHAMBRA RESERVA 1925」",
         "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
         "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Alhambra Reserva 1925」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/8413681021820",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -129,6 +169,7 @@
     "breweryId": "brewery-es-cruzcampo",
     "styleId": null,
     "abv": null,
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "とうもろこし", "ホップ", "ホップエキス"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -138,6 +179,13 @@
         "name": "Wikidata「Cruzcampo」(Q1142160)",
         "url": "https://www.wikidata.org/wiki/Q1142160",
         "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Cruzcampo」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/8411090101331",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -152,6 +200,7 @@
     "breweryId": "brewery-es-rivera",
     "styleId": null,
     "abv": { "value": 6.5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "とうもろこし", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "アメリカの登録名には、ドイツの「ヘレスボック」の名が付いている。",
     "availability": "unknown",
@@ -161,6 +210,13 @@
         "name": "承認済みラベルの記録「HIJOS DE RIVERA 1906 RESERVA ESPECIAL HELLES BOCK」(2020年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1102986",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「1906 Reserva Especial」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/8412598005060",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -175,6 +231,7 @@
     "breweryId": "brewery-es-moritz",
     "styleId": "style-pilsner",
     "abv": { "value": 5.22, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "米", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -184,6 +241,13 @@
         "name": "承認済みラベルの記録「MORITZ ORIGINAL PILSNER LAGER」(2019年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1059287",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Moritz」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/84107268",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],

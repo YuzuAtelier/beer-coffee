@@ -7,6 +7,7 @@
     "breweryId": "brewery-cn-tsingtao",
     "styleId": null,
     "abv": { "value": 4.5, "market": "CA", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "米", "ホップ"], "basis": "photo", "asOf": null, "market": "FR", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "アメリカには「ラガー」の名で登録されている。度数は売られる国で少し違い、カナダでは4.5%、アメリカでは4.7%。",
     "availability": "unknown",
@@ -24,6 +25,13 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1125166",
         "fields": ["nameOriginal", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Tsingtao」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/6901035603010",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
@@ -37,6 +45,7 @@
     "breweryId": "brewery-cn-tsingtao",
     "styleId": null,
     "abv": { "value": 4.28, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "麦芽", "米", "ホップ(ホップ製品を含む)"], "basis": "photo", "asOf": null, "market": "CN", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -46,6 +55,13 @@
         "name": "承認済みラベルの記録「TSINGTAO PURE DRAFT BEER」(2015年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=913072",
         "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Tsingtao Pure Draft」(度数3.1%のラベル)",
+        "url": "https://world.openfoodfacts.org/product/6901035601870",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],

@@ -7,6 +7,7 @@
     "breweryId": "brewery-za-sab",
     "styleId": null,
     "abv": null,
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "とうもろこしエキス", "ホップ"], "basis": "photo", "asOf": null, "market": "ZA", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -16,6 +17,13 @@
         "name": "Wikidata「Castle Lager」(Q23461394)",
         "url": "https://www.wikidata.org/wiki/Q23461394",
         "fields": ["nameOriginal", "breweryId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Castle Lager」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/6003326000284",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],

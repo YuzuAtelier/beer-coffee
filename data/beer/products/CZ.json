@@ -237,6 +237,7 @@
     "breweryId": "brewery-cz-chodovar",
     "styleId": null,
     "abv": { "value": 4.2, "market": "CZ", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽(ピルスナー、ミュンヘン、ロースト)", "ホップ製品", "着色料(カラメル)", "甘味料(サッカリン)"], "basis": "photo", "asOf": null, "market": "CZ", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "昔のレシピをもとに、色の濃い麦芽で造る黒いビール。カラメルの香りが豊かで、コーヒーやチョコレートのような味がする。2006年に「チェコ共和国のビール」という賞を取った。公式サイトは「黒ビール」とだけ書いているため、スタイルは空けた。",
     "availability": "year_round",
@@ -247,10 +248,17 @@
         "url": "https://www.chodovar.cz/id1060cz-pivo.htm",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Zámecké Černé Pivo」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/8595028226133",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-cz-chodovar-skalni-lezak",
@@ -283,6 +291,7 @@
     "breweryId": "brewery-cz-prazdroj",
     "styleId": "style-pilsner",
     "abv": { "value": 4.4, "market": "CA", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -300,6 +309,13 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1122744",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Pilsner Urquell」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/8594404115115",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
@@ -313,6 +329,7 @@
     "breweryId": "brewery-cz-velke-popovice",
     "styleId": null,
     "abv": { "value": 4.9, "market": "CA", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "ホップエキス"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -330,6 +347,13 @@
         "url": "https://www.wikidata.org/wiki/Q1071385",
         "fields": ["breweryId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Velkopopovický Kozel Premium」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/8594404005782",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "needs_check",
@@ -343,6 +367,7 @@
     "breweryId": "brewery-cz-budvar",
     "styleId": "style-czech-pale-lager",
     "abv": { "value": 5, "market": "CA", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "北アメリカでは「チェコヴァル(Czechvar)」の名で売られている。",
     "availability": "unknown",
@@ -359,6 +384,13 @@
         "name": "承認済みラベルの記録「BBNP CZECHVAR ORIGINAL CZECH LAGER」(2021年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1117523",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Budweiser Budvar」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/8594403410129",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -442,6 +474,7 @@
     "breweryId": "brewery-cz-staropramen",
     "styleId": null,
     "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "大麦", "ホップ", "異性化ホップエキス", "炭酸ガス"], "basis": "photo", "asOf": null, "market": "DE", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "度数は2007年の登録のもので、今は違うかもしれない。",
     "availability": "unknown",
@@ -451,6 +484,13 @@
         "name": "承認済みラベルの記録「STAROPRAMEN BEER」(2007年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=661169",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Staropramen」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/8593868110117",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -465,6 +505,7 @@
     "breweryId": "brewery-cz-bernard",
     "styleId": null,
     "abv": { "value": 4.7, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "麦芽(大麦)", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "アメリカには「ラガー」の名で登録されている。度数は2007年の登録のもので、今は違うかもしれない。",
     "availability": "unknown",
@@ -474,6 +515,13 @@
         "name": "承認済みラベルの記録「BERNARD PREMIUM LAGER BEER」(2007年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=665052",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Bernard」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/8594003351402",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],

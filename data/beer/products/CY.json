@@ -7,6 +7,7 @@
     "breweryId": "brewery-cy-keo",
     "styleId": "style-pilsner",
     "abv": null,
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "とうもろこし", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "1951年に造り始めた、キプロスのピルスナー。",
     "availability": "unknown",
@@ -16,6 +17,13 @@
         "name": "ケオの公式サイト",
         "url": "https://keogroup.com/",
         "fields": ["nameOriginal", "breweryId", "descriptionJa", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「KEO」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5290011000648",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],

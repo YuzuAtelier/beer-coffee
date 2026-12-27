@@ -201,5 +201,18 @@
     "scopeJa": "ビールの銘柄の写真(商品のデータは使っていない)",
     "noticeJa": "世界の人が商品を撮って持ち寄っている、非営利の取り組みです。使ったのは写真だけで、投稿した人の名前と商品のページは、写真ごとに示しています。Open Food Facts が、このアプリを推薦しているものではありません。",
     "checkedAt": "2026-12-27"
+  },
+  {
+    "id": "off-label",
+    "nameJa": "Open Food Facts の写真に写ったラベル",
+    "url": "https://world.openfoodfacts.org/",
+    "license": "facts-only",
+    "licenseUrl": "https://world.openfoodfacts.org/terms-of-use",
+    "usage": "facts",
+    "allowedIn": ["data/beer/products/"],
+    "needsName": true,
+    "scopeJa": "ビールの原材料の確認",
+    "noticeJa": "商品の写真に写ったラベルを作成者が読み、書かれている原材料を日本語にしました。ラベルを読むのに使った写真と、Open Food Facts に登録された商品のデータは、載せていません。写真は投稿された時のもので、今の商品と違うことがあります。",
+    "checkedAt": "2026-12-27"
   }
 ]

@@ -76,6 +76,7 @@
     "breweryId": "brewery-gb-shepherd-neame",
     "styleId": null,
     "abv": { "value": 4.2, "market": "GB", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ブドウ糖シロップ", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "ケントのホップだけで造る、琥珀色のエール。オレンジのマーマレードのような苦味に、ビスケットやカラメルのような甘みが重なる。1990年に、第二次大戦の空の戦い「バトル・オブ・ブリテン」の50周年を記念して造られたのが始まりで、名前は当時の戦闘機から。2014年に王室御用達の認定を受けた。「アンバーエール」は図鑑にないため、スタイルは空けた。",
     "availability": "year_round",
@@ -93,10 +94,17 @@
         "url": "https://www.shepherdneame.co.uk/beers/spitfire",
         "fields": ["descriptionJa", "availability"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Spitfire Amber Ale」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/0010680001174",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-gb-bishops-finger",
@@ -274,6 +282,7 @@
     "breweryId": "brewery-gb-black-sheep",
     "styleId": null,
     "abv": { "value": 4.4, "market": "GB", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "小麦", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "「ヨークシャー・スクエア」という、今では珍しい発酵槽で造る琥珀色のエール。味は麦芽の甘みが中心で、干しぶどうの入ったフルーツケーキに例えられる。ホップの苦味は控えめ。「アンバーエール」は図鑑にないため、スタイルは空けた。",
     "availability": "unknown",
@@ -284,10 +293,17 @@
         "url": "https://blacksheepbrewery.com/products/black-sheep-premium-amber-ale",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Black Sheep Ale」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5024583000016",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-gb-black-sheep-riggwelter",
@@ -636,6 +652,7 @@
     "breweryId": "brewery-gb-st-peters",
     "styleId": "style-bitter",
     "abv": { "value": 4.1, "market": "GB", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽(有機)", "ホップ(有機)", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "有機栽培の原料で造り、認証団体「ソイル・アソシエーション」の認定を受けたベストビター。飲みごたえがあり、後味はさわやか。",
     "availability": "unknown",
@@ -653,10 +670,17 @@
         "url": "https://www.stpetersbrewery.co.uk/keg-beer",
         "fields": ["descriptionJa"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Organic Best Bitter」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/0688444500173",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   {
     "id": "beer-gb-st-peters-gold-dust",
@@ -1469,6 +1493,7 @@
     "breweryId": "brewery-gb-fullers",
     "styleId": "style-bitter",
     "abv": { "value": 5.9, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1478,6 +1503,13 @@
         "name": "承認済みラベルの記録「FULLER'S ESB」(2018年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1029468",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Fuller's ESB」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5011885003661",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1492,6 +1524,7 @@
     "breweryId": "brewery-gb-fullers",
     "styleId": "style-porter",
     "abv": { "value": 5.4, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1501,6 +1534,13 @@
         "name": "承認済みラベルの記録「FULLER'S LONDON PORTER」(2018年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1021850",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Fuller's London Porter」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5011885008338",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1538,6 +1578,7 @@
     "breweryId": "brewery-gb-newcastle",
     "styleId": "style-brown-ale",
     "abv": { "value": 4.7, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ブドウ糖シロップ", "大麦", "ホップ", "ホップエキス"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1554,6 +1595,13 @@
         "name": "承認済みラベルの記録「NEWCASTLE BROWN ALE」(2019年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1045840",
         "fields": ["nameOriginal", "abv", "styleId"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Newcastle Brown Ale」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5010118317841",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1591,6 +1639,7 @@
     "breweryId": "brewery-gb-innis-gunn",
     "styleId": "style-barrel-aged-beer",
     "abv": { "value": 6.6, "market": "CA", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "小麦", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "バーボンの樽で寝かせたエール。",
     "availability": "unknown",
@@ -1607,6 +1656,13 @@
         "name": "承認済みラベルの記録「INNIS GUNN THE ORIGINAL BOURBON BARREL」(2017年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=994951",
         "fields": ["nameOriginal", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Innis & Gunn The Original」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5010327658544",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1674,6 +1730,7 @@
     "breweryId": "brewery-gb-samuel-smith",
     "styleId": "style-porter",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "酵母", "ホップ", "きび砂糖", "炭酸ガス"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "こげ茶色のポーター。",
     "availability": "unknown",
@@ -1683,6 +1740,13 @@
         "name": "日本ビール(輸入会社)の商品ページ「サミエルスミス・タディポーター」",
         "url": "https://www.nipponbeer.jp/lineup/samuel-smiths-taddy-porter/",
         "fields": ["nameOriginal", "nameJa", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Samuel Smith's Taddy Porter」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5010149200808",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1909,6 +1973,7 @@
     "breweryId": "brewery-gb-bass",
     "styleId": "style-pale-ale",
     "abv": { "value": 5.1, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "とうもろこし", "ホップ", "砂糖", "転化糖", "着色料(カラメル・E150c)"], "basis": "photo", "asOf": null, "market": "BE", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1926,6 +1991,13 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=732955",
         "fields": ["breweryId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Bass Pale Ale」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5010039200024",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-27"
       }
     ],
     "confidence": "verified",
@@ -1939,6 +2011,7 @@
     "breweryId": "brewery-gb-theakston",
     "styleId": null,
     "abv": { "value": 5.83, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "小麦", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "アメリカには「エール」の名で登録されている。度数は2012年の登録のもので、今は違うかもしれない。",
     "availability": "unknown",
@@ -1948,6 +2021,13 @@
         "name": "承認済みラベルの記録「THEAKSTON OLD PECULIER - THE LEGEND, ALE」(2012年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=808404",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Theakston Old Peculier」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5035766720225",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -1962,6 +2042,7 @@
     "breweryId": "brewery-gb-brewdog",
     "styleId": "style-india-pale-ale",
     "abv": { "value": 6, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "2010年のアメリカの登録では度数6%。今とは違うかもしれない。",
     "availability": "unknown",
@@ -1971,6 +2052,13 @@
         "name": "承認済みラベルの記録「BREWDOG PUNK IPA - POST MODERN CLASSIC P」(2010年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=744030",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「BrewDog Punk IPA」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5060154910018",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -2008,6 +2096,7 @@
     "breweryId": "brewery-gb-marstons",
     "styleId": null,
     "abv": { "value": 5.5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "砂糖", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "アメリカには「エール」の名で登録されている。",
     "availability": "unknown",
@@ -2017,6 +2106,13 @@
         "name": "承認済みラベルの記録「MARSTON'S BOMBARDIER PREMIUM ALE」(2019年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1065289",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Bombardier」(度数4.7%のラベル)",
+        "url": "https://world.openfoodfacts.org/product/5000264010574",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -2054,6 +2150,7 @@
     "breweryId": "brewery-gb-marstons",
     "styleId": null,
     "abv": { "value": 5.2, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "砂糖", "とうもろこし", "酵母", "ホップ", "バナナ", "バナナ香料"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -2063,6 +2160,13 @@
         "name": "承認済みラベルの記録「MARSTON'S BANANA BREAD BEER」(2019年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1070556",
         "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Banana Bread Beer」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5000264012776",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
@@ -2077,6 +2181,7 @@
     "breweryId": "brewery-gb-wychwood",
     "styleId": null,
     "abv": { "value": 4.5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["大麦麦芽", "水", "ホップ"], "basis": "photo", "asOf": null, "market": "HR", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -2086,6 +2191,13 @@
         "name": "承認済みラベルの記録「WYCHWOOD HOBGOBLIN ENGLISH RUBY BEER」(2017年に承認)",
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=983725",
         "fields": ["nameOriginal", "breweryId", "abv"],
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Hobgoblin Ruby」(度数5.2%のラベル)",
+        "url": "https://world.openfoodfacts.org/product/5023625004487",
+        "fields": ["ingredients"],
         "checkedAt": "2026-12-27"
       }
     ],
