@@ -7,6 +7,7 @@
     "breweryId": "brewery-tw-ttl",
     "styleId": null,
     "abv": { "value": 4.5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["麦芽", "ホップ", "蓬莱米"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -17,10 +18,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1118272",
         "fields": ["nameOriginal", "breweryId", "abv"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Taiwan Beer Classic」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4711588210441",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-tw-taiwan-beer-gold-medal",

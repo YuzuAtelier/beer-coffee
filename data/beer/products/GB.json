@@ -320,6 +320,7 @@
     "breweryId": "brewery-gb-black-sheep",
     "styleId": "style-strong-ale",
     "abv": { "value": 5.7, "market": "GB", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "小麦", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "ルビー色の、強いエール。チョコレートやコーヒーのような香ばしさの中に、バナナや赤い果実の香りが混じる。名前は、背中から転んで起き上がれなくなった羊を指す、ヨークシャーの農家の言葉から。度数は商品の説明にある値で、同じページの題名には5.9%とある。",
     "availability": "unknown",
@@ -330,10 +331,17 @@
         "url": "https://blacksheepbrewery.com/products/black-sheep-riggwelter",
         "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Riggwelter」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5024583000030",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-gb-black-sheep-milk-stout",
@@ -753,6 +761,7 @@
     "breweryId": "brewery-gb-st-peters",
     "styleId": "style-stout",
     "abv": { "value": 6.5, "market": "GB", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "なめらかなチョコレートの風味と、ほろ苦い後味のスタウト。",
     "availability": "unknown",
@@ -770,10 +779,17 @@
         "url": "https://www.stpetersbrewery.co.uk/keg-beer",
         "fields": ["descriptionJa"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Cream Stout」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/0688444500159",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-gb-cairngorm-gold",
@@ -1496,6 +1512,7 @@
     "breweryId": "brewery-gb-fullers",
     "styleId": null,
     "abv": { "value": 4.7, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "photo", "asOf": null, "market": "GB", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1506,10 +1523,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1029483",
         "fields": ["nameOriginal", "breweryId", "abv"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Fuller's London Pride」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/0000785003647",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-gb-fullers-esb",
@@ -1930,6 +1954,7 @@
     "breweryId": "brewery-gb-mount-st-bernard",
     "styleId": "style-trappist-beer",
     "abv": { "value": 7.4, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "砂糖", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "2018年に認められた、イギリスでただ一つのトラピストビール。黒に近いこげ茶色をしている。",
     "availability": "unknown",
@@ -1940,10 +1965,17 @@
         "url": "https://www.nipponbeer.jp/lineup/tynt-meadow-trappist-ale/",
         "fields": ["nameOriginal", "nameJa", "breweryId", "abv", "styleId", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Tynt Meadow Trappist Ale」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5060598500004",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-gb-traquair-house-ale",
@@ -2406,6 +2438,7 @@
     "breweryId": "brewery-gb-greene-king",
     "styleId": null,
     "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "アメリカの登録では「ABBOTT」とつづられている。度数は2011年の登録のもので、今は違うかもしれない。",
     "availability": "unknown",
@@ -2416,10 +2449,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=767873",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Abbot Ale」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5010549303673",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-gb-wexford",

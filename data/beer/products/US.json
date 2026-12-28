@@ -326,6 +326,7 @@
     "breweryId": "brewery-us-anheuser-busch",
     "styleId": "style-light-beer",
     "abv": { "value": 4.2, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "米", "ホップ", "ホップエキス"], "basis": "photo", "asOf": null, "market": "GB", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -336,10 +337,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=888479",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Bud Light」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5014379026009",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-us-michelob-ultra",
@@ -503,6 +511,7 @@
     "breweryId": "brewery-us-molson-coors",
     "styleId": null,
     "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "コーンシロップ(ブドウ糖)", "酵母", "ホップエキス"], "basis": "photo", "asOf": null, "market": "US", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -513,10 +522,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1109399",
         "fields": ["nameOriginal", "breweryId", "abv"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Coors Banquet」(箱の表示)",
+        "url": "https://world.openfoodfacts.org/product/0071990170288",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-us-miller-lite",
@@ -557,6 +573,7 @@
     "breweryId": "brewery-us-molson-coors",
     "styleId": null,
     "abv": { "value": 4.6, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "コーンシロップ(麦芽糖)", "酵母", "ホップエキス"], "basis": "photo", "asOf": null, "market": "US", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -567,10 +584,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1090125",
         "fields": ["nameOriginal", "breweryId", "abv"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Miller High Life」(箱の表示)",
+        "url": "https://world.openfoodfacts.org/product/0034100015091",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-us-miller-genuine-draft",
@@ -1118,6 +1142,7 @@
     "breweryId": "brewery-us-founders",
     "styleId": "style-session-ipa",
     "abv": { "value": 4.7, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1128,10 +1153,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1091185",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Founders All Day IPA」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/0622800300243",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-us-dales-pale-ale",
@@ -1687,6 +1719,7 @@
     "breweryId": "brewery-us-leinenkugel",
     "styleId": null,
     "abv": { "value": 4.2, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "小麦", "コーンシロップ(麦芽糖、ブドウ糖)", "ショ糖", "天然香料", "酵母", "はちみつ", "ホップ", "クエン酸", "ホップエキス"], "basis": "photo", "asOf": null, "market": "US", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1697,10 +1730,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1099410",
         "fields": ["nameOriginal", "breweryId", "abv"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Leinenkugel's Summer Shandy」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/0034100013639",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-us-busch-light",
@@ -2424,6 +2464,7 @@
     "breweryId": "brewery-us-stone",
     "styleId": null,
     "abv": { "value": 7.2, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": "DE", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "アメリカには「エール」の名で登録されている。",
     "availability": "unknown",
@@ -2434,10 +2475,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1103133",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Arrogant Bastard Ale」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4260451620059",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-us-stone-delicious-ipa",
@@ -3352,6 +3400,7 @@
     "breweryId": "brewery-us-kona",
     "styleId": "style-india-pale-ale",
     "abv": { "value": 4.5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "濃縮果汁(パッションフルーツ、グアバ、オレンジ)", "天然グアバ香料"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -3362,10 +3411,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=970485",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Kona Hanalei Island IPA」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/0796030814921",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-us-kona-fire-rock",

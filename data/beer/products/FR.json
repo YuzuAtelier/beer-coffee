@@ -562,6 +562,7 @@
     "breweryId": "brewery-fr-saint-sylvestre",
     "styleId": null,
     "abv": { "value": 8.8, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["大麦麦芽", "ホップ", "水"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "アメリカには「エール」の名で登録されている。度数は2012年の登録のもので、今は違うかもしれない。",
     "availability": "unknown",
@@ -572,10 +573,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=795587",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「3 Monts」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/3324020303758",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-fr-belzebuth",

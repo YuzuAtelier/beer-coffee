@@ -99,6 +99,7 @@
     "breweryId": "brewery-au-coopers",
     "styleId": "style-pale-ale",
     "abv": { "value": 4.5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": "GB", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -109,10 +110,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1042665",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Coopers Original Pale Ale」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/0799118000247",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-au-fosters",

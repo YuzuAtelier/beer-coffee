@@ -76,6 +76,7 @@
     "breweryId": "brewery-cn-lucky",
     "styleId": null,
     "abv": { "value": 4.8, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["麦芽", "水", "米", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": "GB", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "度数は2011年の登録のもので、今は違うかもしれない。",
     "availability": "unknown",
@@ -86,10 +87,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=769461",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Lucky Buddha」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/0851626003001",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-cn-snow",

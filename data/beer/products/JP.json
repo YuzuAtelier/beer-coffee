@@ -343,6 +343,7 @@
     "breweryId": "brewery-jp-suntory",
     "styleId": null,
     "abv": { "value": 6, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(外国製造又は国内製造(5%未満))", "ホップ"], "basis": "photo", "asOf": null, "market": "JP", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "プレミアム・モルツの仲間のエール。果物のような味わいと、ふくらみのある香りが特徴。2025年12月からの中味では、仕込みの条件を変えて、香りと余韻を強めた。缶は、青とピンクが移り変わる色づかい。",
     "availability": "unknown",
@@ -353,10 +354,17 @@
         "url": "https://prtimes.jp/main/html/rd/p/000001438.000042435.html",
         "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「ザ・プレミアム・モルツ〈ジャパニーズエール〉香るエール」(缶が青一色だったころのラベル)",
+        "url": "https://world.openfoodfacts.org/product/4901777392885",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-jp-suntory-masters-dream",
@@ -6643,6 +6651,7 @@
     "breweryId": "brewery-jp-asahi",
     "styleId": "style-happoshu",
     "abv": { "value": 4, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["麦芽", "ホップ", "大麦", "米", "コーン", "スターチ", "糖類(国内製造)", "酵母エキス", "食物繊維", "大豆たんぱく", "カラメル色素"], "basis": "photo", "asOf": null, "market": "JP", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "2007年に、糖質ゼロをうたう最初の発泡酒として発売された。その後も、味や香りを何度か見直している。度数は、2023年の発表の値。",
     "availability": "unknown",
@@ -6660,10 +6669,17 @@
         "url": "https://prtimes.jp/main/html/rd/p/000001465.000016166.html",
         "fields": ["descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「アサヒスタイルフリー<生>」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4901004039040",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-jp-asahi-style-free-triple-zero",
@@ -6726,6 +6742,7 @@
     "breweryId": "brewery-jp-asahi",
     "styleId": "style-daisan-no-beer",
     "abv": { "value": 6, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["発泡酒(国内製造)(麦芽、ホップ、大麦、米、コーン、スターチ)", "スピリッツ(大麦)"], "basis": "photo", "asOf": null, "market": "JP", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "濃いめの味をねらった「新ジャンル」。2023年3月に中味を作り直し、ミュンヘン麦芽を使って余分な甘みをおさえた。度数はそのときの値で、今も売られているかは確かめていない。",
     "availability": "unknown",
@@ -6736,10 +6753,17 @@
         "url": "https://prtimes.jp/main/html/rd/p/000001000.000016166.html",
         "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「アサヒ ザ・リッチ」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4901004050014",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-jp-asahi-jukusen",

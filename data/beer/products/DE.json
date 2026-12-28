@@ -7,6 +7,7 @@
     "breweryId": "brewery-de-schlenkerla",
     "styleId": "style-smoked-beer",
     "abv": { "value": 5.1, "market": "DE", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "とても濃い色で、いぶした香りがする下面発酵のメルツェン。麦芽を乾かすときに、ブナの薪を燃やした煙を当てるので、燻製のような香りが付く。丘の下の岩をくり抜いた、600年以上前の貯蔵庫で寝かせる。煙を当てずに麦芽を乾かす技術は1635年にイギリスで特許になり、それが広まるにつれて、こうしたビールは珍しくなった。",
     "availability": "year_round",
@@ -31,10 +32,17 @@
         "url": "https://www.schlenkerla.de/rauchbier/geschichte.html",
         "fields": ["descriptionJa"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Aecht Schlenkerla Rauchbier Märzen」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4037458000012",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-de-schlenkerla-urbock",
@@ -67,6 +75,7 @@
     "breweryId": "brewery-de-fuechschen",
     "styleId": "style-pilsner",
     "abv": { "value": 5.2, "market": "DE", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "photo", "asOf": null, "market": "DE", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "アルトビアの町デュッセルドルフの醸造所が造る、下面発酵のピルス。金色で泡立ちがよく、ホップの苦味をはっきり出しながら、カラメルのような甘い香りも少し残す。",
     "availability": "unknown",
@@ -77,10 +86,17 @@
         "url": "https://fuechschen.de/biere",
         "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Füchschen Pils」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4260081050691",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-de-fuechschen-alt",
@@ -174,6 +190,7 @@
     "breweryId": "brewery-de-unertl",
     "styleId": "style-weissbier",
     "abv": { "value": 4.9, "market": "DE", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "小麦麦芽", "大麦麦芽", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "醸造所を代表するヴァイスビア。小麦の麦芽は、決まりの5割を大きく超える7割以上。楕円形のおけで、ふたをせずに発酵させ、瓶の中でもう一度発酵させる。加熱の殺菌はしないので日もちは短くなるが、醸造所は新鮮な味のほうを大切にしている。",
     "availability": "unknown",
@@ -191,10 +208,17 @@
         "url": "https://www.unertl.de/firmengeschichte",
         "fields": ["descriptionJa"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Unertl Weißbier Original」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/42043362",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-de-wernesgruener-pils-legende",
@@ -930,6 +954,7 @@
     "breweryId": "brewery-de-spaten-franziskaner",
     "styleId": null,
     "abv": { "value": 5.2, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "ホップエキス"], "basis": "photo", "asOf": null, "market": "DE", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "アメリカには「ラガー」の名で登録されている。",
     "availability": "unknown",
@@ -940,10 +965,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=904190",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Spaten Premium Lager」(「Münchner Hell」と書かれたラベル)",
+        "url": "https://world.openfoodfacts.org/product/4072700005315",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-de-spaten-optimator",
@@ -1105,6 +1137,7 @@
     "breweryId": "brewery-de-hofbraeu",
     "styleId": "style-weissbier",
     "abv": { "value": 5.1, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "小麦麦芽", "大麦麦芽", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "白くにごった金色の小麦のビール。",
     "availability": "unknown",
@@ -1122,10 +1155,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1041979",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Hofbräu Hefe Weizen」(「Münchner Weisse」と書かれたラベル)",
+        "url": "https://world.openfoodfacts.org/product/4005686004157",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-de-weihenstephaner-hefeweissbier",
@@ -1203,6 +1243,7 @@
     "breweryId": "brewery-de-radeberger",
     "styleId": "style-pilsner",
     "abv": { "value": 4.8, "market": "CA", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "photo", "asOf": null, "market": "DE", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "度数は売られる国で少し違い、カナダでは4.8%、アメリカでは4.84%。",
     "availability": "unknown",
@@ -1220,10 +1261,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=828091",
         "fields": ["nameOriginal", "styleId", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Radeberger Pilsner」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4014388001036",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-de-schoefferhofer-grapefruit",
@@ -1295,6 +1343,7 @@
     "breweryId": "brewery-de-dab",
     "styleId": null,
     "abv": { "value": 5, "market": "CA", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "ホップエキス"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1312,10 +1361,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1055730",
         "fields": ["breweryId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「DAB Original」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4001982097763",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-de-st-pauli-girl",
@@ -1990,6 +2046,7 @@
     "breweryId": "brewery-de-weihenstephan",
     "styleId": "style-doppelbock",
     "abv": { "value": 7.4, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "度数は2011年の登録のもので、今は違うかもしれない。",
     "availability": "unknown",
@@ -2000,10 +2057,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=789539",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Weihenstephaner Korbinian」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4105120004504",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-de-weihenstephaner-pilsner",
@@ -2198,6 +2262,7 @@
     "breweryId": "brewery-de-schneider",
     "styleId": "style-weissbier",
     "abv": { "value": 4.9, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "小麦麦芽", "大麦麦芽", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -2208,10 +2273,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1119279",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Schneider Weisse Helle Weisse」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4003669016807",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-de-schneider-hopfenweisse",
@@ -2460,6 +2532,7 @@
     "breweryId": "brewery-de-bitburger",
     "styleId": null,
     "abv": { "value": 1.9, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["にごりレモネード(水、砂糖、レモン果汁(濃縮還元・3.4%)、炭酸、オレンジ果汁(濃縮還元)、りんご果汁(濃縮還元)、天然オレンジ香料とほかの天然香料、濃縮レモンエキス、ローカストビーンガム)", "ビール(水、大麦麦芽、ホップ、ホップエキス)"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -2470,6 +2543,13 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1080002",
         "fields": ["nameOriginal", "breweryId", "abv"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Bitburger Radler Naturtrüb」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4102430074111",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",

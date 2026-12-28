@@ -60,6 +60,7 @@
     "breweryId": "brewery-th-cosmos",
     "styleId": "style-pilsner",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "米"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "金色のピルスナー。日本でもアメリカでも、度数は5%。",
     "availability": "unknown",
@@ -77,9 +78,16 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1006657",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Chang」(輸出用のラベル)",
+        "url": "https://world.openfoodfacts.org/product/8851994513012",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   }
 ]

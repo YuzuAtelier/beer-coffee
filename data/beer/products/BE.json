@@ -123,6 +123,7 @@
     "breweryId": "brewery-be-senne",
     "styleId": "style-pale-ale",
     "abv": { "value": 5.8, "market": "BE", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "発酵性の糖", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "醸造所の出発点になったペールエール。2002年3月に、ブリュッセルの建物の地下で生まれた。色は金色から琥珀色で、干しあんずやオレンジのマーマレードに似た香りがある。麦芽はほのかにビスケットのようで、苦味がしっかり残る。醸造所は「ベルジャン・ペールエール」に分けている。",
     "availability": "year_round",
@@ -140,10 +141,17 @@
         "url": "https://www.brasseriedelasenne.be/bieres",
         "fields": ["availability"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Zinnebir」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5425029020023",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-be-senne-taras-boulba",
@@ -153,6 +161,7 @@
     "breweryId": "brewery-be-senne",
     "styleId": null,
     "abv": { "value": 4.5, "market": "BE", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "発酵性の糖", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "度数は低めで、苦味の強い金色のビール。発酵のあとにもホップを加え、草や花、レモンのような香りを付ける。後味はとても辛口。醸造所が得意とする軽いビールの代表で、公式サイトでは「セッション・ビール」(続けて飲める軽いビール)に分けている。",
     "availability": "year_round",
@@ -170,10 +179,17 @@
         "url": "https://www.brasseriedelasenne.be/bieres",
         "fields": ["availability"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Taras Boulba」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5425029020016",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-be-senne-jambe-de-bois",
@@ -183,6 +199,7 @@
     "breweryId": "brewery-be-senne",
     "styleId": "style-tripel",
     "abv": { "value": 8, "market": "BE", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "発酵性の糖", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "トリペルに、ホップの個性を強めに加えた金色のビール。洋梨やバナナに似た果実の香りと、花やスパイスの香りの両方がある。8%と強いが、甘さをほとんど残さない造りなので、くどくならない。",
     "availability": "year_round",
@@ -200,10 +217,17 @@
         "url": "https://www.brasseriedelasenne.be/bieres",
         "fields": ["availability"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Jambe-de-Bois」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5425029020030",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-be-senne-stouterik",
@@ -554,6 +578,7 @@
     "breweryId": "brewery-be-moortgat",
     "styleId": "style-belgian-golden-strong-ale",
     "abv": { "value": 9.5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ブドウ糖シロップ", "ホップ", "ホップエキス", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "ふつうのデュベルより度数が1ポイント高い。",
     "availability": "unknown",
@@ -564,10 +589,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=896847",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Duvel Tripel Hop」(「シトラ」の箱の表示)",
+        "url": "https://world.openfoodfacts.org/product/5411681401171",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-be-maredsous-8",
@@ -981,6 +1013,7 @@
     "breweryId": "brewery-be-bosteels",
     "styleId": null,
     "abv": { "value": 8.4, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "とうもろこし", "小麦麦芽", "ホップ", "香辛料"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -991,10 +1024,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=959393",
         "fields": ["nameOriginal", "breweryId", "abv"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Pauwel Kwak」(箱の表示)",
+        "url": "https://world.openfoodfacts.org/product/5410228280675",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-be-tripel-karmeliet",
@@ -1633,6 +1673,7 @@
     "breweryId": "brewery-be-verhaeghe",
     "styleId": null,
     "abv": { "value": 6.2, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "小麦", "砂糖", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1643,10 +1684,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1129904",
         "fields": ["nameOriginal", "breweryId", "abv"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Duchesse de Bourgogne」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5411364151119",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-be-houblon-chouffe",
@@ -1741,6 +1789,7 @@
     "breweryId": "brewery-be-orval",
     "styleId": null,
     "abv": null,
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "砂糖", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "修道院の醸造所で造る。仕込んだ麦汁は、最初の4、5日の発酵で度数6.2%まで進み、そのあと別のタンクで寝かせる。",
     "availability": "unknown",
@@ -1751,10 +1800,17 @@
         "url": "https://www.orval.be/en/page/485-how-orval-beer-is-made",
         "fields": ["nameOriginal", "breweryId", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Orval」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/01443677",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-be-jupiler",
@@ -1849,6 +1905,7 @@
     "breweryId": "brewery-be-halve-maan",
     "styleId": null,
     "abv": { "value": 6, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "砂糖", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "アメリカには「エール」の名で登録されている。",
     "availability": "unknown",
@@ -1859,10 +1916,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1007494",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Brugse Zot」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5425017240013",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-be-straffe-hendrik-tripel",
@@ -2103,6 +2167,7 @@
     "breweryId": "brewery-be-de-brabandere",
     "styleId": null,
     "abv": { "value": 8.5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "サワーチェリー果汁(10%)", "砂糖", "ホップ", "香料"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "アメリカには「エール」の名で登録されている。",
     "availability": "unknown",
@@ -2113,10 +2178,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1130816",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Petrus Aged Red」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/0875213000600",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-be-bavik-super-pils",
@@ -2218,6 +2290,7 @@
     "breweryId": "brewery-be-het-anker",
     "styleId": "style-christmas-beer",
     "abv": { "value": 10.5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "砂糖", "小麦麦芽", "酵母", "ホップ", "香辛料"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -2228,10 +2301,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1005894",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Gouden Carolus Noël」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5425006240154",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-be-lucifer",
