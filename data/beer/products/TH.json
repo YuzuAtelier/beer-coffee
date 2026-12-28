@@ -7,6 +7,7 @@
     "breweryId": "brewery-th-pathumthani",
     "styleId": null,
     "abv": { "value": 5, "market": "CA", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "photo", "asOf": "2014-10", "market": "FR", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "カナダの州の商品一覧には「ラガー」の名で載っている。",
     "availability": "unknown",
@@ -24,10 +25,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=861396",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Singha」(フランス向けのラベル)",
+        "url": "https://world.openfoodfacts.org/product/8850999112107",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-th-singha-light",

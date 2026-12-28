@@ -104,6 +104,7 @@
     "breweryId": "brewery-ph-san-miguel",
     "styleId": "style-dark-lager",
     "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "穀物", "ホップ"], "basis": "photo", "asOf": null, "market": "VN", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "度数は2012年の登録のもので、今は違うかもしれない。",
     "availability": "unknown",
@@ -114,9 +115,16 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=799055",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「San Miguel Cerveza Negra」(ベトナム向けのラベル。インドネシアで製造)",
+        "url": "https://world.openfoodfacts.org/product/8992756534422",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   }
 ]

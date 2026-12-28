@@ -267,6 +267,7 @@
     "breweryId": "brewery-vn-sabeco",
     "styleId": null,
     "abv": null,
+    "ingredients": { "itemsJa": ["麦芽", "ホップ", "米", "酸化防止剤(亜硫酸塩、ビタミンC)"], "basis": "photo", "asOf": null, "market": "JP", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "造り手のサベコが、昔からの代表銘柄としているビール。度数は、見つけた資料どうしで食い違うため「不明」としている。",
     "availability": "unknown",
@@ -284,10 +285,17 @@
         "url": "https://vir.com.vn/sabeco-launches-333-pilsner-an-extra-smooth-version-of-a-vietnamese-classic-113386.html",
         "fields": ["breweryId", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「333 Export」(日本向けのラベル)",
+        "url": "https://world.openfoodfacts.org/product/8935012423337",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "needs_check",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-vn-33-export",
