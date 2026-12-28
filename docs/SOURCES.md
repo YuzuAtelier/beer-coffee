@@ -279,7 +279,7 @@ GitHub Pagesに置くと、使うのが自分だけでも、誰でも見られ�
 
 - 条件:写真はCC BY-SA 3.0。投稿者が自分で撮ったものだけを受け付けている。写っているラベルや絵の権利は、それぞれの会社に残る(https://world.openfoodfacts.org/terms-of-use)
 - 表示:投稿した人の名前、条件の名前、Open Food Facts の商品のページへのリンク、直した所を、写真ごとに出す
-- 取り寄せ方:サイトは `robots.txt` で自動の閲覧を断っている。そのため、運営団体が正式に配っている一式(写真は https://registry.opendata.aws/openfoodfacts-images/ 、一覧は https://huggingface.co/datasets/openfoodfacts/product-database )だけを使う
+- 取り寄せ方:サイトは `robots.txt` で自動の閲覧を断っている。そのため、運営団体が正式に配っている一式(写真は https://registry.opendata.aws/openfoodfacts-images/ 、一覧は https://huggingface.co/datasets/openfoodfacts/product-database )だけを使う。商品を探すときは、同じ団体が配っている全商品の一覧(https://static.openfoodfacts.org/data/en.openfoodfacts.org.products.csv.gz 。団体の案内は https://openfoodfacts.github.io/openfoodfacts-server/api/ )の、商品番号、名前、会社名、分類も手がかりに見る(2026-12-28から)。手がかりに使うだけで、一覧の中身は図鑑に載せない
 - 使うのは写真だけ。商品のデータ(名前、成分など)は取り込まないので、図鑑のデータの条件は変わらない。写真のラベルを読んで原材料を確かめる使い方は、下の「写真のラベルから原材料を読む」に書く
 - 選び方:瓶や缶の全体が写り、ラベルで銘柄を確かめられるものだけ。ラベルだけの大写し、背景が真っ白で会社の宣伝写真に見えるもの、アルコール0%などの別商品は使わない
 
