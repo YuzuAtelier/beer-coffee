@@ -1213,6 +1213,7 @@
     "breweryId": "brewery-de-weihenstephan",
     "styleId": "style-weizenbock",
     "abv": { "value": 7.7, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "小麦麦芽", "大麦麦芽", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "度数7.7%の、強い小麦のビール。",
     "availability": "unknown",
@@ -1230,10 +1231,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=907698",
         "fields": ["nameOriginal", "abv", "styleId", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Weihenstephaner Vitus」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4105120994102",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-de-radeberger-pilsner",

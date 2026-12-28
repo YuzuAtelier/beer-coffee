@@ -199,6 +199,7 @@
     "breweryId": "brewery-vn-habeco",
     "styleId": null,
     "abv": null,
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "米", "ホップ"], "basis": "photo", "asOf": null, "market": "FR", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -216,10 +217,17 @@
         "url": "https://dtinews.dantri.com.vn/print/20160830111205120.htm",
         "fields": ["breweryId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Hanoi Beer」(フランス向けのラベル)",
+        "url": "https://world.openfoodfacts.org/product/8936000441012",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "needs_check",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-vn-huda",

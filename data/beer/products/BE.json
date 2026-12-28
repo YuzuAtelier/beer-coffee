@@ -1238,6 +1238,7 @@
     "breweryId": "brewery-be-liefmans",
     "styleId": "style-fruit-beer",
     "abv": { "value": 4.2, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "小麦麦芽", "果物15%(さくらんぼ、ラズベリー、ブルーベリー、エルダーベリー、いちご)", "果糖", "黒にんじん濃縮物", "香料", "ホップ", "甘味料(アセスルファムK)"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "度数は2011年の登録のもので、今は違うかもしれない。",
     "availability": "unknown",
@@ -1248,10 +1249,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=769658",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Liefmans Fruitesse」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5411686700118",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-be-la-chouffe",
@@ -1392,6 +1400,7 @@
     "breweryId": "brewery-be-st-bernardus",
     "styleId": "style-witbier",
     "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "小麦", "砂糖", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1402,10 +1411,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1129929",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「St. Bernardus Wit」(度数5.5%のラベル)",
+        "url": "https://world.openfoodfacts.org/product/54079052",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-be-saison-dupont",
@@ -1484,6 +1500,7 @@
     "breweryId": "brewery-be-van-steenberge",
     "styleId": "style-quadrupel",
     "abv": { "value": 10.5, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "砂糖", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "日本で売られるものは度数10.5%。アメリカの2012年の登録では11%だった。",
     "availability": "unknown",
@@ -1501,10 +1518,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=802082",
         "fields": ["nameOriginal", "breweryId", "styleId", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Gulden Draak 9000 Quadruple」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5411663002846",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-be-piraat",
@@ -1737,6 +1761,7 @@
     "breweryId": "brewery-be-rochefort",
     "styleId": null,
     "abv": null,
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "砂糖", "麦芽にしない穀物", "酵母", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "アメリカには「エール」の名で登録されている。",
     "availability": "unknown",
@@ -1747,10 +1772,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=617511",
         "fields": ["nameOriginal", "breweryId", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Trappistes Rochefort 10」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5412858000104",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-be-rochefort-6",
@@ -2385,6 +2417,7 @@
     "breweryId": "brewery-be-dubuisson",
     "styleId": null,
     "abv": { "value": 12, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "砂糖", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "アメリカには「エール」の名で登録されている。",
     "availability": "unknown",
@@ -2395,10 +2428,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=840148",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Bush Ambrée」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5411551300818",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-be-barbar",
@@ -2408,6 +2448,7 @@
     "breweryId": "brewery-be-lefebvre",
     "styleId": null,
     "abv": { "value": 8, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "小麦", "ブドウ糖シロップ", "蜂蜜(2%)", "ホップ", "ビターオレンジの皮", "コリアンダー", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "はちみつと香辛料を使うエール。度数は2007年の登録のもので、今は違うかもしれない。",
     "availability": "unknown",
@@ -2418,10 +2459,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=657859",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Barbãr」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5411676175131",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-be-fruli",
@@ -2531,6 +2579,7 @@
     "breweryId": "brewery-be-du-bocq",
     "styleId": "style-witbier",
     "abv": { "value": 4.5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "小麦", "大麦麦芽", "砂糖", "香辛料", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": "SI", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -2541,10 +2590,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=833389",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Blanche de Namur」(スロベニア語のラベル)",
+        "url": "https://world.openfoodfacts.org/product/5411633330054",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-be-timmermans-kriek",

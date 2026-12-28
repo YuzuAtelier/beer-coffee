@@ -689,6 +689,7 @@
     "breweryId": "brewery-us-boston-beer",
     "styleId": null,
     "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "酵母", "ホップ", "大麦麦芽"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "アメリカには「ラガー」の名で登録されている。",
     "availability": "unknown",
@@ -699,10 +700,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1126490",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Samuel Adams Boston Lager」(輸出向けのラベル)",
+        "url": "https://world.openfoodfacts.org/product/0087692000051",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-us-sierra-nevada-pale-ale",
@@ -1604,6 +1612,7 @@
     "breweryId": "brewery-us-molson-coors",
     "styleId": null,
     "abv": { "value": 4.65, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "穀物", "ホップ"], "basis": "photo", "asOf": null, "market": "US", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -1614,10 +1623,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=856681",
         "fields": ["nameOriginal", "breweryId", "abv"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Hamm's」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/0034100807412",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-us-killians-irish-red",

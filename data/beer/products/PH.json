@@ -67,6 +67,7 @@
     "breweryId": "brewery-ph-san-miguel",
     "styleId": null,
     "abv": { "value": 8, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "麦芽", "穀物・砂糖・でんぷんのどれか", "ホップ"], "basis": "photo", "asOf": null, "market": "PH", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "度数8%の強いラガー。日本では、税金の区分で発泡酒として売られている。",
     "availability": "unknown",
@@ -91,10 +92,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1033375",
         "fields": ["nameOriginal", "abv", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Red Horse Beer」(度数6.9%のラベル)",
+        "url": "https://world.openfoodfacts.org/product/4801032211046",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-ph-cerveza-negra",

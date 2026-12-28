@@ -733,6 +733,7 @@
     "breweryId": "brewery-gb-st-peters",
     "styleId": "style-porter",
     "abv": { "value": 4.6, "market": "GB", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "小麦麦芽", "ホップ", "酵母", "天然プラム香料"], "basis": "photo", "asOf": null, "market": "GB", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "すももを使ったポーター。すももの果物らしさの奥に、プラムの一種ダムソンやカシスのような風味がある。",
     "availability": "unknown",
@@ -750,10 +751,17 @@
         "url": "https://www.stpetersbrewery.co.uk/keg-beer",
         "fields": ["descriptionJa"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「St Peter's Plum Porter」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/0688444500654",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-gb-st-peters-cream-stout",
@@ -1609,6 +1617,7 @@
     "breweryId": "brewery-gb-morland",
     "styleId": null,
     "abv": { "value": 5.2, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "アメリカには「エール」の名で登録されている。",
     "availability": "unknown",
@@ -1619,10 +1628,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=850397",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Old Speckled Hen」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4014579016108",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-gb-newcastle-brown-ale",
