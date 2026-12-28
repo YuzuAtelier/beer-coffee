@@ -945,6 +945,7 @@
     "breweryId": "brewery-jp-minoh",
     "styleId": "style-strong-ale",
     "abv": { "value": 9, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "ホップ(アメリカ産)"], "basis": "partial", "asOf": null, "market": "JP", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "麦芽もホップも、ふつうの2.5倍使って仕込む、濃くて強いエール。アメリカ産ホップの香りと苦味に、麦芽の厚い味が重なる。名前にはIPAと付くが、醸造所はストロングエールと説明している。冷やしすぎず、温度による変化を楽しみながら、食後にゆっくり飲むのがすすめ。2017年に、審査会「International Brewing Awards」で金賞を受けた。",
     "availability": "year_round",
@@ -953,7 +954,7 @@
         "sourceId": "official-site",
         "name": "箕面ビールの公式サイト「W-IPA」",
         "url": "https://www.minoh-beer.jp/products/w-ipa/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       },
       {
@@ -965,7 +966,7 @@
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-jp-sapporo-lager",
@@ -1302,6 +1303,7 @@
     "breweryId": "brewery-jp-north-island",
     "styleId": null,
     "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["ホップ", "コリアンダーの種"], "basis": "partial", "asOf": null, "market": "JP", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "香辛料のコリアンダーの種を加えた黒ビール。種をすりつぶすと、オレンジに似た香りが出る。それが、焙煎した麦芽の香ばしさと重なる。ベルギーの白ビールから思いつき、スタウトにコリアンダーを入れたのが始まり。パクチーと同じ植物だが、葉は使っていない。",
     "availability": "year_round",
@@ -1310,7 +1312,7 @@
         "sourceId": "official-site",
         "name": "ノースアイランドビールの公式サイト「コリアンダーブラック」",
         "url": "https://northislandbeer.jp/lineup/corianderblack",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       },
       {
@@ -1322,7 +1324,7 @@
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-jp-aqula-namahage-ipa",
@@ -1626,6 +1628,7 @@
     "breweryId": "brewery-jp-minami-shinshu",
     "styleId": "style-dunkelweizen",
     "abv": { "value": 6, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["小麦麦芽", "ロースト麦芽"], "basis": "partial", "asOf": null, "market": "JP", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "小麦の麦芽を使った、黒い色のビール。焙煎した麦の香ばしさと、バナナのような濃い香りがある。10℃くらいまで温度を上げると、香りがよく出るという。造り手は、バニラやシナモンを加えて味を変える楽しみ方も紹介している。",
     "availability": "year_round",
@@ -1634,12 +1637,12 @@
         "sourceId": "official-site",
         "name": "南信州ビールの公式サイト「Ogna 商品ラインナップ」",
         "url": "https://ms-beer.co.jp/ogna",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-jp-ogna-apple-hop",
@@ -1649,6 +1652,7 @@
     "breweryId": "brewery-jp-minami-shinshu",
     "styleId": "style-fruit-beer",
     "abv": { "value": 6.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["りんご果汁(伊那谷産)", "ホップ"], "basis": "partial", "asOf": null, "market": "JP", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "信州の伊那谷で採れたりんごをたっぷり使ったフルーツビール。りんごの甘みと酸味に、ホップの香りを合わせた。果汁にするりんごは仕込みごとに替わるので、品種による味の違いも楽しめる。日本の酒の区分では「発泡酒」になる。",
     "availability": "unknown",
@@ -1657,12 +1661,12 @@
         "sourceId": "official-site",
         "name": "南信州ビールの公式サイト「Ogna 商品ラインナップ」",
         "url": "https://ms-beer.co.jp/ogna",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-jp-rydeen-weizen",
@@ -2269,6 +2273,7 @@
     "breweryId": "brewery-jp-brewmaster",
     "styleId": "style-fruit-beer",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["かぼす(大分産)", "蜂蜜"], "basis": "partial", "asOf": null, "market": "JP", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "大分の名産のかぼすと、はちみつを使ったフルーツビール。さわやかな甘みがあり、のどが渇いたときに向く。2002年に開業したこの醸造所は、はじめから九州の果物のビールに力を入れてきた。かぼすのビールは、今も続く定番の1つ。",
     "availability": "year_round",
@@ -2277,7 +2282,7 @@
         "sourceId": "official-site",
         "name": "ブルーマスターの公式サイト「製品ラインナップ」",
         "url": "https://www.brewmaster2002.com/products/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       },
       {
@@ -2289,7 +2294,7 @@
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-jp-fukushimaji-pilsner",
@@ -3038,6 +3043,7 @@
     "breweryId": "brewery-jp-yamaguchi-jibeer",
     "styleId": "style-fruit-beer",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["長門ゆずきち(山口県産)", "蜂蜜(山口県産)"], "basis": "partial", "asOf": null, "market": "JP", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "山口県の柑橘「長門ゆずきち」と、県内でとれた蜂蜜を使う、季節限定のフルーツビール。酸味と甘みがつり合い、飲み口はすっきりしている。",
     "availability": "seasonal",
@@ -3046,12 +3052,12 @@
         "sourceId": "official-site",
         "name": "山口地ビールの公式サイト「クラフトビール」",
         "url": "https://www.yamaguchi-jibeer.com/craftbeer/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-jp-yamaguchi-peach-weizen",
@@ -3274,6 +3280,7 @@
     "breweryId": "brewery-jp-hopkotan",
     "styleId": "style-fruit-beer",
     "abv": { "value": 7, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["ホップ(上富良野産)", "ハスカップ(富良野産)"], "basis": "partial", "asOf": null, "market": "JP", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "富良野でとれるハスカップを使った、赤いフルーツビール。ハスカップの酸味に、セゾンの複雑な風味を合わせている。度数は7%と、このシリーズの4種類でいちばん高い。「ハシカプ」は、ハスカップのアイヌ語の読み方。",
     "availability": "year_round",
@@ -3282,12 +3289,12 @@
         "sourceId": "official-site",
         "name": "忽布古丹醸造の公式サイト「HOP KOTAN ORIGINALS」",
         "url": "https://hopkotan.com/originals/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-jp-hopkotan-kunne",
@@ -3721,6 +3728,7 @@
     "breweryId": "brewery-jp-yokohama",
     "styleId": "style-fruit-beer",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "青みかんの果汁"], "basis": "partial", "asOf": null, "market": "JP", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "みかんを育てる途中で間引いた、青くて小さい実の果汁を使うビール。すっぱさのある果汁に、麦芽のこくを合わせている。2025年の「ジャパン・グレートビア・アワーズ」で銀賞を取った。",
     "availability": "unknown",
@@ -3729,12 +3737,12 @@
         "sourceId": "official-site",
         "name": "横浜ビールの公式サイト「商品紹介」",
         "url": "https://yokohamabeer.com/products/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-jp-yokohama-session-ipa",
@@ -4478,6 +4486,7 @@
     "breweryId": "brewery-jp-west-coast-brewing",
     "styleId": "style-session-ipa",
     "abv": { "value": 4.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["オート麦フレーク", "ホップ(エルドラド、アイダホ7)", "CBD(麻の成分)"], "basis": "partial", "asOf": null, "market": "JP", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "「CBD」という成分を加えた、にごりのあるセッションIPA。510mlの缶に、CBDが15mg入っている。夏みかんやパイナップルのような香りがある。",
     "availability": "unknown",
@@ -4486,12 +4495,12 @@
         "sourceId": "official-site",
         "name": "West Coast Brewingの公式サイト「Slow Motion」",
         "url": "https://www.westcoastbrewing.jp/beer/slow-motion/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-jp-wcb-tdhssr-2027",
@@ -4524,6 +4533,7 @@
     "breweryId": "brewery-jp-west-coast-brewing",
     "styleId": "style-barrel-aged-beer",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["ぶどうの果皮(デラウェア、山形県産)", "生はちみつ(瓶の中の発酵用、浜松産)"], "basis": "partial", "asOf": null, "market": "JP", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "山形県のワイナリーから届いたぶどうの皮を使う、酸味のあるエール。ワインの樽で27か月、瓶に詰めてからさらに11か月寝かせた。瓶の中で発酵させるために、浜松のはちみつを使っている。",
     "availability": "unknown",
@@ -4532,7 +4542,7 @@
         "sourceId": "official-site",
         "name": "West Coast Brewingの公式サイト「Rouge Funk (Merlot) 2026」",
         "url": "https://www.westcoastbrewing.jp/beer/rouge-funk-2026/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       },
       {
@@ -4544,7 +4554,7 @@
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-jp-alpenblick-pilsner",
@@ -5074,6 +5084,7 @@
     "breweryId": "brewery-jp-yokohama",
     "styleId": "style-fruit-beer",
     "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["梨(横浜の「浜なし」)", "小麦(「はるきらり」)"], "basis": "partial", "asOf": null, "market": "JP", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "横浜の梨「浜なし」と、北海道下川町の小麦「はるきらり」を使う。10月からの限定品。味わいはさわやかで、魚介の料理や甘いものに合うという。",
     "availability": "seasonal",
@@ -5082,12 +5093,12 @@
         "sourceId": "official-site",
         "name": "横浜ビールの公式サイト「商品紹介」",
         "url": "https://yokohamabeer.com/products/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-jp-yokohama-yuzu-weizen",
@@ -5097,6 +5108,7 @@
     "breweryId": "brewery-jp-yokohama",
     "styleId": "style-fruit-beer",
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水(道志村の湧き水)", "小麦(一部は横浜産)", "柚子の皮"], "basis": "partial", "asOf": null, "market": "JP", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "山梨県の道志村の湧き水と柚子を使う、1月からの限定品。柚子は皮だけを手作業で用意する。横浜の農園の小麦も一部に使う。",
     "availability": "seasonal",
@@ -5105,12 +5117,12 @@
         "sourceId": "official-site",
         "name": "横浜ビールの公式サイト「商品紹介」",
         "url": "https://yokohamabeer.com/products/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-jp-yokohama-peach-ale",
@@ -5143,6 +5155,7 @@
     "breweryId": "brewery-jp-yokohama",
     "styleId": "style-fruit-beer",
     "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水(道志村の湧き水)", "いちご"], "basis": "partial", "asOf": null, "market": "JP", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "横浜の新羽の完熟いちごと、道志村の湧き水で仕込む、2月からの限定品。ヴァイツェンをもとに、いちごの甘ずっぱい香りを重ねた。",
     "availability": "seasonal",
@@ -5151,12 +5164,12 @@
         "sourceId": "official-site",
         "name": "横浜ビールの公式サイト「商品紹介」",
         "url": "https://yokohamabeer.com/products/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-jp-yokohama-strawberry-wheat",
@@ -5235,6 +5248,7 @@
     "breweryId": "brewery-jp-west-coast-brewing",
     "styleId": "style-barrel-aged-beer",
     "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["ぶどうの果皮(デラウェア、山形県産)", "生はちみつ(瓶の中の発酵用、浜松産)"], "basis": "partial", "asOf": null, "market": "JP", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "山形県南陽市のワイナリーから出た、ぶどう(デラウェア)の搾りかすを、ワインの樽に漬け込んで造る。樽で27か月、瓶で11か月寝かせた。マスカットのような香りに、おだやかな酸味がある。",
     "availability": "unknown",
@@ -5243,12 +5257,12 @@
         "sourceId": "official-site",
         "name": "West Coast Brewingの公式サイト「Basically Blanc (Delaware) 2026」",
         "url": "https://www.westcoastbrewing.jp/beer/basically-blanc-2026/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-jp-wcb-lupulin-trip",
@@ -5396,6 +5410,7 @@
     "breweryId": "brewery-jp-west-coast-brewing",
     "styleId": "style-imperial-stout",
     "abv": { "value": 13.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["パンプキンピューレ", "スパイス"], "basis": "partial", "asOf": null, "market": "JP", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "アメリカの「3 Sons Brewing Co.」と造った、樽で41か月寝かせた黒いビール。かぼちゃとスパイスを加え、シナモンや生姜のような温かみがある。",
     "availability": "unknown",
@@ -5404,12 +5419,12 @@
         "sourceId": "official-site",
         "name": "West Coast Brewingの公式サイト「Spiced Solstice」",
         "url": "https://www.westcoastbrewing.jp/beer/spiced-solstice/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-jp-wcb-winter-eclipse",

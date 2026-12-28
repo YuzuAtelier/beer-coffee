@@ -229,6 +229,7 @@
     "breweryId": "brewery-vn-carlsberg-vietnam",
     "styleId": null,
     "abv": null,
+    "ingredients": { "itemsJa": ["水", "大麦", "穀物", "ホップ"], "basis": "label", "asOf": null, "market": "VN", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -246,10 +247,17 @@
         "url": "https://theinvestor.vn/carlsberg-remains-4th-biggest-beer-seller-in-vietnam-with-8-market-share-d8613.html",
         "fields": ["breweryId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "カールスバーグ・ベトナムの公式サイト「Huda」",
+        "url": "https://www.carlsbergvietnam.vn/vi/products/huda/huda-lon-330ml/",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "needs_check",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-vn-333",

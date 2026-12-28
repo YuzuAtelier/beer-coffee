@@ -31,6 +31,7 @@
     "breweryId": "brewery-pl-kazimierz",
     "styleId": "style-black-ipa",
     "abv": { "value": 6, "market": "PL", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽(ペールエール、ミュンヘン、カラメル・ミュンヘン、カラレッド)", "小麦麦芽", "小麦のチョコレート麦芽", "ホップ", "酵母"], "basis": "label", "asOf": null, "market": "PL", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "茶色がかった黒いIPA。軽い焦げの香りとチョコレートの風味を、アメリカのホップの強い苦味がおおう。",
     "availability": "year_round",
@@ -39,12 +40,12 @@
         "sourceId": "official-site",
         "name": "カジミェシュ醸造所の公式サイト「Ale dźwiedź」",
         "url": "https://browarkazimierz.pl/katalog-piw/piwa-w-stalej-ofercie/7-ale-dzwiedz",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-pl-kazimierz-pilsiwko",
@@ -102,6 +103,7 @@
     "breweryId": "brewery-pl-kazimierz",
     "styleId": "style-wheat-beer",
     "abv": { "value": 5, "market": "PL", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "小麦麦芽", "ホップ", "酵母"], "basis": "label", "asOf": null, "market": "PL", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "「ヨーロッパの穀物倉」という名の小麦のビール。16世紀のポーランドが、小麦の産地としてそう呼ばれていたことにちなむ。",
     "availability": "year_round",
@@ -110,12 +112,12 @@
         "sourceId": "official-site",
         "name": "カジミェシュ醸造所の公式サイト「Spichlerz Europy」",
         "url": "https://browarkazimierz.pl/katalog-piw/piwa-w-stalej-ofercie/17-spichlerz-europy",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-pl-kazimierz-stout-this-oat",
@@ -149,6 +151,7 @@
     "breweryId": "brewery-pl-kazimierz",
     "styleId": "style-fruit-beer",
     "abv": { "value": 3.8, "market": "PL", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "小麦麦芽", "パッションフルーツ", "オート麦フレーク", "ホップ", "乳酸", "酵母"], "basis": "label", "asOf": null, "market": "PL", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "パッションフルーツと乳酸ですっぱくした、淡い色のビール。名前は「すっぱい」と醸造所の名を合わせたもの。",
     "availability": "year_round",
@@ -157,12 +160,12 @@
         "sourceId": "official-site",
         "name": "カジミェシュ醸造所の公式サイト「Kwasimierz」",
         "url": "https://browarkazimierz.pl/katalog-piw/piwa-w-stalej-ofercie/10-kwasimierz",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-pl-kazimierz-mangol",
@@ -196,6 +199,7 @@
     "breweryId": "brewery-pl-kazimierz",
     "styleId": null,
     "abv": { "value": 9.5, "market": "PL", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "オート麦フレーク", "ホップ", "酵母"], "basis": "label", "asOf": null, "market": "PL", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "「空飛ぶ鹿」という、1627年のオリヴァの海戦でスウェーデンに勝ったポーランドの軍艦の名を付けた、度数9.5%の強いビール。",
     "availability": "year_round",
@@ -204,12 +208,12 @@
         "sourceId": "official-site",
         "name": "カジミェシュ醸造所の公式サイト「Latający Jeleń」",
         "url": "https://browarkazimierz.pl/katalog-piw/piwa-w-stalej-ofercie/11-latajacy-jelen",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-pl-kazimierz-ela",

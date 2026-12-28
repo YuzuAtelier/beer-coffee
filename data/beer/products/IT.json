@@ -77,6 +77,7 @@
     "breweryId": "brewery-it-mastino",
     "styleId": "style-baltic-porter",
     "abv": { "value": 9, "market": "IT", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["ホップ(マグナム、ミッテルフリュー)", "森のはちみつ(甘露蜜、地元産)"], "basis": "partial", "asOf": null, "market": "IT", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "ヴェローナを愛して暮らしたゴート族の王、テオドリックにささげた黒いビール。地元の森の蜂蜜(甘露蜜)を加え、トフィーやカカオ、コーヒーのような香りがする。",
     "availability": "unknown",
@@ -85,12 +86,12 @@
         "sourceId": "official-site",
         "name": "ビッラ・マスティーノの公式サイト「Baltic Porter Teodorico」",
         "url": "https://www.birramastino.it/birre/baltic-porter-teodorico/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-it-mastino-bern",

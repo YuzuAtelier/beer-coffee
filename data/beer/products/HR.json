@@ -100,6 +100,7 @@
     "breweryId": "brewery-hr-medvedgrad",
     "styleId": "style-india-pale-ale",
     "abv": { "value": 6.5, "market": "HR", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["大麦麦芽", "ホップ", "酵母", "水"], "basis": "label", "asOf": null, "market": "HR", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "名前は「いたずら者」のこと。しっかりした麦芽の味と苦味に、果物のような香りを重ねたIPA。",
     "availability": "year_round",
@@ -108,12 +109,12 @@
         "sourceId": "official-site",
         "name": "メドヴェドグラード醸造所の公式サイト「Our beers」",
         "url": "https://pivovara-medvedgrad.hr/en/beer/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-hr-medvedgrad-crna-kraljica",
@@ -185,6 +186,7 @@
     "breweryId": "brewery-hr-medvedgrad",
     "styleId": "style-stout",
     "abv": { "value": 5.5, "market": "HR", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["大麦", "大麦麦芽", "ホップ", "酵母", "水"], "basis": "label", "asOf": null, "market": "HR", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "2月に出す、昔ながらのスタウト。コーヒーの風味が主で、かすかにチョコレートの味もする。後味は乾いている。",
     "availability": "seasonal",
@@ -193,12 +195,12 @@
         "sourceId": "official-site",
         "name": "メドヴェドグラード醸造所の公式サイト「Our beers」",
         "url": "https://pivovara-medvedgrad.hr/en/beer/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-hr-medvedgrad-novi-val",
@@ -208,6 +210,7 @@
     "breweryId": "brewery-hr-medvedgrad",
     "styleId": "style-india-pale-ale",
     "abv": { "value": 5.7, "market": "HR", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["大麦麦芽", "ホップ", "酵母", "水"], "basis": "label", "asOf": null, "market": "HR", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "「ニューウェーブ」という名のIPA。1980年代にザグレブで栄えた音楽の流れをたたえて造る。4月から出回る。",
     "availability": "seasonal",
@@ -216,12 +219,12 @@
         "sourceId": "official-site",
         "name": "メドヴェドグラード醸造所の公式サイト「Our beers」",
         "url": "https://pivovara-medvedgrad.hr/en/beer/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-hr-medvedgrad-ljeto-u-zagrebu",
@@ -231,6 +234,7 @@
     "breweryId": "brewery-hr-medvedgrad",
     "styleId": "style-witbier",
     "abv": { "value": 4.8, "market": "HR", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["小麦麦芽", "大麦麦芽", "オート麦", "ホップ", "酵母", "水", "ビターオレンジの皮", "コリアンダー"], "basis": "label", "asOf": null, "market": "HR", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "「ザグレブの夏」という名の、ベルギー風の白ビール。苦いオレンジの皮とコリアンダーで風味を付け、6月の末に出す。",
     "availability": "seasonal",
@@ -239,12 +243,12 @@
         "sourceId": "official-site",
         "name": "メドヴェドグラード醸造所の公式サイト「Our beers」",
         "url": "https://pivovara-medvedgrad.hr/en/beer/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-hr-medvedgrad-vragec",
@@ -347,6 +351,7 @@
     "breweryId": "brewery-hr-medvedgrad",
     "styleId": "style-barley-wine",
     "abv": { "value": 10.3, "market": "HR", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["大麦麦芽", "ホップ", "酵母", "水"], "basis": "label", "asOf": null, "market": "HR", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "半年より長く寝かせる、とても強いバーレイワイン。複雑な麦芽の味と、果物のような香りがある。自家醸造家と一緒に造った。",
     "availability": "unknown",
@@ -355,12 +360,12 @@
         "sourceId": "official-site",
         "name": "メドヴェドグラード醸造所の公式サイト「Our beers」",
         "url": "https://pivovara-medvedgrad.hr/en/beer/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-hr-zmajska-pale-ale",

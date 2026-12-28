@@ -581,6 +581,7 @@
     "breweryId": "brewery-ca-33-acres",
     "styleId": "style-witbier",
     "abv": { "value": 5, "market": "CA", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["小麦", "オレンジの皮", "コリアンダー", "アニスの種"], "basis": "partial", "asOf": null, "market": "CA", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -591,10 +592,17 @@
         "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "33エーカーズ・ブルーイングの公式サイト「Our Beers」",
+        "url": "https://33acresbrewing.com/our-beers/",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-ca-steamworks-flagship-ipa",

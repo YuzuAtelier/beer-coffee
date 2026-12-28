@@ -7,6 +7,7 @@
     "breweryId": "brewery-np-gorkha",
     "styleId": null,
     "abv": null,
+    "ingredients": { "itemsJa": ["大麦麦芽", "ホップ", "水"], "basis": "partial", "asOf": null, "market": "NP", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -17,9 +18,16 @@
         "url": "https://www.wikidata.org/wiki/Q256557",
         "fields": ["nameOriginal", "breweryId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ゴルカ・ブルワリーの公式サイト「Gorkha」",
+        "url": "https://www.gorkhabrewery.com/en/products/gorkha/gorkha/",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "needs_check",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   }
 ]

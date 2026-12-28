@@ -237,6 +237,7 @@
     "breweryId": "brewery-mx-baja",
     "styleId": "style-brown-ale",
     "abv": { "value": 4.8, "market": "MX", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["シナモン", "スターアニス"], "basis": "partial", "asOf": null, "market": "MX", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "秋のブラウンエール。カラメルの風味に、シナモンと八角の香りを少しだけ付けている。",
     "availability": "seasonal",
@@ -245,12 +246,12 @@
         "sourceId": "official-site",
         "name": "バハ・ブルーイングの公式サイト「Our beers」",
         "url": "https://www.bajabrewingcompany.com/beers",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-mx-baja-burro-winter",
@@ -260,6 +261,7 @@
     "breweryId": "brewery-mx-baja",
     "styleId": "style-imperial-stout",
     "abv": { "value": 9, "market": "MX", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["コーヒー", "ロースト麦芽"], "basis": "partial", "asOf": null, "market": "MX", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "浜辺の冬から思いついた、コーヒー入りの濃いスタウト。チョコレートの風味もある。",
     "availability": "seasonal",
@@ -268,12 +270,12 @@
         "sourceId": "official-site",
         "name": "バハ・ブルーイングの公式サイト「Our beers」",
         "url": "https://www.bajabrewingcompany.com/beers",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-mx-corona-extra",

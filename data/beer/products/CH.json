@@ -30,6 +30,7 @@
     "breweryId": "brewery-ch-turbinenbraeu",
     "styleId": "style-witbier",
     "abv": { "value": 5, "market": "CH", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["オレンジの皮", "コリアンダーの種", "酵母(ベルギーの上面発酵用)"], "basis": "partial", "asOf": null, "market": "CH", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "ベルギーの酵母で造る白ビール。オレンジの皮とコリアンダーの種で、はっきりした風味を付けている。",
     "availability": "year_round",
@@ -38,12 +39,12 @@
         "sourceId": "official-site",
         "name": "トゥルビネンブロイの公式サイト「Standardsortiment」",
         "url": "https://www.turbinenbraeu.ch/bier",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-ch-turbinenbraeu-rekord",
@@ -99,6 +100,7 @@
     "breweryId": "brewery-ch-turbinenbraeu",
     "styleId": null,
     "abv": { "value": 4.4, "market": "CH", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["米", "しょうが"], "basis": "partial", "asOf": null, "market": "CH", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "毎年夏に出すエール。米を使って造り、生のしょうがで風味を付ける。暑い日に合う。",
     "availability": "seasonal",
@@ -107,12 +109,12 @@
         "sourceId": "official-site",
         "name": "トゥルビネンブロイの公式サイト「Saisonbiere」",
         "url": "https://www.turbinenbraeu.ch/saisonbiere",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-ch-turbinenbraeu-rodler",
@@ -122,6 +124,7 @@
     "breweryId": "brewery-ch-turbinenbraeu",
     "styleId": null,
     "abv": { "value": 5.8, "market": "CH", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["オート麦", "イギリスのホップ"], "basis": "partial", "asOf": null, "market": "CH", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "名前は「そり乗り」のこと。オーツ麦とイギリスのホップを使った、毎年冬に出す濃い色のエール。",
     "availability": "seasonal",
@@ -130,12 +133,12 @@
         "sourceId": "official-site",
         "name": "トゥルビネンブロイの公式サイト「Saisonbiere」",
         "url": "https://www.turbinenbraeu.ch/saisonbiere",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-ch-burgdorfer-helle",
@@ -413,6 +416,7 @@
     "breweryId": "brewery-ch-docteur-gabs",
     "styleId": "style-gluten-free-beer",
     "abv": { "value": 4.8, "market": "CH", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "酵母"], "basis": "label", "asOf": null, "market": "CH", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "フランス語で「金の粒」という名の、グルテンを含まないペールエール。",
     "availability": "unknown",
@@ -423,10 +427,17 @@
         "url": "https://www.docteurgabs.ch/fr/shop/classiques-c69/",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ドクトゥール・ガブスの公式サイト「Pépite」",
+        "url": "https://www.docteurgabs.ch/fr/shop/classiques-c69/ppite-p223/",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-ch-docteur-gabs-delorean",
@@ -436,6 +447,7 @@
     "breweryId": "brewery-ch-docteur-gabs",
     "styleId": "style-new-england-ipa",
     "abv": { "value": 4, "market": "CH", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "小麦麦芽", "オート麦", "ホップ", "酵母"], "basis": "label", "asOf": null, "market": "CH", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "度数を4%に抑えた、にごったIPA。",
     "availability": "unknown",
@@ -446,10 +458,17 @@
         "url": "https://www.docteurgabs.ch/fr/shop/classiques-c69/",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ドクトゥール・ガブスの公式サイト「Delorean」",
+        "url": "https://www.docteurgabs.ch/fr/shop/classiques-c69/delorean-p220/",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-ch-unser-bier-stout",

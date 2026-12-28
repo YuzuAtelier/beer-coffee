@@ -31,6 +31,7 @@
     "breweryId": "brewery-gb-harveys",
     "styleId": "style-old-ale",
     "abv": { "value": 4.3, "market": "GB", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(マリスオッター、焙煎したもの)", "ホップ"], "basis": "partial", "asOf": null, "market": "GB", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "干しぶどうやデーツのような風味の、濃い色のオールドエール。秋と冬に暖炉のそばで飲むビールとして勧めている。1952年に、この醸造所のビールで初めて全国の賞を取った。度数は樽のもので、10月から3月に出る。瓶のものは3.6%で、一年中売っている。",
     "availability": "seasonal",
@@ -39,12 +40,12 @@
         "sourceId": "official-site",
         "name": "ハーヴィーズの公式サイト「Old Ale」",
         "url": "https://www.harveys.org.uk/beer/old-ale",
-        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "availability"],
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-gb-harveys-dark-mild",
@@ -242,6 +243,7 @@
     "breweryId": "brewery-gb-belhaven",
     "styleId": null,
     "abv": { "value": 3.2, "market": "GB", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ペール、クリスタル、ブラック)", "水", "酵母"], "basis": "partial", "asOf": null, "market": "GB", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "度数を3.2%に抑えた、明るい琥珀色のエール。きめの細かいクリームのような泡が立つ。カラメルやトフィーのような麦芽の甘みがあり、軽く飲める。公式サイトは「セッションエール」(続けて飲める軽いエール)と呼んでいて、図鑑にない型のため、スタイルは空けた。",
     "availability": "unknown",
@@ -250,12 +252,12 @@
         "sourceId": "official-site",
         "name": "ベルヘイヴンの公式サイト「Belhaven Best」",
         "url": "https://www.belhaven.co.uk/our-beers/belhaven-best",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-gb-belhaven-80-shilling",
@@ -1209,6 +1211,7 @@
     "breweryId": "brewery-gb-coniston",
     "styleId": "style-oatmeal-stout",
     "abv": { "value": 4.5, "market": "GB", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["オート麦", "ロースト大麦", "ホップ"], "basis": "partial", "asOf": null, "market": "GB", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "オーツ麦でなめらかさを出したスタウト。黒いチョコレートやコーヒーを思わせる味がある。2009年に、地元カンブリアの小さな醸造所の大会で金賞を取った。",
     "availability": "unknown",
@@ -1217,12 +1220,12 @@
         "sourceId": "official-site",
         "name": "コニストン醸造所の公式サイト「Special Oatmeal Stout」",
         "url": "https://www.conistonbrewery.com/special-oatmeal-stout.html",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-gb-coniston-infinity-ipa",
@@ -1328,6 +1331,7 @@
     "breweryId": "brewery-gb-coniston",
     "styleId": null,
     "abv": { "value": 4, "market": "GB", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ラガー用、小麦)", "ホップ(北ヨーロッパ産)"], "basis": "partial", "asOf": null, "market": "GB", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "湖にすむという伝説の妖精から名前をもらった、淡い金色のエール。コリアンダーとセビリアオレンジの風味がある。",
     "availability": "unknown",
@@ -1336,12 +1340,12 @@
         "sourceId": "official-site",
         "name": "コニストン醸造所の公式サイト「Asrai」",
         "url": "https://www.conistonbrewery.com/asrai.html",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-gb-westerham-it-means-nothing",
@@ -2131,6 +2135,7 @@
     "breweryId": "brewery-gb-greene-king",
     "styleId": null,
     "abv": null,
+    "ingredients": { "itemsJa": ["麦芽(ペール、クリスタル、ブラック)", "ホップ(ピルグリム、チャレンジャー、ファーストゴールド)"], "basis": "partial", "asOf": null, "market": "GB", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -2141,10 +2146,17 @@
         "url": "https://www.wikidata.org/wiki/Q16993351",
         "fields": ["nameOriginal", "breweryId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "グリーン・キングの公式サイト「Greene King IPA」",
+        "url": "https://www.greeneking.co.uk/our-beers/greene-king/greene-king-ipa",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "needs_check",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-gb-bombardier",
@@ -2300,6 +2312,7 @@
     "breweryId": "brewery-gb-belhaven",
     "styleId": "style-scottish-ale",
     "abv": { "value": 5.2, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["麦芽(ペール、クリスタル、ブラック)", "ホップ"], "basis": "partial", "asOf": null, "market": "GB", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -2310,10 +2323,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1064398",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ベルヘイヴン醸造所の公式サイト「Belhaven Scottish Ale」",
+        "url": "https://www.belhaven.co.uk/our-beers/belhaven-scottish-ale",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-gb-belhaven-wee-heavy",
@@ -2323,6 +2343,7 @@
     "breweryId": "brewery-gb-belhaven",
     "styleId": "style-scotch-ale",
     "abv": { "value": 7.4, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["麦芽(ペール、ブラック)", "きび砂糖", "カラメル"], "basis": "partial", "asOf": null, "market": "GB", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -2333,10 +2354,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1066445",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ベルヘイヴン醸造所の公式サイト「Belhaven Wee Heavy」",
+        "url": "https://www.belhaven.co.uk/our-beers/belhaven-wee-heavy",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-gb-belhaven-twisted-thistle",

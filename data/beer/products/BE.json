@@ -30,6 +30,7 @@
     "breweryId": "brewery-be-cantillon",
     "styleId": "style-kriek",
     "abv": { "value": 6, "market": "BE", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["ランビック", "サワーチェリー(1リットルに200g)"], "basis": "partial", "asOf": null, "market": "BE", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "平均20か月寝かせたランビックに、酸味の強いさくらんぼ(グリオット)を、1リットルあたり200グラム漬け込む。2〜3か月置いて色と香りを移してから、1年もののランビックを足し、瓶で発酵させる。鮮やかな赤色で、アーモンドのような風味がわずかにある。果実の味は、若いうちほど強い。",
     "availability": "unknown",
@@ -38,12 +39,12 @@
         "sourceId": "official-site",
         "name": "カンティヨン醸造所の公式サイト「Kriek」",
         "url": "https://www.cantillon.be/kriek",
-        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-be-cantillon-rose-de-gambrinus",
@@ -53,6 +54,7 @@
     "breweryId": "brewery-be-cantillon",
     "styleId": "style-framboise",
     "abv": { "value": 5, "market": "BE", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["ランビック", "ラズベリー(1リットルに200g)"], "basis": "partial", "asOf": null, "market": "BE", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "ランビックにラズベリーを漬け込んだ、ルビー色のビール。香りが華やかで、酸味がある。ラズベリーは繊細な果実なので、負けてしまわないように、まろやかなランビックを選んで合わせる。長く置くと、果実よりもランビックの味が前に出てくる。",
     "availability": "unknown",
@@ -61,12 +63,12 @@
         "sourceId": "official-site",
         "name": "カンティヨン醸造所の公式サイト「Rosé de Gambrinus」",
         "url": "https://www.cantillon.be/rose-de-gambrinus",
-        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-be-cantillon-iris",
@@ -2429,6 +2431,7 @@
     "breweryId": "brewery-be-huyghe",
     "styleId": "style-fruit-beer",
     "abv": { "value": 4.1, "market": "CA", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["大麦麦芽", "小麦", "水", "ホップ", "コリアンダー", "オレンジの皮", "酵母", "いちご果汁"], "basis": "partial", "asOf": null, "market": "BE", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "いちごを使う果物のビール。",
     "availability": "unknown",
@@ -2446,10 +2449,17 @@
         "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "フリュリの公式サイト「Fruli」",
+        "url": "https://fruli.be/fruli",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-be-val-dieu-triple",
@@ -2459,6 +2469,7 @@
     "breweryId": "brewery-be-val-dieu",
     "styleId": "style-tripel",
     "abv": { "value": 9, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["大麦麦芽", "ホップ", "水", "酵母"], "basis": "label", "asOf": null, "market": "BE", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -2469,10 +2480,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=951060",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ヴァル・デュー醸造所の公式サイト「Val-Dieu Triple」",
+        "url": "https://www.val-dieu.com/en/our-beers/val-dieu-triple/",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-be-val-dieu-blonde",
@@ -2482,6 +2500,7 @@
     "breweryId": "brewery-be-val-dieu",
     "styleId": null,
     "abv": { "value": 6, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["大麦麦芽", "ホップ", "水", "酵母"], "basis": "label", "asOf": null, "market": "BE", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "アメリカには「エール」の名で登録されている。",
     "availability": "unknown",
@@ -2492,10 +2511,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=951065",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "ヴァル・デュー醸造所の公式サイト「Val-Dieu Blonde」",
+        "url": "https://www.val-dieu.com/en/our-beers/val-dieu-blonde/",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-be-blanche-de-namur",

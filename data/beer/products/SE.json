@@ -306,6 +306,7 @@
     "breweryId": "brewery-se-pripps",
     "styleId": null,
     "abv": null,
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "大麦", "ホップ", "大麦麦芽エキス"], "basis": "label", "asOf": null, "market": "SE", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -316,10 +317,17 @@
         "url": "https://www.wikidata.org/wiki/Q1277388",
         "fields": ["nameOriginal", "breweryId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "カールスバーグ・スウェーデンの公式サイト「Pripps Blå 3,5 %」",
+        "url": "https://www.carlsbergsverige.se/produkter/pripps-blaa/pripps-blaa-3-5/",
+        "fields": ["ingredients"],
+        "checkedAt": "2026-12-28"
       }
     ],
     "confidence": "needs_check",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-se-mariestads",

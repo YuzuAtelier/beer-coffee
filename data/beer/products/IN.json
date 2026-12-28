@@ -7,6 +7,7 @@
     "breweryId": "brewery-in-arbor",
     "styleId": "style-weissbier",
     "abv": { "value": 5.5, "market": "IN", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["小麦", "酵母(バイエルン産)"], "basis": "partial", "asOf": null, "market": "IN", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "バイエルンから取り寄せた酵母で造る、小麦のビール。甘い南国の果物、柑橘、クローブのような香りがする。",
     "availability": "unknown",
@@ -15,12 +16,12 @@
         "sourceId": "official-site",
         "name": "アーバー・ブルーイング・インディアの公式サイト「トップページ」",
         "url": "https://www.arborbrewing.in/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-in-arbor-beach-shack",
@@ -99,6 +100,7 @@
     "breweryId": "brewery-in-arbor",
     "styleId": "style-fruit-beer",
     "abv": { "value": 4.2, "market": "IN", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["すいか", "塩(アラビア海産)"], "basis": "partial", "asOf": null, "market": "IN", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "すいかと、アラビア海の塩を使ったすっぱいエール。",
     "availability": "unknown",
@@ -107,12 +109,12 @@
         "sourceId": "official-site",
         "name": "アーバー・ブルーイング・インディアの公式サイト「トップページ」",
         "url": "https://www.arborbrewing.in/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "beer-in-taj-mahal",
