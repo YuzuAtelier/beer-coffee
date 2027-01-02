@@ -89,7 +89,7 @@ const FILES = {
   'data/beer/products/AT.json': 'e80f4a89074e7890',
   'data/beer/products/AU.json': '586aa687e74f1a58',
   'data/beer/products/BB.json': 'd85e1bca654c40d4',
-  'data/beer/products/BE.json': '3a2cf5135252a4a4',
+  'data/beer/products/BE.json': '455c43f5975428d5',
   'data/beer/products/BG.json': '6cdff04c272b1292',
   'data/beer/products/BO.json': '6fd40ac346645f9d',
   'data/beer/products/BR.json': '098b98fd29fdec1d',

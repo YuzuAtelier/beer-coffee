@@ -642,8 +642,9 @@
     "breweryId": "brewery-be-moortgat",
     "styleId": "style-tripel",
     "abv": { "value": 10, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "グルコースシロップ", "ホップ", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2027-01-02" },
     "flavor": null,
-    "descriptionJa": "度数は2008年の登録のもので、今は違うかもしれない。",
+    "descriptionJa": "度数は2008年の登録のもので、今は違うかもしれない。原材料は、賞味期限が2017年5月の大瓶のラベルのもの。2016年9月の小瓶のラベルには、グルコースシロップではなく砂糖とある。",
     "availability": "unknown",
     "sources": [
       {
@@ -652,10 +653,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=705088",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Maredsous Triple」(大瓶のラベル。賞味期限は2017年5月)",
+        "url": "https://world.openfoodfacts.org/product/5411681038056",
+        "fields": ["ingredients", "descriptionJa"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-be-chimay-bleue",
@@ -665,8 +673,9 @@
     "breweryId": "brewery-be-chimay",
     "styleId": "style-trappist-beer",
     "abv": { "value": 9, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "砂糖", "小麦でん粉", "ホップ", "香辛料", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2027-01-02" },
     "flavor": null,
-    "descriptionJa": "こげ茶色で、度数は9%。大きな瓶は「グランド・レゼルブ」という名になる。",
+    "descriptionJa": "こげ茶色で、度数は9%。大きな瓶は「グランド・レゼルブ」という名になる。原材料は、2026年1月までに撮られた写真の、新しいラベルのもの。2016年と書かれた瓶のラベルでは、小麦でん粉と香辛料の代わりに、小麦とある。",
     "availability": "unknown",
     "sources": [
       {
@@ -682,10 +691,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1112917",
         "fields": ["nameOriginal", "abv", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Chimay Bleue」(新しいラベル。2026年1月までに撮られた写真)",
+        "url": "https://world.openfoodfacts.org/product/5410908000036",
+        "fields": ["ingredients", "descriptionJa"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-be-chimay-rouge",
@@ -733,8 +749,9 @@
     "breweryId": "brewery-be-chimay",
     "styleId": "style-trappist-beer",
     "abv": { "value": 8, "market": "JP", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "砂糖", "小麦でん粉", "ホップ", "香辛料", "酵母"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2027-01-02" },
     "flavor": null,
-    "descriptionJa": "度数は8%。大きな瓶は「サン・サン」という名になる。",
+    "descriptionJa": "度数は8%。大きな瓶は「サン・サン」という名になる。原材料は、2025年9月までに撮られた写真の、新しいラベルのもの。賞味期限が2019年12月の瓶のラベルでは、小麦でん粉と香辛料の代わりに、小麦とある。",
     "availability": "unknown",
     "sources": [
       {
@@ -750,10 +767,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1032918",
         "fields": ["nameOriginal", "abv", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Chimay Triple」(新しいラベル。2025年9月までに撮られた写真)",
+        "url": "https://world.openfoodfacts.org/product/5410908000029",
+        "fields": ["ingredients", "descriptionJa"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-be-chimay-doree",
