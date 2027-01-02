@@ -106,9 +106,10 @@
     "aliases": ["スノービール", "雪花啤酒"],
     "breweryId": "brewery-cn-cr-beer",
     "styleId": null,
-    "abv": null,
+    "abv": { "value": 5, "market": "FR", "checkedAt": "2027-01-02" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "米", "ホップ"], "basis": "photo", "asOf": null, "market": "FR", "checkedAt": "2027-01-02" },
     "flavor": null,
-    "descriptionJa": null,
+    "descriptionJa": "度数は、フランスで売られている「経典濃麦醇香」のラベルの値。",
     "availability": "unknown",
     "sources": [
       {
@@ -117,10 +118,17 @@
         "url": "https://www.wikidata.org/wiki/Q3065045",
         "fields": ["nameOriginal", "breweryId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Snow」(「経典濃麦醇香」の、フランス向けのラベル)",
+        "url": "https://world.openfoodfacts.org/product/6949352233824",
+        "fields": ["ingredients", "abv", "descriptionJa"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "needs_check",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-cn-yanjing",

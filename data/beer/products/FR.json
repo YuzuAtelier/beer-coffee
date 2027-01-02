@@ -286,6 +286,7 @@
     "breweryId": "brewery-fr-page-24",
     "styleId": null,
     "abv": { "value": 6.5, "market": "FR", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "ホップ", "酵母"], "basis": "partial", "asOf": null, "market": "FR", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "「誇り高い」という名のシリーズの、金色のビール。2025年の「ワールド・ビア・アワーズ」で銅賞を取った。",
     "availability": "unknown",
@@ -303,10 +304,17 @@
         "url": "https://www.page24.fr/",
         "fields": ["descriptionJa"],
         "checkedAt": "2026-12-26"
+      },
+      {
+        "sourceId": "official-site",
+        "name": "パージュ24の公式サイト「La Fière Blonde」",
+        "url": "https://www.page24.fr/produit/la-fiere-blonde/",
+        "fields": ["ingredients"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-fr-page-24-fiere-ipa",

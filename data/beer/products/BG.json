@@ -6,7 +6,8 @@
     "aliases": [],
     "breweryId": "brewery-bg-kamenitza",
     "styleId": null,
-    "abv": null,
+    "abv": { "value": 4.4, "market": "BG", "checkedAt": "2027-01-02" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "大麦", "ホップ"], "basis": "photo", "asOf": null, "market": "BG", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -17,10 +18,17 @@
         "url": "https://www.wikidata.org/wiki/Q129487",
         "fields": ["nameOriginal", "breweryId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Kamenitza」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/3800052390411",
+        "fields": ["ingredients", "abv"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "needs_check",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-bg-zagorka",
@@ -29,9 +37,9 @@
     "aliases": [],
     "breweryId": "brewery-bg-zagorka",
     "styleId": null,
-    "abv": null,
+    "abv": { "value": 5, "market": "BG", "checkedAt": "2027-01-02" },
     "flavor": null,
-    "descriptionJa": null,
+    "descriptionJa": "度数は「スペツィアルノ」(スペシャル)のラベルの値。",
     "availability": "unknown",
     "sources": [
       {
@@ -40,9 +48,16 @@
         "url": "https://www.wikidata.org/wiki/Q2354423",
         "fields": ["nameOriginal", "breweryId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Zagorka」(「スペツィアルノ」のラベル)",
+        "url": "https://world.openfoodfacts.org/product/3800022402021",
+        "fields": ["abv", "descriptionJa"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "needs_check",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2027-01-02"
   }
 ]

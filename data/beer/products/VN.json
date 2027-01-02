@@ -31,6 +31,7 @@
     "breweryId": "brewery-vn-heart-of-darkness",
     "styleId": "style-india-pale-ale",
     "abv": { "value": 5.7, "market": "VN", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["ホップ(ニューワールドの品種)"], "basis": "partial", "asOf": null, "market": "VN", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "軽くて飲みやすい金色のIPA。甘い柑橘と南国の果物の香りがあり、余韻が長い。",
     "availability": "unknown",
@@ -39,12 +40,12 @@
         "sourceId": "official-site",
         "name": "ハート・オブ・ダークネスの公式サイト「The River IPA」",
         "url": "https://heartofdarknessbrewery.com/products/the-river-india-pale-ale",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-vn-heart-of-darkness-dream-alone",
@@ -102,6 +103,7 @@
     "breweryId": "brewery-vn-heart-of-darkness",
     "styleId": "style-imperial-stout",
     "abv": { "value": 11, "market": "VN", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(3種類)", "ホップ(4種類)", "糖類(2種類)", "蒸留酒(アメリカ産、2種類)", "香辛料(マダガスカル産)"], "basis": "partial", "asOf": null, "market": "VN", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "ホップ4種、麦芽3種、砂糖2種に、アメリカの蒸留酒とマダガスカルの香辛料を使い、オークで寝かせる。とても濃く、少しずつ味わうビール。",
     "availability": "unknown",
@@ -110,12 +112,12 @@
         "sourceId": "official-site",
         "name": "ハート・オブ・ダークネスの公式サイト「Eloquent Phantom Imperial Stout」",
         "url": "https://heartofdarknessbrewery.com/products/eloquent-phantom-imperial-stout",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-vn-heart-of-darkness-bia",

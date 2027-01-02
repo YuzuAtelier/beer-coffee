@@ -2131,6 +2131,7 @@
     "breweryId": "brewery-de-weihenstephan",
     "styleId": "style-festbier",
     "abv": { "value": 5.8, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "photo", "asOf": null, "market": "AU", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -2141,10 +2142,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=838720",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Weihenstephaner Festbier」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/4105120803244",
+        "fields": ["ingredients"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-de-erdinger-urweisse",

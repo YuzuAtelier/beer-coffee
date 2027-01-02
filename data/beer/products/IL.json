@@ -29,7 +29,7 @@
     "aliases": [],
     "breweryId": "brewery-il-tempo",
     "styleId": null,
-    "abv": null,
+    "abv": { "value": 5, "market": "IL", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -40,9 +40,16 @@
         "url": "https://www.wikidata.org/wiki/Q18191397",
         "fields": ["nameOriginal", "breweryId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Maccabee」(缶)",
+        "url": "https://world.openfoodfacts.org/product/7290008464475",
+        "fields": ["abv"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "needs_check",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2027-01-02"
   }
 ]

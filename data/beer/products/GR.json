@@ -189,6 +189,7 @@
     "breweryId": "brewery-gr-athenian",
     "styleId": null,
     "abv": { "value": 5, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "大麦", "ホップエキス", "酵母"], "basis": "photo", "asOf": null, "market": "GR", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "アメリカには「ラガー」の名で登録されている。度数は2007年の登録のもので、今は違うかもしれない。",
     "availability": "unknown",
@@ -199,9 +200,16 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=655599",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Alfa」(ラベル)",
+        "url": "https://world.openfoodfacts.org/product/5201261031009",
+        "fields": ["ingredients"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2027-01-02"
   }
 ]

@@ -7,6 +7,7 @@
     "breweryId": "brewery-it-mastino",
     "styleId": "style-czech-pale-lager",
     "abv": { "value": 4.9, "market": "IT", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["ホップ(マグナム、テトナンガー、ミッテルフリュー、サファイア)"], "basis": "partial", "asOf": null, "market": "IT", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "この醸造所が最初に造った、ボヘミアの型のピルス。煮出しを3回くり返す昔ながらの仕込みで、麦芽の味を引き出す。名前は、ヴェローナの領主カングランデが生まれた年。",
     "availability": "unknown",
@@ -15,12 +16,12 @@
         "sourceId": "official-site",
         "name": "ビッラ・マスティーノの公式サイト「Pils 1291」",
         "url": "https://www.birramastino.it/birre/pils-1291/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-it-mastino-cangrande",
@@ -30,6 +31,7 @@
     "breweryId": "brewery-it-mastino",
     "styleId": "style-helles",
     "abv": { "value": 4.8, "market": "IT", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["ホップ(マグナム、テトナンガー)"], "basis": "partial", "asOf": null, "market": "IT", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "詩人ダンテの友人だったヴェローナの領主、カングランデの名を付けたヘレス。草とアカシアの蜂蜜のような香りがあり、後味は乾いている。",
     "availability": "unknown",
@@ -38,12 +40,12 @@
         "sourceId": "official-site",
         "name": "ビッラ・マスティーノの公式サイト「Helles Cangrande」",
         "url": "https://www.birramastino.it/birre/helles-cangrande/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-it-mastino-monaco",

@@ -7,6 +7,7 @@
     "breweryId": "brewery-ni-ccn",
     "styleId": null,
     "abv": { "value": 4.6, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "麦芽(大麦麦芽を含む)", "穀物", "ホップ"], "basis": "photo", "asOf": null, "market": "NI", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "アメリカには「ラガー」の名で登録されている。",
     "availability": "unknown",
@@ -17,9 +18,16 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1056773",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Toña」(缶)",
+        "url": "https://world.openfoodfacts.org/product/0702596940127",
+        "fields": ["ingredients"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2027-01-02"
   }
 ]
