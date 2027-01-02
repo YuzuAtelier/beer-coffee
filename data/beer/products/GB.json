@@ -353,6 +353,7 @@
     "breweryId": "brewery-gb-black-sheep",
     "styleId": "style-sweet-stout",
     "abv": { "value": 4.4, "market": "GB", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "乳糖", "小麦", "ホップ"], "basis": "label", "asOf": null, "market": "GB", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "乳糖(牛乳に含まれる糖)を加えて、甘くなめらかにしたスタウト。コーヒーとチョコレートのような風味があり、後味は意外に辛口。はじめは秋だけのビールだったが、人気が出て定番になった。",
     "availability": "year_round",
@@ -361,12 +362,12 @@
         "sourceId": "official-site",
         "name": "ブラックシープ醸造所の公式サイト「Black Sheep Milk Stout」",
         "url": "https://blacksheepbrewery.com/products/black-sheep-milk-stout",
-        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "availability"],
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-gb-batemans-yella-belly-gold",
@@ -809,6 +810,7 @@
     "breweryId": "brewery-gb-cairngorm",
     "styleId": null,
     "abv": { "value": 4.5, "market": "GB", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["大麦", "小麦", "ホップ(ザーツ、ボベック)"], "basis": "partial", "asOf": null, "market": "GB", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "ラガーのように軽い、金色のエール。ザーツのホップがさわやかな味を、スティリアン・ボベックがあとから来る香りを受け持つ。",
     "availability": "unknown",
@@ -817,12 +819,12 @@
         "sourceId": "official-site",
         "name": "ケアンゴーム醸造所の公式サイト「Cairngorm Gold」",
         "url": "https://cairngormbrewery.com/products/cairngorm-gold",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-gb-cairngorm-wildcat",
@@ -832,6 +834,7 @@
     "breweryId": "brewery-gb-cairngorm",
     "styleId": null,
     "abv": { "value": 5.1, "market": "GB", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["大麦", "小麦"], "basis": "partial", "asOf": null, "market": "GB", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "スコットランドにすむヤマネコから名前をもらった、濃い琥珀色のエール。麦芽、果物、ホップの味が重なる。2025年に、CAMRAのスコットランドの大会でプレミアムビター部門の1位に選ばれた。",
     "availability": "unknown",
@@ -840,12 +843,12 @@
         "sourceId": "official-site",
         "name": "ケアンゴーム醸造所の公式サイト「Wildcat」",
         "url": "https://cairngormbrewery.com/products/wildcat",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-gb-cairngorm-trade-winds",
@@ -855,6 +858,7 @@
     "breweryId": "brewery-gb-cairngorm",
     "styleId": null,
     "abv": { "value": 4.3, "market": "GB", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["大麦", "小麦", "ホップ(ペルレ)", "エルダーフラワー"], "basis": "partial", "asOf": null, "market": "GB", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "小麦を多めに使った、明るい金色のエール。ペルレというホップとエルダーフラワー(西洋ニワトコの花)が、果物と柑橘のような香りを作る。",
     "availability": "unknown",
@@ -863,12 +867,12 @@
         "sourceId": "official-site",
         "name": "ケアンゴーム醸造所の公式サイト「Trade Winds」",
         "url": "https://cairngormbrewery.com/products/trade-winds",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-gb-cairngorm-lochan",
@@ -878,6 +882,7 @@
     "breweryId": "brewery-gb-cairngorm",
     "styleId": null,
     "abv": { "value": 3.4, "market": "GB", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["大麦", "小麦"], "basis": "partial", "asOf": null, "market": "GB", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "2025年に加わった、度数の低いペールエール。柑橘と松のような香りがかすかにする。",
     "availability": "unknown",
@@ -886,12 +891,12 @@
         "sourceId": "official-site",
         "name": "ケアンゴーム醸造所の公式サイト「Lochan」",
         "url": "https://cairngormbrewery.com/products/lochan",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-gb-cairngorm-black-gold",
@@ -901,6 +906,7 @@
     "breweryId": "brewery-gb-cairngorm",
     "styleId": "style-stout",
     "abv": { "value": 4.4, "market": "GB", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["大麦", "小麦", "乳糖"], "basis": "partial", "asOf": null, "market": "GB", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "スコットランドの昔ながらのスタウト。苦すぎず、ほどよい甘さがある。CAMRAの冬のビールの大会で、2026年に銀賞を取った。",
     "availability": "unknown",
@@ -909,12 +915,12 @@
         "sourceId": "official-site",
         "name": "ケアンゴーム醸造所の公式サイト「Black Gold」",
         "url": "https://cairngormbrewery.com/products/black-gold",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-gb-jw-lees-bitter",
@@ -1363,6 +1369,7 @@
     "breweryId": "brewery-gb-westerham",
     "styleId": "style-vienna-lager",
     "abv": { "value": 4.7, "market": "GB", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ウィーン)", "ホップ(ペルレ、ザーツ)"], "basis": "partial", "asOf": null, "market": "GB", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "1841年に生まれたウィーンのラガーをたたえるビール。ウィーン麦芽だけを使い、生みの親アントン・ドレーアが選んだのと同じジャテツのホップを合わせる。",
     "availability": "unknown",
@@ -1371,12 +1378,12 @@
         "sourceId": "official-site",
         "name": "ウェスタハム醸造所の公式サイト「It Means Nothing to Me」",
         "url": "https://westerhambrewery.co.uk/products/it-means-nothing-to-me",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-gb-westerham-death-by-chocolate",
@@ -1386,6 +1393,7 @@
     "breweryId": "brewery-gb-westerham",
     "styleId": "style-stout",
     "abv": { "value": 4.5, "market": "GB", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ペールエール、カラモルト、デキストリン、オート麦、チョコレート、カラファ)", "ホップ(プログレス)", "カカオニブ", "チョコレート", "バニラ"], "basis": "partial", "asOf": null, "market": "GB", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "チョコレート色の麦芽に、焙煎したカカオと黒いチョコレートを加えたスタウト。名前は、チョコレート工場を舞台にした推理小説から。",
     "availability": "unknown",
@@ -1394,12 +1402,12 @@
         "sourceId": "official-site",
         "name": "ウェスタハム醸造所の公式サイト「Wally Winker's Death by Chocolate」",
         "url": "https://westerhambrewery.co.uk/products/wally-winkers-death-by-chocolate",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-gb-westerham-spirit-of-kent",
@@ -1409,6 +1417,7 @@
     "breweryId": "brewery-gb-westerham",
     "styleId": null,
     "abv": { "value": 4, "market": "GB", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ペールエール、カラモルト)", "ホップ(ターゲット、ゴールディングス、ピルグリム、ソヴリン、プログレス、ファーストゴールド、ホイットブレッド・ゴールディング、ブラムリング・クロス、チャレンジャー)"], "basis": "partial", "asOf": null, "market": "GB", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "ケントで育った9種類のホップを、9回に分けて加えるエール。",
     "availability": "unknown",
@@ -1417,12 +1426,12 @@
         "sourceId": "official-site",
         "name": "ウェスタハム醸造所の公式サイト「Spirit of Kent」",
         "url": "https://westerhambrewery.co.uk/products/spirit-of-kent",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-gb-westerham-british-bulldog",
@@ -1432,6 +1441,7 @@
     "breweryId": "brewery-gb-westerham",
     "styleId": null,
     "abv": { "value": 4.1, "market": "GB", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ペールエール、クリスタル)", "ホップ(ノースダウン、ホイットブレッド・ゴールディング、プログレス、ウェスト・ケント・ゴールディング)"], "basis": "partial", "asOf": null, "market": "GB", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "ブラック・イーグル醸造所の酵母と地元のホップで、かつて町で飲まれていたエールを再現したもの。産地の名を守る制度に登録された「ケンティッシュエール」にあたる。",
     "availability": "unknown",
@@ -1440,12 +1450,12 @@
         "sourceId": "official-site",
         "name": "ウェスタハム醸造所の公式サイト「British Bulldog」",
         "url": "https://westerhambrewery.co.uk/products/british-bulldog",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-gb-westerham-viceroy",
@@ -1455,6 +1465,7 @@
     "breweryId": "brewery-gb-westerham",
     "styleId": "style-india-pale-ale",
     "abv": { "value": 5, "market": "GB", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ペールエール)", "ホップ(ターゲット、プログレス)"], "basis": "partial", "asOf": null, "market": "GB", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "ケント産のホップと、醸造所に伝わる酵母で造るIPA。果物のような香りとホップの風味がある。名前は「総督」という意味で、インド総督だったカーゾン卿の話にちなむ。",
     "availability": "unknown",
@@ -1463,12 +1474,12 @@
         "sourceId": "official-site",
         "name": "ウェスタハム醸造所の公式サイト「Viceroy」",
         "url": "https://westerhambrewery.co.uk/products/viceroy",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-gb-westerham-1965",
@@ -1478,6 +1489,7 @@
     "breweryId": "brewery-gb-westerham",
     "styleId": null,
     "abv": { "value": 4.8, "market": "GB", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ペールエール、クリスタル)", "ホップ(ノースダウン、ウェスト・ケント・ゴールディング)"], "basis": "partial", "asOf": null, "market": "GB", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "ブラック・イーグル醸造所が1965年に閉じるときに最後に造ったビールを、同じ度数、同じ作り方、同じ酵母で造り直したもの。麦芽とホップの味がどちらも濃い。",
     "availability": "unknown",
@@ -1486,12 +1498,12 @@
         "sourceId": "official-site",
         "name": "ウェスタハム醸造所の公式サイト「1965」",
         "url": "https://westerhambrewery.co.uk/products/1965",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-gb-westerham-audit-ale",
@@ -1501,6 +1513,7 @@
     "breweryId": "brewery-gb-westerham",
     "styleId": null,
     "abv": { "value": 6.2, "market": "GB", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ペールエール、クリスタル)", "ホップ(ノースダウン、ウェスト・ケント・ゴールディング)"], "basis": "partial", "asOf": null, "market": "GB", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "ケント産のホップと、ブラック・イーグル醸造所から受け継いだ酵母で造る強いエール。「ケンティッシュ・ストロングエール」として、産地の名を守る制度に登録されている。",
     "availability": "unknown",
@@ -1509,12 +1522,12 @@
         "sourceId": "official-site",
         "name": "ウェスタハム醸造所の公式サイト「Audit Ale」",
         "url": "https://westerhambrewery.co.uk/products/audit-ale",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-gb-fullers-london-pride",
@@ -2150,7 +2163,7 @@
     "aliases": [],
     "breweryId": "brewery-gb-greene-king",
     "styleId": null,
-    "abv": null,
+    "abv": { "value": 3.6, "market": "GB", "checkedAt": "2027-01-02" },
     "ingredients": { "itemsJa": ["麦芽(ペール、クリスタル、ブラック)", "ホップ(ピルグリム、チャレンジャー、ファーストゴールド)"], "basis": "partial", "asOf": null, "market": "GB", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": null,
@@ -2169,10 +2182,17 @@
         "url": "https://www.greeneking.co.uk/our-beers/greene-king/greene-king-ipa",
         "fields": ["ingredients"],
         "checkedAt": "2026-12-28"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Greene King IPA」(瓶のラベル)",
+        "url": "https://world.openfoodfacts.org/product/5010549303079",
+        "fields": ["abv"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "needs_check",
-    "updatedAt": "2026-12-28"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-gb-bombardier",

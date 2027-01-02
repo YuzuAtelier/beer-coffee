@@ -6,10 +6,10 @@
     "aliases": [],
     "breweryId": "brewery-si-lasko",
     "styleId": null,
-    "abv": null,
+    "abv": { "value": 4.9, "market": null, "checkedAt": "2027-01-02" },
     "ingredients": { "itemsJa": ["水", "大麦麦芽", "大麦", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
-    "descriptionJa": null,
+    "descriptionJa": "度数は「ズラトログ」の缶の値。",
     "availability": "unknown",
     "sources": [
       {
@@ -23,11 +23,11 @@
         "sourceId": "off-label",
         "name": "Open Food Facts の写真「Laško」(ズラトログのラベル)",
         "url": "https://world.openfoodfacts.org/product/3830001710991",
-        "fields": ["ingredients"],
-        "checkedAt": "2026-12-27"
+        "fields": ["ingredients", "abv", "descriptionJa"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "needs_check",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2027-01-02"
   }
 ]

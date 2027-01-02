@@ -29,10 +29,10 @@
     "aliases": [],
     "breweryId": "brewery-sk-zlaty-bazant",
     "styleId": null,
-    "abv": null,
+    "abv": { "value": 4.7, "market": "SK", "checkedAt": "2027-01-02" },
     "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ製品"], "basis": "photo", "asOf": null, "market": "SK", "checkedAt": "2026-12-27" },
     "flavor": null,
-    "descriptionJa": null,
+    "descriptionJa": "度数は「12%」と書かれた缶の値。12%は、造るときの麦汁の濃さで、度数ではない。",
     "availability": "unknown",
     "sources": [
       {
@@ -46,12 +46,12 @@
         "sourceId": "off-label",
         "name": "Open Food Facts の写真「Zlatý Bažant」(12度のラベル)",
         "url": "https://world.openfoodfacts.org/product/8586000987517",
-        "fields": ["ingredients"],
-        "checkedAt": "2026-12-27"
+        "fields": ["ingredients", "abv", "descriptionJa"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "needs_check",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-sk-urpiner-exclusive",

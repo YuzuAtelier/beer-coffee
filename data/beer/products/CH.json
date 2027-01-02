@@ -54,6 +54,7 @@
     "breweryId": "brewery-ch-turbinenbraeu",
     "styleId": null,
     "abv": { "value": 5, "market": "CH", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(濃色、ミュンヘン・タイプ)"], "basis": "partial", "asOf": null, "market": "CH", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "ミュンヘン風の濃い麦芽を使った、琥珀色のにごったエール。麦芽の味が強い。",
     "availability": "year_round",
@@ -62,12 +63,12 @@
         "sourceId": "official-site",
         "name": "トゥルビネンブロイの公式サイト「Standardsortiment」",
         "url": "https://www.turbinenbraeu.ch/bier",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-ch-turbinenbraeu-orion",
@@ -77,6 +78,7 @@
     "breweryId": "brewery-ch-turbinenbraeu",
     "styleId": "style-india-pale-ale",
     "abv": { "value": 5.5, "market": "CH", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["ホップ(マンダリナ・ババリア、カスケード)"], "basis": "partial", "asOf": null, "market": "CH", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "麦芽の組み合わせで赤みを出したIPA。ドイツの「マンダリナ・バヴァリア」と、アメリカの「カスケード」のホップを使う。",
     "availability": "year_round",
@@ -85,12 +87,12 @@
         "sourceId": "official-site",
         "name": "トゥルビネンブロイの公式サイト「Standardsortiment」",
         "url": "https://www.turbinenbraeu.ch/bier",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-ch-turbinenbraeu-taifun",

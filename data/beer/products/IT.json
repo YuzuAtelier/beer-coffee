@@ -293,10 +293,10 @@
     "aliases": [],
     "breweryId": "brewery-it-ichnusa",
     "styleId": null,
-    "abv": null,
+    "abv": { "value": 4.7, "market": "IT", "checkedAt": "2027-01-02" },
     "ingredients": { "itemsJa": ["水", "大麦麦芽", "とうもろこし", "ホップ"], "basis": "photo", "asOf": null, "market": "IT", "checkedAt": "2026-12-27" },
     "flavor": null,
-    "descriptionJa": null,
+    "descriptionJa": "度数は、期限が2019年のラベルの値。",
     "availability": "unknown",
     "sources": [
       {
@@ -310,12 +310,12 @@
         "sourceId": "off-label",
         "name": "Open Food Facts の写真「Ichnusa」(ラベル)",
         "url": "https://world.openfoodfacts.org/product/8006890768305",
-        "fields": ["ingredients"],
-        "checkedAt": "2026-12-27"
+        "fields": ["ingredients", "abv", "descriptionJa"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "needs_check",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-it-baladin-isaac",

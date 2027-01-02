@@ -52,10 +52,10 @@
     "aliases": ["ビンタンビール"],
     "breweryId": "brewery-id-multi-bintang",
     "styleId": null,
-    "abv": null,
+    "abv": { "value": 4.7, "market": null, "checkedAt": "2027-01-02" },
     "ingredients": { "itemsJa": ["水", "大麦麦芽", "ショ糖", "大麦", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
-    "descriptionJa": null,
+    "descriptionJa": "度数は、輸出用のラベル(期限は2020年)の値。",
     "availability": "unknown",
     "sources": [
       {
@@ -76,11 +76,11 @@
         "sourceId": "off-label",
         "name": "Open Food Facts の写真「Bintang」(ラベル)",
         "url": "https://world.openfoodfacts.org/product/8997206580011",
-        "fields": ["ingredients"],
-        "checkedAt": "2026-12-27"
+        "fields": ["ingredients", "abv", "descriptionJa"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "needs_check",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2027-01-02"
   }
 ]

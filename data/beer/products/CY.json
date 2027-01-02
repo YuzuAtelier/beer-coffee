@@ -6,10 +6,10 @@
     "aliases": [],
     "breweryId": "brewery-cy-keo",
     "styleId": "style-pilsner",
-    "abv": null,
+    "abv": { "value": 4.5, "market": "CY", "checkedAt": "2027-01-02" },
     "ingredients": { "itemsJa": ["水", "大麦麦芽", "とうもろこし", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
-    "descriptionJa": "1951年に造り始めた、キプロスのピルスナー。",
+    "descriptionJa": "1951年に造り始めた、キプロスのピルスナー。度数は、期限が2024年のラベルの値。",
     "availability": "unknown",
     "sources": [
       {
@@ -23,11 +23,11 @@
         "sourceId": "off-label",
         "name": "Open Food Facts の写真「KEO」(ラベル)",
         "url": "https://world.openfoodfacts.org/product/5290011000648",
-        "fields": ["ingredients"],
-        "checkedAt": "2026-12-27"
+        "fields": ["ingredients", "abv", "descriptionJa"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2027-01-02"
   }
 ]

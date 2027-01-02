@@ -44,10 +44,10 @@
     "aliases": [],
     "breweryId": "brewery-pt-centralcer",
     "styleId": null,
-    "abv": null,
+    "abv": { "value": 5, "market": "PT", "checkedAt": "2027-01-02" },
     "ingredients": { "itemsJa": ["水", "大麦麦芽", "とうもろこし", "大麦", "ホップエキス"], "basis": "photo", "asOf": null, "market": "PT", "checkedAt": "2026-12-27" },
     "flavor": null,
-    "descriptionJa": null,
+    "descriptionJa": "度数は、2012年の日付が入った古いラベルの値で、今は違うかもしれない。",
     "availability": "unknown",
     "sources": [
       {
@@ -61,11 +61,11 @@
         "sourceId": "off-label",
         "name": "Open Food Facts の写真「Sagres」(ラベル)",
         "url": "https://world.openfoodfacts.org/product/5601146003013",
-        "fields": ["ingredients"],
-        "checkedAt": "2026-12-27"
+        "fields": ["ingredients", "abv", "descriptionJa"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "needs_check",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2027-01-02"
   }
 ]

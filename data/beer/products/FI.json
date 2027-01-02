@@ -6,10 +6,10 @@
     "aliases": [],
     "breweryId": "brewery-fi-sinebrychoff",
     "styleId": null,
-    "abv": null,
+    "abv": { "value": 4.6, "market": "FI", "checkedAt": "2027-01-02" },
     "ingredients": { "itemsJa": ["水", "大麦麦芽", "大麦", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
-    "descriptionJa": null,
+    "descriptionJa": "度数は、「4,6」と書かれた缶の値。",
     "availability": "unknown",
     "sources": [
       {
@@ -23,12 +23,12 @@
         "sourceId": "off-label",
         "name": "Open Food Facts の写真「Karhu」(ラベル)",
         "url": "https://world.openfoodfacts.org/product/6415600026628",
-        "fields": ["ingredients"],
-        "checkedAt": "2026-12-27"
+        "fields": ["ingredients", "abv", "descriptionJa"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "needs_check",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-fi-koff",
@@ -60,10 +60,10 @@
     "aliases": [],
     "breweryId": "brewery-fi-hartwall",
     "styleId": null,
-    "abv": null,
+    "abv": { "value": 5.2, "market": null, "checkedAt": "2027-01-02" },
     "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
-    "descriptionJa": null,
+    "descriptionJa": "度数は「プレミアム・エクスポート」のラベルの値。",
     "availability": "unknown",
     "sources": [
       {
@@ -77,12 +77,12 @@
         "sourceId": "off-label",
         "name": "Open Food Facts の写真「Lapin Kulta」(ラベル)",
         "url": "https://world.openfoodfacts.org/product/6413600091943",
-        "fields": ["ingredients"],
-        "checkedAt": "2026-12-27"
+        "fields": ["ingredients", "abv", "descriptionJa"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "needs_check",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-fi-olvi",

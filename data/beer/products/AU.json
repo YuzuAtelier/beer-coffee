@@ -7,6 +7,7 @@
     "breweryId": "brewery-au-nail",
     "styleId": "style-pale-ale",
     "abv": { "value": 2.9, "market": "AU", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ペール)"], "basis": "partial", "asOf": null, "market": "AU", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "アメリカの型のペールエールを、度数2.9%に抑えたもの。赤みのある色で、軽く飲める。",
     "availability": "unknown",
@@ -15,12 +16,12 @@
         "sourceId": "official-site",
         "name": "ネイル・ブルーイングの公式サイト「Nail LPA」",
         "url": "https://nailbrewing.com.au/products/nail-lpa-1",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-au-nail-hammerhead",
@@ -197,7 +198,7 @@
     "aliases": ["VB"],
     "breweryId": "brewery-au-cub",
     "styleId": null,
-    "abv": null,
+    "abv": { "value": 4.9, "market": null, "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -208,10 +209,17 @@
         "url": "https://www.wikidata.org/wiki/Q2538109",
         "fields": ["nameOriginal", "breweryId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Victoria Bitter」(缶)",
+        "url": "https://world.openfoodfacts.org/product/9320000100670",
+        "fields": ["abv"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "needs_check",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-au-carlton-draught",

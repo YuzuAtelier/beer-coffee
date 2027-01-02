@@ -1651,10 +1651,10 @@
     "aliases": [],
     "breweryId": "brewery-de-oettinger",
     "styleId": null,
-    "abv": null,
+    "abv": { "value": 4.7, "market": null, "checkedAt": "2027-01-02" },
     "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップエキス"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
-    "descriptionJa": null,
+    "descriptionJa": "度数は「ピルス」のラベル(期限は2019年)の値。",
     "availability": "unknown",
     "sources": [
       {
@@ -1668,12 +1668,12 @@
         "sourceId": "off-label",
         "name": "Open Food Facts の写真「Oettinger」(ピルスのラベル)",
         "url": "https://world.openfoodfacts.org/product/4014086010569",
-        "fields": ["ingredients"],
-        "checkedAt": "2026-12-27"
+        "fields": ["ingredients", "abv", "descriptionJa"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "needs_check",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-de-augustiner-helles",

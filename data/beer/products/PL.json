@@ -308,7 +308,7 @@
     "aliases": [],
     "breweryId": "brewery-pl-zywiec",
     "styleId": null,
-    "abv": null,
+    "abv": { "value": 5.6, "market": "PL", "checkedAt": "2027-01-02" },
     "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "ホップエキス"], "basis": "photo", "asOf": null, "market": "PL", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
@@ -325,12 +325,12 @@
         "sourceId": "off-label",
         "name": "Open Food Facts の写真「Żywiec」(ラベル)",
         "url": "https://world.openfoodfacts.org/product/5901559140009",
-        "fields": ["ingredients"],
-        "checkedAt": "2026-12-27"
+        "fields": ["ingredients", "abv"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "needs_check",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-pl-okocim",
@@ -339,10 +339,10 @@
     "aliases": [],
     "breweryId": "brewery-pl-okocim",
     "styleId": null,
-    "abv": null,
+    "abv": { "value": 5.2, "market": "PL", "checkedAt": "2027-01-02" },
     "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "photo", "asOf": null, "market": "PL", "checkedAt": "2026-12-27" },
     "flavor": null,
-    "descriptionJa": null,
+    "descriptionJa": "度数は「ヤスネ・オコチムスキェ」の缶の値。",
     "availability": "unknown",
     "sources": [
       {
@@ -356,12 +356,12 @@
         "sourceId": "off-label",
         "name": "Open Food Facts の写真「Okocim」(「ヤスネ・オコチムスキェ」のラベル)",
         "url": "https://world.openfoodfacts.org/product/5900014004412",
-        "fields": ["ingredients"],
-        "checkedAt": "2026-12-27"
+        "fields": ["ingredients", "abv", "descriptionJa"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "needs_check",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-pl-warka",
@@ -370,10 +370,10 @@
     "aliases": [],
     "breweryId": "brewery-pl-warka",
     "styleId": null,
-    "abv": null,
+    "abv": { "value": 5.5, "market": "PL", "checkedAt": "2027-01-02" },
     "ingredients": { "itemsJa": ["水", "大麦麦芽", "とうもろこし", "大麦", "ホップエキス", "ホップ"], "basis": "photo", "asOf": null, "market": "PL", "checkedAt": "2026-12-27" },
     "flavor": null,
-    "descriptionJa": null,
+    "descriptionJa": "度数は「クラシック」の缶の値。",
     "availability": "unknown",
     "sources": [
       {
@@ -387,12 +387,12 @@
         "sourceId": "off-label",
         "name": "Open Food Facts の写真「Warka」(クラシックのラベル)",
         "url": "https://world.openfoodfacts.org/product/5902746320020",
-        "fields": ["ingredients"],
-        "checkedAt": "2026-12-27"
+        "fields": ["ingredients", "abv", "descriptionJa"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "needs_check",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-pl-zubr",
@@ -401,7 +401,7 @@
     "aliases": [],
     "breweryId": "brewery-pl-kompania-piwowarska",
     "styleId": null,
-    "abv": null,
+    "abv": { "value": 6, "market": "PL", "checkedAt": "2027-01-02" },
     "ingredients": { "itemsJa": ["水", "大麦麦芽", "ブドウ糖シロップ", "ホップ", "ホップエキス"], "basis": "photo", "asOf": null, "market": "PL", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
@@ -418,11 +418,11 @@
         "sourceId": "off-label",
         "name": "Open Food Facts の写真「Żubr」(ラベル)",
         "url": "https://world.openfoodfacts.org/product/5901359024400",
-        "fields": ["ingredients"],
-        "checkedAt": "2026-12-27"
+        "fields": ["ingredients", "abv"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "needs_check",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2027-01-02"
   }
 ]

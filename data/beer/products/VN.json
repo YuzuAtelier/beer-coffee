@@ -7,6 +7,7 @@
     "breweryId": "brewery-vn-heart-of-darkness",
     "styleId": "style-new-england-ipa",
     "abv": { "value": 5.7, "market": "VN", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["ホップ(モザイク)"], "basis": "partial", "asOf": null, "market": "VN", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "モザイクというアメリカのホップを前に出した、にごりの強いIPA。マンゴーや桃のような香りがし、苦味は弱い。",
     "availability": "unknown",
@@ -15,12 +16,12 @@
         "sourceId": "official-site",
         "name": "ハート・オブ・ダークネスの公式サイト「Dream Sensations Hazy IPA」",
         "url": "https://heartofdarknessbrewery.com/products/dream-sensations-hazy-ipa",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-vn-heart-of-darkness-the-river",
@@ -53,6 +54,7 @@
     "breweryId": "brewery-vn-heart-of-darkness",
     "styleId": "style-pale-ale",
     "abv": { "value": 5.7, "market": "VN", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["ホップ(モザイク)"], "basis": "partial", "asOf": null, "market": "VN", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "みかんとマンゴーのような香りがする、淡い金色のペールエール。",
     "availability": "unknown",
@@ -61,12 +63,12 @@
         "sourceId": "official-site",
         "name": "ハート・オブ・ダークネスの公式サイト「Dream Alone Pale Ale」",
         "url": "https://heartofdarknessbrewery.com/products/dream-alone-case",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-vn-heart-of-darkness-quietest-creature",
@@ -76,6 +78,7 @@
     "breweryId": "brewery-vn-heart-of-darkness",
     "styleId": "style-witbier",
     "abv": { "value": 4.8, "market": "VN", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["小麦", "レモングラス"], "basis": "partial", "asOf": null, "market": "VN", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "ベルギーの白ビールに、生のレモングラスを加えたもの。コリアンダーの香りと合わさって、柑橘のようにさわやか。",
     "availability": "unknown",
@@ -84,12 +87,12 @@
         "sourceId": "official-site",
         "name": "ハート・オブ・ダークネスの公式サイト「Quietest Creature Lemongrass Wit」",
         "url": "https://heartofdarknessbrewery.com/products/quietest-creature-lemongrass-wit",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-vn-heart-of-darkness-eloquent-phantom",
@@ -122,6 +125,7 @@
     "breweryId": "brewery-vn-heart-of-darkness",
     "styleId": "style-pale-lager",
     "abv": { "value": 5, "market": "VN", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(100%)"], "basis": "partial", "asOf": null, "market": "VN", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "麦芽だけで造る、軽くさわやかなラガー。「ビア」は、ベトナム語でビールのこと。",
     "availability": "unknown",
@@ -130,12 +134,12 @@
         "sourceId": "official-site",
         "name": "ハート・オブ・ダークネスの公式サイト「BiA」",
         "url": "https://heartofdarknessbrewery.com/products/bia",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-vn-heart-of-darkness-tropical-bia",
@@ -145,6 +149,7 @@
     "breweryId": "brewery-vn-heart-of-darkness",
     "styleId": "style-fruit-beer",
     "abv": { "value": 5, "market": "VN", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["ホップ", "マンゴー", "パッションフルーツ"], "basis": "partial", "asOf": null, "market": "VN", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "マンゴーとパッションフルーツを加えたラガー。果物のパンチのような味がする。",
     "availability": "unknown",
@@ -153,12 +158,12 @@
         "sourceId": "official-site",
         "name": "ハート・オブ・ダークネスの公式サイト「Tropical BiA」",
         "url": "https://heartofdarknessbrewery.com/products/tropical-bia-mango-passionfruit",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-vn-saigon-export",
@@ -198,10 +203,10 @@
     "aliases": ["ハノイ・ビール", "Hanoi Beer"],
     "breweryId": "brewery-vn-habeco",
     "styleId": null,
-    "abv": null,
+    "abv": { "value": 4.9, "market": "FR", "checkedAt": "2027-01-02" },
     "ingredients": { "itemsJa": ["水", "大麦麦芽", "米", "ホップ"], "basis": "photo", "asOf": null, "market": "FR", "checkedAt": "2026-12-28" },
     "flavor": null,
-    "descriptionJa": null,
+    "descriptionJa": "度数は、フランス向けのラベル(期限は2023年)の値。",
     "availability": "unknown",
     "sources": [
       {
@@ -222,12 +227,12 @@
         "sourceId": "off-label",
         "name": "Open Food Facts の写真「Hanoi Beer」(フランス向けのラベル)",
         "url": "https://world.openfoodfacts.org/product/8936000441012",
-        "fields": ["ingredients"],
-        "checkedAt": "2026-12-28"
+        "fields": ["ingredients", "abv", "descriptionJa"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "needs_check",
-    "updatedAt": "2026-12-28"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-vn-huda",
@@ -274,10 +279,10 @@
     "aliases": ["バーバーバー", "333ビール", "ba ba ba"],
     "breweryId": "brewery-vn-sabeco",
     "styleId": null,
-    "abv": null,
+    "abv": { "value": 5, "market": "JP", "checkedAt": "2027-01-02" },
     "ingredients": { "itemsJa": ["麦芽", "ホップ", "米", "酸化防止剤(亜硫酸塩、ビタミンC)"], "basis": "photo", "asOf": null, "market": "JP", "checkedAt": "2026-12-28" },
     "flavor": null,
-    "descriptionJa": "造り手のサベコが、昔からの代表銘柄としているビール。度数は、見つけた資料どうしで食い違うため「不明」としている。",
+    "descriptionJa": "造り手のサベコが、昔からの代表銘柄としているビール。度数は、日本向けのラベルの値。ベトナムで売られている缶(2018年製造)には5.3%とある。",
     "availability": "unknown",
     "sources": [
       {
@@ -298,12 +303,19 @@
         "sourceId": "off-label",
         "name": "Open Food Facts の写真「333 Export」(日本向けのラベル)",
         "url": "https://world.openfoodfacts.org/product/8935012423337",
-        "fields": ["ingredients"],
-        "checkedAt": "2026-12-28"
+        "fields": ["ingredients", "abv", "descriptionJa"],
+        "checkedAt": "2027-01-02"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「333 Export」(ベトナムの缶)",
+        "url": "https://world.openfoodfacts.org/product/8935012413338",
+        "fields": ["descriptionJa"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "needs_check",
-    "updatedAt": "2026-12-28"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-vn-33-export",

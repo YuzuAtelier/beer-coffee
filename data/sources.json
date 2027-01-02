@@ -211,8 +211,34 @@
     "usage": "facts",
     "allowedIn": ["data/beer/products/"],
     "needsName": true,
-    "scopeJa": "ビールの原材料の確認",
-    "noticeJa": "商品の写真に写ったラベルを作成者が読み、書かれている原材料を日本語にしました。ラベルを読むのに使った写真と、Open Food Facts に登録された商品のデータは、載せていません。写真は投稿された時のもので、今の商品と違うことがあります。",
-    "checkedAt": "2026-12-27"
+    "scopeJa": "ビールの原材料と度数の確認",
+    "noticeJa": "商品の写真に写ったラベルを作成者が読み、書かれている原材料と度数を日本語にしました。ラベルを読むのに使った写真と、Open Food Facts に登録された商品のデータは、載せていません。写真は投稿された時のもので、今の商品と違うことがあります。",
+    "checkedAt": "2027-01-02"
+  },
+  {
+    "id": "commons-label",
+    "nameJa": "ウィキメディア・コモンズの写真に写ったラベル",
+    "url": "https://commons.wikimedia.org/",
+    "license": "facts-only",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia",
+    "usage": "facts",
+    "allowedIn": ["data/beer/products/"],
+    "needsName": true,
+    "scopeJa": "ビールの原材料と度数の確認",
+    "noticeJa": "写真に写ったラベルを作成者が読み、書かれている度数や原材料を日本語にしました。写真は撮影された時のもので、今の商品と違うことがあります。",
+    "checkedAt": "2027-01-02"
+  },
+  {
+    "id": "cainz",
+    "nameJa": "カインズ(ホームセンター)の商品ページ",
+    "url": "https://www.cainz.com/",
+    "license": "facts-only",
+    "licenseUrl": "https://policies.cainz.com/terms/service/onlineshop",
+    "usage": "facts",
+    "allowedIn": ["data/beer/products/"],
+    "needsName": true,
+    "scopeJa": "日本のビール8銘柄の原材料の確認",
+    "noticeJa": "商品ページに書かれた原材料だけを確かめ、文章と画像は載せていません。造り手の発表ではなく、店の表示です。今の商品と違うことがあります。",
+    "checkedAt": "2027-01-02"
   }
 ]

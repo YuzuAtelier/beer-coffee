@@ -6,7 +6,7 @@
     "aliases": ["カースル・ラガー"],
     "breweryId": "brewery-za-sab",
     "styleId": null,
-    "abv": null,
+    "abv": { "value": 5, "market": "ZA", "checkedAt": "2027-01-02" },
     "ingredients": { "itemsJa": ["水", "大麦麦芽", "とうもろこしエキス", "ホップ"], "basis": "photo", "asOf": null, "market": "ZA", "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
@@ -23,11 +23,11 @@
         "sourceId": "off-label",
         "name": "Open Food Facts の写真「Castle Lager」(ラベル)",
         "url": "https://world.openfoodfacts.org/product/6003326000284",
-        "fields": ["ingredients"],
-        "checkedAt": "2026-12-27"
+        "fields": ["ingredients", "abv"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "needs_check",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2027-01-02"
   }
 ]

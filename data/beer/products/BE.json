@@ -1760,7 +1760,7 @@
     "aliases": [],
     "breweryId": "brewery-be-rochefort",
     "styleId": null,
-    "abv": null,
+    "abv": { "value": 11.3, "market": null, "checkedAt": "2027-01-02" },
     "ingredients": { "itemsJa": ["水", "大麦麦芽", "砂糖", "麦芽にしない穀物", "酵母", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": "アメリカには「エール」の名で登録されている。",
@@ -1777,12 +1777,12 @@
         "sourceId": "off-label",
         "name": "Open Food Facts の写真「Trappistes Rochefort 10」(ラベル)",
         "url": "https://world.openfoodfacts.org/product/5412858000104",
-        "fields": ["ingredients"],
-        "checkedAt": "2026-12-28"
+        "fields": ["ingredients", "abv"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-28"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-be-rochefort-6",
@@ -1791,7 +1791,7 @@
     "aliases": [],
     "breweryId": "brewery-be-rochefort",
     "styleId": null,
-    "abv": null,
+    "abv": { "value": 7.5, "market": null, "checkedAt": "2027-01-02" },
     "ingredients": { "itemsJa": ["水", "大麦麦芽", "麦芽にしていない穀物", "ホップ", "酵母", "糖類"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": "アメリカには「エール」の名で登録されている。",
@@ -1808,12 +1808,12 @@
         "sourceId": "off-label",
         "name": "Open Food Facts の写真「Rochefort 6」(ラベル)",
         "url": "https://world.openfoodfacts.org/product/5412858000067",
-        "fields": ["ingredients"],
-        "checkedAt": "2026-12-27"
+        "fields": ["ingredients", "abv"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-be-orval",
@@ -1853,7 +1853,7 @@
     "aliases": [],
     "breweryId": "brewery-be-piedboeuf",
     "styleId": null,
-    "abv": null,
+    "abv": { "value": 5.2, "market": null, "checkedAt": "2027-01-02" },
     "ingredients": { "itemsJa": ["水", "大麦麦芽", "とうもろこし", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
@@ -1870,12 +1870,12 @@
         "sourceId": "off-label",
         "name": "Open Food Facts の写真「Jupiler」(ラベル)",
         "url": "https://world.openfoodfacts.org/product/5410228196662",
-        "fields": ["ingredients"],
-        "checkedAt": "2026-12-27"
+        "fields": ["ingredients", "abv"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "needs_check",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-be-vedett",
@@ -1884,10 +1884,10 @@
     "aliases": [],
     "breweryId": "brewery-be-moortgat",
     "styleId": null,
-    "abv": null,
+    "abv": { "value": 5.2, "market": null, "checkedAt": "2027-01-02" },
     "ingredients": { "itemsJa": ["水", "大麦麦芽", "米", "ホップ"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
-    "descriptionJa": null,
+    "descriptionJa": "度数は「エクストラ・ブロンド」のラベル(期限は2017年)の値。",
     "availability": "unknown",
     "sources": [
       {
@@ -1901,12 +1901,12 @@
         "sourceId": "off-label",
         "name": "Open Food Facts の写真「Vedett」(ラベル)",
         "url": "https://world.openfoodfacts.org/product/5411681090009",
-        "fields": ["ingredients"],
-        "checkedAt": "2026-12-27"
+        "fields": ["ingredients", "abv", "descriptionJa"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "needs_check",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-be-grimbergen",
@@ -1915,9 +1915,10 @@
     "aliases": [],
     "breweryId": "brewery-be-alken-maes",
     "styleId": null,
-    "abv": null,
+    "abv": { "value": 6.7, "market": "FR", "checkedAt": "2027-01-02" },
+    "ingredients": { "itemsJa": ["大麦麦芽", "小麦麦芽"], "basis": "partial", "asOf": null, "market": "FR", "checkedAt": "2027-01-02" },
     "flavor": null,
-    "descriptionJa": null,
+    "descriptionJa": "度数と原材料は、「ブロンド」のフランス向けのラベルの値。",
     "availability": "unknown",
     "sources": [
       {
@@ -1926,10 +1927,17 @@
         "url": "https://www.wikidata.org/wiki/Q1546845",
         "fields": ["nameOriginal", "breweryId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "commons-label",
+        "name": "コモンズの写真「Grimbergen blonde - verre et bouteille」(ラベル)",
+        "url": "https://commons.wikimedia.org/wiki/File:Grimbergen_blonde_-_verre_et_bouteille.jpg",
+        "fields": ["abv", "ingredients", "descriptionJa"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "needs_check",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-be-brugse-zot",

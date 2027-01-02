@@ -443,6 +443,7 @@
     "breweryId": "brewery-ca-steam-whistle",
     "styleId": "style-pilsner",
     "abv": { "value": 5, "market": "CA", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "酵母"], "basis": "partial", "asOf": null, "market": "CA", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -453,10 +454,17 @@
         "url": "https://catalogue.data.gov.bc.ca/dataset/e43be180-7511-4e6f-84d3-ad6c9f5c3e2b",
         "fields": ["nameOriginal", "breweryId", "abv", "styleId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "commons-label",
+        "name": "コモンズの写真「Steam Whistle beer」(缶の表示)",
+        "url": "https://commons.wikimedia.org/wiki/File:Steam_Whistle_beer-_I_had_never_heard_of_this_before_this_(27287379894).jpg",
+        "fields": ["ingredients"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-ca-cariboo-genuine-draft",

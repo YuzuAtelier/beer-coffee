@@ -37,10 +37,10 @@
     "aliases": [],
     "breweryId": "brewery-lb-almaza",
     "styleId": "style-pilsner",
-    "abv": null,
+    "abv": { "value": 4.2, "market": "LB", "checkedAt": "2027-01-02" },
     "ingredients": { "itemsJa": ["水", "大麦麦芽", "とうもろこし", "ホップ"], "basis": "photo", "asOf": null, "market": "LB", "checkedAt": "2026-12-27" },
     "flavor": null,
-    "descriptionJa": null,
+    "descriptionJa": "度数は、2016年に造られたもののラベルの値。",
     "availability": "unknown",
     "sources": [
       {
@@ -54,11 +54,11 @@
         "sourceId": "off-label",
         "name": "Open Food Facts の写真「Almaza」(ラベル)",
         "url": "https://world.openfoodfacts.org/product/5281012000140",
-        "fields": ["ingredients"],
-        "checkedAt": "2026-12-27"
+        "fields": ["ingredients", "abv", "descriptionJa"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2027-01-02"
   }
 ]

@@ -138,6 +138,7 @@
     "breweryId": "brewery-at-mohren",
     "styleId": null,
     "abv": { "value": 5.6, "market": "AT", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "AT", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "麦芽の厚みと上品な苦味を合わせた、伝統の製法のビール。余韻は長い。公式サイトによると、しっかりした味の「シュペツィアル」は、フォアアールベルクらしいビールの一つ。図鑑にない型のため、スタイルは空けた。",
     "availability": "unknown",
@@ -146,7 +147,7 @@
         "sourceId": "official-site",
         "name": "モーレンブロイの公式サイト「Mohrenbräu Spezial」",
         "url": "https://www.mohrenbrauerei.at/unser-bier/mohren-biersortiment/mohren-spezial/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       },
       {
@@ -158,7 +159,7 @@
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-at-mohrenbraeu-pilsner",
@@ -168,6 +169,7 @@
     "breweryId": "brewery-at-mohren",
     "styleId": "style-pilsner",
     "abv": { "value": 4.8, "market": "AT", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "麦芽(ピルスナー)", "ホップ(ペルレ、タウルス、シュパルター・セレクト)"], "basis": "label", "asOf": null, "market": "AT", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "1956年から造っていて、オーストリアで最も古いピルスナーだと醸造所はいう。ピルスナー用の麦芽で軽めに仕上げ、ペルレ、タウルス、シュパルター・ゼレクトのホップを使う。後味は苦い。",
     "availability": "unknown",
@@ -176,12 +178,12 @@
         "sourceId": "official-site",
         "name": "モーレンブロイの公式サイト「Mohrenbräu Pilsner」",
         "url": "https://www.mohrenbrauerei.at/unser-bier/mohren-biersortiment/mohren-pilsner/",
-        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-at-mohrenbraeu-kellerbier",
@@ -191,6 +193,7 @@
     "breweryId": "brewery-at-mohren",
     "styleId": "style-zwickelbier-kellerbier",
     "abv": { "value": 5.7, "market": "AT", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "麦芽(大麦、小麦、カラメル)", "ホップ", "酵母"], "basis": "label", "asOf": null, "market": "AT", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "下面発酵のあと冷やして寝かせ、こさずに出す、にごったビール。大麦のほかに小麦の麦芽も使う。メロンのような果物の香りと、カラメルや焙煎した麦芽の風味があり、飲みごたえがある。",
     "availability": "unknown",
@@ -199,12 +202,12 @@
         "sourceId": "official-site",
         "name": "モーレンブロイの公式サイト「Mohrenbräu Kellerbier」",
         "url": "https://www.mohrenbrauerei.at/unser-bier/mohren-biersortiment/mohren-kellerbier/",
-        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-at-mohrenbraeu-gambrinus",
@@ -214,6 +217,7 @@
     "breweryId": "brewery-at-mohren",
     "styleId": "style-dunkel",
     "abv": { "value": 4.3, "market": "AT", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "AT", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "ミュンヘン流に造る、濃い色のビール。麦芽の甘みが中心で、トフィーのような風味があり、苦味は弱い。度数は控えめで、煮込みや焼いた肉に合うという。",
     "availability": "unknown",
@@ -222,12 +226,12 @@
         "sourceId": "official-site",
         "name": "モーレンブロイの公式サイト「Mohrenbräu Gambrinus」",
         "url": "https://www.mohrenbrauerei.at/unser-bier/mohren-biersortiment/mohren-gambrinus/",
-        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-at-mohrenbraeu-eisbock",
@@ -237,6 +241,7 @@
     "breweryId": "brewery-at-mohren",
     "styleId": "style-eisbock",
     "abv": { "value": 10, "market": "AT", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "AT", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "季節限定で、少しだけ造る強いボック。麦汁の濃さは24%もある。蜂蜜、干しぶどう、マジパンを思わせる香りで、シェリー酒に似た味わいが長く残る。10年もつといい、食後酒にもすすめている。",
     "availability": "seasonal",
@@ -245,12 +250,12 @@
         "sourceId": "official-site",
         "name": "モーレンブロイの公式サイト「Mohrenbräu Eisbock」",
         "url": "https://www.mohrenbrauerei.at/unser-bier/mohren-biersortiment/mohren-eisbock/",
-        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "availability"],
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "availability", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-at-engelszeller-gregorius",
@@ -450,10 +455,10 @@
     "aliases": [],
     "breweryId": "brewery-at-goess",
     "styleId": null,
-    "abv": null,
+    "abv": { "value": 5.2, "market": null, "checkedAt": "2027-01-02" },
     "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ", "ホップエキス"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
-    "descriptionJa": null,
+    "descriptionJa": "度数は「メルツェン」のラベル(期限は2018年)の値。",
     "availability": "unknown",
     "sources": [
       {
@@ -467,12 +472,12 @@
         "sourceId": "off-label",
         "name": "Open Food Facts の写真「Gösser」(メルツェンのラベル)",
         "url": "https://world.openfoodfacts.org/product/90288050",
-        "fields": ["ingredients"],
-        "checkedAt": "2026-12-27"
+        "fields": ["ingredients", "abv", "descriptionJa"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "needs_check",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-at-edelweiss",
@@ -481,10 +486,10 @@
     "aliases": [],
     "breweryId": "brewery-at-brau-union",
     "styleId": null,
-    "abv": null,
+    "abv": { "value": 5, "market": "FR", "checkedAt": "2027-01-02" },
     "ingredients": { "itemsJa": ["水", "小麦麦芽", "大麦麦芽", "麦芽エキス", "ホップエキス", "酵母"], "basis": "photo", "asOf": null, "market": "FR", "checkedAt": "2026-12-27" },
     "flavor": null,
-    "descriptionJa": null,
+    "descriptionJa": "度数は、フランスで売られている「ブランシュ」の箱の値。",
     "availability": "unknown",
     "sources": [
       {
@@ -498,12 +503,12 @@
         "sourceId": "off-label",
         "name": "Open Food Facts の写真「Edelweiss」(「ブランシュ」の箱の表示)",
         "url": "https://world.openfoodfacts.org/product/3119780273515",
-        "fields": ["ingredients"],
-        "checkedAt": "2026-12-27"
+        "fields": ["ingredients", "abv", "descriptionJa"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "needs_check",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-at-stiegl-radler-zitrone",

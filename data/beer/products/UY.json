@@ -6,7 +6,8 @@
     "aliases": [],
     "breweryId": "brewery-uy-fnc",
     "styleId": null,
-    "abv": null,
+    "abv": { "value": 4.8, "market": "UY", "checkedAt": "2027-01-02" },
+    "ingredients": { "itemsJa": ["ホップ", "大麦麦芽", "水"], "basis": "partial", "asOf": null, "market": "UY", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": null,
     "availability": "unknown",
@@ -17,9 +18,16 @@
         "url": "https://www.wikidata.org/wiki/Q18643989",
         "fields": ["nameOriginal", "breweryId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "commons-label",
+        "name": "コモンズの写真「Cerveza Patricia lager」(ラベル)",
+        "url": "https://commons.wikimedia.org/wiki/File:Cerveza_Patricia_lager.jpg",
+        "fields": ["abv", "ingredients"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "needs_check",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2027-01-02"
   }
 ]

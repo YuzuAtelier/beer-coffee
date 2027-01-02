@@ -214,6 +214,7 @@
     "breweryId": "brewery-se-narke",
     "styleId": "style-pale-ale",
     "abv": { "value": 4.5, "market": "SE", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["ホップ(シトラ)"], "basis": "partial", "asOf": null, "market": "SE", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "シトラというホップだけで造るペールエール。「すべての人に人権を」という願いを込めている。",
     "availability": "unknown",
@@ -222,12 +223,12 @@
         "sourceId": "official-site",
         "name": "ネルケ・クルトゥールブリッゲリの公式サイト「Rainbow Pale Ale」",
         "url": "https://www.kulturbryggeri.se/var-ol/rainbow_pale_ale/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-se-narke-oct",
@@ -336,9 +337,9 @@
     "aliases": [],
     "breweryId": "brewery-se-spendrups",
     "styleId": null,
-    "abv": null,
+    "abv": { "value": 5.3, "market": "SE", "checkedAt": "2027-01-02" },
     "flavor": null,
-    "descriptionJa": null,
+    "descriptionJa": "度数は「エクスポート」の缶の値。",
     "availability": "unknown",
     "sources": [
       {
@@ -347,10 +348,17 @@
         "url": "https://www.wikidata.org/wiki/Q10577358",
         "fields": ["nameOriginal", "breweryId"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "off-label",
+        "name": "Open Food Facts の写真「Mariestads」(「エクスポート」の缶)",
+        "url": "https://world.openfoodfacts.org/product/7310401006734",
+        "fields": ["abv", "descriptionJa"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "needs_check",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-se-norrlands-guld",
@@ -359,10 +367,10 @@
     "aliases": [],
     "breweryId": "brewery-se-spendrups",
     "styleId": null,
-    "abv": null,
+    "abv": { "value": 5.3, "market": "SE", "checkedAt": "2027-01-02" },
     "ingredients": { "itemsJa": ["水", "大麦麦芽", "ホップ"], "basis": "photo", "asOf": null, "market": "SE", "checkedAt": "2026-12-27" },
     "flavor": null,
-    "descriptionJa": null,
+    "descriptionJa": "度数は「エクスポート」の缶の値。",
     "availability": "unknown",
     "sources": [
       {
@@ -376,11 +384,11 @@
         "sourceId": "off-label",
         "name": "Open Food Facts の写真「Norrlands Guld」(ラベル)",
         "url": "https://world.openfoodfacts.org/product/7310401006925",
-        "fields": ["ingredients"],
-        "checkedAt": "2026-12-27"
+        "fields": ["ingredients", "abv", "descriptionJa"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "needs_check",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2027-01-02"
   }
 ]

@@ -168,7 +168,7 @@
     "aliases": [],
     "breweryId": "brewery-es-cruzcampo",
     "styleId": null,
-    "abv": null,
+    "abv": { "value": 4.8, "market": null, "checkedAt": "2027-01-02" },
     "ingredients": { "itemsJa": ["水", "大麦麦芽", "とうもろこし", "ホップ", "ホップエキス"], "basis": "photo", "asOf": null, "market": null, "checkedAt": "2026-12-27" },
     "flavor": null,
     "descriptionJa": null,
@@ -185,12 +185,12 @@
         "sourceId": "off-label",
         "name": "Open Food Facts の写真「Cruzcampo」(ラベル)",
         "url": "https://world.openfoodfacts.org/product/8411090101331",
-        "fields": ["ingredients"],
-        "checkedAt": "2026-12-27"
+        "fields": ["ingredients", "abv"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "needs_check",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-es-1906-reserva-especial",

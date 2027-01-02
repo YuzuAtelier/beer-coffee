@@ -713,7 +713,7 @@
     "aliases": [],
     "breweryId": "brewery-hr-zagrebacka",
     "styleId": null,
-    "abv": null,
+    "abv": { "value": 5, "market": "HR", "checkedAt": "2027-01-02" },
     "ingredients": { "itemsJa": ["水", "大麦麦芽", "とうもろこし", "ホップ"], "basis": "photo", "asOf": null, "market": "HR", "checkedAt": "2026-12-28" },
     "flavor": null,
     "descriptionJa": null,
@@ -730,11 +730,11 @@
         "sourceId": "off-label",
         "name": "Open Food Facts の写真「Ožujsko」(ラベル)",
         "url": "https://world.openfoodfacts.org/product/38501692",
-        "fields": ["ingredients"],
-        "checkedAt": "2026-12-28"
+        "fields": ["ingredients", "abv"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "needs_check",
-    "updatedAt": "2026-12-28"
+    "updatedAt": "2027-01-02"
   }
 ]

@@ -7,6 +7,7 @@
     "breweryId": "brewery-cz-matuska",
     "styleId": "style-india-pale-ale",
     "abv": { "value": 6.3, "market": "CZ", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ピルスナー、ミュンヘン、カラメル、カラピルス)", "大麦", "ホップ(ザーツ・スペシャル、プレミアント、カスケード、アマリロ)"], "basis": "partial", "asOf": null, "market": "CZ", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "この醸造所が最初に造ったIPA。チェコ、イギリス、アメリカの原料を取り合わせ、自分たちの仕込み方で造る。ホップは、チェコとアメリカの品種。苦味の数値(IBU)は55、麦汁の濃さは15度。",
     "availability": "unknown",
@@ -15,12 +16,12 @@
         "sourceId": "official-site",
         "name": "マトゥシュカ醸造所の公式サイト「Raptor」",
         "url": "https://www.pivovarmatuska.cz/pivo/raptor/",
-        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-cz-matuska-california",
@@ -30,6 +31,7 @@
     "breweryId": "brewery-cz-matuska",
     "styleId": null,
     "abv": { "value": 5.3, "market": "CZ", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ピルスナー、カラピルス)", "大麦", "ホップ(シトラ、カスケード)"], "basis": "partial", "asOf": null, "market": "CZ", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "アメリカの西海岸の明るさを込めたという、上面発酵のビール。イギリスのペールエールから生まれたアメリカ流に、チェコの感覚を少し足した。ホップはシトラとカスケードで、IBUは55。醸造所は「APA(アメリカン・ペールエール)」と呼んでいて、図鑑にない型のため、スタイルは空けた。",
     "availability": "unknown",
@@ -38,12 +40,12 @@
         "sourceId": "official-site",
         "name": "マトゥシュカ醸造所の公式サイト「California」",
         "url": "https://www.pivovarmatuska.cz/pivo/california/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-cz-matuska-apollo-galaxy",
@@ -53,6 +55,7 @@
     "breweryId": "brewery-cz-matuska",
     "styleId": "style-pale-ale",
     "abv": { "value": 5.5, "market": "CZ", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ピルスナー、ミュンヘン、カラピルス)", "大麦", "ホップ(アポロ、ギャラクシー、シトラ)"], "basis": "partial", "asOf": null, "market": "CZ", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "夏の夜に向けて造った、上面発酵のペールエール。ギャラクシーとシトラのホップで、南国の果物のような香りを付け、アメリカのホップのアポロで苦味を出す。IBUは60、麦汁の濃さは13度。",
     "availability": "unknown",
@@ -61,12 +64,12 @@
         "sourceId": "official-site",
         "name": "マトゥシュカ醸造所の公式サイト「Apollo Galaxy」",
         "url": "https://www.pivovarmatuska.cz/pivo/apollo-galaxy/",
-        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-cz-matuska-cerna-raketa",
@@ -76,6 +79,7 @@
     "breweryId": "brewery-cz-matuska",
     "styleId": null,
     "abv": { "value": 7, "market": "CZ", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ピルスナー、ミュンヘン、カラメル、ロースト、カラピルス)", "大麦", "ホップ(コロンバス、カスケード、アマリロ)"], "basis": "partial", "asOf": null, "market": "CZ", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "黒くて、ホップのきいたビール。チェコで最初にこの型を造ったのは自分たちだとしている。IBUは60、麦汁の濃さは17度。めったに出ない。醸造所は「IBA(インディア・ブラックエール)」と呼ぶ。図鑑の「ブラックIPA」に近いが、呼び名が違うため、スタイルは空けた。",
     "availability": "unknown",
@@ -84,12 +88,12 @@
         "sourceId": "official-site",
         "name": "マトゥシュカ醸造所の公式サイト「Černá raketa」",
         "url": "https://www.pivovarmatuska.cz/pivo/cerna-raketa/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-cz-matuska-desitka",
@@ -99,6 +103,7 @@
     "breweryId": "brewery-cz-matuska",
     "styleId": null,
     "abv": { "value": 4.2, "market": "CZ", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ピルスナー、カラピルス)", "大麦", "ホップ(ザーツ、ザーツ・スペシャル)"], "basis": "partial", "asOf": null, "market": "CZ", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "麦汁の濃さが10度の、チェコらしい日常のラガー。名前も、チェコ語で「10度のビール」を指す。麦芽の一部を煮て戻す作業を2回くり返す、手間のかかる方法で仕込む。IBUは38。醸造所は「ラガー」とだけ書いているため、スタイルは空けた。",
     "availability": "unknown",
@@ -107,12 +112,12 @@
         "sourceId": "official-site",
         "name": "マトゥシュカ醸造所の公式サイト「Desítka」",
         "url": "https://www.pivovarmatuska.cz/pivo/desitka/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-cz-matuska-dvanactka",
@@ -122,6 +127,7 @@
     "breweryId": "brewery-cz-matuska",
     "styleId": null,
     "abv": { "value": 5.1, "market": "CZ", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(ピルスナー)", "大麦", "ホップ(ザーツ、ザーツ・スペシャル)"], "basis": "partial", "asOf": null, "market": "CZ", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "名前は、チェコ語で「12度のビール」。麦汁の濃さが12度の、下面発酵のビールで、チェコのホップ「ザーツ」を使う。IBUは40。いつもあるわけではない。醸造所は「ラガー」とだけ書いているため、スタイルは空けた。",
     "availability": "unknown",
@@ -130,12 +136,12 @@
         "sourceId": "official-site",
         "name": "マトゥシュカ醸造所の公式サイト「Dvanáctka」",
         "url": "https://www.pivovarmatuska.cz/pivo/dvanactka/",
-        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-cz-matuska-double-ipa",
@@ -145,6 +151,7 @@
     "breweryId": "brewery-cz-matuska",
     "styleId": "style-double-ipa",
     "abv": { "value": 7.6, "market": "CZ", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽(チェコ、ミュンヘン、カラピルス)", "大麦", "ホップ(シトラ、アマリロ、エラ、サブロ)"], "basis": "partial", "asOf": null, "market": "CZ", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "ココナッツやウイスキー、樽で寝かせたビールを思わせる香りの、実験的なホップを使ったダブルIPA。シトラ、アマリロ、エラ、サブロの4種類で香りを付ける。IBUは70、麦汁の濃さは18度。出るのはごくまれ。",
     "availability": "unknown",
@@ -153,12 +160,12 @@
         "sourceId": "official-site",
         "name": "マトゥシュカ醸造所の公式サイト「Double IPA」",
         "url": "https://www.pivovarmatuska.cz/pivo/double-ipa/",
-        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa"],
+        "fields": ["nameOriginal", "breweryId", "styleId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-cz-chodovar-prezident-premium",
