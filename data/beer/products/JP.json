@@ -2827,6 +2827,7 @@
     "breweryId": "brewery-jp-brimmer",
     "styleId": "style-pale-ale",
     "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "銅のような色に澄んだペールエール。柑橘を思わせるホップの香りとしっかりした苦味を、カラメルのような軽い甘みが支える。口当たりはなめらか。",
     "availability": "year_round",
@@ -2835,7 +2836,7 @@
         "sourceId": "official-site",
         "name": "ブリマー・ブルーイングの公式サイト「Pale Ale」",
         "url": "https://brimmerbrewing.com/en/beers/pale-ale/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       },
       {
@@ -2847,7 +2848,7 @@
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-jp-brimmer-porter",
@@ -2857,6 +2858,7 @@
     "breweryId": "brewery-jp-brimmer",
     "styleId": "style-porter",
     "abv": { "value": 5.5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "色の淡いもの、黒いもの、クリスタル、チョコレートの4種類の麦芽を合わせたポーター。イギリス系のホップを、ほどほどに使う。造り手は、1年を通して楽しめる、つり合いの取れた黒いビールだとしている。",
     "availability": "year_round",
@@ -2865,7 +2867,7 @@
         "sourceId": "official-site",
         "name": "ブリマー・ブルーイングの公式サイト「Porter」",
         "url": "https://brimmerbrewing.com/en/beers/porter/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "styleId", "ingredients"],
         "checkedAt": "2026-12-26"
       },
       {
@@ -2877,7 +2879,7 @@
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-jp-brimmer-golden-ale",
@@ -2887,6 +2889,7 @@
     "breweryId": "brewery-jp-brimmer",
     "styleId": null,
     "abv": { "value": 5, "market": "JP", "checkedAt": "2026-12-26" },
+    "ingredients": { "itemsJa": ["麦芽", "ホップ"], "basis": "label", "asOf": null, "market": "JP", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "軽くて飲みやすい、クラフトビールの入り口になるビール。造り手は、何杯も飲める「セッションビール」と呼んでいる。香りと味はひかえめだが、よく味わうと奥行きがあるという。",
     "availability": "year_round",
@@ -2895,7 +2898,7 @@
         "sourceId": "official-site",
         "name": "ブリマー・ブルーイングの公式サイト「Golden Ale」",
         "url": "https://brimmerbrewing.com/en/beers/golden-ale/",
-        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa"],
+        "fields": ["nameJa", "nameOriginal", "breweryId", "abv", "descriptionJa", "ingredients"],
         "checkedAt": "2026-12-26"
       },
       {
@@ -2907,7 +2910,7 @@
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-jp-yamaguchi-mugi",
@@ -8392,6 +8395,7 @@
     "breweryId": "brewery-jp-kiuchi",
     "styleId": null,
     "abv": { "value": 6, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["麦芽(外国製造)", "ホップ", "福来みかん", "福来みかん果汁"], "basis": "label", "asOf": "2022-07", "market": "JP", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "アメリカには「エール」の名で登録されている。",
     "availability": "unknown",
@@ -8402,10 +8406,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1092022",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "press-release",
+        "name": "木内酒造の発表「常陸野ネストビール だいだいエール 350ml缶 数量限定発売」",
+        "url": "https://prtimes.jp/main/html/rd/p/000000007.000103079.html",
+        "fields": ["ingredients"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-jp-hitachino-nest-saison-du-japon",
@@ -8469,6 +8480,7 @@
     "breweryId": "brewery-jp-kiuchi",
     "styleId": null,
     "abv": { "value": 5.2, "market": "US", "checkedAt": "2026-12-27" },
+    "ingredients": { "itemsJa": ["麦芽(外国製造、国内製造)", "ホップ", "ゆず果汁"], "basis": "label", "asOf": "2023-01", "market": "JP", "checkedAt": "2027-01-02" },
     "flavor": null,
     "descriptionJa": "アメリカには「ラガー」の名で登録されている。",
     "availability": "unknown",
@@ -8479,10 +8491,17 @@
         "url": "https://data.texas.gov/resource/2cjh-3vae.json?tabc_certificate_number=1003145",
         "fields": ["nameOriginal", "breweryId", "abv", "descriptionJa"],
         "checkedAt": "2026-12-27"
+      },
+      {
+        "sourceId": "press-release",
+        "name": "木内酒造の発表「常陸野ネストビール缶のパッケージをリニューアル」(2023年1月)",
+        "url": "https://prtimes.jp/main/html/rd/p/000000042.000103079.html",
+        "fields": ["ingredients"],
+        "checkedAt": "2027-01-02"
       }
     ],
     "confidence": "verified",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "beer-jp-echigo-stout",
